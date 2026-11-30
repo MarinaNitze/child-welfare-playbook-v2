@@ -6,19 +6,34 @@ window.addEventListener('DOMContentLoaded', async (e) => {
 
   // Initialize Pagefind
 
-  const pagefind = await import("/pagefind/pagefind.js");
-  await pagefind.options({
-    ranking: {
-        pageLength: 0.0,
-    }
-  });
-  await pagefind.init();
+  let pagefind;
+  let filters;
 
-  // Initialize Pagefind filters
-  // (This is required for loading result counts by page type and topic,
-  // even though the variable is unused)
+  try {
+    pagefind = await import("/pagefind/pagefind.js");
+    await pagefind.options({
+      ranking: {
+          pageLength: 0.0,
+      }
+    });
+    await pagefind.init();
 
-  const filters = await pagefind.filters();
+    // Initialize Pagefind filters
+    // (This is required for loading result counts by page type and topic,
+    // even though the variable is unused)
+
+    filters = await pagefind.filters();
+  } catch (error) {
+    // If Pagefind can't load, send searches to DuckDuckGo instead
+    // (the same fallback people get without JavaScript)
+
+    console.error("Site search failed to load", error);
+
+    const searchForm = document.querySelector("#search");
+    searchForm.action = searchForm.dataset.fallbackAction;
+    searchForm.elements.sites.disabled = false;
+    return;
+  }
 
   // Track the filters the user selected
 
