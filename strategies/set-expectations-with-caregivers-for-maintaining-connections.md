@@ -56,4 +56,4 @@ Make it standard practice for court-ordered parent visits to include entire sibl
 
 **Washington, DC** ensures caregivers understand expectations for sibling visits, with BOND Leads creating activities where separated siblings can engage and support workers helping families connect siblings independently.
 
-**Nebraska** uses parent visits as opportunities to bring sibling groups together.[](https://dcyf.wa.gov/4250-placement-out-home-and-conditions-return-home/4254-family-time-and-sibling-and-relative-visits)
+**Nebraska** uses parent visits as opportunities to bring sibling groups together.

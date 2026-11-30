@@ -25,4 +25,4 @@ Use online calendars, email, and text messages to share information and other ma
 
 ## This strategy in action
 
-**Los Angeles Opportunity Youth Collaborative** offers an online calendar of upcoming programs that youth can access any time.[](https://www.eventbrite.com/o/los-angeles-opportunity-youth-collaborative-30967055551)
+**Los Angeles Opportunity Youth Collaborative** offers an online calendar of upcoming programs that youth can access any time.

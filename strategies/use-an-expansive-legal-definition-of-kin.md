@@ -30,4 +30,4 @@ Multiple child welfare advocates came together to unanimously recommend this def
 
 **Make the necessary policy or legal changes.** Adopt this definition word-for-word, or adjust your existing legal definition to include all of these categories of kin. This may require a legislative change, though some agencies set the definition of kin in their policy.
 
-**Apply the definition consistently across your processes.** Use it to determine who qualifies for emergency placement, kin-specific licensing waivers and exemptions, and the kin-specific licensing process.[](https://www.regulations.gov/document/ACF-2023-0001-0002/comment?filter=new%20america)
+**Apply the definition consistently across your processes.** Use it to determine who qualifies for emergency placement, kin-specific licensing waivers and exemptions, and the kin-specific licensing process.

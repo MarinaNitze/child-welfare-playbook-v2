@@ -32,4 +32,4 @@ Since child welfare cases appear before judges regularly, court hearings provide
 * Has the caseworker requested relative information from both parents and followed up to determine if the relatives are placement resources?  
 * Has DHS used available technology to search for relatives?  
 * Has anyone asked the youth about placement preferences?  
-* What has DHS done to keep siblings in care together?[](https://www.courts.oregon.gov/programs/jcip/Documents/Hearings-Shelter.pdf)
+* What has DHS done to keep siblings in care together?

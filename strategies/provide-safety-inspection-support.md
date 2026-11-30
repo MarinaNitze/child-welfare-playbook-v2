@@ -37,4 +37,4 @@ The most frequently needed items for all families include fire extinguishers, ba
 
 **Washington State** uses [statute-aligned checklists](/resources/wa-statute-aligned-checklist/) that families receive ahead of inspections.
 
-**California**, **Indiana**, and **Rhode Island** provide safety inspection items to families in need and accept photos to resolve minor pending items.[](https://childwelfareplaybook.com/static/assets/resolve_minor_pending_items_asset2)
+**California**, **Indiana**, and **Rhode Island** provide safety inspection items to families in need and accept photos to resolve minor pending items.

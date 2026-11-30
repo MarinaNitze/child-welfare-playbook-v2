@@ -31,4 +31,4 @@ Staff may feel pressure to move immediately to the next kin connection if someon
 
 **Michigan** explicitly asks identified kin to commit to staying in touch with youth on their [relative notification form](/resources/michigan-relative-notification/).
 
-**Wisconsin** has developed suggested questions for talking to kin.[](https://drive.google.com/file/d/1vhn78eupW25aIhfTGSVri1rh2y_0GEQ9/view)
+**Wisconsin** has developed suggested questions for talking to kin.

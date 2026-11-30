@@ -29,4 +29,4 @@ Focus your retention efforts on caregivers who drop out due to frustration or bu
 
 **The Center for State Child Welfare Data** provides a framework for categorizing retention reasons in their report "[The Dynamics of Foster Home Recruitment and Retention](/resources/dynamics-foster-home/)." It includes 7 specific categories.
 
-**Washington State** tracks detailed termination reasons. They track more than 20 specific categories.[](https://fcda.chapinhall.org/wp-content/uploads/2018/10/Foster-Home-Report-Final_FCDA_October2018.pdf)
+**Washington State** tracks detailed termination reasons. They track more than 20 specific categories.

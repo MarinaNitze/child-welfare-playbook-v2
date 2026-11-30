@@ -33,4 +33,4 @@ Now, when hotline calls about Native families get screened out, the tribe shares
 
 The Klamath Tribes handle their own members with help from an ODHS Family Coach. The ODHS tribal family coach helps all other Native families in the area, whether they're from one of Oregon's 9 federally recognized tribes or tribes anywhere else.
 
-Oregon's District 11 is now the only district in the state that has both cut the number of Klamath Tribal youth in foster care and eliminated over-representation of Native youth in care.[](https://drive.google.com/file/d/1W8Q1M14JaWD0rOd37XmFD48QQ879ay0-/view?usp=drive_link)
+Oregon's District 11 is now the only district in the state that has both cut the number of Klamath Tribal youth in foster care and eliminated over-representation of Native youth in care.

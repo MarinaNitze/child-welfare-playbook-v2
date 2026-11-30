@@ -42,4 +42,4 @@ If IT restrictions prevent file sharing, get creative with your solutions, like 
 
 **Some agencies** have been able to use [Smartsheet](https://www.smartsheet.com/solutions/federal-government) to securely store and share kin contact information outside of their child welfare IT system (with the full blessing of their IT department).
 
-**Bloom Works** research on kin-first approaches in Washington State found that kin information was frequently lost or scattered across different workers' files and divisions. Agencies that integrated family trees, search results, and conversation notes into accessible shared systems had better success maintaining kin connections.[](https://www.smartsheet.com/solutions/federal-government)
+**Bloom Works** research on kin-first approaches in Washington State found that kin information was frequently lost or scattered across different workers' files and divisions. Agencies that integrated family trees, search results, and conversation notes into accessible shared systems had better success maintaining kin connections.

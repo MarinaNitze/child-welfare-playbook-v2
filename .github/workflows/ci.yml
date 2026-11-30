@@ -30,14 +30,13 @@ jobs:
       - name: Build the site
         run: npm run build
 
-
       - name: Check internal links
         run: npm run test:links
 
       - name: Install browser for tests
         run: npx playwright install --with-deps chromium
 
-      - name: Run browser tests
+      - name: Run browser and accessibility tests
         run: npm test
 
       - name: Upload test report

@@ -36,4 +36,3 @@ Youth are often placed in general foster care or group homes when they have plac
 
 **Fairfax County, Virginia** conducts family finding for youth annually and at every placement change.
 
-[](https://childwelfareplaybook.com/recommendations/use-heart-map)
