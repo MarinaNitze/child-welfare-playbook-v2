@@ -89,6 +89,19 @@ pageTypes:
     </div>
 </form>
 
+{# Without JavaScript, the form above falls back to a DuckDuckGo site search.
+   With JavaScript, keep submissions on this page right away, so that searching
+   before /js/search.js has finished loading doesn't send people to DuckDuckGo.
+   The page picks up the query from the URL once it reloads. #}
+<script>
+  (() => {
+    const form = document.querySelector("#search");
+    form.dataset.fallbackAction = form.action;
+    form.action = window.location.pathname;
+    form.elements.sites.disabled = true;
+  })();
+</script>
+
 <template id="search-skeleton">
   <li class="search-result" data-skeleton>
     <span></span>

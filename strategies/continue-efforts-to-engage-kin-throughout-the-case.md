@@ -26,7 +26,7 @@ The beginning of foster care is a difficult and emotional time for youth and the
 
 ## This strategy in action
 
-**Michigan** has established a policy requiring that "relative search must begin prior to the youth's removal from the home and continues until legal permanency for the youth has been achieved or case closure." They explicitly ask identified kin to share the names of more kin on their [kin notification form](/resources/michigan-relative-notification/)[](https://www.michigan.gov/mdhhs/doing-business/contractor/foster-care-templates).
+**Michigan** has established a policy requiring that "relative search must begin prior to the youth's removal from the home and continues until legal permanency for the youth has been achieved or case closure." They explicitly ask identified kin to share the names of more kin on their [kin notification form](/resources/michigan-relative-notification/).
 
 **Washington State** asks about supportive connections at every Family Team Decision Meeting and asks everyone: even if you can't take placement, is there anyone else within your family or that the youth knows who we should be talking to? 
 
@@ -34,4 +34,4 @@ The beginning of foster care is a difficult and emotional time for youth and the
 
 **Rhode Island** connects with foster youth in group homes over Zoom meetings specifically to ask about supportive connections they may not have previously identified. 
 
-**Virginia** asks about supportive adults annually and at every placement change, ensuring regular opportunities to discover new connections.[](https://docs.google.com/presentation/d/1Aky7GJkR5SUPJhM5_quR4c1QhtunMXRS/edit?usp=drive_link&ouid=103308794074606378631&rtpof=true&sd=true)
+**Virginia** asks about supportive adults annually and at every placement change, ensuring regular opportunities to discover new connections.

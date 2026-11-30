@@ -41,4 +41,4 @@ Create plans of safe care to connect families to parenting classes, safety guida
 
 When possible, the system connects families to community-based services through [Help Me Grow](https://helpmegrowwa.org/) rather than the child abuse hotline, while still meeting federal requirements. 
 
-Washington developed these tools with experts and community members who have lived experience, creating resources that help reduce bias and improve family support.[](https://drive.google.com/file/d/1Y1SY_Toqf9cAo-1EExCsY2FtEkhW7J0e/view?usp=drive_link)
+Washington developed these tools with experts and community members who have lived experience, creating resources that help reduce bias and improve family support.

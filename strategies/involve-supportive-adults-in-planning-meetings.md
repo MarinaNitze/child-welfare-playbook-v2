@@ -37,4 +37,4 @@ Most youth leave foster care with fewer connections than they entered with. Howe
 
 **Hawaii** develops [youth circles](/resources/youth-circles) for each youth, which includes working with each youth to identify the supportive adults who will be invited to the circle.
 
-**New Hampshire** identifies up to 45 of a youth's supports and involves them in meetings to accomplish specific goals, such as buying a first car and attending holiday celebrations after aging out of care. As adults are identified, the agency sends those adults invitations and materials to support these goals.[](https://childwelfareplaybook.com/static/assets/HawaiiCircleBrochure.pdf)
+**New Hampshire** identifies up to 45 of a youth's supports and involves them in meetings to accomplish specific goals, such as buying a first car and attending holiday celebrations after aging out of care. As adults are identified, the agency sends those adults invitations and materials to support these goals.

@@ -10,6 +10,24 @@ Below, we'll refer to the site (or the Child Welfare Playbook as a whole) as "CW
 2. `cd` to the base directory
 3. `npm i && npm start`
 
+## Testing
+
+GitHub runs these checks on every pull request and every push to `main` (see `.github/workflows/ci.yml`):
+
+1. **Build**: the site builds without errors.
+2. **Links**: no page has a broken internal link, image, script, or stylesheet. External links aren't checked.
+3. **Browser tests**: the home page, navigation, search, and dashboards work in a real browser.
+4. **Accessibility**: an automated WCAG 2.1 AA scan of every page.
+
+To run them locally:
+
+1. `npm run build`
+2. `npm run test:links`
+3. `npx playwright install chromium` (first time only)
+4. `npm test`
+
+The browser tests live in `/tests/` and use [Playwright](https://playwright.dev/). The accessibility scan uses [axe](https://github.com/dequelabs/axe-core).
+
 ## Architecture
 
 CWP is an [11ty](https://11ty.dev) project hosted on [Netlify](https://www.netlify.com/).

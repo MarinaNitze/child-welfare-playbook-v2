@@ -40,5 +40,5 @@ Now, key recommendations from these standards are available as new strategies an
 * [Help potential caregivers correct errors in background check results](/strategies/help-potential-caregivers-correct-errors-in-background-check-results/)
 * [Make kin assessments collaborative and supportive ](/strategies/make-kin-assessments-collaborative-and-supportive/)
 * [Help caregivers fulfill home safety requirements ](/strategies/provide-safety-inspection-support/)
-* [Allow kin to appeal denied placements](/strategies/allow-kin-to-appeal-denied-placements/)[](/strategies/provide-convenient-training-events-for-license-renewals/)
-* [Pay kin caregivers while they get licensed](/strategies/pay-kin-caregivers-while-they-get-licensed/)[](https://www.grandfamilies.org/Resources/Kin-Specific-Licensing-Standards-Sample-Forms)
+* [Allow kin to appeal denied placements](/strategies/allow-kin-to-appeal-denied-placements/)
+* [Pay kin caregivers while they get licensed](/strategies/pay-kin-caregivers-while-they-get-licensed/)

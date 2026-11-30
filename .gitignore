@@ -3,10 +3,12 @@ _tmp/
 .DS_Store
 node_modules/
 .vscode/
-*git/
 package-lock.json
 .env
 .cache
 
 # Local Netlify folder
 .netlify
+# Test output
+playwright-report/
+test-results/
