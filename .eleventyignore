@@ -1,3 +1,5 @@
 node_modules
 src
 README.md
+playwright-report
+test-results
