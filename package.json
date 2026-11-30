@@ -3,7 +3,8 @@
   "version": "2.0.0",
   "scripts": {
     "start": "npx -y pagefind --site _site && npx @11ty/eleventy --serve --watch --output=_site",
-    "build": "npx @11ty/eleventy --output=_site && npx -y pagefind --site _site"
+    "build": "npx @11ty/eleventy --output=_site && npx -y pagefind --site _site",
+    "test:links": "node scripts/check-links.js"
   },
   "keywords": [],
   "author": "",
@@ -24,6 +25,7 @@
     "eleventy-auto-cache-buster": "^0.8.1",
     "eleventy-plugin-svg-sprite": "^2.4.5",
     "fs": "^0.0.1-security",
+    "linkinator": "^8.1.0",
     "luxon": "^3.6.1",
     "path": "^0.12.7"
   }
