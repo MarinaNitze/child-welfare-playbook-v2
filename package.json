@@ -14,7 +14,7 @@
   "type": "module",
   "dependencies": {
     "@11ty/eleventy": "^3.0.0",
-    "@11ty/eleventy-img": "^6.0.4",
+    "@11ty/eleventy-img": "^7.1.1",
     "csv-parse": "^7.0.3",
     "js-yaml": "^4.1.0",
     "markdown-it": "^14.1.0",
