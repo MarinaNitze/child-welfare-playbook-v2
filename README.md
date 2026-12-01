@@ -36,7 +36,7 @@ GitHub Pages can't redirect on the server. Each old address listed in a page's `
 
 ## Architecture
 
-CWP is an [11ty](https://11ty.dev) project hosted on [Netlify](https://www.netlify.com/).
+CWP is an [11ty](https://11ty.dev) project hosted on [GitHub Pages](https://pages.github.com/). The checks in `.github/workflows/ci.yml` build the site and publish it from `main` after they pass.
 
 It uses [Sveltia CMS](https://sveltiacms.app/) for the admin UI at `/admin/`. Sveltia is a drop-in replacement for DecapCMS that reads the same configuration. Editors sign in with a GitHub personal access token, so the admin UI needs no login server.
 
@@ -54,7 +54,7 @@ It uses [Sveltia CMS](https://sveltiacms.app/) for the admin UI at `/admin/`. Sv
 - `/admin/` contains the admin UI for this project.
   - `/admin/config.yml` stores all [DecapCMS settings](https://decapcms.org/docs/configuration-options/), including the fields for each content type.
   - `/admin/index.html` references DecapCMS itself, as well as the [preview templates](https://decapcms.org/docs/customization/#registerpreviewtemplate) for each page type.
-- `/fonts/` contains CWP's brand typefaces: Libre Franklin and Space Mono. Netlify's built-in asset optimization can lead to slower page load times for externally hosted files. So the site hosts fonts locally instead of using the Google Fonts CDN.
+- `/fonts/` contains CWP's brand typefaces: Libre Franklin and Space Mono. The site hosts fonts locally instead of using the Google Fonts CDN, which keeps page loads fast.
 - `/icons/` contains the [Phosphor Icons](https://phosphoricons.com/) we use on the site. We then [bundle these icons into an SVG sprite](https://github.com/patrickxchong/eleventy-plugin-svg-sprite) which we embed in our default layout (`_includes/layouts/default.njk`).
 
 - Most CWP content is stored in Markdown in their respective folders:
