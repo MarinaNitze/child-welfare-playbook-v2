@@ -166,11 +166,17 @@ Every "language" field is a word-for-word quote from the governing text.
 
 Each cell is "Fully implemented", "Partially implemented" or "Not implemented".
 
-Which text controls: grade the definition in the state's kin-specific
-licensing standards (the rule, policy or statute that sets who may be licensed
-or approved as a kin foster home). If another text in the state conflicts with
-it (for example, an older statute with a degree limit), grade the kin-specific
-standards and report the conflict.
+Which text controls: look at every text that sets who may be licensed or
+approved as a kin foster home under the kin-specific standards: the kinship
+licensing statute, the rule, the policy, and the forms they require. Where
+those texts differ, grade the broadest definition among them and report the
+difference. (Maryland's statute is broader than its rule; South Carolina's and
+Tennessee's kin rules are broader than an older statute. All three are graded
+on the broader text.) Definitions written for another purpose, such as a
+guardianship statute, do not count unless the kin standards refer to them.
+
+A requirement that the relationship already existed before placement, or that
+the child or family identifies the person, does not lower a grade.
 
 1. **No limit for blood, legal, or adoptive relationships by distance (or
    degree of consanguinity)**
