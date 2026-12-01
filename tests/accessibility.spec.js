@@ -20,6 +20,9 @@ const findPages = (folder) =>
       return folder === siteDir && skippedFolders.includes(entry.name) ? [] : findPages(entryPath);
     }
     if (!entry.name.endsWith(".html")) return [];
+    // Forwarding pages for old addresses send the browser on immediately,
+    // so there is nothing to scan (tests/redirects.spec.js covers them)
+    if (fs.readFileSync(entryPath, "utf8").includes('http-equiv="refresh"')) return [];
     return [`/${path.relative(siteDir, entryPath).split(path.sep).join("/").replace(/index\.html$/, "")}`];
   });
 

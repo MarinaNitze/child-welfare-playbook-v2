@@ -28,6 +28,12 @@ To run them locally:
 
 The browser tests live in `/tests/` and use [Playwright](https://playwright.dev/). The accessibility scan uses [axe](https://github.com/dequelabs/axe-core).
 
+## Publishing
+
+Every push to `main` runs the checks above. If they pass, and GitHub Pages is switched on for the repository (Settings > Pages > Source: GitHub Actions), the same workflow publishes the built site to GitHub Pages. A change that fails a check is not published.
+
+GitHub Pages can't redirect on the server. Each old address listed in a page's `redirectFrom` gets a small forwarding page instead, built by `redirect-pages.njk`.
+
 ## Architecture
 
 CWP is an [11ty](https://11ty.dev) project hosted on [Netlify](https://www.netlify.com/).
