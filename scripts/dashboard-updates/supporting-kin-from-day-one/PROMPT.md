@@ -17,7 +17,7 @@ The dashboard data itself is `_data/dashboards/supportingKin.csv`.
 ## Your job
 
 1. Check which jurisdictions belong on the dashboard (Part 0).
-2. Research every jurisdiction (Part 1).
+2. Find which sources changed, then research those jurisdictions (Part 1).
 3. Grade what you found (Part 2).
 4. Decide what, if anything, changes on the dashboard (Part 3).
 5. Save, test, and report (Part 4).
@@ -30,6 +30,33 @@ automated: never ask the owner to research anything.
 The dashboard covers all 54 jurisdictions the Playbook tracks: the 50 states,
 Washington, D.C., American Samoa, Guam and Puerto Rico. The list does not
 change.
+
+## Before Part 1: Find which sources changed
+
+Most sources do not change in a given month, so do not research everything
+every month.
+
+1. From the repository root, run
+   `node scripts/dashboard-updates/check-sources.mjs supporting-kin-from-day-one`.
+   It downloads every address in `sources.json`, compares each one with the
+   fingerprint saved last time in `source-hashes.json`, and prints three lists
+   of jurisdictions (`changed`, `unchanged`, `couldNotCheck`) with the addresses
+   behind each.
+2. Decide what to research in Part 1:
+   - **Full pass.** In January, April, July and October, research every
+     jurisdiction, whatever the script says. Also do a full pass if
+     `source-hashes.json` is missing or the script fails.
+   - **Other months.** Research only the jurisdictions listed under `changed`,
+     the jurisdictions under `couldNotCheck` (their sites refuse plain
+     downloads, so a researcher has to look with a browser), and any
+     jurisdiction added in Part 0.
+   - Jurisdictions under `unchanged` are not researched this month. Leave
+     their findings files and their cells exactly as they are.
+3. A "changed" address is only a signal. A page can change without the rule
+   changing (a new banner, a date). The researcher reports what the source
+   says now, and Part 3 decides whether a cell changes.
+4. This applies only to the three state-researched columns. Read the three
+   national sources every month.
 
 ## Part 1: Research
 
@@ -243,6 +270,8 @@ row.
 1. Overwrite each `findings/<jurisdiction>.json` with this run's findings (keep
    the previous file when the source could not be read this run, and note that
    in the report). Update `sources.json` with any addresses that moved.
+   Then run `node scripts/dashboard-updates/check-sources.mjs supporting-kin-from-day-one --save`
+   so `source-hashes.json` matches what this run saw.
 2. Apply the changes from Parts 0 and 3 to `_data/dashboards/supportingKin.csv`.
 3. Run `npm install`, `npm run build`, `npm run test:links` and `npm test`.
    All must pass.
@@ -259,5 +288,7 @@ row.
    - jurisdictions whose sources could not be read this run and why;
    - standing disagreements;
    - the link to the pull request.
-   If nothing changed on the dashboard, say so in one line, and still open the
-   pull request with the refreshed findings.
+   If nothing changed (no cell, no findings file, no address in `sources.json`
+   and no jurisdiction added), do not commit, push or open a pull request.
+   Tell the owner in one line that nothing changed, and how many jurisdictions
+   were re-researched this month.

@@ -1,0 +1,492 @@
+{
+ "https://acf.gov/Arizona-Title-IV-E-Prevention-Plan": {
+  "hash": "12f089375875da55c2322aee2dd2f7f90e808a9d2daa86887ca21110e86e5695",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Arkansas-Title%20IV-E-Prevention-Plan": {
+  "hash": "99e3d71d4beff2bcc67375d2b8833af1f52f93becc14e32922fa90af747a0156",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Colorado-Title-IV-E-Prevention-Plan": {
+  "hash": "5931268f2854f760229942ebf77d9dada8b8d67aa85cb32a38ca489a166ece98",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Delaware-Title%20IV-E-Prevention-Plan": {
+  "hash": "e4ede7ee4b3629619c8236fa2f2e39cf7753768ed41d69792cf7ae086722e398",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Florida-Title-IV-E-Prevention-Plan": {
+  "hash": "811f67a330ca2ff9ca6df314529ca3b9134a84b654346c9df987e7c87cb032de",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Georgia-Title-IV-E-Prevention-Plan": {
+  "hash": "c307431a170f6ee05399f1fa058d3f7e9fdaddf6e7f18dda0c2e1e80c9fc07fe",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Hawaii-Title-IV-E-Prevention-Plan": {
+  "hash": "9b021776f8f85ae48906d5531b5bcc312c47be5387932324e76190c2b172d62c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Idaho-Title-IV-E-Prevention-Plan": {
+  "hash": "5cd06ffc2647846ba241bcd93a23e8411291e5fcee516f1da3402c383c4eadc8",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Indiana-Title-IV-E-Prevention-Plan": {
+  "hash": "5c70d89252429ab260eacaf5436dd8ae24de0840a7006a6057c612094e4f10ec",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Iowa-Title-IV-E-Prevention-Plan": {
+  "hash": "bdf4b1df8730f5e263455db10529f1521bc50da61a19ee3318e55c22bd104f99",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Kansas-Title-IV-E-Prevention-Plan": {
+  "hash": "d0e9f1b96a69e758420ce74ac3fec0e8fcd40d2f292cd97f94f9eeb285900c44",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Louisiana-Title-IV-E-Prevention-Plan": {
+  "hash": "08aea7eb7a26b6a423ce6f89512969eb8ab6402fe50abf57b1d8ff227a89c625",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Maine-Title-IV-E-Prevention-Plan": {
+  "hash": "d3ae252699251f678b2349147de3806d8d51d25ad1754a70e9d606e2cde63a39",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Maryland-Title-IV-E-Prevention-Plan": {
+  "hash": "300f22dc965bca12952d8b4742b3e63f2f7215dbd3031e5435d4b719622a0337",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Michigan-Title-IV-E-Prevention-Plan": {
+  "hash": "55e9156adefe70f32b15f5be70870bd99a369496f0a2b6e92355ef669eed61bb",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Minnesota-Title-IV-E-Prevention-Plan": {
+  "hash": "f62b0667f20a838b5d5e14f2e9555c25a42197920eda8581fa272f4f241ee29c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Mississippi-Title-IV-E-Prevention-Plan": {
+  "hash": "c788b4b630704e58e0cfc84662f39f7d64720845043a25f34e992864cf2b3bb7",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Missouri-Title-IV-E-Prevention-Plan": {
+  "hash": "957b19bf6fb7419a60596639d04f156df2796e0e784d8bb343d12662933a1d96",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Montana-Title-IV-E-Prevention-Plan": {
+  "hash": "996e442d35c12720b391bc3eeb0651ad0cfd01861dc2d2415d3d2e16a728e00a",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Nebraska-Title-IV-E-Prevention-Plan": {
+  "hash": "ef99400d96075af6ac62ee80c3ac35260dddd44fd4bea806fe44a30884400723",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Nevada-Title-IV-E-Prevention-Plan": {
+  "hash": "40e6470bfadb72a4ce588967bbe6d08e8529db12972ae4198f1afa19629ad4eb",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/New-Hampshire-Title-IV-E-Prevention-Plan": {
+  "hash": "ab01caaf49c9bde398383251d18555d2f535a7a89154603071937ac5479ce347",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/New-Jersey-Title-IV-E-Prevention-Plan": {
+  "hash": "8cacf46f31fe3eeae159247a8b89d25572a21b336f585e5d10fef360422d6968",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/New-Mexico-Title-IV-E-Prevention-Plan": {
+  "hash": "cd8854e081ee5b49905634e65236cf40903a001798d0afca59d9ced3ebbcf179",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/New-York-Title-IV-E-Prevention-Plan": {
+  "hash": "19a111688a19f14389725e12ab7aa913679eb71d50dfecf597fc30723e7841ad",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/North-Carolina-Title-IV-E-Prevention-Plan": {
+  "hash": "d6e8e965cb1608a4b71dd910b31c84ba9ed401090c458d79c11d99317d85d179",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/North-Dakota-Title%20IV-E-Prevention-Plan": {
+  "hash": "9666e77d44fbe6c191f727632c4e6c2b0e0de10c2bb08ae9dc4b1487e3b867a7",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Ohio-Title-IV-E-Prevention-Plan": {
+  "hash": "ba44a7725b3c5e7967133a65eb303f8fdf15000535ed988b11d25f593d480c08",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Oregon-Title-IV-E-Prevention-Plan": {
+  "hash": "2b2a0eef556e68e2d60fc1968088df6c1b30f547fcd6fb94ae00eaac96a296ba",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Puerto-Rico-Title-IV-E-Prevention-Plan": {
+  "hash": "5b0b0ffcfc7ff4f779141eecaa48e6a1f46d063e1b1698382c4b254aa4f25d19",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/South%20Carolina-Title-IV-E-Prevention-Plan": {
+  "hash": "3347bef88e9492e1d4fc4ea67ee62aaf39226173db89c40a998e32f1083ebb48",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Tennessee-Title-IV-E-Prevention-Plan": {
+  "hash": "da7f9492c26c4c1cd0c14ede4dd1d82a9a78fe359f4bdc7d32aad09fcf8d55cc",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Texas-Title%20IV-E-Prevention-Plan": {
+  "hash": "83dfcb49cf545b1ba66b5300803d2103b8f2501d842e895e51d52334eb5e19ac",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Utah-Title-IV-E-Prevention-Plan": {
+  "hash": "67d44a57638c2fe445929129bd5ac1ce49c25df4e75cb693447ecd4b928ac5ab",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Vermont-Title-IV-E-Prevention-Plan": {
+  "hash": "54e07a95cc9d2d6d79eff16c87e78865bde98c7151c0937bafa601efa70126cc",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Virginia-Title-IV-E-Prevention-Plan": {
+  "hash": "0ad4f47c1b957e15398156731d291b909cae5c7c92fe2bc94b3de9f27b1e3ae4",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Washington-DC-Title%20IV-E-Prevention-Plan": {
+  "hash": "040be673b6c183a08e6bca514ff67390e8414da0debc00211cb167602a3081c6",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Washington-Title%20IV-E-Prevention-Plan": {
+  "hash": "8dea89f470c5bbdda96142c6aeeaa22aa3afeb5fc29b734389e21b5da35883f7",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Wisconsin-Title-IV-E-Prevention-Plan": {
+  "hash": "5a55dbe4be21a0e6985a2f0ab1e8a0fa2f564bbe918e6a3096e454bf141f0c2b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/Wyoming-Title-IV-E-Prevention-Plan": {
+  "hash": "d827a5c3075e05d076a80e099688f864591de5996c395b0295e9fe50a10eb4c5",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/california_title_iv-e_prevention_plan": {
+  "hash": "352d5175d8f32d4a18abd6ed7674ba9f553df735a623ecacb724cf11a9da4537",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/connecticut-Title-IV-E-Prevention-Plan": {
+  "hash": "f815912fc550f04e5ac1723acee3d87ef1d6372f53cb864fd5ec4d6ebe10ef2c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/illinois-Title-IV-E-Prevention-Plan": {
+  "hash": "1dd0e45e01628f108f20ab7510f1acf24664caed3851a20e28be3096f1445c90",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/kentucky-Title-IV-E-Prevention-Plan": {
+  "hash": "20dbc5cf8e2360fa83f80857e6aa9ee95fe51462c1b9308bebf26aff3136fc37",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/massachusetts-Title-IV-E-Prevention-Plan": {
+  "hash": "172e5f75cd1ebc52844e6d234b74b09862d0268e41f8b77b7abc9415875d24cc",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/oklahoma-Title-IV-E-Prevention-Plan": {
+  "hash": "1f0bd9b81f7016c0992d620faf403823f5f779586a993abd8327f019c234f05d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/pennsylvania-Title-IV-E-Prevention-Plan": {
+  "hash": "91b60842990e2a4d858170806e30f498671864d8b3a7232016f67d06f3a04299",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/rhode_island-Title-IV-E-Prevention-Plan": {
+  "hash": "85153b32b7e3938753fbf6e15a1983a354983f71e85d0e1cdc2d2b1ea6ec0221",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/Montana-Title-IV-E-Prevention-Plan.pdf": {
+  "hash": "e577714eb73dad23096279911696b622ac7b794a678d58f26553aa33d6207806",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/colorado-title-iv-e-prevention-plan.pdf": {
+  "hash": "9fc152650d4c5b7a1528d1a7b79b54d1e8cfff536c773f2a41169922f79fb4fa",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/georgia-title-iv-e-prevention-plan_0.pdf": {
+  "hash": "b725be46e3c8d71f049f847b181da1e4536c887b279d6054f053fb82a967c467",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/hawaii-title-iv-e-prevention-plan.pdf": {
+  "hash": "57ce5203cd54f2b8173147637a5e834c4df44c80c08f2cedc9d9045ec80204c0",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/illinois_title_iv_e_prevention_plan.pdf": {
+  "hash": "d0ba24d7179afb1424f18e88274a05437ad29f99b9266f15e7ffaf34ce2891a4",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/iowa_title_iv_e_prevention_plan.pdf": {
+  "hash": "80075447736de161520f69b2cd088d584b44731510a850d9b4b1d8f134aa4324",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/kansas-title-iv-e-prevention-plan.pdf": {
+  "hash": "1c30de3d461b57e005a3865f1de6dc309b2c8760ac1f174cc4bb975d43c186f8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/kentucky_title_iv_e_prevention_plan.pdf": {
+  "hash": "4acea9ea2539688b34687fa278d6574f459b32d89930b99584f6be6d5ce5c015",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/maine-title-iv-e-prevention-plan.pdf": {
+  "hash": "503961450d215f3936f5d180d7891046feffcade326b4e675f6cd277585de9d1",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/maryland-title-iv-e-prevention-plan.pdf": {
+  "hash": "4f91ff502d430453cefb5b539b9e9c5b59bede3366d3f70582464bc01c9a1d56",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/mississippi-title-iv-e-prevention-plan_0.pdf": {
+  "hash": "4660c26ec4821ba63e25dce89916503a6f8249e166b1428ff59dac200752aafb",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/nebraska-title-iv-e-prevention-plan.pdf": {
+  "hash": "a6f3614e0a4149f870762e77f9f7400be2cc0effeadf55a7d951bcc07fafa1e7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/rhode-island-title-iv-e-prevention-plan.pdf": {
+  "hash": "859a30d248fb584d6b49e71c395ea05726b940d9f4ee8082072d9d82a12999ae",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/virginia_title_iv_e_prevention_plan.pdf": {
+  "hash": "5d99ec9637fb905cbb7574d42dbbe0dee5a7495d34a64e491ce704fb9b5e730d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/sites/default/files/documents/cb/washington_dc_title_iv_e_prevention_plan.pdf": {
+  "hash": "cfbe162e12e10119d4d4f7bbc28f387208172860ae51c2246c6ed02767f849c3",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/arizona_title_iv-e_prevention_plan.pdf": {
+  "hash": "a421f6657ba262aa14c1af0252c277db7047f8af7c48fd4cfa1d5b19b4f30b37",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/arkansas_title_iv-e_prevention_plan.pdf": {
+  "hash": "823f923b25fd45e52d428f5c6f779e5902e48538f1f1b3133f11b6e6c2a490fa",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/california_title_iv-e_prevention_plan.pdf": {
+  "hash": "03a4d3479661927f28efc2c5c1372dbfed6a291aa24e777bcacd68768eff2875",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/connecticut_title_iv-e_prevention_plan.pdf": {
+  "hash": "0a412081d420f6f37d96c3d9b6965fc0156b9a5e18df7d4b2b4b7a0c2c99b6c8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/delaware_title_iv-e_prevention_plan.pdf": {
+  "hash": "c15175e129fac218f2e069ef257accc84801ed54fbf351cc71d0efc9aa2f56e7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/florida_title_iv-e_prevention_plan.pdf": {
+  "hash": "b23986f7fc2237ca3590651d6f06cfd3f54f6c04c0b94af19790bc9a58313bbc",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/idaho_title_iv-e_prevention_plan.pdf": {
+  "hash": "36c23cb05f7a6e227d3fdd32c5f548ff50715654ea7e18cbaddd24ce5448aa1e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/indiana_title_iv-e_prevention_plan.pdf": {
+  "hash": "65988cb0741e04ee0c82eda5212e761227800775ffe29933d560f6e486d6a908",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/louisiana_title_iv-e_prevention_plan.pdf": {
+  "hash": "0c497f02f5d16db38518cbbd05ba8060940746632776fceb62d9f73239b41e01",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/massachusetts_title_iv-e_prevention_plan.pdf": {
+  "hash": "352d1164b0e6c989ba19c028fbf88fa8a66e819c5a001b5d6d187859cd832973",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/michigan_title_iv-e_prevention_plan.pdf": {
+  "hash": "15208ef3efe616452a4236ae4e3bfb98e4ec23d3f3bb18bd7df161a829f4f801",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/minnesota_title_iv-e_prevention_plan.pdf": {
+  "hash": "1524bc0064a268f807886164380092d7fa6bc7a9e5bb67584ca4839d70e12e7d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/missouri_title_iv-e_prevention_plan.pdf": {
+  "hash": "420255caa626cfe81b05d014eea03d6f053de4011cf59823bdea1180e433f22e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/nevada_title_iv-e_prevention_plan.pdf": {
+  "hash": "07a73b7fdd7197d855102f72f2a9ae78904cf07c171e5b5023e14bde58d1e89c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/new_hampshire_title_iv-e_prevention_plan.pdf": {
+  "hash": "0fb7fc47c8fefc3b06acb43547e88124f9bc2a1d913c76c01bf30ae84552ca6c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/new_jersey_title_iv-e_prevention_plan.pdf": {
+  "hash": "aa48b67eec6056cb281e0a2223c61f37882db42cde30aaf8175b5ee2ea723e36",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/new_mexico_title_iv-e_prevention_plan.pdf": {
+  "hash": "89a2834b7f356cda3953535f57501cdc8ef1bc6411ce0f9e58c45523072a4973",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/new_york_title_iv-e_prevention_plan.pdf": {
+  "hash": "612b95725dbff338ad8b8082c382676fda8a7528163c4b828c4cce5c8e8ba0f8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/north_carolina_family_first_prevention_plan.pdf": {
+  "hash": "d2f3e7d5cc133f79e865402c4de58323697453099635f2fbe3d29ab18619c3c0",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/north_dakota_title_iv-e_prevention_plan.pdf": {
+  "hash": "d7b97e08f986ec0c7f08291338898dd580a80e6334962bcf4c822685a3754d0f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/ohio_title_iv-e_prevention_plan.pdf": {
+  "hash": "c325f486e251a9ea0d7bd778c78df561e71da4ca86b17e9a1f5ace6f4c09072a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/oklahoma_title_iv-e_prevention_plan.pdf": {
+  "hash": "e0c8334cde05f24656d1e9d800a178d8595efdaaaab4d85744190b47fac41e0b",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/oregon_title_iv-e_prevention_plan.pdf": {
+  "hash": "68745ba29376f63ffe9907192e272076f63c7d483c7994259b427d59e050a83f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/pennsylvania_title_iv-e_prevention_plan.pdf": {
+  "hash": "cd7ae342076946100e95c68ace3eb567ce32523c8c003544f2b4b0a9d1e338f2",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/puerto_rico_title_iv-e_prevention_plan.pdf": {
+  "hash": "6c4bad13d6d56f79f4646b252cd3246a068c7fa35624987b58eb120dede04a58",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/south_carolina_title_iv-e_prevention_plan.pdf": {
+  "hash": "cdab8df33b52e9441da0f7b2abfa8adfc3d0eda196542621e315f348c081291a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/tennessee_title_iv-e_prevention_plan.pdf": {
+  "hash": "7b356896eff39081af2ce7d5bd811216a44242f6378c7a4ad831f2a2ca2071cf",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/texas_title_iv-e_prevention_plan.pdf": {
+  "hash": "2faabde4eccc7ac4150675c972af9dad9af409b5ba3d2b174cd0921f0a86c0f8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/utah_title_iv-e_prevention_plan.pdf": {
+  "hash": "94c59e95d024c566f5af8db5875299cdf764889f14eb26162bd006abf0d9bd79",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/vermont_title_iv-e_prevention_plan.pdf": {
+  "hash": "f61951c09b963373cfb7b0b279b26b5eedc2763b2ee6a2dfb2ee6a1bcbcec38e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/washington_title_iv-e_prevention_plan.pdf": {
+  "hash": "b0cb2af4f6d4d610df0e5011ba73dd2abc42d977e96299a260408188129526ed",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/west_virginia_title_iv-e_prevention_plan.pdf": {
+  "hash": "2cacc0144c1d273faed210edd87a641de667453557189db6b5ec93c1731323de",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/wisconsin_title_iv-e_prevention_plan.pdf": {
+  "hash": "0e279b768336310264096cea440f0eb35b834698278542ac0deb8fd63dfcc39e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/system/files/documents/wyoming_title_iv-e_prevention_plan.pdf": {
+  "hash": "1e287cb07010bff28e64e3adf66334741e90a177c9789994dd70cc94e30e00c4",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://acf.gov/west_virginia-Title-IV-E-Prevention-Plan": {
+  "hash": "416417c96a81b51cce8f72e9ba1c7386df3f14abf40c7577de19caa01bbb3f88",
+  "kind": "page",
+  "checked": "2026-12-01"
+ }
+}

@@ -17,7 +17,7 @@ The dashboard data itself is `_data/dashboards/relativeDefinition.csv`.
 ## Your job
 
 1. Check which states belong on the dashboard (Part 0).
-2. Research every state (Part 1).
+2. Find which sources changed, then research those states (Part 1).
 3. Grade what you found (Part 2).
 4. Decide what, if anything, changes on the dashboard (Part 3).
 5. Save, test, and report (Part 4).
@@ -41,6 +41,32 @@ dashboard.
   "New states" in the report so the owner can review every cell.
 - A state on the dashboard that the map no longer shows as approved: do not
   remove it. Report it.
+
+## Before Part 1: Find which sources changed
+
+Most sources do not change in a given month, so do not research everything
+every month.
+
+1. From the repository root, run
+   `node scripts/dashboard-updates/check-sources.mjs definitions-of-relative`.
+   It downloads every address in `sources.json`, compares each one with the
+   fingerprint saved last time in `source-hashes.json`, and prints three lists
+   of jurisdictions (`changed`, `unchanged`, `couldNotCheck`) with the addresses
+   behind each.
+2. Decide what to research in Part 1:
+   - **Full pass.** In January, April, July and October, research every
+     jurisdiction, whatever the script says. Also do a full pass if
+     `source-hashes.json` is missing or the script fails.
+   - **Other months.** Research only the jurisdictions listed under `changed`,
+     the jurisdictions under `couldNotCheck` (their sites refuse plain
+     downloads, so a researcher has to look with a browser), and any
+     jurisdiction added in Part 0.
+   - Jurisdictions under `unchanged` are not researched this month. Leave
+     their findings files and their cells exactly as they are.
+3. A "changed" address is only a signal. A page can change without the rule
+   changing (a new banner, a date). The researcher reports what the source
+   says now, and Part 3 decides whether a cell changes.
+4. The Grandfamilies map in Part 0 is read every month.
 
 ## Part 1: Research
 
@@ -239,6 +265,8 @@ Never remove states or columns, and never edit the "Intro description" row.
 1. Overwrite each `findings/<state>.json` with this run's findings (keep the
    previous file when the text could not be read this run, and note that in
    the report). Update `sources.json` with any addresses that moved.
+   Then run `node scripts/dashboard-updates/check-sources.mjs definitions-of-relative --save`
+   so `source-hashes.json` matches what this run saw.
 2. Apply the changes from Parts 0 and 3 to
    `_data/dashboards/relativeDefinition.csv`.
 3. Run `npm install`, `npm run build`, `npm run test:links` and `npm test`.
@@ -256,5 +284,7 @@ Never remove states or columns, and never edit the "Intro description" row.
    - states whose text could not be read this run and why;
    - conflicts between a state's texts, and standing disagreements;
    - the link to the pull request.
-   If nothing changed on the dashboard, say so in one line, and still open the
-   pull request with the refreshed findings.
+   If nothing changed (no cell, no findings file, no address in `sources.json`
+   and no jurisdiction added), do not commit, push or open a pull request.
+   Tell the owner in one line that nothing changed, and how many jurisdictions
+   were re-researched this month.
