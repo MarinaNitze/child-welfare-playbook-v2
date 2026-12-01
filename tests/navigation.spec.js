@@ -1,12 +1,15 @@
 import { test, expect } from "./fixtures.js";
 
 test.describe("Navigation", () => {
-  test("header links go to the About and Search pages, and the logo goes home", async ({ page }) => {
+  test("header links go to the About, Dashboards and Search pages, and the logo goes home", async ({ page }) => {
     await page.goto("/");
     const nav = page.locator("header.nav");
 
     await nav.getByRole("link", { name: "About" }).click();
     await expect(page).toHaveURL(/\/about\/$/);
+
+    await nav.getByRole("link", { name: "Dashboards" }).click();
+    await expect(page).toHaveURL(/\/dashboards\/$/);
 
     await nav.getByRole("link", { name: "Search" }).click();
     await expect(page).toHaveURL(/\/search\/$/);

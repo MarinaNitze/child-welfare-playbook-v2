@@ -1,0 +1,56 @@
+---
+layout: "layouts/default.njk"
+permalink: "/dashboards/"
+title: Dashboards
+description: Track which jurisdictions have implemented promising practices from the Child Welfare Playbook.
+type: dashboard
+banner:
+  image: /images/banners/dashboard.jpg
+pagefind:
+  type: Page
+tags:
+  - noTopic
+---
+
+{%- from '_macros/page-banner.njk' import pageBanner with context -%}
+
+{{ pageBanner({
+  type: type,
+  header: title,
+  image: banner.image
+  })
+}}
+
+<div class="l-wrapper">
+  <div class="l-section">
+    <div class="l-grid story-list-wrapper dashboard-index">
+    {%- for dashboard in collections.dashboard | sort(false, false, "data.title") -%}
+      {#- Borrow the picture from the dashboard's topic -#}
+      {%- set image = banner.image -%}
+      {%- for topic in collections.topics -%}
+        {%- if topic.data.image and topic.data.id in dashboard.data.tags -%}
+          {%- set image = topic.data.image -%}
+        {%- endif -%}
+      {%- endfor -%}
+
+      {#- Count practices and jurisdictions from the dashboard's spreadsheet -#}
+      {%- set rows = dashboards[dashboard.data.dashboardData | replace(".csv", "")] -%}
+      {%- set practiceCount = (rows | first | length) - 1 if rows else 0 -%}
+      {%- set jurisdictionCount = (rows | length) - 1 if rows else 0 -%}
+
+      <div class="story-card-wrapper">
+        <a class="story-card" href="{{ dashboard.url }}">
+          <img src="{{ image }}" alt="" />
+          <div class="story-card-content">
+            <h3>{{ dashboard.data.title }}</h3>
+            <p>{{ dashboard.data.description }}</p>
+            {%- if rows %}
+            <p class="story-card-meta subhead">{{ practiceCount }} {{ "practice" if practiceCount == 1 else "practices" }} tracked across {{ jurisdictionCount }} jurisdictions</p>
+            {%- endif %}
+          </div>
+        </a>
+      </div>
+    {%- endfor -%}
+    </div>
+  </div>
+</div>
