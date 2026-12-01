@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "West Virginia",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://bss.wv.gov/media/21070/download",
+      "what": "WV Department of Human Services, Bureau for Social Services, Foster Care Policy",
+      "citation": "Foster Care Policy §§ 2.4.3, 2.6.3, 2.6.4",
+      "effective_or_revision_date": "Revised June 2026"
+    },
+    {
+      "url": "https://bss.wv.gov/media/21047/download",
+      "what": "Bureau for Social Services, Placement Certification Policy (successor to Home Finding Policy)",
+      "citation": "Placement Certification Policy §§ 2.3 (eligibility criteria), 3.2, 3.5, 12.2",
+      "effective_or_revision_date": "Revised March 2026"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "unknown",
+    "detail": "The placement provisions (Foster Care Policy § 2.6.3; Placement Certification Policy § 3.2) list what happens before and at a kin placement: a general safety and well-being check using the Kinship/Relative Home Study Request packet, a law-enforcement inquiry, a CCWIS record check of adults, the Kinship/Relative Placement Agreement, a WV CARES self-disclosure and a W-9. They say nothing about citizenship or immigration status. However, the Placement Certification Policy's eligibility criteria for becoming a foster parent, which kin must meet to be certified (and paid), state: 'The prospective foster parent must be a United States citizen and a resident of West Virginia.' Kin who cannot meet certification requirements are reported to the court for 'reconsideration of the placement' or a transfer of custody to the relative.",
+    "quote": "",
+    "citation": "Placement Certification Policy (March 2026), 'Prospective Foster Parent Eligibility Criteria - General', p. 7; Foster Care Policy (June 2026) §§ 2.4.3, 2.6.3",
+    "source_url": "https://bss.wv.gov/media/21047/download",
+    "notes": "Coded unknown because I could not find or read the forms used at placement (Kinship/Relative Home Study Request, Kinship/Relative Safety Screen, SS-FC-5 Placement Agreement), so I cannot say whether status is asked on day one. The policy does allow kin waivers 'for one of the certification eligibility criteria' on a case-by-case basis (§ 3.2), and waivers of non-safety standards, but it does not say whether the citizenship criterion is waivable. A W-9 (taxpayer ID) is collected at placement to set up the provider record."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "At placement the worker does only a general safety and well-being check, and the Kinship/Relative Safety Screen is started within five days and finished within 90. But kin who want to stay as a foster placement must meet the same certification standards as non-relatives (non-safety waivers possible): provide financial information showing they can support their household without the subsidy (no dollar figure; receipt of public benefits alone cannot be the reason for denial); no more than six children under 18 in the home counting the family's own children; no more than four children per bedroom, same gender; bedrooms not used for other purposes. If the relative does not meet the Safety Screen standards or cannot be certified, the worker asks the court to reconsider the placement or to transfer custody to the relative.",
+    "quote": "According to federal requirements, all relative caregivers who wish to become certified must meet the same certification standards as non-related foster parents, however, waivers for non-safety standards may be granted.",
+    "citation": "Foster Care Policy § 2.4.3; Placement Certification Policy § 2.3 (Capacity; Financial Status; Bathrooms/Bedrooms) and § 3.2",
+    "source_url": "https://bss.wv.gov/media/21070/download",
+    "notes": "The six-child cap counts the caregivers' own children, which is tighter than the federal limit of six foster children; the policy lists the standard federal exceptions (siblings, parenting youth, established relationship, special skills) as waiver grounds. The Safety Screen form itself was not available to read, so I cannot say which space or income items it scores."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Before certification: TANF child-only ($417/month for 1 child, $480 for 2, $542 for 3, $612 for 4, $670 for 5, $734 for 6); kin with no blood relation who are denied TANF get a 'State Paid Kinship Care Placement Payment' at the same TANF amounts for about 90 days. One-time incentive: $300 after the preliminary hearing or within 14 days of placement, plus $200 on certification within 90 days. After certification: boarding care $790/month (age 0-5, $26/day), $851 (6-12, $28/day), $942 (13-21, $31/day).",
+    "what_if_kin_cannot_be_licensed": "Left on TANF child-only (or unpaid). The worker reports to the court and asks it to reconsider the placement or, if the placement is in the child's best interest, to transfer legal custody from the department to the relative at disposition, with a TANF child-only grant and Medicaid.",
+    "detail": "Uncertified kin caring for a child in state custody receive no boarding care. The worker directs them to apply for child-only TANF. Boarding care starts on the date of certification with no back pay, and kin are not eligible for any other payment for months in which they received TANF or the state-paid kinship payment. Certification is to be completed within 90 days of placement.",
+    "quote": "Under no circumstances shall boarding care be paid to a kinship/relative caregiver prior to the relative completing all the requirements necessary to become a foster family.",
+    "citation": "Foster Care Policy (June 2026) § 2.6.3; also § 2.6.4; Placement Certification Policy (March 2026) §§ 3.2, 3.5, 12.2",
+    "source_url": "https://bss.wv.gov/media/21070/download",
+    "notes": "Placement Certification Policy § 3.2: 'Kinship/relative homes are not entitled to back pay from the months prior to their certification.'"
+  },
+  "recent_or_pending_changes": "The agency is now the Department of Human Services (DoHS); policies moved from dhhr.wv.gov to bss.wv.gov and the old starting link (Foster Care Policy May 2022) is dead. The Home Finding Policy was replaced by the Placement Certification Policy (revised March 2026) and the Foster Care Policy was revised June 2026. The boarding care rates in the 2026 policy ($790/$851/$942) are higher than the $600 flat rate cited in older summaries.",
+  "confidence": "medium",
+  "open_questions": "(1) Does the US-citizen eligibility criterion get applied to (or waived for) kin seeking certification, and is status asked on the Home Study Request or Safety Screen forms? Forms not found online. (2) W. Va. Code § 49-4-601a and chapter 49 could not be read: code.wvlegislature.gov reset the connection and wvlegislature.gov timed out, so the statutory kin-preference text is unverified here.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2013-04-01; agency GAP total computable $6,677,283, FFP $4,932,079; IV-E GAP caseload 736.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

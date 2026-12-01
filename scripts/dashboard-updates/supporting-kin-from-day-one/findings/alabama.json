@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Alabama",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2026/10/OHC-02-Placement-of-Children.pdf",
+      "what": "DHR Out-of-Home Policies and Procedures, Placement of Children (relative care, related foster care, provisional foster care placements)",
+      "citation": "Out of Home Policies and Procedures, Placement of Children, sec. D.1 Relative Care; D.2.a Related Foster Care; D.2.g Provisional Foster Care Placements",
+      "effective_or_revision_date": "Cover lists latest revision October 5, 2026; the Relative Care page footer reads Revision No. 19, effective July 10, 2014"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2021/05/Provisional-Approval-of-Foster-Homes-Policy.pdf",
+      "what": "DHR Provisional Approval of Foster Homes Policy (criteria, home safety assessment, checks)",
+      "citation": "Provisional Approval of Foster Homes Policy, sec. III",
+      "effective_or_revision_date": "Effective January 16, 1997; revised August 2009"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2026/04/Foster-Family-Home-Adoptive-Resource-Approval-Policy-.pdf",
+      "what": "DHR Foster Family Home/Adoptive Resource Approval Policies and Procedures (payment parity for approved relatives, income, verification of citizenship, provisional approval)",
+      "citation": "FFH/Adoptive Resource Approval Policies and Procedures, sec. II; sec. G.9 Verification of Citizenship; sec. VIII",
+      "effective_or_revision_date": "Revised April 20, 2026"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2026/04/Minimum-Standards-for-Foster-Family-Homes-.pdf",
+      "what": "Minimum Standards for Foster Family Homes (income, capacity)",
+      "citation": "Minimum Standards for Foster Family Homes",
+      "effective_or_revision_date": "2026 posting"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2021/05/Financial-Procedures-Chapter-10-27-21.docx.pdf",
+      "what": "DHR Financial Procedures chapter (IV-E reimbursable placements)",
+      "citation": "Financial Procedures, sec. on Providers and Reimbursable Placements",
+      "effective_or_revision_date": "October 27, 2021"
+    },
+    {
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=38-12-2",
+      "what": "Code of Alabama, Kinship Foster Care Program (official legislature site); also read 38-12-3, 38-12-4 and the starting section 38-12-32 (definitions for the Kinship Guardian Subsidy Act, off-topic)",
+      "citation": "Ala. Code 38-12-2, 38-12-3, 38-12-4, 38-12-32",
+      "effective_or_revision_date": "Act 99-437; current code as displayed 2026-12-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "For an unlicensed 'Relative Care' placement of a child in DHR custody, the placement policy requires only a home evaluation and Central Registry clearance before placement and does not mention citizenship or immigration status. Status verification is, however, required before a relative can be approved (licensed) as a foster family home, and provisionally approved homes must meet all minimum standards except receipt of the criminal history check.",
+    "quote": "A home evaluation and Clearance of the Central Registry must be completed prior to the child being placed in relative care.",
+    "citation": "Out of Home Policies and Procedures, Placement of Children, D.1 Relative Care",
+    "source_url": "https://dhr.alabama.gov/wp-content/uploads/2026/10/OHC-02-Placement-of-Children.pdf",
+    "notes": "I did not find a published relative home evaluation form, so 'not_asked' rests on the policy text alone. For approval as a foster home the approval policy says: 'The Department is prohibited from issuing an approval to anyone other than a United States citizen without proper documentation' (sec. G.9, citing Act 2011-535), while also stating 'Being a citizen is not a requirement for the foster family/adoptive resource homes'. A Social Security number is collected for the criminal history check, with an alternative means of identification if the applicant has none."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "silent",
+    "detail": "The Relative Care paragraph requires a home evaluation and Central Registry clearance but does not say what the home evaluation covers; it sets no income, bedroom, space or capacity condition. The only detailed pre-licensure standards are for a provisional approval (an emergency approval of a known family for a specific child, lasting up to six months), which requires the home to pass a home safety assessment that includes an adequate number of bedrooms and sleeping-arrangement rules, and to reach full compliance with minimum standards within six months.",
+    "quote": "",
+    "citation": "Out of Home Policies and Procedures, Placement of Children, D.1; Provisional Approval of Foster Homes Policy, III.C",
+    "source_url": "https://dhr.alabama.gov/wp-content/uploads/2026/10/OHC-02-Placement-of-Children.pdf",
+    "notes": "Provisional approval text: 'The Foster Family Home shall have an adequate number of bedrooms.' and 'Separate sleeping rooms must be provided for children over age 6 who is of the opposite sex.' Full approval: 'There is no minimum income level for foster parent/adoptive resource applicants' but applicants 'must have sufficient income to meet their needs without difficulty'; approved homes are limited to six foster children. If a reader treats provisional approval as Alabama's route for unlicensed kin, this point would be threshold_or_licensed_home_standards."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "No board payment in Relative Care. Approved (licensed) relative foster homes get the same board rate as non-relative foster homes; the policy documents read do not state the dollar rates.",
+    "what_if_kin_cannot_be_licensed": "The relative stays in 'Relative Care' with no board payment and is expected to apply for TANF and Medicaid for the child; TANF-funded 'kinship funds' may be used to facilitate the placement.",
+    "detail": "When DHR holds custody and the child is in an unapproved relative's home (placement type Relative Care), no board payment is paid. The statute allows the full foster care rate only if the relative is approved by the department to provide foster care services.",
+    "quote": "When a child is in a Relative Care placement type, this means that the department holds custody and planning responsibility for the child. However, no board payment is paid in this situation. (See related foster care) As a rule, the relative will apply for TANF and SOBRA Medicaid for the child.",
+    "citation": "Out of Home Policies and Procedures, Placement of Children, D.1 Relative Care; Ala. Code 38-12-2(b)",
+    "source_url": "https://dhr.alabama.gov/wp-content/uploads/2026/10/OHC-02-Placement-of-Children.pdf",
+    "notes": "Ala. Code 38-12-2(b): 'If the relative is approved by the department to provide foster care services ... the relative may receive payment for the full foster care rate only as provided by federal law'. Approval policy: 'Foster care board payments made to approved relative/kinship foster parents is equivalent to that of non-relative approved foster parents.' The policies do not say whether a provisionally approved home is paid board; the Financial Procedures chapter says only that 'Children placed in provisionally licensed homes are not IV-E reimbursable.'"
+  },
+  "recent_or_pending_changes": "The Placement of Children chapter was revised January 2, April 1 and October 5, 2026 and the approval policy on January 2 and April 20, 2026, but the Relative Care paragraph still carries a 2014 footer. I found no kin-specific licensing standard or payment-before-licensure change in the texts read.",
+  "confidence": "medium",
+  "open_questions": "Whether provisionally approved kin homes receive board payments during the six-month provisional period (policy is silent). What the relative-care 'home evaluation' form asks (form not found online). Current board rate amounts.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-10-01; agency GAP total computable $9,119,288, FFP $6,642,489; IV-E GAP caseload 1373.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

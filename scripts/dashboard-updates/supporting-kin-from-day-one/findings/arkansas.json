@@ -1,0 +1,80 @@
+{
+  "jurisdiction": "Arkansas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/9CARpt.40.pdf",
+      "what": "DCFS Policy and Procedure Manual as codified in the Code of Arkansas Rules (linked from the DCFS page as 'Division Policies'); read 40-708 (relatives and fictive kin), 40-801 (resource home roles, provisional kinship homes), 40-806 (assessment process), 40-831 (financial support)",
+      "citation": "9 CAR 40-708, 40-801, 40-806, 40-831",
+      "effective_or_revision_date": "PDF generated 07/23/2026"
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/MLS-for-CWA-Placement-06012022.pdf",
+      "what": "Minimum Licensing Standards for Child Welfare Agencies - Placement (foster home standards, provisional foster home definition)",
+      "citation": "Minimum Licensing Standards for Child Welfare Agencies - Placement, sec. 200-210 and definitions (now cited by DCFS as 9 CAR pt. 30)",
+      "effective_or_revision_date": "June 1, 2022 edition as posted by DHS"
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/PUB-14-Kinship-Resource-Home-Guide.pdf",
+      "what": "DCFS PUB-14, Kinship Resource Home Guide (process, board payment amounts)",
+      "citation": "DCFS PUB-14",
+      "effective_or_revision_date": "08/2023"
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/divisions-shared-services/children-family-services/do-you-have-a-relative-in-foster-care/",
+      "what": "DCFS web page for relatives (index of relative publications; marked archived after April 2026)",
+      "citation": "DCFS, Do You Have a Relative in Foster Care?",
+      "effective_or_revision_date": "archived, not updated after April 2026"
+    },
+    {
+      "url": "https://www.childwelfare.gov/resources/home-study-requirements-prospective-foster-parents-arkansas/",
+      "what": "Federal Child Welfare Information Gateway summary (starting address; used only as a pointer, and it is out of date on payment)",
+      "citation": "n/a - third-party summary",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "To open a provisional kinship resource home and place a child, the rule requires an Arkansas Child Maltreatment Central Registry check, a State Police criminal record check, a traffic violations record check and a visual inspection of the home. Neither the DCFS policy rule nor the Minimum Licensing Standards mention the caregiver's citizenship or immigration status (the only immigration references concern the child's Title IV-E eligibility and SIJS, and international adoption).",
+    "quote": "To open and place a child in Division of Children and Family Services custody in a provisional kinship resource home, an Arkansas Child Maltreatment Central Registry check, a Division of Arkansas State Police criminal record check, and results of a traffic violations record check must be received for all applicable household members, as well as a visual inspection of the home must be completed.",
+    "citation": "9 CAR 40-801(f)(1)(A)",
+    "source_url": "https://humanservices.arkansas.gov/wp-content/uploads/9CARpt.40.pdf",
+    "notes": "I did not read the DCFS provisional application or in-home consultation forms (CFS-series forms are not posted on the pages I could reach), so whether a form asks for a Social Security number or status is unverified. A traffic record check assumes a driver's license, but 'The requirement for a driver's license may be waived for provisional applicants' with an approved transportation plan (9 CAR 40-806)."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "A provisional foster home is opened after a visual inspection meant to verify that the kin and the home will meet regular foster home standards, and it must reach full compliance within six months. Those standards include 50 square feet of bedroom floor space per occupant, no more than four children per bedroom, bedroom-sharing limits and documentation of sufficient financial resources. Non-safety standards can be waived for kin through alternative compliance or policy waiver.",
+    "quote": "Performs a visual inspection of the home of the relative or fictive kin to verify that the relative or fictive kin and the home will meet the standards for opening a regular foster home.",
+    "citation": "Minimum Licensing Standards for Child Welfare Agencies - Placement, sec. 200.9.b; sec. 207-209; 9 CAR 40-801(g)-(h)",
+    "source_url": "https://humanservices.arkansas.gov/wp-content/uploads/MLS-for-CWA-Placement-06012022.pdf",
+    "notes": "Standards quoted from the MLS: 'Each bedroom shall have at least fifty (50) square feet of floor space per occupant.'; 'No more than four (4) children shall share a bedroom.'; 'The foster family shall provide documentation of sufficient financial resources to meet their needs.' DCFS rule: 'nonsafety standards and policies may be waived for kinship resource homes' (9 CAR 40-801(g)(2)); PUB-14 says 'If an area does not meet standards DCFS may ask for an alternative compliance.' The MLS copy on the DHS site is dated June 2022; I did not locate the current 9 CAR pt. 30 text."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Monthly board payment per PUB-14 (08/2023): ages 0-5 $451; 6-11 $484; 12-14 $517; 15+ $550. Paid from state general revenue while the home is provisional.",
+    "what_if_kin_cannot_be_licensed": "Provisional status lasts at most six months. PUB-14 says that if the steps are not done in six months, board payments stop until they are complete; the rule says a provisional home not in full compliance at six months must be closed and the children removed unless the kin has acquired custody. The other route offered to kin is taking legal custody (no board payment described).",
+    "detail": "Kin are not placed with before the home is opened at least provisionally (the child stays in a licensed or approved placement until then), and a provisional kinship home receives the foster care board payment, funded by state general revenue, during the provisional period.",
+    "quote": "During the period that a kinship home is on provisional resource status the foster care board payment is funded through State General Revenue (SGR) to help support the needs of the child placed in the home.",
+    "citation": "9 CAR 40-801(i)(1); DCFS PUB-14 (08/2023)",
+    "source_url": "https://humanservices.arkansas.gov/wp-content/uploads/9CARpt.40.pdf",
+    "notes": "PUB-14: 'You are now a Provisional Resource Home. You will get a monthly board payment for each child.' and 'If all steps are completed in 6 months, board payments go until the child leaves your home. If not done in 6 months, board payments stop until steps are complete.' The texts do not print a separate rate table for traditional homes next to these amounts, so that the provisional amount equals the standard board rate is inferred from the rule's wording ('the foster care board payment'), not from a side-by-side table. The federal Information Gateway summary still says provisional homes are not paid until fully approved; the current rule and PUB-14 say otherwise."
+  },
+  "recent_or_pending_changes": "Payment to provisional kin homes is a change from the earlier rule (no board payment until fully approved), reflected in PUB-14 dated 08/2023 and the codified rule (PDF dated 07/23/2026). DCFS policy has been recodified into the Code of Arkansas Rules (9 CAR pt. 40) with several sections repealed. The DCFS relatives web page is marked archived after April 2026.",
+  "confidence": "medium",
+  "open_questions": "Arkansas Code 9-28-108 and 9-28-402 were not read on an official site (the official code is hosted on a LexisNexis portal; the Justia starting address was not used as evidence). Whether the statute still contains older no-payment language for provisional homes was not checked. Current standard board rate table and current 9 CAR pt. 30 text not located. Provisional application forms not read.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2011-11-01; agency GAP total computable $4,066,160, FFP $2,892,667; IV-E GAP caseload 138.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

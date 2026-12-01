@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Colorado",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-19.pdf",
+      "what": "Colorado Children's Code (2024 official printout): 19-1-103(102) definition of noncertified kinship care; 19-3-406 kin emergency placement background checks; 19-3-507(1)(d) factors court may not consider; 19-3-218 advisement",
+      "citation": "C.R.S. 19-1-103(102); 19-3-406; 19-3-507(1)(d); 19-3-218",
+      "effective_or_revision_date": "2024 C.R.S. (SB 24-008 provisions effective 2024-09-01)"
+    },
+    {
+      "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-26.pdf",
+      "what": "Human Services Code (2024 official printout): kinship foster care homes, provisional certification, payment rates for certified and non-certified kin",
+      "citation": "C.R.S. 26-6-904.5; 26-6-903(21.5)",
+      "effective_or_revision_date": "2024 C.R.S. (before 2026 amendment)"
+    },
+    {
+      "url": "https://leg.colorado.gov/laws/session-laws/HB26-1374/171/download",
+      "what": "Session Laws 2026 ch. 171 (HB 26-1374, Kinship Care Funding Provisions) amending 26-6-904.5(2),(3), adding (3)(c) and (8)",
+      "citation": "HB 26-1374, 2026 Colo. Sess. Laws ch. 171",
+      "effective_or_revision_date": "Approved 2026-05-27; 26-6-904.5(2),(3) changes effective 2026-07-01"
+    },
+    {
+      "url": "https://leg.colorado.gov/bill_files/117428/download",
+      "what": "Legislative Council Staff final fiscal note for HB 26-1374",
+      "citation": "Final Fiscal Note HB 26-1374",
+      "effective_or_revision_date": "2026-07-24"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+      "what": "Child welfare services rules (Volume 7), section 7.304.21 Kinship Care: requirements before/at kin placement, assessment, rights",
+      "citation": "12 CCR 2509-4, 7.304.21",
+      "effective_or_revision_date": "current version effective 2025-07-01"
+    },
+    {
+      "url": "https://cdhs.colorado.gov/kinship-caregiver-forms",
+      "what": "CDHS kinship caregiver forms page (lists notification packet and training verification form; forms hosted on Google Drive, not opened)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "Both statute (court's placement decision) and rule (county's assessment of non-certified kin) list the relative's or kin's immigration status among factors that may not be considered unless it would threaten the child's mental, physical or emotional health or safety. The pre-placement requirements in rule 7.304.21.D (name-based checks, application, safety walk-through, fingerprints) do not mention citizenship or immigration documentation.",
+    "quote": "The following shall not be considered unless they would threaten the mental, physical, or emotional health or safety of the child(ren)/youth:",
+    "citation": "12 CCR 2509-4, 7.304.21.D.4.b; see also C.R.S. 19-3-507(1)(d)(V)",
+    "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+    "notes": "The quoted lead-in introduces a numbered list whose item 5 reads: 'The immigration status of the relative or kin; and/or'. The statute's parallel list for the court, C.R.S. 19-3-507(1)(d)(V), reads 'Immigration status of the relative or kin; or'. The state 'Original Application to Provide Care' form itself was not located/read, so whether that form has a citizenship or SSN field is not verified. Fingerprint-based CBI/FBI checks are required of all adults in the home within 7 (or 14) days after an emergency placement."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "For non-certified kin, the county must do background checks, obtain a signed application within 14 days, and do a safety walk-through of the home at or before placement. The assessment may not consider the size of the home / separate room or socioeconomic status of the kin unless these threaten the child's health or safety. If lack of resources is the sole barrier to an emergency placement, the county must use reasonable efforts to help the kin obtain needed items.",
+    "quote": "The following shall not be considered unless they would threaten the mental, physical, or emotional health or safety of the child(ren)/youth: 1) The size of the home and whether the child(ren)/youth would have a separate room; 2) The socioeconomic status of the relative or kin;",
+    "citation": "12 CCR 2509-4, 7.304.21.D.4.b; C.R.S. 19-3-507(1)(d)(I)-(II)",
+    "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+    "notes": "The state safety walk-through template was not read; it is a safety check, and the rule bars counties from adding burdens beyond the state form. Certified kinship foster homes are governed separately by 12 CCR 2509-6 7.500 (not reviewed here; out of scope)."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "From 2024-09-01 to 2026-06-30: non-certified kinship care homes were eligible for 30% of the foster care rate (by child's age), with a scheduled rise to 50% in FY 2026-27. HB 26-1374 eliminated the non-certified payment effective 2026-07-01. Certified (including provisionally certified) kinship foster care homes: same rate as foster care homes. Dollar rates not retrieved.",
+    "what_if_kin_cannot_be_licensed": "Since 2026-07-01 a county is not required to pay non-certified kin (except as federal law or C.R.S. 19-3-208 / 19-3-403 require); they are pointed to other supports such as TANF child-only. Non-certified kin are also ineligible for the Relative Guardianship Assistance Program.",
+    "detail": "Colorado distinguishes certified kinship foster care homes from non-certified kinship care. Kin who take an emergency placement have a right to a one-time 6-month provisional certificate (extendable 60 days); for those homes payment at the foster rate begins when the fingerprint background check is completed (fingerprints are due within 7-14 days of placement), not on the placement date. Kin who do not pursue or cannot meet certification are 'non-certified' and, after HB 26-1374, have no entitlement to a state payment.",
+    "quote": "A COUNTY DEPARTMENT IS NOT REQUIRED TO PROVIDE FINANCIAL ASSISTANCE AND SUPPORTS FOR NON-CERTIFIED KINSHIP CARE, EXCEPT AS REQUIRED BY SECTION 475 OF THE FEDERAL \"SOCIAL SECURITY ACT\", 42 U.S.C. SEC. 675, OR SECTIONS 19-3-208 AND 19-3-403 (3.6)(c) AND (9).",
+    "citation": "C.R.S. 26-6-904.5(3)(c), added by HB 26-1374 (2026 Sess. Laws ch. 171); see also 26-6-904.5(1)(a) and (2)",
+    "source_url": "https://leg.colorado.gov/laws/session-laws/HB26-1374/171/download",
+    "notes": "Capitals in the quote are as printed in the session law, where capitals mark new statutory text; stray spaces from PDF text extraction were removed. The session-law PDF shows struck text with strike-through that text extraction does not preserve; the reading that the 30%/50% sentences in subsection (2) were struck rests on the final fiscal note: 'The bill eliminates state funding and reimbursements for non-certified kinship care homes.' Provisional-certificate payment rule, 26-6-904.5(1)(a): 'the county department or child placement agency shall make payment beginning with the completion of the fingerprint background check.' Rule 7.304.21 (effective 2025-07-01) still lists 'Non-certified kinship care reimbursement' as a support option and predates HB 26-1374."
+  },
+  "recent_or_pending_changes": "SB 24-008 (effective 2024-09-01) created kinship foster care certification, provisional certification and a 30% payment for non-certified kin. HB 26-1374 (signed 2026-05-27; payment provisions effective 2026-07-01) eliminated state-funded payments to non-certified kinship homes, cancelled the planned 50% rate, made the 90% state reimbursement for certified kinship care subject to appropriations, and required counties to notify affected caregivers by 2026-06-15. Administrative rules had not been located in a post-July-2026 version.",
+  "confidence": "medium",
+  "open_questions": "Exact struck/retained wording of 26-6-904.5(2) after HB 26-1374 (2026 C.R.S. compilation not found online at the URLs tried). Whether individual counties continue any discretionary payment to non-certified kin. Whether the state 'Original Application to Provide Care' and safety walk-through template ask about citizenship, income or bedrooms (forms not read). Current dollar foster care rates.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: full plan approval (footnote 4), effective 4/1/20 & 4/1/23; total KNP claims $27,851,524 total computable, $13,925,763 FFP.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $3,441,708, FFP $1,720,856; IV-E GAP caseload 319.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

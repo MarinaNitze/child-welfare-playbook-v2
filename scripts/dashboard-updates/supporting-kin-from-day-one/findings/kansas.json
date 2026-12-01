@@ -1,0 +1,74 @@
+{
+  "jurisdiction": "Kansas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+      "what": "DCF Prevention and Protection Services Policy and Procedure Manual (full PDF)",
+      "citation": "PPS PPM sections 1383, 5234 (Relative Home/Placement), 5235 (Non-Related Kinship Home Placements), 5236",
+      "effective_or_revision_date": "October 2026 edition"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Appendices/Appendix_5C.docx",
+      "what": "Appendix 5C, relative placement assessment form (the .pdf starting address returned 404; the .docx at the same path was read)",
+      "citation": "PPS PPM Appendix 5C",
+      "effective_or_revision_date": "undated on form; linked from current Appendices page"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "Abridged licensing laws and regulations for relative and non-related kinship family foster homes",
+      "citation": "K.A.R. 30-47-800 et seq. (abridged)",
+      "effective_or_revision_date": "June 2024"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/Agency/Testimony/Documents/2026%20Testimony/3.9%20HCWFC%20DCF%20FC%20Licensing-A.pdf",
+      "what": "DCF testimony to House Committee on Child Welfare and Foster Care with the family foster home reimbursement table",
+      "citation": "DCF, 'Family Foster Home License and Support', slide 'Family Foster Home Reimbursement'",
+      "effective_or_revision_date": "2026-03-09"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "PPM 5234 requires, before an initial placement with an unlicensed relative, a walk-through, a PPS 5143 Declaration of No Criminal Offenses and a DCF history check; within 30 days KBI, central registry and fingerprint checks. The Appendix 5C assessment form collects name, address, date of birth, Social Security number, relationship, race and ethnicity for caregivers and household members. Neither the policy nor the form asks for citizenship or immigration status. The manual's citizenship provisions concern the child's Title IV-E/Medicaid eligibility, not the caregiver.",
+    "quote": "the CWCMP shall complete a walk-through of the relative’s home, a PPS 5143 Declaration of No Criminal Offences and request a FACTS/KIDS check by DCF prior to placement of the child.",
+    "citation": "PPS PPM 5234 C.2; Appendix 5C Section II",
+    "source_url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+    "notes": "Appendix 5C has a 'Social Security No' field for each caregiver and 'SSN' for other household members; the form does not say what happens if none is supplied. PPS 5143 was not opened."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "Appendix 5C Section V asks for each caregiver's employer, schedule and monthly pay, other income and an attached household budget, and Section IV is a yes/no home walk-through (repair, plumbing, smoke detectors, 'sleeping arrangements appropriate and adequate') plus a narrative on number of rooms and bedrooms. No income, square-footage or bedroom threshold is stated. The standard in PPM 5234 E.1 is whether the home is 'environmentally and psychologically safe'.",
+    "quote": "Relative’s Current Employment (Caregiver 1): List name of employer, occupation, length of employment, work schedule and monthly pay:",
+    "citation": "PPS PPM Appendix 5C Section V; PPM 5234 E.1",
+    "source_url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Appendices/Appendix_5C.docx",
+    "notes": "Tension inside the manual: PPM 1383 (intake section) says of unlicensed relative and kinship homes 'Although not required to be licensed, these homes are required to meet licensing standards.' The placement section (5234) does not repeat this. The abridged relative/kin licensing regulations read contained no income or square-footage threshold in a keyword search, but were not read line by line for capacity limits. Non-related kin caring for a child under 16 must be licensed (PPM 5235 A), so the unlicensed route is mainly for relatives."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Daily rates in DCF's March 2026 table: unlicensed relative/non-related kin homes REL NRK 1 $17.64, REL NRK 2 $29.40, REL NRK 3 $44.10, REL NRK 4 $55.13, REL NRK 5 $66.15, Specialized $111.72, Treatment Transition $113.40. Licensed family foster home maintenance paid to the home: Basic 1 $25.20, Basic 2 $42.00, Basic 3 $63.00, Intensive 1 $78.75, Intensive 2 $94.50, Specialized $159.60, Treatment Transition $113.40. The unlicensed rates at levels 1-5 and Specialized are 70% of the licensed maintenance amounts.",
+    "what_if_kin_cannot_be_licensed": "Licensure is optional for relatives; an unlicensed relative keeps the lower REL NRK rate, or may instead choose TANF or become payee for the child's SSI/SSA benefits. The policy states no end date for the unlicensed rate.",
+    "detail": "Before placement relatives are told they may choose TANF or a foster care maintenance payment 'per the set rate structure'. Only licensed relatives are promised the same maintenance rate as licensed family foster homes. DCF's 2026 table lists a separate, lower schedule for 'Unlicensed Rel/NRKin Homes'.",
+    "quote": "Licensed relatives shall be compensated at the same maintenance rate as licensed family foster homes per the current DCF rate structure.",
+    "citation": "PPS PPM 5234 D.1 and D.3; DCF testimony 3/9/2026, 'Family Foster Home Reimbursement' table",
+    "source_url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+    "notes": "The 'DCF Rate Structure' document itself was not found on the DCF site; rates come from DCF legislative testimony, which does not state the fiscal year. The policy does not say on what date the unlicensed payment starts. For Kansas acting as ICPC receiving state, PPM 9000 says relatives who 'require foster care payments' must agree to be licensed."
+  },
+  "recent_or_pending_changes": "None confirmed in official text. A Kansas Legislative Research Department page (search result only, not read) refers to a 'relative licensing policy' with projected savings; not verified.",
+  "confidence": "medium",
+  "open_questions": "Current DCF Rate Structure document and its effective date; whether the unlicensed rate starts on the placement date; how PPM 1383's 'required to meet licensing standards' is applied to unlicensed relative homes; K.S.A. chapter 38 was not searched for a statutory payment rule.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

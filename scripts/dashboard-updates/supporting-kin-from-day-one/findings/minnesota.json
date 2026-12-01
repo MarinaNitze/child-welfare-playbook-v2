@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Minnesota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/142B.06",
+      "what": "Unlicensed emergency relative placement statute (formerly 245A.035, renumbered 2024)",
+      "citation": "Minn. Stat. § 142B.06",
+      "effective_or_revision_date": "current as published by Revisor; last amended 2024 c 80, c 115"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/142A.604",
+      "what": "Eligibility for Northstar foster care benefits (formerly 256N.21)",
+      "citation": "Minn. Stat. § 142A.604, subd. 2",
+      "effective_or_revision_date": "current as published; last amended 2026 c 88 art 1 s 44"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/142A.609",
+      "what": "Northstar benefits and payments (formerly 256N.26), incl. emergency foster care rate",
+      "citation": "Minn. Stat. § 142A.609",
+      "effective_or_revision_date": "current as published"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/245C.05",
+      "what": "Background study: information to be provided",
+      "citation": "Minn. Stat. § 245C.05, subds. 1, 2d",
+      "effective_or_revision_date": "current as published"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/rules/2960/full",
+      "what": "Foster home licensing rules: capacity limits and physical environment",
+      "citation": "Minn. R. 2960.3030, 2960.3040",
+      "effective_or_revision_date": "2960.3030 published 2019-10-30; 2960.3040 published 2008-08-05"
+    },
+    {
+      "url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3799E-ENG",
+      "what": "Unlicensed Emergency Relative Placement Practice Guide (state agency guidance to counties)",
+      "citation": "DHS-3799E-ENG 1-24",
+      "effective_or_revision_date": "2024-01"
+    },
+    {
+      "url": "https://www.dhs.state.mn.us/main/groups/publications/documents/pub/mndhs-066305.pdf",
+      "what": "DHS Bulletin: Northstar Care for Children basic and supplemental payment rates, July 1, 2024 - June 30, 2025",
+      "citation": "DHS Bulletin #24-32-03 (March 28, 2024)",
+      "effective_or_revision_date": "2024-07-01 (expired 2025-06-30)"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "State practice guide for unlicensed emergency relative placement says agencies may not exclude a relative from consideration for placement based on actual or perceived immigration status, have no duty to ask about status, and that licensure does not require citizenship or a specific status. The emergency placement statute requires only a home inspection, a license application, and background-study information under § 245C.05 (name, DOB, address history, driver's license/state ID 'or ... an acceptable form of identification').",
+    "quote": "Agencies may not prevent a relative from participating in care or planning for a relative child, including the opportunity to be considered for placement, based on actual or perceived immigration status. Agency staff have no duty to request or report immigration status of applicants or household members. Foster care licensure does not require United States citizenship or a specific immigration status.",
+    "citation": "DHS-3799E-ENG (1-24), Unlicensed Emergency Relative Placement Practice Guide, p. 8",
+    "source_url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3799E-ENG",
+    "notes": "Social Security number: Minn. Stat. § 245C.05 says the commissioner 'may request the individual's Social Security number or race. The individual is not required to provide this information to the commissioner.' So an SSN is optional even for the background study. This is practice guidance, not statute or rule."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Emergency placement requires an initial home inspection (home safety checklist) before placement where possible and no later than 3 working days after, plus background-study information. The practice guide says most homes will not meet the checklist or the space requirements of Minn. R. 2960.3040 at placement, and that short-term flexibilities (e.g., children sleeping on couches until beds are bought) and variances are to be planned; only immediate safety hazards rule a home out. If the relative lacks resources for food, diapers, etc., the agency must supply or arrange them before placement. No income threshold exists in the licensing rule; capacity is the federal limit (6 foster children / 8 children total). However, the relative must apply for a license within 10 days and ultimately meet Chapter 2960 standards (with variances for non-safety standards); the child is to be moved if the home 'does not meet required standards' or the relative is not progressing after 180 days.",
+    "quote": "Most homes will not immediately meet the requirements on the home safety checklist; many may not meet space requirements detailed in Minnesota Rules, part 2960.3040. Plans can be made for short-term flexibilities and long-term variances. For example, in an emergency, there may be a plan for the children to sleep on couches until beds can be purchased.",
+    "citation": "DHS-3799E-ENG (1-24), p. 13 ('Home safety checklist'); Minn. Stat. § 142B.06, subds. 2-3, 5; Minn. R. 2960.3030, 2960.3040",
+    "source_url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3799E-ENG",
+    "notes": "Could alternatively be read as 'licensed home standards' because the same guide says a county 'cannot place, or keep, a child in a foster care placed in a home that does not meet minimal standards to be licensed'. I coded no_condition because (a) nothing is conditioned on income, bedroom count or square footage at placement, (b) the licensing rule itself has no income or square-footage threshold (it requires a separate bed and bedrooms with two exits), and (c) capacity equals the federal cap. I could not download the Home Safety Checklist form itself (DHS-8313): the eDocs address returned only a landing page."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Northstar Care for Children basic monthly rate (last bulletin found, effective 7/1/2024-6/30/2025): birth-5 $765; 6-12 $906; 13-20 $1,071; plus supplemental difficulty-of-care levels C-Q $118 to $1,770 per month. Children entering by emergency removal get the emergency rate (basic + Level D) for up to 30 days. Rates for 7/1/2025 onward not located.",
+    "what_if_kin_cannot_be_licensed": "Payment is tied to being an emergency relative placement under § 142B.06 'with the legally responsible agency ensuring the relative completes the required child foster care application process'. If the home cannot be licensed or the relative is not progressing (assessed at 180 days), guidance directs the agency to move the child rather than continue an unpaid placement; a home that never gets licensed is generally ineligible for Northstar Kinship Assistance (adoption assistance remains possible). Federal IV-E is not claimed while unlicensed, so the state/county bears the cost.",
+    "detail": "Statute makes a child in an unlicensed emergency relative placement eligible for the same Northstar foster care benefit as a child with a licensed foster parent; state guidance says payment runs from the first day of placement regardless of licensing status.",
+    "quote": "When an agency has placement responsibility, a child is eligible for foster care benefits and relatives must receive payment on their behalf, from the first day of placement, regardless of licensing status of the relative.",
+    "citation": "DHS-3799E-ENG (1-24), p. 15-16 ('Payment for emergency relative placements'); Minn. Stat. § 142A.604, subd. 2(3)(i) (formerly 256N.21, subd. 2)",
+    "source_url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3799E-ENG",
+    "notes": "Statutory text: eligible if 'placed in one of the following unlicensed child foster care settings: (i) an emergency relative placement under Tribal licensing regulations or section 142B.06, with the legally responsible agency ensuring the relative completes the required child foster care application process'."
+  },
+  "recent_or_pending_changes": "2024 recodification moved these provisions from chapters 245A/256N to 142B/142A with the creation of the Department of Children, Youth, and Families; the starting-address section 256N.21 now reads 'Renumbered 142A.604'. § 142A.604 was amended again by Laws 2026 c 88 art 1 s 44 (the current text read here still includes the emergency relative placement clause). The practice guide (Jan 2024) still cites the old section numbers; I did not find a DCYF-reissued version.",
+  "confidence": "high",
+  "open_questions": "Current (FY2026-27) Northstar rate bulletin not located. Home Safety Checklist form DHS-8313 not read. What the 2026 amendment to § 142A.604 changed was not traced.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: listed only with the temporary 4/1/2020 plan (expired 9/30/2021) and $0 FY 2025 claims, so the approval postdates or was not yet claimed against in FY 2025.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2015-01-01; agency GAP total computable $27,872,703, FFP $14,259,675; IV-E GAP caseload 2084.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "Connecticut",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/chapters/24-1-1-fcd-policy.pdf?rev=ed6a21cbbe874e96a2646ee7a2a69e08&hash=1646020504410E76192198D73E3954AF",
+      "what": "DCF Policy 24-1-1 Foster Care Licensing (who may apply; undocumented kin with ITIN; waivers)",
+      "citation": "DCF Policy 24-1-1",
+      "effective_or_revision_date": "2026-10-01"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/25-1-kinship-care.pdf?rev=834cab86eab0438890168f4d0fb7018c&hash=BF541137FEA37E6E75F3CBEFBAB31E92",
+      "what": "DCF Policy 25-1 Kinship Care",
+      "citation": "DCF Policy 25-1",
+      "effective_or_revision_date": "2026-10-01"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/24-1-revised-6-2025.pdf?rev=994bde94d9f84a478b1c477e8e9c1f71&hash=F179C53FE6983AD7739CFBB57C98A05F",
+      "what": "DCF Policy 24-1 Foster Care Services Overview",
+      "citation": "DCF Policy 24-1",
+      "effective_or_revision_date": "2025-06-01"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/bpguides/24-1-pg-fostercare.pdf?rev=ced2eb8db185428c8213899cb49c9f80&hash=A12B792CBB5B6B9FF818CE052BA9D7CC",
+      "what": "Practice Guide 24-1-PG Foster Care, Adoption, Guardianship (licensing undocumented persons; 150-day licensing decision; DCF-008 use)",
+      "citation": "DCF Practice Guide 24-1-PG",
+      "effective_or_revision_date": "June 2017"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-008-nov-o.pdf?rev=5f0a2b3055064c39b1d1bd6198e0def7&hash=87174827183C792E1C8FBF0EE40691D6",
+      "what": "Form DCF-008 Emergency Home Assessment for Child-Specific Placement (used when kin are not yet licensed)",
+      "citation": "DCF-008",
+      "effective_or_revision_date": "Rev. 11/18"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf-009-foster-care-licensing-waiver-rev-12-2021.pdf?rev=e2efa762c7804ab9b0cd4f67cba9c661&hash=924DF0D5F49303FEA14F4CD9A817B218",
+      "what": "Form DCF-009 Foster Care Licensing Placement Waivers Request Form",
+      "citation": "DCF-009",
+      "effective_or_revision_date": "Rev. 12/2021"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/home/knowledge-base/articles/legislation-policy-and-forms/regulations/foster-and-prospective-adoptive-families?language=en_US",
+      "what": "DCF-hosted text of foster family licensing regulations (bedroom, financial condition, capacity, waiver)",
+      "citation": "Regs. Conn. State Agencies 17a-145-130 to 17a-145-160",
+      "effective_or_revision_date": "not stated on page"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/policy-and-practice-guides/2024/2-2-fiscal.pdf?rev=f85794ed4f4a4a428cda4d04296c0f55&hash=2F6F9F173967B933731E7BF59634968E",
+      "what": "DCF Policy 2-2 Fiscal Services Division (foster care reimbursement structure)",
+      "citation": "DCF Policy 2-2",
+      "effective_or_revision_date": "2024-02-26"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/policy-and-practice-guides/attachment-f-foster-care-maintenance-payment-rates.xlsx?rev=4496599bce4c4fe886500f08d00640c4&hash=DD57A7B79998AC0193234B6ED104854F",
+      "what": "Foster Care Maintenance Payment Schedule (board and care rates)",
+      "citation": "Policy 2-2 Attachment F",
+      "effective_or_revision_date": "2024-04-01"
+    },
+    {
+      "url": "https://wp.cga.ct.gov/apa/wp-content/cgacustom/reports/FullReports/PERFORMANCE_Department%20of%20Children%20and%20Families'%20Kinship%20Practices%20FULL_20241113.pdf",
+      "what": "Auditors of Public Accounts performance audit, DCF Kinship Practices (describes placement before licensure, waivers, payment eligibility)",
+      "citation": "Auditors' Report, DCF Kinship Practices",
+      "effective_or_revision_date": "2024-11-13"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3005-letter-to-relatives-final.pdf?rev=22548937abfa41ffb6cd8259c22f893b&hash=5EE222BAA72282CE64A530AF83E4D20B",
+      "what": "Form DCF-3005 Letter to Relatives of Children Taken Into DCF Care",
+      "citation": "DCF-3005",
+      "effective_or_revision_date": "Rev. 6/19"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3007.pdf?rev=199141636c4146e9b4fa8906274d7645&hash=A46EB30219A49218902B7AC672C25EAC",
+      "what": "Form DCF-3007 Services Available to Relative Caregivers",
+      "citation": "DCF-3007",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/bpguides/21-13-pg-immigration.pdf?rev=ec7d2e87865841c6b66c36128918f275&hash=19EDDE4BBC8A264FE2C30A72ADEF604C",
+      "what": "Immigration Practice Guide 21-13-PG (foster care licensure of undocumented individuals)",
+      "citation": "DCF Practice Guide 21-13-PG",
+      "effective_or_revision_date": "2017-05-01"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/legislative-summaries/dcf-2026-legislative-summary.pdf",
+      "what": "DCF 2026 Legislative Summary (PA 26-26: kin-first placement, licence-denial appeal, emergency placement grant)",
+      "citation": "Public Act 26-26 (as summarised by DCF)",
+      "effective_or_revision_date": "effective 2026-10-01"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/bulletins/2026/policy-bulletin-2026-08.pdf",
+      "what": "DCF Policy Bulletin 2026-08 implementing PA 26-26",
+      "citation": "Policy Bulletin 2026-08",
+      "effective_or_revision_date": "2026-09-30"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/dataconnect/legislative-reports/2025/dcf-2024-foster-care-licensing-practice-report-sfy-2023-2024.pdf?rev=5c23b4820db44930a51c80c5ecd5472d&hash=1D5E93636DE7E96E8EFAFA9562B15DDD",
+      "what": "DCF 2024 Foster Care Licensing Practice Report (quotes C.G.S. 17a-114)",
+      "citation": "",
+      "effective_or_revision_date": "SFY 2023-2024"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "The emergency placement form for not-yet-licensed kin (DCF-008) has no citizenship or immigration field. DCF licensing policy expressly allows undocumented relatives/fictive kin to be licensed, but only if they hold an ITIN; the practice guide says the ITIN requirement cannot be waived. So status is not asked at placement and is not itself a bar, but an undocumented kin caregiver must obtain an ITIN to complete licensure after placement.",
+    "quote": "An undocumented person who otherwise meets the regulatory requirements may be licensed as a caregiver for purposes of relative or fictive kin care if the person has obtained an Individual Tax Identification Number (ITIN).",
+    "citation": "DCF Policy 24-1-1, 'Who May Apply for a License' (eff. Oct. 1, 2026); Practice Guide 24-1-PG 'Licensing Undocumented Persons'",
+    "source_url": "https://portal.ct.gov/-/media/dcf/policy/chapters/24-1-1-fcd-policy.pdf?rev=ed6a21cbbe874e96a2646ee7a2a69e08&hash=1646020504410E76192198D73E3954AF",
+    "notes": "DCF-008 collects Social Security numbers for household members and frequent visitors (alongside background-check tracking); it does not ask status. Practice Guide 24-1-PG: 'Any individual being licensed must have an ITIN (Individual Taxpayer Identification Number). The ITIN number requirement cannot be waived.' The full licence application (DCF-047) was not read."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "Before placing with unlicensed kin, DCF completes form DCF-008, a 'basic assessment of home' that mirrors the licensing regulations: enclosed bedroom with window and door, own bed, same-sex/same-age room sharing, sufficient space, and 'Finances are sufficient to meet the needs of the family.' The worker records whether the home 'Meets / Does NOT Meet minimum licensing requirements.' Non-safety standards (bedroom, financial condition, over-capacity) can be waived for the placement, with named approvers; Policy 25-1 says a placement waiver may be requested for Commissioner approval if the home does not meet licensing standards. Licensing regs set no dollar or square-foot figure: income must be 'sufficient', capacity is 3 foster children / 6 children total with sibling exceptions.",
+    "quote": "If the home does not meet licensing standards but is believed to be in the best interest of the child, a placement waiver may be requested for DCF Commissioner approval.",
+    "citation": "DCF Policy 25-1 'Practice Expectations' (eff. Oct. 1, 2026); Form DCF-008 items 4, 5, 12 and waiver table; Regs. Conn. State Agencies 17a-145-139, -147, -159, -160",
+    "source_url": "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/25-1-kinship-care.pdf?rev=834cab86eab0438890168f4d0fb7018c&hash=BF541137FEA37E6E75F3CBEFBAB31E92",
+    "notes": "Classified as licensed-home standards because the pre-placement form measures kin against minimum licensing requirements, though the standards are qualitative and waivable. Regulation 17a-145-147: 'Foster and prospective adoptive parents shall have an income sufficient to meet the needs of their family.' The statute (C.G.S. 17a-114) could not be read on the legislature's site (cga.ct.gov failed TLS through the proxy / HTTP 503); DCF's own licensing report quotes it as allowing placement with unlicensed kin 'provided a satisfactory home visit is conducted; a basic assessment of the family is completed.'"
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Board and care rates effective 4/1/2024, same for foster care and kinship care: age 0-5 $27.29/day; 6-11 $27.60/day; 12-17 $29.95/day (about $819-$898 per 30-day month). PA 26-26 adds a grant of up to $625 to kinship caregivers upon an emergency placement (guidelines due 1 Jan 2027).",
+    "what_if_kin_cannot_be_licensed": "Not stated in the texts read. DCF-3005 warns that if the relative does not qualify for a licence the child may be placed elsewhere; waivers of non-safety standards are the stated route. No separate state-funded payment for kin who remain unlicensed was found.",
+    "detail": "Evidence is indirect and not fully consistent. DCF fiscal policy sets one rate for 'licensed and approved' caregivers including kinship and fictive kinship, and the state Auditors' 2024 report describes the kinship foster caregiver - 'conditionally approved and licensed within 150 days of child being placed' - as 'eligible for Foster Care Maintenance Payments'. But DCF's relative letter and services sheet tie payments to being licensed. No text read states in terms that payment starts on the placement date for a not-yet-licensed kin home.",
+    "quote": "The Foster Care Maintenance Payments (FCMP) rates for DCF licensed and approved caregivers (core, kinship, fictive kinship and pre-adoptive) shall be the same.",
+    "citation": "DCF Policy 2-2, 'Foster Care Reimbursement Structure' (eff. Feb. 26, 2024); Auditors of Public Accounts, DCF Kinship Practices (Nov. 13, 2024), comparison table of kinship care types",
+    "source_url": "https://portal.ct.gov/dcf/-/media/dcf/policy/policy-and-practice-guides/2024/2-2-fiscal.pdf?rev=f85794ed4f4a4a428cda4d04296c0f55&hash=2F6F9F173967B933731E7BF59634968E",
+    "notes": "LOW CONFIDENCE on this point. Contrary-leaning text: DCF-3005 (rev. 6/19): 'If you become licensed through the Department, you will receive foster care payments'; DCF-3007: 'DCF-licensed relative foster parents are entitled to reimbursement'. The status chosen rests on 'approved' in Policy 2-2 covering kin approved via the DCF-008 emergency assessment and on the Auditors' table; it should be confirmed with DCF."
+  },
+  "recent_or_pending_changes": "Public Act 26-26 (effective 2026-10-01): DCF must give primary consideration to placing with a relative or fictive kin caregiver and notify the court when it does not; written reasons and a Commissioner-level appeal for licence denials; a grant programme of up to $625 for kinship caregivers upon an emergency placement, with guidelines by 2027-01-01. Policies 24-1-1 and 25-1 were reissued effective 2026-10-01. A DCF 'Kinship Licensing Update' effort was reported as in progress in 2026 (search result only, not read).",
+  "confidence": "medium",
+  "open_questions": "(1) Whether foster care maintenance payments actually begin on the placement date for kin placed under 17a-114(c) before licensure, or only on licensure (and whether back-paid). (2) Current text of C.G.S. 17a-114 and of PA 26-26 - cga.ct.gov could not be fetched (TLS failure via proxy; WebFetch got HTTP 503). (3) What happens financially when kin cannot be licensed even with waivers. (4) Whether DCF-047 application asks citizenship.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-07-01; agency GAP total computable $11,359,711, FFP $5,680,669; IV-E GAP caseload 1067.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

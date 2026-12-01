@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "American Samoa",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.americansamoa.gov/departments",
+      "what": "American Samoa Government agency directory (checked for a Department of Human and Social Services page or child welfare policy; none listed in the rendered page text or the page sitemap)",
+      "citation": "n/a",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://asbar.org/code-annotated/",
+      "what": "American Samoa Bar Association code landing page (loaded once; later requests refused with HTTP 403; no juvenile or child welfare section was read)",
+      "citation": "n/a - not a government site",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "unknown",
+    "detail": "Governing text not found or not readable. Tried on 2026-12-01: (1) dhss.as, www.dhss.as, dhss.as.gov - no connection; (2) americansamoa.gov departments page and page sitemap - no Department of Human and Social Services page, policy manual, form or rate document found; (3) asbar.org (American Samoa Bar Association, the only online publisher of the American Samoa Code Annotated and Administrative Code that I know of, and not a government site) - the code landing page loaded once, then every request, including a plain browser, returned HTTP 403, so Title 45 (Juveniles) could not be read. No starting address was supplied.",
+    "quote": "",
+    "citation": "",
+    "source_url": "",
+    "notes": ""
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "unknown",
+    "detail": "Governing text not found or not readable. Tried on 2026-12-01: (1) dhss.as, www.dhss.as, dhss.as.gov - no connection; (2) americansamoa.gov departments page and page sitemap - no Department of Human and Social Services page, policy manual, form or rate document found; (3) asbar.org (American Samoa Bar Association, the only online publisher of the American Samoa Code Annotated and Administrative Code that I know of, and not a government site) - the code landing page loaded once, then every request, including a plain browser, returned HTTP 403, so Title 45 (Juveniles) could not be read. No starting address was supplied.",
+    "quote": "",
+    "citation": "",
+    "source_url": "",
+    "notes": ""
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "unknown",
+    "amounts_or_rates": "",
+    "what_if_kin_cannot_be_licensed": "",
+    "detail": "Governing text not found or not readable. Tried on 2026-12-01: (1) dhss.as, www.dhss.as, dhss.as.gov - no connection; (2) americansamoa.gov departments page and page sitemap - no Department of Human and Social Services page, policy manual, form or rate document found; (3) asbar.org (American Samoa Bar Association, the only online publisher of the American Samoa Code Annotated and Administrative Code that I know of, and not a government site) - the code landing page loaded once, then every request, including a plain browser, returned HTTP 403, so Title 45 (Juveniles) could not be read. No starting address was supplied.",
+    "quote": "",
+    "citation": "",
+    "source_url": "",
+    "notes": ""
+  },
+  "recent_or_pending_changes": "Unknown; no governing text was read.",
+  "confidence": "low",
+  "open_questions": "Everything. Needed: A.S.C.A. Title 45 (Juveniles) placement and shelter care provisions; any DHSS Child Protective Services policy, relative placement form, foster home licensing standard and foster care payment schedule. These probably have to be requested from DHSS directly or read from the territory's Title IV-B Child and Family Services Plan; neither was available online from a government site today.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). This territory does not operate a title IV-E program.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans). The page states that only the 50 states, D.C., Puerto Rico, the Virgin Islands and tribes with approved title IV-E plans are eligible for GAP awards; this territory is not among them.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "jurisdiction": "Alaska",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_2_Intake_and_Investigation/6_Placements/2.6.1_Placements.htm",
+      "what": "OCS Child Protective Services Manual, Placements (unlicensed relative placement steps, benefits, provisional license under emergency conditions)",
+      "citation": "CPS Manual 2.6.1 Placements",
+      "effective_or_revision_date": "Revision 2/1/22 (page notes an update by PI 24-01 on after-hours placements)"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/assets/docs/Unlicensed%20Relatives%20and%20Prospective%20Foster%20Home%20Safety%20Evaluation%2006-9013.docx",
+      "what": "Form 06-9013, Unlicensed Relative or Prospective Foster Home Safety Evaluation, including Unlicensed Relative Study Outline",
+      "citation": "OCS form 06-9013",
+      "effective_or_revision_date": "undated; as linked from CPS Manual 2.6.1 on 2026-12-01"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/5_Background_Checks/3.5.1.htm",
+      "what": "CPS Manual, Background Checks for Placement Resources",
+      "citation": "CPS Manual 3.5.1",
+      "effective_or_revision_date": "Revision 8/1/21"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/4_Placement_Options/3.4.htm",
+      "what": "CPS Manual, Placement Options",
+      "citation": "CPS Manual 3.4",
+      "effective_or_revision_date": "Revision 1/1/17"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/4_Placement_Options/3.4.2.htm",
+      "what": "CPS Manual, Searching for Relatives, Identifying and Processing Requests for Placement",
+      "citation": "CPS Manual 3.4.2",
+      "effective_or_revision_date": "Revision 8/15/23"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_6_Administration/2_Financial/2_Outgoing_Funds/2_Foster_Care_Payment/6.2.2.2_Foster_Care_Payment.htm",
+      "what": "CPS Manual, Foster Care Payment",
+      "citation": "CPS Manual 6.2.2.2",
+      "effective_or_revision_date": "Revision 11/1/15"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_6_Administration/2_Financial/2_Outgoing_Funds/6.2.2.5.htm",
+      "what": "CPS Manual, Request for Special Needs Funds",
+      "citation": "CPS Manual 6.2.2.5",
+      "effective_or_revision_date": "Revision 11/1/15"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/ResFamManual/Chapters/RELATIVE_CARE.htm",
+      "what": "Alaska Resource Family Handbook, Relative Care chapter (requirements, financial options, Emergency Relief Support Payment)",
+      "citation": "Alaska Resource Family Handbook, Relative Care",
+      "effective_or_revision_date": "undated; as published 2026-12-01"
+    },
+    {
+      "url": "https://dfcs.alaska.gov/media/sbiizxjh/relative-guide.pdf",
+      "what": "OCS brochure, A Guide to Child Protective Services for Relatives",
+      "citation": "Guide to Child Protective Services for Relatives",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://dfcs.alaska.gov/media/m4vdwk4v/relative-foster-care-application.pdf",
+      "what": "Relative Foster Care (license) Application, scanned for status and income questions",
+      "citation": "Relative Foster Care Application, LIC. FH",
+      "effective_or_revision_date": "Rev. 5/24"
+    },
+    {
+      "url": "https://www.akleg.gov/basis/statutes.asp#47.14.100",
+      "what": "Alaska Statutes 2025 on the legislature's site: AS 47.14.100 (placement preferences, good cause) and AS 47.14.115(b)",
+      "citation": "AS 47.14.100(e), (m); AS 47.14.115(b)",
+      "effective_or_revision_date": "Alaska Statutes 2025"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Before placing with an unlicensed relative OCS completes the Unlicensed Relative or Prospective Foster Home Safety Evaluation (06-9013) and background checks. The form asks names, aliases, contact details, household members, birth dates, relationship, a ten-topic relative study and a home safety evaluation. It has no citizenship or immigration question, and the placement and background-check policies do not mention status.",
+    "quote": "Complete an Unlicensed Relative or Prospective Foster Home Safety Evaluation (06-9013) and background check before placing in an unlicensed relative home.",
+    "citation": "CPS Manual 2.6.1 Placements; form 06-9013",
+    "source_url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_2_Intake_and_Investigation/6_Placements/2.6.1_Placements.htm",
+    "notes": "Form 06-9013 does not ask for a Social Security number. The separate Relative Foster Care license application (Rev. 5/24) does have a Social Security number field; I found no citizenship or immigration question in it."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Statute says poverty or inadequate or crowded housing is not prima facie good cause to refuse placement with an adult family member or family friend. The unlicensed-relative safety evaluation asks the evaluator to describe sleeping arrangements and check fire, heating, hazard, medication and firearm safety; it sets no income, bedroom-count, square-footage or capacity threshold and asks nothing about income.",
+    "quote": "Prima facie evidence of good cause not to place a child with an adult family member or adult family friend does not include poverty or inadequate or crowded housing.",
+    "citation": "AS 47.14.100(m); form 06-9013",
+    "source_url": "https://www.akleg.gov/basis/statutes.asp#47.14.100",
+    "notes": "The same subsection says prima facie good cause not to place 'includes the failure to meet the requirements for a foster care license under AS 47.32 and regulations adopted under AS 47.32, taking into account a waiver, variance, or exemption', so licensing standards can still be cited against a placement even though relatives may be placed unlicensed. Form 06-9013 notes 'If more than two non-relative children are placed, a licensing variance is required', which concerns non-relative children. CPS Manual 3.4.2 (ICWA context): 'Placement may not depart from the preferences based on the socioeconomic status of any placement relative to another placement.'"
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "No foster care payment while unlicensed. Emergency Relief Support: $500 per child per month, per placement provider, for up to two months while the relative pursues licensing or public/Tribal assistance. Licensed foster care base rates vary by location and age (rate sheet not read).",
+    "what_if_kin_cannot_be_licensed": "No ongoing OCS maintenance payment. The relative is pointed to ATAP (Alaska's TANF) or a Native Family Assistance Program, or to becoming payee for the child's SSI/SSDI; special needs funds can be requested case by case. Statute directs the department to help an adult family member obtain a license, including variances.",
+    "detail": "OCS authorizes foster care payments only in a licensed foster home. Unlicensed relatives can get a time-limited Emergency Relief Support payment and are referred to TANF/ATAP or licensing.",
+    "quote": "OCS will authorize foster care payment only in a licensed foster home.",
+    "citation": "CPS Manual 6.2.2.2 Foster Care Payment; CPS Manual 2.6.1; Alaska Resource Family Handbook, Relative Care; AS 47.14.115(b)",
+    "source_url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_6_Administration/2_Financial/2_Outgoing_Funds/2_Foster_Care_Payment/6.2.2.2_Foster_Care_Payment.htm",
+    "notes": "Handbook: 'Families requesting monetary assistance will receive a monthly support payment in the amount of $500.00 per child, per placement provider while they are pursuing licensing or public/Tribal assistance programs for up to two months.' Handbook also says 'Relatives who want to be licensed to care for family members must follow the same licensing standards as all other licensed resource families.' AS 47.14.115(b): the department 'shall assist the adult family member in obtaining a license, including assisting the adult family member with obtaining any variances necessary to obtain the license, so that the family member is eligible for payments'. Because of the two-month $500 payment, a reader could also class this as lower_rate_or_delayed; I chose no_foster_payment_until_licensed because the payment is not a foster care payment and ends after two months. I found no CPS Manual section setting out the Emergency Relief Support rules; the only description found is in the handbook and a mention on form 06-9013."
+  },
+  "recent_or_pending_changes": "None found in the texts read. The placements policy is dated 2/1/22 and the payment policy 11/1/15. OCS publishes a separate Relative Foster Care license application (Rev. 5/24), but the handbook still says relatives follow the same licensing standards as other families; I did not find a kin-specific licensing regulation.",
+  "confidence": "medium",
+  "open_questions": "The governing policy or program instruction for Emergency Relief Support (amount, eligibility, whether still funded) was not found in the CPS Manual. Whether 7 AAC 67 has been amended with kin-specific licensing standards was not checked against the Alaska Administrative Code; the starting address 7 AAC 56.660 (Justia copy) was not read because foster home licensing is now cited by OCS under 7 AAC 67. Whether foster payments are back-dated to placement once a relative is licensed is not stated (policy says payment only in a licensed home).",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-10-01; agency GAP total computable $2,763,643, FFP $1,421,227; IV-E GAP caseload 280.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

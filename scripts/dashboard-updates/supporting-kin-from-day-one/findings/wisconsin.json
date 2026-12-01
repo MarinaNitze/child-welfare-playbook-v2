@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "Wisconsin",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2026-01i.pdf",
+      "what": "DCF Division of Safety and Permanence Informational Memo 2026-01i, Basic Maintenance Foster Care Rates and Kinship Care Rates for CY2026 and CY2027",
+      "citation": "DSP Info Memo 2026-01i (2025 WI Act 15)",
+      "effective_or_revision_date": "January 7, 2026; rates effective January 1, 2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/fostercare/pdf/faq-on-dcf-56-licensing.pdf",
+      "what": "DCF 'Frequently Asked Questions Related to DCF 56 Licensing of Relatives and Like-Kin'",
+      "citation": "DCF FAQ (cites Wis. Stat. §§ 48.207, 938.207, 48.57(3m)(am)1.; DCF 58.04(1)(b)1.; DCF 56.25)",
+      "effective_or_revision_date": "letterhead form dates R. 09/2024 and R. 12/2020; FAQ itself undated"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/kinship",
+      "what": "DCF 'Kinship Care in Wisconsin' page (eligibility, 2026 rate, like-kin law)",
+      "citation": "",
+      "effective_or_revision_date": "accessed 12/1/2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/cwportal/kinship",
+      "what": "DCF 'Wisconsin Kinship Care Worker Information' page (forms list)",
+      "citation": "",
+      "effective_or_revision_date": "accessed 12/1/2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/forms/doc/2023.docx",
+      "what": "Kinship Care Payment Application (mandatory form)",
+      "citation": "DCF-F-2023; Wis. Stat. § 48.57(3m), (3p); DCF 58.04",
+      "effective_or_revision_date": "current version on site 12/1/2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/forms/doc/2479.docx",
+      "what": "Relative Caregiver Licensing Decision form",
+      "citation": "DCF-F-2479; Wis. Stat. § 48.57(3m)(ap)3., (3n)(ap)3.; DCF 58.09(3)",
+      "effective_or_revision_date": "current version on site 12/1/2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/forms/doc/5370.docx",
+      "what": "Kinship Care Eligibility Determination form",
+      "citation": "DCF-F-5370",
+      "effective_or_revision_date": "current version on site 12/1/2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/tribal/pdf/rel-caregiver-types.pdf",
+      "what": "DCF chart 'How Children are Placed with Relatives and Like-Kin' (benefits by caregiver type; rates in it are out of date)",
+      "citation": "",
+      "effective_or_revision_date": "undated; shows superseded $300 rate"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/familyfirst/impact-of-like-kin-legislation-nov-2024.pdf",
+      "what": "DCF 'Impact of Like-Kin Legislation on Child Welfare Practice' (2023 Wis. Act 119)",
+      "citation": "2023 Wisconsin Act 119",
+      "effective_or_revision_date": "November 2024"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/mcps/partnership/2026pc/milwaukee-citizen-review-panel-february-2026.pdf",
+      "what": "DCF/DMCPS slide deck 'Kin Placements & Foster Care Licensing'",
+      "citation": "",
+      "effective_or_revision_date": "February 2026"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "Placement itself does not require a license or any application: a court may place a child with a relative or like-kin under Wis. Stat. §§ 48.207/938.207. But the only payment an unlicensed kin caregiver can get, court-ordered kinship care, requires the mandatory Kinship Care Payment Application (DCF-F-2023), and that form asks each caregiver applicant a yes/no question, 'Are you a U.S. citizen?', in the demographic block. It asks the same of each child ('Is the child a U.S. citizen? If \"No\", describe status'). Nothing I read makes citizenship an eligibility condition; the listed eligibility requirements are the child's needs, best interests, CHIPS-type risk, background checks, cooperation with the agency and with child support.",
+    "quote": "Are you a U.S. citizen?",
+    "citation": "Kinship Care Payment Application, DCF-F-2023, 'Demographic Information of Kinship Caregiver Applicant 1' and '...Applicant 2'",
+    "source_url": "https://dcf.wisconsin.gov/files/forms/doc/2023.docx",
+    "notes": "The disclosure is on the payment application, not a placement form; a kin caregiver who takes placement unpaid is not asked by any text I found. The form states that giving the caregiver's Social Security number is voluntary and the child's SSN is a federal program requirement. I could not read ch. DCF 58 or Wis. Stat. § 48.57 directly (see open questions), so I cannot rule out a status provision there, and I did not find the 'Confirming Safe Environments' placement standard or the kin foster licensing application."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "DCF's FAQ says relatives and like-kin need not be licensed to get or keep placement. Kinship care eligibility as listed by DCF has no income, bedroom or space test; the program requires a background check and a home visit/assessment of safety and best interests. Kin who are licensed are assessed under kin-specific rule DCF 56.25, and agencies are told to make 'diligent efforts' to help kin obtain items needed for placement and licensure.",
+    "quote": "No. Children may be placed with relatives and like-kin under 48.207 and 938.207 without being licensed.",
+    "citation": "DCF FAQ on DCF 56 Licensing of Relatives and Like-Kin, 'Are relatives and like-kin required to be licensed to obtain or maintain placement of a child?'",
+    "source_url": "https://dcf.wisconsin.gov/files/fostercare/pdf/faq-on-dcf-56-licensing.pdf",
+    "notes": "Based on DCF's own summaries and forms. The administrative code text (DCF 56.25, DCF 58) and the Confirming Safe Environments standard were not read, so a space or capacity item in those cannot be excluded."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Effective January 1, 2026 (no increase for 2027): kinship care $384/month per child of any age; foster parent certified at Level 1 $384; foster parent certified above Level 1: $452 (age 0-4), $495 (5-11), $562 (12-14), $586 (15-18), plus supplemental/exceptional rates and an initial clothing allowance not available with kinship care.",
+    "what_if_kin_cannot_be_licensed": "If the kin caregiver's foster license application is denied or the caregiver is 'deemed not able to be licensed', the agency completes a Relative Caregiver Licensing Decision (DCF-F-2479) with its safety assessment, and the court may order the $384 kinship care payment to continue without a license.",
+    "detail": "An unlicensed relative or like-kin with a court-ordered placement is not paid the foster care rate. On application and approval they receive the flat court-ordered kinship care payment ($384), which is below every age-based foster care rate paid to licensed kin (DCF says kin are licensed at Level 2 or higher, 'At minimum ... $452 a month'). A court-ordered kinship caregiver must also apply for and pursue a foster home license to keep the kinship payment, unless a licensing-decision form lets the court continue it. Like-kin may also 'remain unpaid'.",
+    "quote": "However, if the caregiver applies for court-ordered kinship care, under s. 48.57(3m) (am)1. and DCF 58.04(1)(b)1.; they require that the caregiver also pursues foster care licensure to continue receiving kinship care benefits.",
+    "citation": "DCF FAQ on DCF 56 Licensing of Relatives and Like-Kin; DSP Info Memo 2026-01i; Wis. Stat. § 48.57(3m), (3n) (as cited by DCF)",
+    "source_url": "https://dcf.wisconsin.gov/files/fostercare/pdf/faq-on-dcf-56-licensing.pdf",
+    "notes": "Kinship care is paid from the county/tribal Kinship Care Allocation (state/TANF-funded), not as a foster care maintenance payment. I found no text on whether the kinship payment is backdated to the placement date or starts on application/approval; the Milwaukee brochure says only that 'payment begins, if approved' after a determination letter."
+  },
+  "recent_or_pending_changes": "2023 Wisconsin Act 119 (effective January 1, 2025) added 'like-kin' and first cousins once removed, letting courts place with like-kin and letting like-kin apply for kinship care or licensing. DCF adopted kin-specific licensing requirements in DCF 56.25 following the 9/28/2023 federal rule. 2025 Wisconsin Act 15 raised kinship and foster basic rates 2.5% for 2026 with no increase for 2027.",
+  "confidence": "medium",
+  "open_questions": "docs.legis.wisconsin.gov still refused every connection on 12/1/2026 (both starting addresses for ch. DCF 56 and DCF 58, and the statutes), so Wis. Stat. § 48.57(3m)/(3n) and the DCF 56 and 58 rule text were not read; everything here comes from dcf.wisconsin.gov memos, FAQs, pages and forms that cite them. Unverified against the rule text: whether DCF 58 conditions kinship care on anything about caregiver status, income or space; the start date of court-ordered kinship payments; and the Confirming Safe Environments requirements at placement.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2011-08-01; agency GAP total computable $9,452,224, FFP $5,717,096; IV-E GAP caseload 1176.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

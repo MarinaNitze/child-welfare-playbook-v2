@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Mississippi",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy.pdf",
+      "what": "MDCPS Policy Section D, Foster Care (Relative Resource Home, Emergency Placement Safety Standards, Expedited Resource Licensure, Waivers, Management Protocol of Unlicensed Placements, Fiscal Aspects/board payment)",
+      "citation": "MDCPS Policy Section D, Foster Care",
+      "effective_or_revision_date": "Revised 2024-02-15"
+    },
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy%20revised%201.30.2024.pdf",
+      "what": "Earlier revision of the same Section D (starting address); relevant passages identical",
+      "citation": "MDCPS Policy Section D, Foster Care",
+      "effective_or_revision_date": "Revised 2024-01-30"
+    },
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "what": "MDCPS Policies & Procedures, Foster Care Licensure (screening criteria, Section 13 Relative Foster Homes, Section 14 exceptions, Section 15 unlicensed homes)",
+      "citation": "MDCPS Foster Care Licensure Policy §§ 2.2, 5, 8.5, 13-15",
+      "effective_or_revision_date": "Final effective 2018-03-05; revised 2020-01-27"
+    },
+    {
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1387SG.pdf",
+      "what": "House Bill 1387 (2025 Regular Session) as approved by the Governor: text of Miss. Code § 43-15-17 as amended (foster and relative care payments)",
+      "citation": "Miss. Code Ann. § 43-15-17(2)-(3), as amended by 2025 H.B. 1387 (Laws 2025 ch. 335)",
+      "effective_or_revision_date": "2025-07-01"
+    },
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/foster-%26-adoptive-parents/Resource%20Board%20Payment%20Schedule_2026.docx",
+      "what": "MDCPS Resource Board Payment Schedule",
+      "citation": "Resource Board Payment Schedule, effective January 1, 2026",
+      "effective_or_revision_date": "2026-01-01"
+    },
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/about-us/2025%20Legislative%20Updates_For%20Web%20(1).pdf",
+      "what": "MDCPS summary of 2025 legislation (HB 1387)",
+      "citation": "MDCPS 2025 Legislative Updates",
+      "effective_or_revision_date": "2025-07-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "The pre-placement steps for an expedited (unlicensed) relative placement are a Home Environment/Safety checklist walk-through and background checks; those texts do not mention immigration status. But the expedited relative must then complete the same licensure process as any foster home within 90 days, and the licensure screening criteria require the applicant to be 'a legal Mississippi resident', with permanent legal residents eligible only if all adult household members are legally in the U.S. Section D lists 'U.S. Citizenship' as a standard that can be waived for relatives 'only if the potential Resource Parent is a qualified alien'. Policy also says no child shall remain in a home that cannot meet licensing standards. So lawful status of the caregiver and adult household members has to be established shortly after placement, and an undocumented caregiver cannot be licensed.",
+    "quote": "6. A legal Mississippi resident; a. Permanent legal residents may obtain a foster home license if all adult household members are legally in the United States.",
+    "citation": "MDCPS Foster Care Licensure Policy § 2.2(A)(6) (rev. 1/27/20); MDCPS Policy Section D, Relative Resource Home, e) Waivers (rev. 2-15-2024)",
+    "source_url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+    "notes": "Coded on the basis that Mississippi states the expedited relative process has the same content and requirements as regular licensure ('The content and requirements of the Expedited Relative Foster Home process are the same as those for regular foster homes'). Strictly at the moment of placement the policy text I read does not require status to be asked. I could not obtain the 'COR Expedited Placement Packet' or Home Environment checklist forms to see what they ask. The exceptions listed for expedited relatives (age, marital status, prior substantiation) do not include the residency criterion."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "Before placement only a home checklist walk-through and background checks are required. Within 90 days the relative must meet the same licensing standards as any foster home: household income exceeding expenses, housing no more than four children at screening, each child a standard bed, no more than four same-sex children per bedroom, and a cap of 3 foster children / 5 children total (more only with director approval). Statute and policy let MDCPS waive non-safety standards for relatives case by case, including proof of income, bed space and square footage, and separate bed/bedroom rules; waivers are 'NOT to be waived as a matter of general practice'. If the home cannot be licensed for a non-safety reason, the deficiency must be cured within 30 days or removal of the child requested.",
+    "quote": "The content and requirements of the Expedited Relative Foster Home process are the same as those for regular foster homes, except the entire licensure process must be completed within ninety (90) days.",
+    "citation": "MDCPS Foster Care Licensure Policy § 13.1; see also §§ 2.2(A)(2)-(3), 5, 8.5, 14.3; MDCPS Policy Section D, Relative Resource Home, e) Waivers",
+    "source_url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+    "notes": "Screening criteria: '2. Able to show household income exceeds expenses; 3. Housing no more than four (4) children'. Section D on the statute: 'MDCPS is given authority in this statute to waive any rule or regulation for a separate bed or bedroom or have a bedroom of a certain size, if placing the child in a relative's home would be in the best interest of the child and those requirements cannot be met in the relative's home.' I could not read Miss. Code § 43-15-13 on an official site (the official code host and the Justia copy were not readable by script); the description of it comes from MDCPS's own policy."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Board payment once licensed (effective 1/1/2026, monthly incl. clothing and allowance): age 0-8 $779.88 ($26.00/day); 9-15 $898.05 ($29.94/day); 16-21 $987.30 ($32.91/day); Special Needs I $1,033.57; Special Needs II $1,104.27. Unlicensed relatives: no board payment; only a clothing and personal allowance from county/other funds.",
+    "what_if_kin_cannot_be_licensed": "Left without a board payment. Policy says no child shall remain in a home that cannot meet licensing standards; if a court orders the child to stay in an unlicensed relative home, no board payment is made and only a clothing and personal allowance is provided from other county funds. Statute separately authorizes a 'relative care payment' of up to 100% of the board payment, subject to specific appropriation, but I found no MDCPS policy or rate document implementing it for unlicensed relatives.",
+    "detail": "Board payments start on the date of licensure and are not back-dated to placement. An expedited relative has up to 90 days to be licensed and is unpaid in the interim.",
+    "quote": "Resource homes must be licensed in order to be eligible for board payment, whether child is placed there prior to home becoming licensed or after home became licensed. Payment will be made only for dates home is appropriately licensed with child placed appropriately therein.",
+    "citation": "MDCPS Policy Section D, Fiscal Aspects of Foster Care, B. Resource Board Payment Schedule (rev. 2-15-2024); Licensure Policy § 13.4; Miss. Code Ann. § 43-15-17(2)-(3)",
+    "source_url": "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy.pdf",
+    "notes": "Licensure Policy § 13.4: 'A Board Payment should only be paid for the dates the home was licensed.' Statute § 43-15-17(3) (as amended 2025): 'The department's relative care payment shall be in an amount up to one hundred percent (100%) of the amount of the foster care board payment. ... Any such payments for relative care shall be subject to specific appropriation therefor by the Legislature.' The statute's relative payment applies 'unless a child is placed in the care of a relative who is exempt from foster care training requirements'. Whether this is funded and paid to unlicensed relatives in practice is unresolved."
+  },
+  "recent_or_pending_changes": "H.B. 1387 (2025), approved 3/12/2025, effective 7/1/2025, amended § 43-15-17(3) to extend the relative care payment to adults beyond the third degree, godparents, family friends and others with a strong familial bond, and amended the fictive kin definition in § 43-21-105. S.B. 2504 (2025), a similar bill, died. Board rates were raised effective 1/1/2026. An MDCPS program improvement plan says Mississippi opted into the federal 'A Home for Every Child' initiative on 3/10/2026 and aims to increase licensed and unlicensed relative homes. The published MDCPS policies (Section D 2/2024; Licensure 1/2020) predate the 2025 statute.",
+  "confidence": "medium",
+  "open_questions": "Is the § 43-15-17(3) relative care payment appropriated and actually paid, and to whom (unlicensed relatives in custody cases)? Has MDCPS adopted a newer licensure policy or kin-specific licensing standard since 2020 (the MDCPS policy index page returned 403 to scripts)? What do the Home Environment checklist and COR Expedited Placement Packet ask? Official text of § 43-15-13 not read directly.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

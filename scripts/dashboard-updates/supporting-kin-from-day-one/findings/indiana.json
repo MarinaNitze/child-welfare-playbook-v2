@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "Indiana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.in.gov/dcs/files/8.48.pdf",
+      "what": "DCS Child Welfare Policy 8.48, Relative or Kinship Placements (one-page policy statement)",
+      "citation": "DCS Policy 8.48",
+      "effective_or_revision_date": "Effective March 5, 2026, Version 11"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/16.02.pdf",
+      "what": "DCS Child Welfare Policy 16.02, Assistance for Unlicensed Relative and Kinship Placements",
+      "citation": "DCS Policy 16.02",
+      "effective_or_revision_date": "Effective July 1, 2026, Version 9"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/Stipend_for_Unlicensed-_Kinship_Caregivers_FAQ.pdf",
+      "what": "DCS 'Kinship Caregiver Stipend FAQ for Unlicensed Kinship Caregivers'",
+      "citation": "",
+      "effective_or_revision_date": "Updated 8-4-2023"
+    },
+    {
+      "url": "https://forms.in.gov/Download.aspx?id=10773",
+      "what": "Relative / Kinship Home Environment Checklist, State Form 55106 (the form used at emergency and non-emergency kin placements)",
+      "citation": "State Form 55106 (R3 / 11-22)",
+      "effective_or_revision_date": "R3, 11-22"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.05.pdf",
+      "what": "DCS Policy 13.05, Conducting Checks - Non-Emergency Unlicensed Placements (starting address)",
+      "citation": "DCS Policy 13.05",
+      "effective_or_revision_date": "Effective July 1, 2026, Version 12"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.06.pdf",
+      "what": "DCS Policy 13.06, Evaluating Checks - Nonemergency Unlicensed Placements (starting address)",
+      "citation": "DCS Policy 13.06",
+      "effective_or_revision_date": "Effective July 1, 2026, Version 13"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.11.pdf",
+      "what": "DCS Policy 13.11, Conducting Checks - Emergency Unlicensed Placements",
+      "citation": "DCS Policy 13.11",
+      "effective_or_revision_date": "Effective July 1, 2026, Version 5"
+    },
+    {
+      "url": "https://www.in.gov/dA/4bd1f28883/Full-Policy-Manual.pdf?language_id=1",
+      "what": "DCS full Child Welfare Policy Manual (keyword-searched for citizenship, immigration, income, checklist, kinship)",
+      "citation": "",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://in.gov/dcs/files/2025-Foster-Parent-Rate-Letter.pdf",
+      "what": "DCS 2025 foster parent per diem rate letter",
+      "citation": "",
+      "effective_or_revision_date": "January 7, 2025"
+    },
+    {
+      "url": "https://iga.in.gov/laws/2023/ic/titles/31",
+      "what": "Starting address (Indiana Code Title 31, JavaScript site). Not read; statute sections are cited only as listed in the DCS policies' legal references.",
+      "citation": "IC 31-34-4-2; IC 31-9-2.1-251",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The kin placement policy says only that DCS will visit the home and run background checks on all household members before placing. The background-check policies for emergency and non-emergency unlicensed placements, and the Relative / Kinship Home Environment Checklist used at placement, do not ask for citizenship or immigration status of the caregiver or household members. In the full policy manual, citizenship appears only for the child's Title IV-E eligibility and for international/consular matters.",
+    "quote": "Before a child is placed, DCS will visit the home and conduct background checks on all household members.",
+    "citation": "DCS Policy 8.48; Policies 13.05, 13.11; State Form 55106",
+    "source_url": "https://www.in.gov/dcs/files/8.48.pdf",
+    "notes": "Fingerprint-based checks are required for household members 18 and older. To receive the stipend the caregiver must enroll as a state vendor (policy 16.02 lists the W-9 taxpayer identification form); that is a payment step, not a placement condition. Checklist item 16 asks for a copy of a driver's license and proof of insurance for people transporting the child."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "No income test, bedroom count, square footage or child cap is stated for unlicensed kin. The placement checklist records the number of household members, beds and bedrooms and requires basic safety items; for emergency placements only the bold items are the minimum and the rest must be completed within 48 hours, and for non-emergency placements all items must be met. The bedroom items are that children have their own beds or a plan to get them, each bedroom has two exits, and no child's bedroom is in a basement, hallway or living area. DCS offers a bedding allowance to unlicensed kin (policy 16.02).",
+    "quote": "Children have their own beds, or a plan is in place to secure beds.",
+    "citation": "State Form 55106 (R3 / 11-22), items 5-7 and header fields; DCS Policy 16.02",
+    "source_url": "https://forms.in.gov/Download.aspx?id=10773",
+    "notes": "The current policy 8.48 (v11) is a one-page statement and no longer spells out the checklist procedure; the checklist is still listed under Forms and Tools in policy 16.02 (v9, July 1, 2026). Foster home licensing has a separate financial stability review (policy 12.31) that is not applied to unlicensed placements in the texts read."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Unlicensed Kinship Stipend: $300 per month per child ($150 if the child is in the home less than 15 days in the month). Licensed foster care per diem (2025 letter): $27.01/day age 0-4, $29.31 age 5-13, $33.83 age 14-18 (roughly $820-$1,030 per month). The 2026 rate letter was not found.",
+    "what_if_kin_cannot_be_licensed": "The state-funded stipend continues for as long as DCS has the child placed in the unlicensed kinship home; it ends if the caregiver becomes licensed (foster per diem replaces it) or the child leaves DCS care. Other unlicensed-kin supports (clothing, bedding, child care, personal and special occasion allowances, respite, travel) also remain available.",
+    "detail": "Unlicensed kin get a flat stipend that is well below the licensed foster per diem. It is paid the month after the placement month and is optional (the caregiver must enroll as a state vendor). A caregiver who first declines can opt in later but is not paid retroactively. Full foster per diem starts only on licensure.",
+    "quote": "A stipend of $300 per month will be provided for each child placed in an unlicensed kinship home by DCS. $150 will be provided by DCS if an unlicensed kinship home provides care for a child for less than 15 days.",
+    "citation": "DCS Policy 16.02 (Practice Guidance, Unlicensed Kinship Stipend); Kinship Caregiver Stipend FAQ",
+    "source_url": "https://www.in.gov/dcs/files/16.02.pdf",
+    "notes": "FAQ: 'If the kin becomes a licensed foster parent, the stipend will also end and the kin would instead receive a foster care maintenance payment.' and 'You cannot receive licensed foster care per diem or court-ordered per diem simultaneously with the unlicensed kinship stipend.' Non-custodial parents are not eligible."
+  },
+  "recent_or_pending_changes": "DCS reissued its policies in a shortened format in 2026: 8.48 v11 effective March 5, 2026; 16.02 v9 and 13.05/13.06/13.11 effective July 1, 2026. The stipend began in 2023 (FAQ example uses July 2023). Indiana Code definitions now sit in IC 31-9-2.1 (policy cites IC 31-9-2.1-251 'Unlicensed kinship caregiver'). DCS's 2027 rate rule comment period ran August-September 2026 (seen only in a search listing, not read).",
+  "confidence": "medium",
+  "open_questions": "1) Current (2026/2027) foster per diem amounts. 2) Whether the detailed 8.48 procedure (checklist timing, sleeping arrangements) now lives in an internal document not posted. 3) Indiana Code text (IC 31-34-4-2) was not read directly because the legislature's site needs JavaScript.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2012-10-01; agency GAP total computable $1,435,502, FFP $931,641; IV-E GAP caseload 136.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

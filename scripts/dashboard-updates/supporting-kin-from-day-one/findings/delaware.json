@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Delaware",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "what": "DFS Policy 308 Relative/Non-Relative Home Assessment (governs placement of children, in or out of DFS custody, with relatives/kin)",
+      "citation": "DSCYF Division of Family Services Policy 308",
+      "effective_or_revision_date": "revised 2026-02-26"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-form-home-assessment-02262026.docx",
+      "what": "Relative/Non-Relative Home Assessment / Follow Up Guide (form used before placement)",
+      "citation": "Policy 308 form",
+      "effective_or_revision_date": "2026-02-26"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/fs-policy-manual-m1.pdf",
+      "what": "DFS Policy Manual (legacy manual still posted; Placement Resources section C on board payments)",
+      "citation": "DFS Policy Manual, Placement Resources C-1, C-3",
+      "effective_or_revision_date": "undated legacy manual, being converted to numbered policies"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/fs-user-manual-m1.pdf",
+      "what": "DFS User Manual (legacy; relative approval process, TANF explanation)",
+      "citation": "DFS User Manual, Placement: Case Decision Point #4",
+      "effective_or_revision_date": "undated legacy manual"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "what": "DFS Policy 1302 Approval of Foster Family Homes (licensed-home income and bedroom standards)",
+      "citation": "DFS Policy 1302",
+      "effective_or_revision_date": "2024-03-20"
+    },
+    {
+      "url": "https://kids.delaware.gov/policies/dfs-policies/",
+      "what": "DFS policy index (shows Policy 1309 Approval of Kinship Care Families, 1310 and 1303 Financial Support for Foster Families as 'COMING SOON')",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://delcode.delaware.gov/title31/title31.pdf",
+      "what": "Delaware Code Title 31 (sec. 356 Kinship Care Program - a DHSS benefit programme for relative caregivers, not foster care placement)",
+      "citation": "31 Del. C. sec. 356",
+      "effective_or_revision_date": "current online code"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Policy 308 and its home assessment form require background checks (FOCUS, DELJIS, sex offender registries), dates of birth and 'verification of identification such as a driver's license'. Neither the policy nor the form asks for citizenship or immigration status of the caregiver or household members.",
+    "quote": "Information will be gathered for all household members, including dates of birth and verification of identification such as a driver’s license etc.",
+    "citation": "DFS Policy 308, B.4.a (rev. 2/26/2026)",
+    "source_url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+    "notes": "The assessment form has fields for the caregiver's SSN and 'Driver's License Information: State - Number - Expiration Date'. The SSN is collected as an identifier; no status question. An undocumented caregiver without a driver's licence or SSN is not addressed by the text. The legacy manual's citizenship provisions concern the child's/client's IV-E eligibility, not the caregiver."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "Before placement the worker assesses 'caretaking capacity, including financial' and does an environmental check (condition of home, sleeping arrangements, food, utilities, hazards). The form asks for all income sources, total monthly income, major expenses and 'the most recent pay stubs or income verification', and a description of each bedroom and adequacy of space. No income, bedroom-count, square-footage or capacity threshold is stated for the relative assessment.",
+    "quote": "Caretaking capacity, including financial, supervision, and transportation considerations.",
+    "citation": "DFS Policy 308, B.4.b-c; Relative/Non-Relative Home Assessment form, 'Employment/Family Finances' and 'Sleeping Arrangements'",
+    "source_url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+    "notes": "Form text: 'Gather information about major expenses (rent/mortgage, insurance, phone, utilities, etc.) and request the most recent pay stubs or income verification.' Licensed foster homes (Policy 1302) must document 'sufficient income ... independent of foster care board payments' and meet bedroom-sharing rules; those apply only if the relative pursues licensure. Standards for 'certified' kinship care (Policy 1309) are not yet published."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Unlicensed relative/non-relative placement resources: clothing and incidental payments plus an initial clothing allowance (amounts not stated). Board rates not retrieved.",
+    "what_if_kin_cannot_be_licensed": "They keep the clothing/incidentals payments and are told to apply for benefits (Medicaid, Purchase of Care child care) at DHSS; the legacy user manual has the coordinator explain TANF. Options offered are guardianship, certified or licensed kinship care, or licensed foster parent. No ongoing state-funded board payment for kin who stay unlicensed is described.",
+    "detail": "For a child in DFS custody placed with a relative/non-relative under Policy 308, the caregiver is set up as a provider in FOCUS with 'Clothing and Incidentals' selected, is eligible for clothing and incidental payments and an initial clothing allowance, and is instructed to apply for public benefits. Foster care board is paid only for approved foster family homes; provisionally approved homes may be paid, with up to three months' retroactive payment back to the written application date (not the placement date).",
+    "quote": "Foster care board payments shall be paid only on behalf of a child who is placed in approved foster family homes and who is in the legal custody of the Division of Family Services.",
+    "citation": "DFS Policy Manual, Placement Resources C-1 (and C-3); DFS Policy 308, B.10-12 and B.15",
+    "source_url": "https://kidsfiles.delaware.gov/policies/dfs/fs-policy-manual-m1.pdf",
+    "notes": "Policy 308 B.12: 'Relative/non-relative resources are eligible for clothing and incidental payments as well as an initial clothing allowance to support the placement.' Policy Manual C-3: 'Board payments may be made to provisionally approved homes. Retroactive payments up to three months may be made as of the date of the applicants’ submission of a written application, including self assessments.' The Policy Manual is a legacy document that DFS says it is converting to numbered policies; Policy 1303 (Financial Support for Foster Families) is 'COMING SOON'."
+  },
+  "recent_or_pending_changes": "Policy 308 was revised 2026-02-26 and now lists 'Certified or Licensed Kinship Care provider' as an option for kin. The DFS policy index shows Policy 1309 (Approval of Kinship Care Families), 1310 (Monitoring and Supporting Kinship Care Families), 1303 (Financial Support for Foster Families) and 1306 (Emergency Foster Family Homes) as 'COMING SOON', indicating kin-specific approval and payment rules are in development and not yet published.",
+  "confidence": "medium",
+  "open_questions": "What 'certified' kinship care requires and pays, and from what date (Policy 1309/1303 not yet published). Dollar amounts for clothing/incidentals and board. Whether the retroactive-to-application rule for provisionally approved homes is applied to kin today. Delaware Administrative Code foster home rules (9 DE Admin Code) were not read.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: listed only with the temporary 4/1/2020 plan (expired 9/30/2021) and $0 FY 2025 claims, so the approval postdates or was not yet claimed against in FY 2025.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

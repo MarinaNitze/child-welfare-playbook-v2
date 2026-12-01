@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "New York",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/FCT/1017",
+      "what": "Family Court Act section 1017 (placement with relative or suitable person; court directs commissioner to investigate home within 24 hours and approve as foster parent). Read through the WebFetch tool only; direct request returned 403.",
+      "citation": "N.Y. Family Court Act 1017(1)(c), (2)(a)",
+      "effective_or_revision_date": "site shows most recent revision 2021-11-12"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/SOS/398-A",
+      "what": "Social Services Law section 398-a (standards of payment for foster care). Read through the WebFetch tool only.",
+      "citation": "N.Y. Soc. Serv. Law 398-a",
+      "effective_or_revision_date": "site shows most recent revision 2022-04-15"
+    },
+    {
+      "url": "https://dos.ny.gov/system/files/documents/2026/05/051326.pdf",
+      "what": "NYS Register, May 13, 2026: OCFS proposed rule making 'Kinship Foster Boarding Home Standards' amending 18 NYCRR 443.2, 443.3, 443.7, 443.10, 443.11 (substance of rule and regulatory impact statement; full rule text is on ocfs.ny.gov and was not read)",
+      "citation": "I.D. No. CFS-19-26-00002-P, NYS Register Vol. XLVIII, May 13, 2026, pp. 1-3",
+      "effective_or_revision_date": "Proposed 2026-05-13; adoption status not confirmed"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "unknown",
+    "detail": "The governing texts (18 NYCRR 443.7 on emergency approval of relative foster homes, 18 NYCRR 443.2 on approval, and OCFS administrative directives and forms) could not be read: ocfs.ny.gov gave an empty reply and was not pursued, and the official NYCRR site (govt.westlaw.com) returned 403. The statute and the Register notice that were readable say nothing about caregiver citizenship or immigration status.",
+    "quote": "",
+    "citation": "",
+    "source_url": "",
+    "notes": "Not read: 18 NYCRR 443.2, 443.7; OCFS foster home application and emergency approval forms; any OCFS ADM/INF on immigrant caregivers."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "unknown",
+    "detail": "Could not read the current emergency approval regulation (18 NYCRR 443.7) or OCFS forms. What official text I could read: the statute has the court direct the commissioner to start investigating the relative's home within 24 hours and then approve the relative as a foster parent if qualified. OCFS's May 2026 rule proposal says kin currently go through the same full approval process as non-kin, and proposes to reduce the income, medical and reference information collected from kin, remove limits on the number of children in sleeping spaces, and lower the minimum age from 21 to 18. That implies today's approval standards for kin include income information and sleeping-space limits, but it does not show what must be met before the child is placed on an emergency basis.",
+    "quote": "",
+    "citation": "N.Y. Family Court Act 1017(2)(a)(iii); NYS Register May 13, 2026, I.D. No. CFS-19-26-00002-P",
+    "source_url": "https://dos.ny.gov/system/files/documents/2026/05/051326.pdf",
+    "notes": "Register, Needs and benefits: 'New York State currently requires kin to go through the same full approval process as non-kinship placements.' Proposed changes include to 'reduce the information collected for kinship applicants regarding their income, medical information, and personal references' and 'removing arbitrary limits on the number of children in sleeping spaces and adding language specifying safety and comfort'. Proposed 443.7 change: 'require the collection of personal reference contact information within seven days of placement rather than prior to placing a child on an emergency basis'. FCA 1017(2)(a)(iii): '...to commence an investigation of the home of such relative or other suitable person within twenty-four hours and thereafter approve such relative or other suitable person, if qualified, as a foster parent.' A secondary summary says emergency relative homes get 90 days from placement to meet all approval requirements; not verified against the regulation."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "unknown",
+    "amounts_or_rates": "Not found.",
+    "what_if_kin_cannot_be_licensed": "Statute: if the home is found unqualified for approval, the commissioner reports that to the court. The statute also allows the court to place the child directly with the relative (temporary custody or release) outside foster care; what such caregivers are paid was not readable in official text.",
+    "detail": "The payment rules for emergency-approved relative foster homes (18 NYCRR 443.7, Part 427 and OCFS rate directives) could not be read. Social Services Law 398-a has OCFS set standards of payment for foster care, including care provided by relatives, but it does not say whether an emergency-approved or not-yet-approved relative is paid from the placement date.",
+    "quote": "",
+    "citation": "N.Y. Soc. Serv. Law 398-a(2)",
+    "source_url": "https://www.nysenate.gov/legislation/laws/SOS/398-A",
+    "notes": "A 2009 Family Court decision (Monroe County, 2009 NY Slip Op 29506) reportedly addressed whether a county must pay an emergency kinship provider who had not finished training; nycourts.gov returned 403 so it was not read."
+  },
+  "recent_or_pending_changes": "Proposed rule I.D. No. CFS-19-26-00002-P, 'Kinship Foster Boarding Home Standards' (NYS Register, May 13, 2026): amends 18 NYCRR 443.2, 443.3, 443.7, 443.10 and 443.11 'To establish separate, more flexible standards for approval of kinship foster homes', aligned with the 2023 federal kin-licensing rule; 60-day comment period. I could not confirm whether it has been adopted (the Register's pending index lists an expiry of 05/13/27).",
+  "confidence": "low",
+  "open_questions": "Everything substantive. Needed and not readable from this machine: 18 NYCRR 443.7 (emergency approval), 443.2, 443.3; OCFS ADMs on emergency kinship approval, foster care rates (MSARs) and payment start date; OCFS forms (application, emergency approval checklist); the full text and adoption status of the 2026 kinship rule. Access notes: ocfs.ny.gov gave an empty reply to the request and was not retried by other means; nysenate.gov, dos.ny.gov, govt.westlaw.com and nycourts.gov returned 403 to curl. The Senate statute pages and the State Register PDF were read only through the WebFetch tool (the Register PDF text was extracted from the copy that tool saved); govt.westlaw.com and nycourts.gov also refused WebFetch. The three starting addresses were a third-party navigator site (not used as evidence) and SSL Article 6 Title 10 (kinship guardianship assistance), which does not cover placement or foster payment. Statute excerpts in notes came through an automated summariser and should be re-verified; they are not placed in quote fields.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-10-01; agency GAP total computable $54,679,328, FFP $27,337,015; IV-E GAP caseload 1576.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

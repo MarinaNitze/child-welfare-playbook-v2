@@ -1,0 +1,104 @@
+{
+  "jurisdiction": "Rhode Island",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/RIIT/documents/1538611",
+      "what": "DCYF Department Operating Procedure: Kinship Care (current version on DCYF's public PowerDMS library)",
+      "citation": "DCYF DOP 700.0035, Version 3",
+      "effective_or_revision_date": "2023-11-15"
+    },
+    {
+      "url": "https://public.powerdms.com/RIIT/documents/1538807",
+      "what": "DCYF Department Operating Procedure: Licensing of Resource Caregiver Homes",
+      "citation": "DCYF DOP 300.0010, Version 3",
+      "effective_or_revision_date": "2024-09-23"
+    },
+    {
+      "url": "https://public.powerdms.com/RIIT/documents/1725487",
+      "what": "DCYF DOP: Placement Determinations, Referrals, and Transitions (searched for kinship / payment / income / citizenship terms)",
+      "citation": "DCYF DOP 700.0170",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://public.powerdms.com/RIIT/documents/1538590",
+      "what": "DCYF DOP: Level of Need (sets the foster care maintenance payment tier)",
+      "citation": "DCYF DOP 700.0240, Version 1",
+      "effective_or_revision_date": "2022-06-16"
+    },
+    {
+      "url": "https://rules.sos.ri.gov/Regulations/part/214-40-00-3",
+      "what": "Foster Care and Pre-Adoptive Regulations for Licensure (current rule text on Secretary of State site)",
+      "citation": "214-RICR-40-00-3",
+      "effective_or_revision_date": "2025-07-02"
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE14/14-1/14-1-34.htm",
+      "what": "Statute authorizing placement in a prospective foster home pending licensure for up to six months",
+      "citation": "R.I. Gen. Laws § 14-1-34(c)",
+      "effective_or_revision_date": "last amended P.L. 2016, ch. 147 and 154"
+    },
+    {
+      "url": "https://dcyf.ri.gov/documents/guidance-document-foster-care-and-adoption-regs.pdf",
+      "what": "DCYF Foster Care and Adoption Regulations for Licensure Guidance Document (older; written for the 2017 version of the rule)",
+      "citation": "DCYF Guidance Document, Introduction and Income and Fiscal Management",
+      "effective_or_revision_date": "2017-02-06"
+    },
+    {
+      "url": "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/licensing-child-care/documents/kinship-caregiver-guide-031017.pdf",
+      "what": "DCYF Kinship Caregiver Guide (older handbook; rates in it are 2017 rates)",
+      "citation": "Kinship Caregiver Guide, Section 1 and Foster Board Payment",
+      "effective_or_revision_date": "2017-03-10"
+    },
+    {
+      "url": "https://datadcyf.ri.gov/policyregs/kinship_care.htm",
+      "what": "Superseded 2009 version of the Kinship Care policy (starting address); describes the emergency placement steps and form DCYF #036A in more detail than the 2023 DOP",
+      "citation": "DCYF Policy 900.0025, Version 5",
+      "effective_or_revision_date": "2009-11-16"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "silent",
+    "detail": "The Kinship Care DOP lists what must be done before a child is placed pending licensure (DCYF records check, statewide criminal records check, approved Preliminary Assessment form DCYF #036A) and the areas a kinship assessment covers (agency history, criminal charges, child's comfort, protective capacity, etc.). Neither it, the licensing DOP, nor the licensing rule mentions the caregiver's or household members' citizenship or immigration status. The DCYF #036A form itself is not published, so what it asks could not be checked.",
+    "quote": "",
+    "citation": "DCYF DOP 700.0035 §§ II.B, II.C.6; DCYF DOP 300.0010; 214-RICR-40-00-3",
+    "source_url": "https://public.powerdms.com/RIIT/documents/1538611",
+    "notes": "The licensing rule (214-RICR-40-00-3 § 3.3(A)(1)) is addressed to 'Any Rhode Island resident' - a state residence reference, not an immigration status requirement. The only 'citizenship documentation' mention found (2017 guidance document) concerns the foster child's documents when travelling. Forms DCYF #036A and #036 are not in the public PowerDMS forms folder; the DCYF policy web pages returned an automated-reader block (HTTP 403) and were not read."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "A child may be placed with kin before licensing for up to 180 days once the DCYF records check, statewide criminal check and Preliminary Assessment (#036A) are done; none of those pre-placement steps is an income or space test. However, the policy says every kinship placement must be licensed under the same regulations as a non-kin foster home, and that if the kin applicant does not meet the standards and gets no waiver, the placement may be ended. Those standards include an income/resources requirement, a five-minor-children household cap, bedroom rules and a bedroom measurement by a safety inspector. Non-safety standards can be waived case by case for child-specific homes, and the policy points kin to help with moving or improving housing if the home does not meet space requirements.",
+    "quote": "If the kinship applicant does not meet the Department’s required standards for licensing, is not granted a waiver, or refuses to cooperate in the licensing process, it may be necessary to terminate the child’s placement and locate a placement that meets the Department’s standards.",
+    "citation": "DCYF DOP 700.0035 § II.C.8 (see also § II.C.1, II.C.4, II.C.6, II.E.4); 214-RICR-40-00-3 § 3.7(A)(4), § 3.7(D), § 3.7(E)(5)",
+    "source_url": "https://public.powerdms.com/RIIT/documents/1538611",
+    "notes": "Licensing rule text: § 3.7(D)(1) 'The resource caregiver has the income or resources to make timely payments for housing, food, utilities, clothing, and other household expenses before placing any child or children in the home.' § 3.7(A)(4): no more than five total minor children under 18 (below the federal model cap of six foster children), with case-by-case exceptions, e.g. to keep siblings together. The current rule no longer states a square-footage number (the superseded 2009 policy required 50 square feet of sleeping area per child); it says the safety inspector 'measures each bedroom to ensure there is adequate space'. So at the moment of placement there is no income or space test, but the home must reach the licensed-home standards (or a waiver) within 180 days."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Rate is set by the child's Level of Need tier (Tier 1-5) and is the same schedule for kinship, traditional and private-agency resource families (DOP 700.0240). Current dollar amounts were not found in the documents read; the 2017 Kinship Caregiver Guide lists initial rates of $17.95/day (age 0-3), $19.26/day (4-11), $21.01/day (12+), which are out of date.",
+    "what_if_kin_cannot_be_licensed": "The 2017 guidance document says payment to a kinship home pending licensing runs for no more than six months from placement and 'may be terminated' if the home is not licensed by then. The 2023 DOP drops that sentence and says only that DCYF petitions Family Court to let the child stay beyond 180 days; it does not say whether payment continues. If the kin fail the standards with no waiver, the placement itself may be ended. Blood relatives may instead choose TANF for the child.",
+    "detail": "Unlicensed kin caring for a child in DCYF custody are paid foster board at the same level-of-need rate as other foster homes while the license is pending, but the documents that address timing say payment starts only once all adults in the household have been fingerprinted and the background clearances are received, not automatically from the placement date. No text read says the payment is back-dated to the placement date.",
+    "quote": "The Department provides monthly foster maintenance payments to kinship homes pending licensing as soon as background clearances, including nationwide fingerprint checks, are received by the Department, for a period not to exceed six months from the date of placement. If the home is not licensed within this period, the foster maintenance payment may be terminated.",
+    "citation": "DCYF Foster Care and Adoption Regulations for Licensure Guidance Document (Feb. 6, 2017), Introduction; see also DCYF DOP 700.0035 § II.E.2-3 and DOP 700.0240 § C.1",
+    "source_url": "https://dcyf.ri.gov/documents/guidance-document-foster-care-and-adoption-regs.pdf",
+    "notes": "Current DOP 700.0035 § II.E.3 (2023): 'Kinship caregivers who do not wish to receive TANF funds (or are not eligible for such funds) receive foster board payments from the Department. The amount of the foster board payment is based on the child’s level of need.' It does not restate the start date. The 2017 Kinship Caregiver Guide says: 'In order for foster board payment to begin for kinship providers, all household members who are 18 years or older must first be fingerprinted.' The timing rule therefore rests on 2017 documents that are still posted on DCYF's site; whether payment is made retroactive to placement once clearances arrive is not stated anywhere read. Status chosen because the start is tied to fingerprint clearance rather than placement; if DCYF in practice back-pays to the placement date this would be full_foster_rate_from_placement."
+  },
+  "recent_or_pending_changes": "214-RICR-40-00-3 was rewritten effective 07/02/2025 (public comment 03/19/2025-04/21/2025): it adds a definition of 'Kinship Care Resource Caregiver' stating that a child may be placed in the home for up to 180 days before the license is finalized, exempts kin from the pre-service first aid/CPR and in-service training rules written for non-kinship caregivers, and sets the five-minor-children cap. No separate kin-specific licensing standard was found; kin are still licensed under the same rule.",
+  "confidence": "medium",
+  "open_questions": "1) Does DCYF back-date foster board to the placement date once fingerprints clear, and does payment continue after 180 days when Family Court authorizes continued unlicensed placement? No current text answers either. 2) What does form DCYF #036A (Preliminary Assessment of a Child Specific Home) ask about citizenship, income or housing? The form is not posted publicly. 3) Current level-of-need rate table not located.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-01-01; agency GAP total computable $3,298,483, FFP $1,856,612; IV-E GAP caseload 256.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

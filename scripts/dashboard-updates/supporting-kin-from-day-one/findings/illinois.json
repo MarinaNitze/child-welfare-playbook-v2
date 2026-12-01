@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Illinois",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "what": "DCFS Rules 415, Relative Home Certification (certification and placement conditions, payment process, application and background-check form contents)",
+      "citation": "89 Ill. Adm. Code 415.40, 415.120, 415.150, 415.160, 415.190",
+      "effective_or_revision_date": "Adopted at 49 Ill. Reg. 9346, effective July 7, 2025; DCFS print July 21, 2025 (PT 2025.09)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-301.pdf",
+      "what": "DCFS Rules 301, Placement and Visitation Services (starting address): Section 301.80 Relative Home Placement",
+      "citation": "89 Ill. Adm. Code 301.80",
+      "effective_or_revision_date": "Section 301.80 last amended effective October 20, 1999; DCFS print September 24, 2026 (PT 2026.13)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-301.pdf",
+      "what": "DCFS Procedures 301, Placement and Visitation Services: Procedures 301.80(i) Placement of Children with Undocumented Relatives",
+      "citation": "DCFS Procedures 301.80(i)",
+      "effective_or_revision_date": "June 1, 2015 (P.T. 2015.14)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/loving-homes/documents/relative-caregiver-certification-comparison-grayscale.pdf",
+      "what": "DCFS 'Relative Caregiver Certification Comparison' chart (certified vs unlicensed/not certified)",
+      "citation": "",
+      "effective_or_revision_date": "undated (posted after July 2025)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/loving-homes/foster-care/documents/relative-caregiver-brochure-english.pdf",
+      "what": "DCFS brochure 'What You Need to Know About Being a Relative Caregiver' (CFS 1050-64)",
+      "citation": "CFS 1050-64",
+      "effective_or_revision_date": "rev. 5.6.2026"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/for-families/relative-caregiver-certification-kind-act.html",
+      "what": "DCFS web page on Relative Caregiver Certification under the KIND Act",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "DCFS procedures say a relative caregiver's immigration status should not hinder placement, and that an undocumented relative can be paid using an IRS ITIN instead of a Social Security number, with payments back to the placement date once the ITIN arrives. Rule 415 (2025) likewise accepts an SSN or ITIN. However, the Authorization for Background Check form that every certification applicant and adult household member completes lists 'Citizenship' as a personal-information field, so citizenship is written down on a form even though no rule makes status a condition.",
+    "quote": "Immigration status of a relative caregiver should not hinder the placement of a relative child in the home as long as the requirements of Procedures 301.60, Placement Selection Criteria and this Section are met.",
+    "citation": "DCFS Procedures 301.80(i); 89 Ill. Adm. Code 415.120(c), 415.160(c)",
+    "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-301.pdf",
+    "notes": "Rule 415.160(c) form fields include '6) Social security or ITIN number' and '11) Citizenship'. Rule 415.150 application text: 'If you have a social security number or tax ID number (ITIN), you will need to provide it on the Authorization for Background Check for Certified Relative Homes Form.' An SSN or ITIN is required to receive the monthly payment (415.120(c)). The non-discrimination clause in 415.40(b) lists national origin. If the 'Citizenship' field is treated as mandatory disclosure, the better label would be must_be_disclosed_or_documented."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "Two rules overlap. The 2025 certification rule (415.40(d)) conditions placement on background checks, a home safety-and-needs assessment (utilities, hazards, smoke detectors, an exit from each sleeping space, 'sleeping arrangements are safe and suitable') and a caregiver assessment; it sets no income test, bedroom count, square footage or child cap, and DCFS may pay to fix home conditions. But the older relative placement rule, still printed in Rule 301 as of September 2026, requires the relative to agree to care for no more children than a licensed foster home may have. An initial placement can rest on either the certification standard or the standard for an unlicensed, uncertified relative placement (415.40(g)).",
+    "quote": "will care for no more than the number of children consistent with the number and ages of children permitted in a licensed foster family home (89 Ill. Adm. Code 402, Licensing Standards for Foster Family Homes);",
+    "citation": "89 Ill. Adm. Code 301.80(b)(1); compare 89 Ill. Adm. Code 415.40(d), (g)",
+    "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-301.pdf",
+    "notes": "Rule 301.80 is partly out of date (its subsection (g) still says unlicensed relatives get only the child-only standard of need, which 415.120 supersedes), so the capacity clause may no longer be applied as written. If only Rule 415 is considered, the answer would be no_condition. 301.80(c) also requires working utilities, suitable sleeping arrangements and daily meals, with no numeric threshold."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Certified or licensed relative caregivers: $672 to $827 per child per month depending on age, as of July 1, 2025 (DCFS brochure rev. 5.6.2026). Unlicensed/uncertified relatives: 90% of that rate.",
+    "what_if_kin_cannot_be_licensed": "A relative who is neither licensed nor certified keeps receiving the state payment at no less than 90% of the licensed rate for as long as the child is placed; the texts read state no time limit. Certification (not full licensure) is enough for the full rate.",
+    "detail": "Since July 1, 2025 every relative home caring for a child placed by DCFS is paid: at least 90% of the licensed foster rate if not certified or licensed, and the full foster care maintenance rate once certified as a relative caregiver home. The texts do not say the 10% difference is paid back to the placement date on certification.",
+    "quote": "Beginning July 1, 2025, relative homes providing care to a child placed by the Department that are not a certified relative caregiver home under Section 3.4 of the Child Care Act of 1969 or a licensed foster family home shall be eligible to receive payments from the Department in an amount no less than 90% of the payments made to licensed foster family homes and certified relative caregiver homes.",
+    "citation": "89 Ill. Adm. Code 415.120(a), (c), quoting 20 ILCS 505/5(u-5)",
+    "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+    "notes": "DCFS comparison chart: certified = 'Same rate as licensed foster homes'; unlicensed/not certified = '90% of the rate as licensed foster homes'. Rule 301.80(g) (1999 text, still printed) says 'Relatives who are unlicensed receive the child only standard of need'; that sentence conflicts with the 2025 rule and statute. The caregiver needs an SSN or ITIN to be paid; Procedures 301.80(i) allow payments 'back to the actual placement date' once an ITIN is obtained."
+  },
+  "recent_or_pending_changes": "Kinship in Demand (KIND) Act, signed February 5, 2025, effective July 1, 2025: created certified relative caregiver homes with standards separate from foster licensing, the 90% payment floor for uncertified relatives and the full rate for certified relatives. DCFS adopted Rule 415 effective July 7, 2025. Rule 301.80 and Procedures 301.80 have not been rewritten to match (301.80(g) is superseded in substance).",
+  "confidence": "medium",
+  "open_questions": "1) Is the capacity clause in 301.80(b)(1) still enforced for uncertified relative placements? 2) Is the 'Citizenship' field on the background check authorization mandatory, and how is it used? 3) Is the full rate back-dated to placement when certification is approved? 4) I could not open ilga.gov (TLS certificate chain error) to read 20 ILCS 505/5(u-5), (v-4) and 225 ILCS 10/3.4 directly; statute text is quoted as reproduced in Rule 415.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-11-01; agency GAP total computable $15,636,620, FFP $8,034,372; IV-E GAP caseload 1768.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

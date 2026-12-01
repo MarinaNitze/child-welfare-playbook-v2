@@ -1,0 +1,74 @@
+{
+  "jurisdiction": "Puerto Rico",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://docs.pr.gov/files/Familia/AvisosPublicos/Borrador%20Regla%20Prevenci%C3%B3n%20Maltrato%20Preservaci%C3%B3n%20de%20la%20Familia%20Protecci%C3%B3n%20de%20Menores.pdf",
+      "what": "Departamento de la Familia / ADFAN, DRAFT (borrador) Reglamento para la Prevención del Maltrato, Preservación de la Familia y Protección de Menores, implementing Ley 57-2023 (definitions of recurso familiar, hogar de crianza, cuidado sustituto; placement evaluation of relatives; foster home network). Spanish. Draft published for comment; I could not confirm the final adopted text or its regulation number.",
+      "citation": "Borrador de Reglamento, Cap. I Sec. V (definiciones M, AA, CCC); sección sobre ubicación (pp. 65-66); Sec. XIV Red de Hogares de Crianza; Sec. XV(A)(5)",
+      "effective_or_revision_date": "Noviembre 2023 (draft)"
+    },
+    {
+      "url": "https://docs.pr.gov/files/Familia/AvisosPublicos/Aviso%20P%C3%BAblico%20-%20Adopci%C3%B3n%20de%20Reglamento%2015NOV%202023%20El%20Vocero.pdf",
+      "what": "Public notice of proposed adoption of the above regulation, which would repeal Reglamento Núm. 8319 (2012)",
+      "citation": "Aviso Público de Adopción de Reglamento",
+      "effective_or_revision_date": "15 November 2023"
+    },
+    {
+      "url": "https://docs.pr.gov/files/ACUDEN/Leyes/Ley%20para%20el%20Licenciamiento%20de%20Establecimientos%20de%20Cuidado,%20Desarrollo%20y%20Aprendizaje%20de%20los%20Ni%C3%B1os%20y%20Ni%C3%B1as%20(N%C3%BAm.%20173%20de%202016,%20seg%C3%BAn%20enmendada).pdf",
+      "what": "Ley 173-2016, licensing law for child care establishments including hogares de crianza (foster homes): definitions, relative exemption, minimum requirements for a foster home. Scanned copy of the law as enacted; later amendments not shown in this copy.",
+      "citation": "Ley Núm. 173-2016, Art. 1.04 (definiciones), Art. 1.05 (aplicación de la ley y excepción), Art. 5.01-5.02",
+      "effective_or_revision_date": "2016 (as enacted; the copy does not show later amendments)"
+    },
+    {
+      "url": "http://app.estado.gobierno.pr/ReglamentosOnLine/Reglamentos/6476.pdf",
+      "what": "Departamento de Estado copy of Reglamento Núm. 6476, Reglamento para el Licenciamiento y Supervisión de Hogares de Crianza (foster home licensing: provisional authorization, income evidence, bedrooms, capacity). May have been superseded after Ley 173-2016; I could not confirm.",
+      "citation": "Reglamento Núm. 6476, Secs. 2.6, 3.2, 4.2, 4.4, Art. IX",
+      "effective_or_revision_date": "13 June 2002"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "In the texts I could read, a relative placement resource (recurso familiar) is a family home 'evaluado y certificado por el Departamento'. The draft regulation lists what the evaluation covers: personal and economic resources, fingerprints (FBI IAFIS), a negative child maltreatment registry certification from ADFAN, a negative sex offender registry certification, and a negative police criminal record certificate no more than 30 days old. It contains no citizenship or immigration status requirement for the caregiver; immigration status appears only in a section about minors who are non-citizens. The 2002 foster home licensing regulation likewise lists required documents with no citizenship item. Nothing says status cannot be a barrier.",
+    "quote": "A esos fines, hará una evaluación completa del recurso tomando en consideración los recursos personales y económicos para atender las necesidades de su núcleo familiar, incluyendo tomar sus huellas dactilares; que no tengan antecedentes de maltrato mediante la expedición de una certificación del Registro Central",
+    "citation": "Borrador, Reglamento para la Prevención del Maltrato, Preservación de la Familia y Protección de Menores (Nov. 2023), sección de ubicación, inciso B (p. 65-66)",
+    "source_url": "https://docs.pr.gov/files/Familia/AvisosPublicos/Borrador%20Regla%20Prevenci%C3%B3n%20Maltrato%20Preservaci%C3%B3n%20de%20la%20Familia%20Protecci%C3%B3n%20de%20Menores.pdf",
+    "notes": "Low confidence: this rests on a DRAFT regulation and an old licensing regulation. I could not read Ley 57-2023 itself, the final regulation, or any ADFAN certification form or cuidado sustituto manual, so a status or Social Security number question on a form cannot be ruled out. The draft adds 'cualquier otro documento según se determine por reglamentación en la evaluación de cada caso'."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "For a recurso familiar the draft regulation requires a full evaluation that takes into account the family's 'recursos personales y económicos' to meet the needs of its household, with no income figure, bedroom count or square footage stated. Licensed foster homes (hogares de crianza) face stated standards: documented 'ingresos razonables y estables', a maximum of six children counting related children aged 12 or under living in the home, and bedroom rules in the 2002 regulation. Ley 173-2016 as enacted exempts from licensing people who care for children related to them within the third degree of consanguinity or affinity, up to five related children, so those licensed-home standards do not appear to apply to close relatives; I found no text saying a certified recurso familiar must meet the foster home licensing standards.",
+    "quote": "Se exceptúa del cumplimiento de esta Ley a cualquier persona que cuide uno (1) o dos (2) niños(as) o, las personas que cuiden niños(as) con los cuales tengan nexos de parentesco por consanguinidad o afinidad hasta el tercer grado, hasta un máximo de cinco (5) niños parientes bajo su cuidado.",
+    "citation": "Ley Núm. 173-2016, Art. 1.05 (aplicación de la ley; excepción); Borrador de Reglamento (Nov. 2023), sección de ubicación, inciso B; Ley 173-2016 Art. 5.01(c); Reglamento 6476 Sec. 4.2(e), Art. IX(h)",
+    "source_url": "https://docs.pr.gov/files/ACUDEN/Leyes/Ley%20para%20el%20Licenciamiento%20de%20Establecimientos%20de%20Cuidado,%20Desarrollo%20y%20Aprendizaje%20de%20los%20Ni%C3%B1os%20y%20Ni%C3%B1as%20(N%C3%BAm.%20173%20de%202016,%20seg%C3%BAn%20enmendada).pdf",
+    "notes": "The Ley 173 copy is a scan; the quote is transcribed from OCR text with obvious character errors (0 for 'o', dropped accents) corrected, so check it against the PDF before relying on exact wording. The five-child cap for exempt relatives is a capacity limit below the six-child foster limit, which could support coding this as a threshold; I coded disclosure-only because the cap defines the licensing exemption rather than a stated condition of placement. Kin beyond the third degree and non-relative kin are not covered by the exemption. A search result described the current consolidated Ley 173 as defining a 'Hogar de Recurso Familiar', which I could not open."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "unknown",
+    "amounts_or_rates": "Not found.",
+    "what_if_kin_cannot_be_licensed": "Not found in any text read.",
+    "detail": "I found no official text stating whether a certified recurso familiar (relative caregiver who is not a licensed hogar de crianza) receives the foster care payment, a lower payment, or none, and no rate schedule for hogares de crianza. The draft regulation defines cuidado sustituto to include placement with a recurso familiar but says nothing about paying caregivers. The 2002 licensing regulation defines a foster home as operating 'con o sin fines pecuniarios o subvención' without setting any payment.",
+    "quote": "",
+    "citation": "",
+    "source_url": "",
+    "notes": "Tried: Ley 57-2023 on the OGP virtual library (bvirtualogp.pr.gov; connection reset by curl, HTTP 503 by a headless browser and by a second fetcher), the Legislative Services copy (oslpr.org, 403), three familiesfirst.pr.gov PDF addresses from search results (404), the Senate copy (404), and web searches in Spanish for ADFAN cuidado sustituto rates and recurso familiar payments (no official result)."
+  },
+  "recent_or_pending_changes": "Ley 57-2023 (11 May 2023) replaced Ley 246-2011 as the child protection law and, per search-result descriptions of the OGP consolidated text, was amended by Ley 71-2024 and Ley 200-2024. The Department of the Family published a draft implementing regulation in November 2023 that would repeal Reglamento 8319 (2012); I could not confirm that it was adopted or its number. The starting address (Justia, Title 8 of the Laws of Puerto Rico) is a third-party copy and was not used.",
+  "confidence": "low",
+  "open_questions": "Everything on payment. The final text of Ley 57-2023 and of the implementing regulation (definition, certification steps and any provisional or emergency placement rule for a recurso familiar). Whether Ley 173-2016 as amended still exempts relatives to the third degree or now regulates a 'Hogar de Recurso Familiar'. Whether Reglamento 6476 is still the foster home licensing regulation. ADFAN certification forms and the cuidado sustituto procedures manual were not found online.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: listed only with the temporary 4/1/2020 plan (expired 9/30/2021) and $0 FY 2025 claims, so the approval postdates or was not yet claimed against in FY 2025.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2015-07-01; agency GAP total computable $32,480, FFP $24,685; IV-E GAP caseload 7.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

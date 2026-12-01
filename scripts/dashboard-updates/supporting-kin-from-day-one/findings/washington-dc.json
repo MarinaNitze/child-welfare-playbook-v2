@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Washington, D.C.",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Chapter_60.pdf",
+      "what": "29 DCMR Chapter 60 Foster Homes as posted by CFSA (6000.5 kin waiver; 6001.7 income; 6005 capacity; 6007 bedrooms; 6027 Temporary License for Kin)",
+      "citation": "29 DCMR 6000.5, 6001.7, 6005.2, 6007.34-.36, 6027",
+      "effective_or_revision_date": "as amended by Final Rulemaking 71 DCR 002859 (March 15, 2024)"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Temporary%20Licensing%20of%20Foster%20Homes%20for%20Kin%20%28final%29%28H%29_2.pdf",
+      "what": "CFSA policy Temporary Licensing of Foster Homes for Kin, with Attachment B list of waivable non-safety requirements",
+      "citation": "CFSA Program Policy: Temporary Licensing of Foster Homes for Kin",
+      "effective_or_revision_date": "effective 2011-09-20 (still listed in CFSA Policy Index dated 2026-02-02)"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/DC%20Emergency%20Kinship%20Packet%206.2018.pdf",
+      "what": "DC Emergency Kinship License Packet (29 scanned pages: tip sheet, application, background check forms, Assessment Tool for Placement of Children in Kinship Home, narrative guide). Read as page images.",
+      "citation": "CFSA Emergency Kinship License Packet (KEL 06/2018)",
+      "effective_or_revision_date": "June 2018"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Relationship%20with%20Resource%20Parents%20(final)(H).pdf",
+      "what": "CFSA policy Relationship with Resource Parents (Procedure F: Payments)",
+      "citation": "CFSA Program Policy: Relationship with Resource Parents",
+      "effective_or_revision_date": "latest revision 2011-05-31"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Kinship%20Care%20-%20Maintaining%20Connections.pdf",
+      "what": "Resource Parent Handbook chapter on kinship placements (temporary licence, kinship RDS support)",
+      "citation": "CFSA Resource Parent Handbook, Kinship Placements",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/page_content/attachments/CFSA%20Policy%20Index%2002022026.pdf",
+      "what": "CFSA Policy Index (confirms which policies are current)",
+      "citation": "",
+      "effective_or_revision_date": "2026-02-02"
+    },
+    {
+      "url": "https://code.dccouncil.gov/us/dc/council/laws/24-118",
+      "what": "D.C. Law 24-118 Grandparent and Close Relative Caregivers Program Amendment Act of 2022 (subsidy for kin caring for children outside foster care - not the foster care payment)",
+      "citation": "D.C. Law 24-118; D.C. Code 4-251.03, 4-251.23",
+      "effective_or_revision_date": "2022"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "The emergency kinship licence packet, which must be completed before a temporary licence is issued and the child placed, includes an 'FBI and DC MPD Local Criminal Background Check Application - Kinship' that every kinship caregiver and adult household member completes. It has fields for 'State or Country of Birth', 'Country of Citizenship' and 'Social Security or USCIS Number'. The Child Protection Register check form likewise asks for 'Social Security Number (or USCIS/Alien Registration #)' and lists a 'green card' among acceptable photo ID. Neither the regulations (29 DCMR ch. 60) nor the temporary licensing policy makes citizenship or immigration status a licensing criterion, and neither says status cannot be a barrier.",
+    "quote": "Each kinship caregiver and adult (18 year and older) household member must complete a separate form",
+    "citation": "CFSA Emergency Kinship License Packet (06/2018), 'FBI and DC MPD Local Criminal Background Check Application - Kinship' (rev. 6/2018), field labels 'Country of Citizenship' and 'Social Security or USCIS Number'",
+    "source_url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/DC%20Emergency%20Kinship%20Packet%206.2018.pdf",
+    "notes": "The packet is a scanned PDF read from page images; field labels are transcribed by eye. The citizenship and SSN/USCIS-number fields sit on background-check (fingerprint) forms, so disclosure appears to serve identity/records checking rather than an eligibility test; the application form itself asks only for applicants' Social Security numbers. The form's alternative 'USCIS Number' and acceptance of a green card show non-citizens can apply; nothing read addresses undocumented kin. CFSA has a 2019 administrative issuance 'Immigration Status of Clients' (listed in the policy index) that was not read. The 2018 packet may have been superseded."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "D.C. does not place children with unlicensed kin: 'the child cannot be placed with the kin until the temporary license has been issued.' A temporary kin licence requires an assessment that the home 'could meet the requirements for full licensure', and all of chapter 60 applies to temporary licensees. Those standards include income sufficient without relying on board payments (measured against HHS poverty guidelines), bedroom size guidelines of 70/100/150 sq ft for 1/2/3 children, no more than 3 children per room, and capacity caps (6 children total, 3 foster children). The packet's assessment tool records household income, monthly expenses and room sizes. However, the Director may waive any non-safety provision for kin, and CFSA's waiver list expressly covers income, bedroom size, room sharing and number of children.",
+    "quote": "A resource parent shall have sufficient family income to meet the reasonable living needs of his or her own family without relying on foster care board and care payments.",
+    "citation": "29 DCMR 6001.7; 6007.34-6007.36; 6005.2; 6027.1, 6027.8; 6000.5; CFSA Temporary Licensing of Foster Homes for Kin policy, Procedure B.2.e and Attachment B",
+    "source_url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Chapter_60.pdf",
+    "notes": "29 DCMR 6000.5: 'The Director or his or her designee, upon written application and for good cause, may waive any provision of this chapter for licensing of kin that does not adversely affect child safety.' Attachment B guidance: non-therapeutic kinship homes 'may house as many children as the clinical safety assessment determines and space allows'; income waivers 'made on a case-by-case basis'. The 2011 policy cites older section numbers (e.g. 6001.6, 6007.18) than the 2024 regulation text."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Board rate amounts not found in the documents read (CFSA reviews rates annually).",
+    "what_if_kin_cannot_be_licensed": "A temporary licence lasts 150 days and may be renewed once for up to 90 days; the handbook says full licensure must be completed 'for the child to remain in your home'. No payment for kin who end up unlicensed is described. Kin caring for children outside foster care may apply to the separate Grandparent / Close Relative Caregiver subsidy programmes.",
+    "detail": "Because kin must hold a temporary licence before the child is placed, a kin caregiver of a child in CFSA custody is a licensed resource parent from day one, and CFSA policy provides foster care payments 'when placement occurs' for each CFSA child in the resource home. Chapter 60 applies in full to temporary licensees. No text read sets a lower rate for temporarily licensed kin. This is an inference from those provisions: no document read states in terms that temporarily licensed kin receive the same board rate.",
+    "quote": "When placement occurs, CFSA shall determine and provide foster care payments sufficient to cover the costs of room and board for each CFSA child living in the resource home.",
+    "citation": "CFSA Program Policy: Relationship with Resource Parents, Procedure F: Payments; 29 DCMR 6027.4, 6027.8; Temporary Licensing of Foster Homes for Kin policy, Procedure B.9",
+    "source_url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Relationship%20with%20Resource%20Parents%20(final)(H).pdf",
+    "notes": "29 DCMR 6027.8: 'Except as specifically set forth in this section, all sections of this chapter shall apply to a resource parent or foster home that has a temporary license'. Temporary licensing policy: 'Note: the child cannot be placed with the kin until the temporary license has been issued.' The licence can be issued within 48 hours of a complete packet (or of a signed waiver). Payments are sent at the end of each month."
+  },
+  "recent_or_pending_changes": "29 DCMR chapter 60 was amended by Final Rulemaking at 71 DCR 002859 (March 15, 2024), which among other things lets previously licensed resource parents receive temporary licences. CFSA's FY26 APSR lists a goal that all kin families receive an expedited temporary licence. The operative CFSA temporary-licensing policy still dates from 2011. No pending changes identified.",
+  "confidence": "medium",
+  "open_questions": "Current board rate amounts and explicit confirmation that temporarily licensed kin are paid the standard rate from the placement date. Whether the 2018 emergency packet (with the citizenship field) is still the form in use. Whether undocumented kin can be temporarily licensed in practice. Content of the 2019 'Immigration Status of Clients' issuance.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-01-01; agency GAP total computable $1,548,996, FFP $1,084,297; IV-E GAP caseload 110.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

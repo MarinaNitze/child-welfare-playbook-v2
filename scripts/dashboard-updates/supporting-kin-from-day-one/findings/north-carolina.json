@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "North Carolina",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://policies.ncdhhs.gov/wp-content/uploads/Permanency-Planning-Manual-12.5.2025.pdf",
+      "what": "NC Child Welfare Manual, Permanency Planning Services Policy, Protocol, and Guidance (kinship care assessment; reimbursement for unlicensed kinship care providers; citizenship status of unlicensed kinship caregivers), pp. 63-68",
+      "citation": "NC Child Welfare Manual, Permanency Planning (December 2025)",
+      "effective_or_revision_date": "December 2025 (file dated 12.5.2025)"
+    },
+    {
+      "url": "https://policies.ncdhhs.gov/wp-content/uploads/dss-5203-ia.pdf",
+      "what": "Initial Provider Assessment form (Temporary Safety Provider / Kinship Care Provider), completed before placement",
+      "citation": "DSS-5203",
+      "effective_or_revision_date": "rev. 11/2019"
+    },
+    {
+      "url": "https://policies.ncdhhs.gov/wp-content/uploads/dss-5204-ia.pdf",
+      "what": "Comprehensive Provider Assessment form (within 30 days)",
+      "citation": "DSS-5204",
+      "effective_or_revision_date": "08/2019"
+    },
+    {
+      "url": "https://www3.ncleg.gov/Sessions/2023/Bills/Senate/PDF/S20v6.pdf",
+      "what": "Session Law 2023-14 (Senate Bill 20), section 6.6: reimbursement for unlicensed kinship foster care",
+      "citation": "S.L. 2023-14, s. 6.6(a)-(d)",
+      "effective_or_revision_date": "Enacted May 2023; s. 6.6 effective six months after enactment (November 2023)"
+    },
+    {
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_108A/GS_108A-49.1.html",
+      "what": "Foster care and adoption assistance payment rates",
+      "citation": "N.C.G.S. 108A-49.1",
+      "effective_or_revision_date": "as amended by S.L. 2023-14, s. 6.7(a)"
+    },
+    {
+      "url": "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_7b/gs_7b-505.html",
+      "what": "Placement while in nonsecure custody (relative preference; court approval of unlicensed homes)",
+      "citation": "N.C.G.S. 7B-505",
+      "effective_or_revision_date": "as amended through S.L. 2025-16, s. 1.11(c)"
+    },
+    {
+      "url": "https://policies.ncdhhs.gov/wp-content/uploads/Appendix-2-CPPS-June-2025.pdf",
+      "what": "Child Placement and Payment System Manual, Appendix 2: Unlicensed Kinship Payments (codes, DSS-5801 process)",
+      "citation": "CPPS Manual Appendix 2",
+      "effective_or_revision_date": "June 2025 file; page footers October 2024"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws722026a1/open",
+      "what": "NC DSS Foster Care Funding Appendix 3.5 (Non-Path Users): board rates; licensed kinship rate equals non-relative rate",
+      "citation": "Foster Care Funding Appendix 3.5",
+      "effective_or_revision_date": "September 2026"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws082025a1/open",
+      "what": "Kinship Home License Application (licensing form; read for context only)",
+      "citation": "DSS-5016A",
+      "effective_or_revision_date": "7/24"
+    },
+    {
+      "url": "https://www.ncleg.net/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_131D/Article_1A.pdf",
+      "what": "Control over Child Placing and Child Care (licensing statute; skimmed for kin provisions)",
+      "citation": "N.C.G.S. ch. 131D, art. 1A",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "For the placement itself, the manual requires criminal, civil (protective order) and child welfare history checks and an approved Initial Provider Assessment (DSS-5203) before the child is left with the kinship provider. The DSS-5203 and DSS-5204 forms collect name, SS#, date of birth, race, ethnicity and employment/source of income for providers and household members, and do not ask citizenship or immigration status. Status does come in for money: to receive the unlicensed kinship payment the caregiver must be a citizen or verify lawful immigration status, with a copy of the green card kept in the child's record.",
+    "quote": "Unlicensed kinship caregiver's applicants must be citizens of the United States through birth or naturalization or be able to verify lawful immigration status.",
+    "citation": "NC Child Welfare Manual, Permanency Planning (December 2025), Reimbursement for Unlicensed Kinship Care Providers, guidance column 'Citizenship Status of Unlicensed Kinship Caregivers', p. 68",
+    "source_url": "https://policies.ncdhhs.gov/wp-content/uploads/Permanency-Planning-Manual-12.5.2025.pdf",
+    "notes": "The quote is the payment condition, not a placement condition; I found no text making status a condition of placement. If the playbook treats the payment application (filed within 3 days of placement) as part of placement, this would be 'must_be_disclosed_or_documented'. SS# is requested on the DSS-5203 for providers and all household members and is used for the Responsible Individuals List search ('Search by SSN'); the manual also says 'The kinship caregiver must have an SSN or EIN/tax ID number to receive payments.' The citizenship text sits in the guidance ('how you should do it') column of the manual."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "Before placement the worker completes the DSS-5203, rating each item Acceptable, Follow up Needed, or Unacceptable (an Unacceptable rating means the child cannot be placed). Items include sufficient financial resources to meet the child's basic needs and adequate sleeping space with reasonable privacy and comfort; the form records place of employment/source of income. Within 30 days the DSS-5204 breaks down income sources and household expenses. No dollar amount, bedroom count, square footage or child cap is stated, and the manual says the unlicensed kinship home does not need to meet foster licensing requirements.",
+    "quote": "The provider has sufficient resources to provide for child(ren)'s basic needs (shelter, food, clothing, basic health care, etc.).",
+    "citation": "DSS-5203 (rev. 11/2019), requirement 7(a); see also requirement 8 (sleeping space); DSS-5204 (08/2019) requirement 11",
+    "source_url": "https://policies.ncdhhs.gov/wp-content/uploads/dss-5203-ia.pdf",
+    "notes": "DSS-5203 item 8: 'The provider's home will have adequate sleeping space with reasonable privacy and comfort for each child.' Rating key: 'U- Unacceptable (child(ren) cannot be placed in this home)'. So a worker's judgment that resources or sleeping space are unacceptable can block placement even though there is no numeric threshold. Manual: 'The kinship placement does not need to meet requirements of foster care licensure and does not have to be pursuing licensure to be eligible to receive payments.' Under G.S. 7B-505 an unlicensed home also needs court approval in the order."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Unlicensed kinship (S.L. 2023-14 s. 6.6(b)): $351/month ages 0-5; $371 ages 6-12; $405 ages 13-17, i.e. half the standard board rate. Licensed foster and licensed kinship homes (G.S. 108A-49.1; Funding Appendix 3.5, Sept. 2026): $702 / $742 / $810.",
+    "what_if_kin_cannot_be_licensed": "The half-rate payment continues without licensure, renewed annually, for as long as the child is in county custody in that home (to age 18); the caregiver need not pursue a licence. Not covered: kin not related by blood, marriage or adoption (except for half-siblings of a related child), caregivers who cannot verify citizenship or lawful status or lack an SSN/tax ID, and placements the court has not sanctioned. The full rate requires a foster or kinship licence.",
+    "detail": "Since November 2023 a relative by blood, marriage or adoption caring for a child in county custody can be paid half the foster board rate without a licence, split 50/50 between state and county funds. Conditions: child in custody and aged 0-17, court sanction of the placement, approved DSS-5203 before placement and DSS-5204 within 30 days, background checks, and a signed acknowledgement (DSS-5802). The county submits the DSS-5801 within 3 days of placement. Becoming licensed ends the half payment and starts the full board rate.",
+    "quote": "The maximum rates for State participation in reimbursement for unlicensed kinship foster care are established on a graduated scale and based on half of the standard foster care board rate identified in the Foster Care Funding Manual.",
+    "citation": "NC Child Welfare Manual, Permanency Planning (December 2025), Reimbursement for Unlicensed Kinship Care Providers, p. 65; S.L. 2023-14, s. 6.6(b); S.L. 2024-34 (half-sibling extension, cited in manual)",
+    "source_url": "https://policies.ncdhhs.gov/wp-content/uploads/Permanency-Planning-Manual-12.5.2025.pdf",
+    "notes": "The manual does not state the first payment date in so many words; for moves it says 'the payment is available at the date of the new placement and a court sanction can be retrieved at the next court hearing', and a late renewal is effective only from the date the DSS-5801 is received. Fictive kin (nonrelative kin) are outside the statutory definition and get no payment unless caring for a half-sibling of a related child. Funding Appendix 3.5 (Sept. 2026): 'The payment amount made to a licensed kinship foster family home is the same as the amount that would have been made if the child was placed in a licensed non-relative family home.'"
+  },
+  "recent_or_pending_changes": "S.L. 2023-14 s. 6.6 created half-rate unlicensed kinship payments (effective November 2023) and raised board rates. S.L. 2024-34 extended eligibility to half-siblings of a related child (effective 7/8/24). A separate kinship home licence application exists (DSS-5016A, 7/24) and licensed kinship homes are paid the full rate. G.S. 7B-505 was amended by S.L. 2025-16; I did not review that act for payment changes. The September 2026 funding appendix still shows $702/$742/$810 and no change to the half rate was found.",
+  "confidence": "high",
+  "open_questions": "Exact start date of the half payment for a first placement (placement date vs. date of court sanction or form receipt). Whether the citizenship/lawful-status condition for payment (guidance column) is applied uniformly by counties and what happens to undocumented relative caregivers (placement allowed, unpaid?). DSS-5800 and DSS-5802 forms were not read. Whether S.L. 2025-16 or 2026 legislation changes unlicensed kin payments.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2017-01-01; agency GAP total computable $1,709,108, FFP $1,108,882; IV-E GAP caseload 181.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

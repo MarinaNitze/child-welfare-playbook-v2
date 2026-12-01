@@ -1,0 +1,122 @@
+{
+  "jurisdiction": "Vermont",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+      "what": "DCF Family Services Policy 221, Foster Care Licensing (section 'Application with a Child Placed (District-Approved Unlicensed Placements)' and Appendix I suitability guidance)",
+      "citation": "FSD Policy 221",
+      "effective_or_revision_date": "Effective 5/2/2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy91.pdf",
+      "what": "Policy 91, Kinship Care & Collaboration with Relatives (incl. Appendix I)",
+      "citation": "FSD Policy 91",
+      "effective_or_revision_date": "Effective 5/2/2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy90.pdf",
+      "what": "Policy 90, Placement Overview and Definitions",
+      "citation": "FSD Policy 90",
+      "effective_or_revision_date": "Effective 6/15/2023"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy268.pdf",
+      "what": "Policy 268, Foster Parent Reimbursement",
+      "citation": "FSD Policy 268",
+      "effective_or_revision_date": "Effective 4/12/2021"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy84.pdf",
+      "what": "Policy 84, Conditional Custody Orders (same Appendix I)",
+      "citation": "FSD Policy 84",
+      "effective_or_revision_date": "Effective 5/2/2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy94.pdf",
+      "what": "Policy 94, Foster Care Placements & Collaboration with Caregivers",
+      "citation": "FSD Policy 94",
+      "effective_or_revision_date": "Effective 2/5/2021"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Foster-Care-Regs.pdf",
+      "what": "Licensing Rules for Foster Homes in Vermont",
+      "citation": "Rules 049-051, 205, 420-422; 33 V.S.A. § 4905",
+      "effective_or_revision_date": "Effective 5/16/2023"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Relatives-Friends-Brochure.pdf",
+      "what": "'A Child You Know May Need Temporary Care' brochure with tear-off household/background-check form for relatives and friends",
+      "citation": "",
+      "effective_or_revision_date": "PDF dated 2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Kinship-Caregivers-Guide.pdf",
+      "what": "Kinship Caregivers Guide",
+      "citation": "",
+      "effective_or_revision_date": "PDF dated April 2022"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Foster-Parent-Guide.pdf",
+      "what": "A Guide for Foster & Kinship Foster Families in Vermont (ch. 8 financial support)",
+      "citation": "",
+      "effective_or_revision_date": "PDF dated 2019"
+    },
+    {
+      "url": "https://dcf.vermont.gov/fsd/kinship",
+      "what": "DCF 'Provide Kinship Care' web page (kin-specific licensing rule timeline)",
+      "citation": "",
+      "effective_or_revision_date": "Last updated 10/23/2026"
+    },
+    {
+      "url": "https://legislature.vermont.gov/Documents/2022/WorkGroups/House%20Human%20Services/AHS%20FY2023%20Proposed%20Budget/DCF/W~Katarina%20Lisaius~Proposed%20Foster%20Care%20Rates%20with%205%20Percent%20Included%20Follow-Up%20to%20FY2023%20Budget%20~2-4-2022.pdf",
+      "what": "DCF 'Proposed Foster Care Rate Schedule' submitted to House Human Services (rates only; proposal, not confirmed current)",
+      "citation": "",
+      "effective_or_revision_date": "1/10/2022"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Before a 'district-approved unlicensed placement' with kin, Policy 221 requires the FS-221A application, Vermont court-record and DCF master index checks on household members 16+, a home visit and inspection, and the Appendix I suitability assessment. Neither Policy 221, Policy 91, Appendix I, nor the foster home licensing rules mention citizenship or immigration status. The relatives-and-friends brochure form asks each household member for name, prior names, date and place of birth, Social Security number and prior towns/states, for background checks.",
+    "quote": "Run the names (current, maiden, and any previously used names or aliases) of all household members ages 16 and older through a Vermont Court Access System (VCAS) check and DCF master index check;",
+    "citation": "FSD Policy 221, 'Application with a Child Placed (District-Approved Unlicensed Placements)', p. 4",
+    "source_url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+    "notes": "The FS-221A (Application for Care of Children in DCF Custody) itself is not posted publicly (404 at the Forms folder under several file names), so I could not confirm what that form asks. Social Security number and place of birth are collected on the brochure form to run background checks; that is not a status requirement."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "No dollar or square-foot threshold, but placement is conditioned on a financial and housing screen and on the licensed-home capacity rules. Appendix I (Policies 84, 91, 221) sorts each area into safe / further assessment / unsafe. Financial: 'sufficient income to support the child(ren)' is safe; not having sufficient income 'without additional support' requires further assessment (for kin the district may still approve after assessing); 'significant financial instability' (inability to pay rent, utilities, transportation or debt) or current bankruptcy is in the unsafe column, where 'district-approved unlicensed placements shall not occur'. Residency: stable housing is safe; doubling-up without adequate space or a short-term hotel stay needs further assessment; no fixed residence, shelter, imminent homelessness or a current eviction/foreclosure is unsafe. Staff must also inspect the home against 'licensing compliance documentation expectations', and district directors may not exceed foster care capacity rules (no more than 6 children in the home, 4 under age six, 2 under 24 months; RLSI cannot grant overcapacity for unlicensed homes).",
+    "quote": "District directors shall not violate foster care capacity regulations when approving additional placements in unlicensed homes.",
+    "citation": "FSD Policy 221, pp. 11-12 and Appendix I (Financial; Residency rows); Licensing Rules for Foster Homes 049-051",
+    "source_url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+    "notes": "Appendix I is a three-column table; cell text (read from the PDF, not reproducible as one continuous quote): unsafe column, Financial row: 'The individual being considered is experiencing significant financial instability (as indicated by inability to make payments towards rent/housing expenses, utilities, transportation, or inability to make payments against debt)' and 'Current bankruptcy'. For relative/kin applicants a yellow (further assessment) item does not bar placement; for community applicants every area must be green. Full licensure additionally requires 'sufficient income to support the family, exclusive of foster children, without reliance on the basic foster care reimbursement' (Rule 205)."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "silent",
+    "amounts_or_rates": "Not confirmed current. A DCF rate schedule proposed to the legislature in Jan 2022 showed daily rates of $19.64-$31.20 by age and caregiver level, and a flat $30.00/day emergency rate for the first 30 days of a new custody entry.",
+    "what_if_kin_cannot_be_licensed": "Policy 221: if licensure is to be denied or the applicant falls behind licensing timeframes, RLSI directs the district to move the child (within two weeks where there is significant risk but no immediate danger). The alternative the policies describe is a court conditional custody order to the relative, with no foster care reimbursement and a referral to Child-Only Reach Up (TANF).",
+    "detail": "No policy states whether a district-approved unlicensed kin home is reimbursed between placement and licensure. The language around it points both ways: Policy 268 says new custody entrants 'will receive an emergency rate for 30 days', that the division 'will reimburse persons providing foster care', and that it informs 'all licensed and approved foster parents' of rate changes; Policy 91's comparison table says that when DCF places a child with a relative in DCF custody 'the caregiver is licensed' and 'will receive a foster care reimbursement for each child placed with them'; Policy 91 also says 'Licensed kinship foster parents are reimbursed' like any other licensed foster family. The Title IV-E plan (Policy 300) only promises equal rates for 'licensed or approved' relative homes.",
+    "quote": "",
+    "citation": "FSD Policy 268 pp. 1-2; FSD Policy 91 pp. 8-9; FSD Policy 221 pp. 4-6",
+    "source_url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy268.pdf",
+    "notes": "A federal ASPE case study on Vermont says FSD pays kinship caregivers and traditional foster parents the same rates, but it does not address the unlicensed interval either and is not a state text. This is the point most worth a phone call to FSD."
+  },
+  "recent_or_pending_changes": "DCF's kinship page (updated 10/23/2026) says Vermont is drafting a kinship-specific foster care licensing process: first draft of rules Sept 3-Nov 30, 2026; stakeholder feedback Dec 1, 2026-Jan 31, 2027; rules brought forward for promulgation June 1, 2027; related policies under review Oct 15, 2026-June 1, 2027. Policies 91 and 221 date from 2019 and are likely to be rewritten.",
+  "confidence": "medium",
+  "open_questions": "(1) Is a district-approved unlicensed kin home paid the foster care rate from the day of placement? No text says. (2) What does the FS-221A application ask (citizenship, income)? The form is not public. (3) Current reimbursement rates.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-07-01; agency GAP total computable $336,140, FFP $195,600; IV-E GAP caseload 40.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

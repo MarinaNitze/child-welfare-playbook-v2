@@ -1,0 +1,80 @@
+{
+  "jurisdiction": "Missouri",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-16-relative-resource-home-subsection-3-agency-arranged-relative-foster-care-due-to-the-childrens-division-legal-custody/",
+      "what": "Child Welfare Manual: Agency Arranged Relative Foster Care Due to the Children's Division Legal Custody (steps at and after placement with an unlicensed relative; licensure; payment)",
+      "citation": "Child Welfare Manual, Section 6, Chapter 16, Subsection 2 (6.16.2 - 6.16.2.6)",
+      "effective_or_revision_date": "Revision date 2026-03-20"
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/child-welfare-manual/section-4-chapter-12-financial-considerations-subsection-8-payments-for-children/",
+      "what": "Child Welfare Manual: Payments for Children (standard payment rates)",
+      "citation": "Child Welfare Manual, Section 4, Chapter 12, Subsection 8 (12.8.1)",
+      "effective_or_revision_date": "Effective 2025-08-28"
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/child-welfare-manual/chapter-2-1-common-placement-types/",
+      "what": "Child Welfare Manual: Common Placement Types (placement hierarchy, relatives)",
+      "citation": "Child Welfare Manual, Section 4, Chapter 2, Subsection 1",
+      "effective_or_revision_date": "not captured"
+    },
+    {
+      "url": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c35-60.pdf",
+      "what": "Licensing of Foster Family Homes rules (capacity, citizenship status, physical standards, relative waivers, denial grounds)",
+      "citation": "13 CSR 35-60.020, .030, .040, .080, .090",
+      "effective_or_revision_date": "CSR pages dated 10/31/25; 35-60.010 amended effective 2026-04-30"
+    },
+    {
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=210.565",
+      "what": "Relative placement preference statute; waiver of non-safety licensing standards; expedited licensure",
+      "citation": "RSMo § 210.565",
+      "effective_or_revision_date": "Effective 2025-08-28 (A.L. 2025 H.B. 737 & 486 merged with S.B. 43)"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The manual's required actions for placing with an unlicensed relative (safety checklist CS-45, identifying information, name-based and fingerprint background checks, CA/N checks) do not ask for citizenship or immigration status. The worker must obtain 'name, date and place of birth, Social Security number, address and telephone number'. Status becomes an issue only if the relative pursues a license: the licensing rule requires citizenship or verified lawful immigration status, and that rule is not on the list of standards waivable for relatives. A relative may stay unlicensed with FST agreement and a court order, but then loses maintenance after 90 days.",
+    "quote": "Obtain information regarding the potential provider including: name, date and place of birth, Social Security number, address and telephone number.",
+    "citation": "Child Welfare Manual § 6.16.2.1 (rev. 3-20-2026); licensing rule 13 CSR 35-60.030(2)",
+    "source_url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-16-relative-resource-home-subsection-3-agency-arranged-relative-foster-care-due-to-the-childrens-division-legal-custody/",
+    "notes": "SSN and place of birth are collected with the identifying information used for background checks; the text does not say a caregiver without an SSN cannot receive placement. Licensing rule 13 CSR 35-60.030(2): 'Applicant(s) who provide foster care must be a citizen of the United States, either through birth or naturalization, or be able to verify lawful immigration status.' The waivable standards in 13 CSR 35-60.080(2) are 35-60.020(1)-(3), 35-60.030(1), (4)(A), (5)(B) and 35-60.040(2)(D)-(F), (2)(J) - not 35-60.030(2). I could not obtain the CS-45 checklist form itself."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "No income threshold, bedroom count or square footage is required for placement; the pre-placement step is the Resource Home and Safety Checklist (CS-45). But the licensed-home capacity limits are applied to unlicensed relative placements: before placing children in a relative home 'that will exceed the capacity limits', the worker must assess the caregivers (including financial hardship) on form CD-152 and get Central Office approval before placement, or within 3 business days of a supervisor-approved emergency placement. The licensing capacity is a maximum of six children in the home counting the caregiver's own children under 18 (stricter than the federal limit of six foster children), max two under age 2 and four under age 5. For licensure, capacity, home size/floor plan and sleeping-arrangement standards can be waived for relatives case by case.",
+    "quote": "Approval must be obtained from Central Office prior to placement of any additional children in the home or within 3 business days if emergency placement was approved by a supervisor or above.",
+    "citation": "Child Welfare Manual § 6.16.2.1 (rev. 3-20-2026); 13 CSR 35-60.020(1)-(2); 13 CSR 35-60.080",
+    "source_url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-16-relative-resource-home-subsection-3-agency-arranged-relative-foster-care-due-to-the-childrens-division-legal-custody/",
+    "notes": "13 CSR 35-60.020(1): 'The maximum number of children in a foster home shall not exceed six (6). ... The children of the foster parent are counted within the maximum number of children in the foster home until they reach the age of eighteen (18) years.' The only condition found is this waivable capacity cap; income is assessed in the later home assessment ('capacity to care for the foster youth financially') without a threshold. CS-45 form not read."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Unlicensed families seeking licensure, first 90 days of placement: $345 (age 0-5), $408 (6-12), $455 (13+) per month. Licensed resource families: $509 (0-5), $577 (6-12), $712 (13+) per month. (Effective 8-28-25.)",
+    "what_if_kin_cannot_be_licensed": "Maintenance stops after 90 days and never resumes unless the home is licensed. If the relative does not pursue licensure, the child may stay only with Family Support Team agreement and a court order, and 'The worker must notify the unlicensed resource they are not eligible for maintenance payments.' Stepparents cannot be licensed and are referred to TANF.",
+    "detail": "The system automatically pays an unlicensed relative a monthly maintenance payment for 90 days from placement, at a lower rate than licensed homes. Payment ceases after 90 days. Once licensed, payment resumes from the date all licensure requirements were completed (the license begin date); the gap between day 90 and licensure is not back-paid. After licensure the relative gets the same rate as a traditional foster home.",
+    "quote": "The system will automatically generate a monthly maintenance payment for 90 days to the relative provider. Payment will cease after 90 days. If the relative provider wishes to become a licensed provider in order to receive monthly maintenance payment, they must complete the requirements for licensure as outlined later in this chapter.",
+    "citation": "Child Welfare Manual § 6.16.2.2(o) (rev. 3-20-2026); rates at Child Welfare Manual § 4.12.8.1 (eff. 8-28-25)",
+    "source_url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-16-relative-resource-home-subsection-3-agency-arranged-relative-foster-care-due-to-the-childrens-division-legal-custody/",
+    "notes": "Rate table row is labelled 'Maintenance for unlicensed families seeking Licensure during first 90 days of placement'. § 6.16.2.3: 'Maintenance payment only occurs during the initial 90 days of the licensure process. Maintenance ceases after 90 days and will only resume upon completion of all the licensure requirements.'"
+  },
+  "recent_or_pending_changes": "Manual subsection 6.16.2 revised 3-20-2026; payment rates page effective 8-28-25. RSMo 210.565 amended effective 8-28-2025 (2025 H.B. 737 & 486 / S.B. 43). 13 CSR 35-60.010 amended by emergency amendment effective 10-23-2025 and permanent amendment effective 4-30-2026 (content of that amendment not analysed). No kin-specific licensing rule was seen in 13 CSR 35-60 as published.",
+  "confidence": "high",
+  "open_questions": "CS-45 Resource Home and Safety Checklist not read (form link not found). Whether a relative lacking an SSN or lawful status is in practice denied emergency placement is not addressed in the texts read.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-01-01; agency GAP total computable $24,064,172, FFP $15,716,311; IV-E GAP caseload 5477.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

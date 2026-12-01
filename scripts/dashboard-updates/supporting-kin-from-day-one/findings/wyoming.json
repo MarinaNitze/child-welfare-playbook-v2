@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Wyoming",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dfs.wyo.gov/about/policy-manuals/protective-and-juvenile-services-manual-2/",
+      "what": "Wyoming DFS Protective and Juvenile Services Manual index (links to each policy PDF)",
+      "citation": "",
+      "effective_or_revision_date": "accessed 12/1/2026"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1U1TZJ4qcqZtZxK9Zhx9HJuIcvlFqsKbE/view",
+      "what": "DFS policy 'Emergency Placement in Non-Certified Relative/Kin Home'",
+      "citation": "DFS Policy, Emergency Placement in Non-Certified Relative/Kin Home",
+      "effective_or_revision_date": "Effective March 1, 2021"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1YDhy06GNfCG62TqunF5YExpyV_4qg2VW/view",
+      "what": "DFS policy 'Relative/Kinship Placement'",
+      "citation": "DFS Policy, Relative/Kinship Placement",
+      "effective_or_revision_date": "Effective 7/22"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1vDW_p-F5r1atUm4irwUHacrVJJy4OP-d/view",
+      "what": "DFS policy 'Family Foster Care Application and Certification'",
+      "citation": "DFS Policy, Family Foster Care Application and Certification",
+      "effective_or_revision_date": "Effective 8/21"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1r6fgdvxPIqIQsk8it4hQ_YY4thFPR7KS/view",
+      "what": "DFS policy 'Foster Family Home - Foster Care Rates and Foster Home Records'",
+      "citation": "DFS Policy, Foster Care Rates",
+      "effective_or_revision_date": "Effective July 1, 2022"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1lloJGZfBDXxREjrxBeoZ9Cxno795Kf_L/view",
+      "what": "DFS policy 'Financing Out-of-Home Care'",
+      "citation": "",
+      "effective_or_revision_date": "Effective 1/13"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1wpdJmtDUc-_uFNdtY-kdo0qrf-DC7kFg/view",
+      "what": "DFS policy 'Authority for Placement and Placement Process'",
+      "citation": "",
+      "effective_or_revision_date": "Effective 7/2026"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Before an emergency placement in a non-certified relative or kin home the caseworker checks the DFS Central Registry for each adult, asks law enforcement to check its records, and walks through the home; fingerprint checks, an Application to Care for Children, a disaster plan, a health and safety form and five references follow within seven days. None of the placement, relative/kinship, or certification policies mentions citizenship or immigration status of the caregiver.",
+    "quote": "Determine each adult living in the home does not have a substantiated case listed in the Department Central Registry.",
+    "citation": "DFS Policy, Emergency Placement in Non-Certified Relative/Kin Home (3/1/2021), 'Emergency Placement in Non-Certified Relative Home' A.i",
+    "source_url": "https://drive.google.com/file/d/1U1TZJ4qcqZtZxK9Zhx9HJuIcvlFqsKbE/view",
+    "notes": "The forms themselves (Application to Care for Children; F-SS50 Relative/Kinship Placement Agreement; health and safety form) are not posted, so the finding rests on the policy text. Fingerprint cards are collected for background checks."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "The relative/kinship policy forbids ruling out kin for income, and the emergency placement steps are background checks and a safety walk-through, with no income, bedroom or square-footage test. Certification (needed for payment, and mandatory within 90 days for non-relative kin) does require a Financial Statement (F-SS61b) and an assessment that the applicant 'can provide the resources needed to care for foster children', with no dollar figure; a foster family home is defined as caring for up to six children in foster care.",
+    "quote": "Not exclude a relative(s)/kin from being assessed or considered as a placement option because of relative(s)/kin income, amount of prior contact of relative(s)/kin with the child or geographic location.",
+    "citation": "DFS Policy, Relative/Kinship Placement (7/22), Procedure C",
+    "source_url": "https://drive.google.com/file/d/1YDhy06GNfCG62TqunF5YExpyV_4qg2VW/view",
+    "notes": "Relatives (adult siblings, grandparents, great-grandparents, aunts, uncles, parent of a sibling) may keep the child without ever being certified. 'Kin' (unrelated) are certified as non-relative foster care and the child 'shall be immediately removed' if they are not fully certified within 90 days, so for unrelated kin the certification standards, including the financial assessment, do end up governing whether the placement lasts."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Monthly foster care maintenance (policy effective July 1, 2022): $664 (age 0-5), $684 (6-12), $754 (13+); specialized levels add up to $211 or $267. Relative foster care is paid 'the same as for non-relative family foster care'.",
+    "what_if_kin_cannot_be_licensed": "A relative who does not pursue or finish certification within 90 days is sent a foster care denial notice ending the payment; the child may stay, and the relative is referred to POWER/TANF and other supports. For unrelated kin, the child is removed if certification is not complete in 90 days. No relative/kin may be paid while an adult in the home remains on the Central Registry.",
+    "detail": "A relative or kin caregiver with an emergency placement in a non-certified home may be paid the foster care maintenance rate from the day of placement, but only while cooperating with certification, which must be finished within 90 days with no extension. A relative who chooses not to seek certification gets no foster care payment and is referred to POWER/TANF. DFS cannot claim IV-E for the period before full certification, so the early payments are state-funded.",
+    "quote": "The relative caregiver may receive a foster care maintenance payment from the date a child is placed in their home as long as they are cooperating with completing all of the foster care certification requirements.",
+    "citation": "DFS Policy, Emergency Placement in Non-Certified Relative/Kin Home (3/1/2021), 'Emergency Placement in Non-Certified Relative Home' E.i (same wording for kin homes)",
+    "source_url": "https://drive.google.com/file/d/1U1TZJ4qcqZtZxK9Zhx9HJuIcvlFqsKbE/view",
+    "notes": "Not every unlicensed kin caregiver is paid: payment from placement is conditional on being in the certification pipeline ('may receive'). Relative/Kinship Placement policy: 'The relative/kin is required to complete the foster care certification requirements in order to be considered for foster care maintenance payments.'"
+  },
+  "recent_or_pending_changes": "The Authority for Placement and Placement Process policy was reissued 7/2026. The emergency placement policy dates from March 2021 and the rates policy from July 2022 (rates are to be reviewed every five years). No pending kin-specific licensing change was found on the DFS manual page.",
+  "confidence": "medium",
+  "open_questions": "The starting addresses were a Justia copy, the rules.wyo.gov search page and the statute gateway; I did not locate or read the DFS foster home certification rules on rules.wyo.gov or Title 14 statutes, so the findings rest on the DFS policy manual. Placement forms were not available. Whether the July 2022 rates are still current was not confirmed.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2021-01-01; agency GAP total computable $50,324, FFP $25,163; IV-E GAP caseload 8.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

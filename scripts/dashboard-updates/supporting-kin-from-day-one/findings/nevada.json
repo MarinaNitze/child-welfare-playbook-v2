@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "Nevada",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.leg.state.nv.us/NAC/NAC-432B.html#NAC432BSec430",
+      "what": "Nevada Administrative Code, placement of child in unlicensed home of relative (general requirements, restrictions, safety assessment)",
+      "citation": "NAC 432B.430, 432B.435, 432B.440",
+      "effective_or_revision_date": "Added by R045-02, eff. 7-23-2002"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/NAC/NAC-424.html",
+      "what": "Nevada Administrative Code, foster home licensing standards (searched for relative/kin, income, citizenship, bedroom provisions)",
+      "citation": "NAC 424 (incl. 424.168 financial solvency)",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://dcfs.nv.gov/contentassets/ce48ec26aa98419dbb4c95f37a35b883/1006_out_of_home_placement_process_09272024.pdf",
+      "what": "DCFS statewide policy 1006 Out of Home Placement Process (emergency placement with relative/fictive kin; reimbursement note)",
+      "citation": "DCFS Family Programs Office Statewide Policy 1006, MTL 1006-09272024",
+      "effective_or_revision_date": "2024-09-27"
+    },
+    {
+      "url": "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/FPO_1006B_DCFSEmergencyPlacementChecklist.doc",
+      "what": "DCFS Emergency Placement Checklist (form completed before placing with unlicensed kin)",
+      "citation": "FPO 1006B",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/FPO_1006C_CSEPresentDangerAssessment.doc",
+      "what": "Confirming Safe Environments Present Danger Assessment form",
+      "citation": "FPO 1006C",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "what": "DCFS statewide policy 1306 Kinship Licensing Standards (kin-specific licensing; payment equity; immigration status)",
+      "citation": "DCFS Statewide Policy 1306",
+      "effective_or_revision_date": "2024-04-01 (MTL 05.22.24)"
+    },
+    {
+      "url": "https://dcfs.nv.gov/Programs/CWS/Foster_Care/RelativeFosterCare/",
+      "what": "DCFS Relative Foster Care web page (unlicensed vs licensed kin requirements and reimbursement)",
+      "citation": "",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Home/features/DCFS_Foster_Care_Rates_Effective_7.1.2023%20v2.pdf",
+      "what": "DCFS foster care rate schedule",
+      "citation": "",
+      "effective_or_revision_date": "2023-07-01"
+    },
+    {
+      "url": "https://www.dss.nv.gov/siteassets/dwss.nv.gov/content/eligibility/chapter-a-2500-oct-20-ada.pdf",
+      "what": "Division of Welfare and Supportive Services Eligibility and Payments Manual, Fictive Kin TANF",
+      "citation": "DWSS E&P Manual A-2500",
+      "effective_or_revision_date": "2020-10-01 (MTL 04/20)"
+    },
+    {
+      "url": "https://www.dss.nv.gov/siteassets/chapter-d-300-kincare-03.2026.pdf",
+      "what": "Division of Social Services Eligibility and Payments Manual, KinCare (applies to arrangements that do NOT result in foster care placement; read for context only)",
+      "citation": "E&P Manual D-300",
+      "effective_or_revision_date": "2026-03-30 (MTL 01/26)"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The regulation and the statewide emergency placement policy list what must be done before placing a custody child with an unlicensed relative or fictive kin: fingerprints and criminal history checks, child abuse registry (CANS) check, home safety inspection, and a present danger assessment. Neither the regulation, policy 1006, the Emergency Placement Checklist (1006B) nor the Present Danger Assessment (1006C) mentions citizenship or immigration status. The kinship licensing policy separately says immigration status alone does not bar foster care maintenance payments.",
+    "quote": "A child can be placed with an unlicensed relative or fictive kin once they have completed and passed the required minimum background checks and basic home safety inspection as identified in this policy",
+    "citation": "DCFS Statewide Policy 1006 (eff. 09/27/2024), Emergency Placement section, item 5; NAC 432B.430",
+    "source_url": "https://dcfs.nv.gov/contentassets/ce48ec26aa98419dbb4c95f37a35b883/1006_out_of_home_placement_process_09272024.pdf",
+    "notes": "Tension to flag: the DCFS Relative Foster Care web page lists 'Be a legal resident of the United States' among requirements to become a LICENSED foster home and says 'the legal residency of the caregiver and other persons residing in the home cannot be waived'; that list is for licensure, and the page's separate list of basic requirements for an unlicensed kinship caregiver has no residency item. Policy 1306 (2024) says: 'The immigration status of the kin caregiver alone does not preclude the provision of foster care maintenance payments' and recommends name-based checks for kin 'who do not have documentation indicating immigration status'. The 1006B checklist is a Word form; its fill-in field labels were read as text but check-box detail may have been lost in conversion. Clark and Washoe counties run their own agencies and may have local forms not read."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Pre-placement requirements for an unlicensed relative home are background checks, registry clearance, and safety items only (smoke detectors, fire extinguishers, pool/spa rules, an inspection that the environment is safe). No income, bedroom, square-footage or capacity threshold is stated for unlicensed kin. The licensed-home financial solvency rule (NAC 424.168) and bedroom rules are licensing standards and are not cross-referenced by NAC 432B.430.",
+    "quote": "The home must satisfy the requirements set forth in: (a) NAC 424.400 for safety equipment, including, without limitation, smoke detectors and fire extinguishers; and (b) NAC 424.420, as applicable, relating to pools and spas.",
+    "citation": "NAC 432B.430(5); DCFS Statewide Policy 1006 emergency placement steps",
+    "source_url": "https://www.leg.state.nv.us/NAC/NAC-432B.html#NAC432BSec430",
+    "notes": "Policy 1306 says kin 'should not be disqualified for not having appropriate safety equipment in their home prior to placement' for kin licensing, which is looser than the 2002 regulation. For kin who go on to license, the DCFS web page lists 'adequate income' and 'a bed and adequate bedroom space' but says non-safety standards such as space can be waived for kin. Fictive kin (not related within the fifth degree) must agree to complete licensing within 90 days or the placement cannot be made, which indirectly subjects them to licensing standards."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Licensed family foster care and licensed relative kinship care base rate (eff. 7/1/2023): $28.21/day ($858.02/month) ages 0-12; $31.94/day ($971.38/month) ages 13+. Unlicensed kin: no foster care reimbursement. Fictive Kin TANF (child-only, up to 6 months while pursuing a license) amount not stated in the chapter read.",
+    "what_if_kin_cannot_be_licensed": "No foster care reimbursement; policy says it is not retroactive. Fictive Kin TANF ends at 6 months or licensure, whichever is first. Policy 1306 lets the DCFS Administrator grant an exception for a kinship license where a fingerprint check cannot be done, and says the agency should then pay a full foster care maintenance payment from state or county funds; that still requires a kinship license. Not confirmed what a relative who never licenses receives beyond ordinary TANF child-only eligibility.",
+    "detail": "Statewide placement policy says unlicensed relatives and fictive kin get no foster care reimbursement until licensed and that it is not paid retroactively. Since April 2024 a streamlined kinship license exists (background checks, suitability assessment, home safety assessment, 8 hours training) and a licensed kin home gets the same rate as a non-relative home.",
+    "quote": "IMPORTANT NOTE: Relatives/fictive kin are not eligible for foster care reimbursement until and unless they obtain foster home licensure. Foster care reimbursement is not retroactive.",
+    "citation": "DCFS Statewide Policy 1006 (eff. 09/27/2024), Emergency Placement section, item 5(c)",
+    "source_url": "https://dcfs.nv.gov/contentassets/ce48ec26aa98419dbb4c95f37a35b883/1006_out_of_home_placement_process_09272024.pdf",
+    "notes": "The DCFS Relative Foster Care web page words it differently: 'During the period relatives are unlicensed, they receive significantly lower reimbursements for costs than licensed foster parents.' It does not say what the lower reimbursement is; the likely source is TANF (DWSS manual A-2500: 'Fictive Kin TANF is only available for cases where the foster child(ren) have been placed with fictive kin by a child welfare agency and where the fictive kin caregiver is in the process of obtaining a foster care license'). The KinCare payment ($430 per child per month, eff. 11/1/2025) is for child-welfare-involved arrangements that do not result in foster care placement, so it does not cover custody children."
+  },
+  "recent_or_pending_changes": "Policy 1306 Kinship Licensing Standards took effect 04/01/2024, adopting kin-specific licensing standards under the 2023 federal rule. Policy 1006 was reissued 09/27/2024 and still says unlicensed kin get no reimbursement and no back pay. A KinCare program (D-300, payment allowance eff. 11/1/2025, manual dated March 2026) now pays kin in non-foster-care arrangements. The Chapter 1300 policy page shows 1301 Training, Assessment and Licensing reissued in 2026 (not read). I did not check 2025 session bills.",
+  "confidence": "medium",
+  "open_questions": "What exactly are the 'significantly lower reimbursements' unlicensed relatives receive per the DCFS web page (TANF child-only? county funds?). Clark County and Washoe County agency-level placement forms and payment practice were not read. Whether the 2026 revision of policy 1301 changes payment start dates for kin licenses.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: full plan approval (footnote 4), effective 4/1/20 & 10/1/23; total KNP claims $750,000 total computable, $375,001 FFP.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2017-01-01; agency GAP total computable $4,205,658, FFP $2,532,738; IV-E GAP caseload 451.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

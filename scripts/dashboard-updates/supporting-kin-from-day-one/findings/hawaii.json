@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Hawaii",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+      "what": "Hawaii Administrative Rules ch. 17-1625, Licensing of Resource Family Homes for Children (scanned official copy linked from the DHS admin rules page and from rcg.hawaii.gov; read by OCR)",
+      "citation": "HAR §§ 17-1625-2, -10, -17, -18, -19, -21, -22, -24",
+      "effective_or_revision_date": "Eff. Dec. 9, 2010"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1617-Final-12-9-10.pdf",
+      "what": "Hawaii Administrative Rules ch. 17-1617, Foster Care Maintenance and Related Payments (scanned official copy; read by OCR)",
+      "citation": "HAR §§ 17-1617-2, -3, -12, -13, -23",
+      "effective_or_revision_date": "Eff. Dec. 9, 2010"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/admin-rules-2/admin-rules-for-programs/",
+      "what": "DHS list of current administrative rules (confirms 17-1617 and 17-1625 dated 12-9-10 are the posted versions)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/ssd/files/2019/08/Becoming-a-Relative-Resource-Caregiver-Brochure.pdf",
+      "what": "DHS Child Welfare Services brochure 'Becoming a Relative Resource Caregiver'",
+      "citation": "",
+      "effective_or_revision_date": "posted 2019"
+    },
+    {
+      "url": "https://rcg.hawaii.gov/foster",
+      "what": "DHS Hawaii Resource Caregiver site, requirements and FAQ (relatives as 'special-licensed resource caregivers')",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/ssd/files/2023/06/Resource-Family-Basics-10-17-2022.pdf",
+      "what": "DHS 'Resource Family Basics' handout (foster board reimbursement amounts)",
+      "citation": "",
+      "effective_or_revision_date": "10-17-2022"
+    },
+    {
+      "url": "https://law.justia.com/codes/hawaii/title-31/chapter-587a/",
+      "what": "Starting address (Justia copy of HRS ch. 587A). Returned HTTP 403; the official capitol.hawaii.gov copy also returned 403 to curl. Not read.",
+      "citation": "HRS ch. 587A",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "silent",
+    "detail": "The licensing rule that governs placement with relatives (ch. 17-1625, including the provisional/child-specific certificate) contains no citizenship or immigration requirement for the caregiver or household members; neither do the relative caregiver brochure or the DHS resource caregiver requirements page. The only citizenship text found concerns the CHILD's Title IV-E eligibility (HAR 17-1617-11). I could not read the online licensing application or the CWS procedures manual, so I cannot say the forms do not ask.",
+    "quote": "",
+    "citation": "HAR ch. 17-1625 (whole chapter searched); HAR § 17-1617-11",
+    "source_url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+    "notes": "Chapter was read through OCR of a scanned PDF; a keyword search for citizen/alien/immigration/resident found nothing in 17-1625. Background checks (criminal history, CA/N registry, FBI fingerprints) are required of applicants and adult household members."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "Hawaii does not describe an unlicensed kin placement: a relative receives the child under a child-specific, provisional certificate of approval, and relatives get placement preference only if they 'are able to meet licensing requirements for a provisional certificate of approval' (HAR 17-1625-10(b)(3)). The licensing chapter's income rule is written to apply before placement, and the same chapter caps the home at five unrelated foster children (six or more only for siblings) and sets bedroom/sleeping standards (adequate space, no detached building, opposite-sex sharing over age six only with approval). The provisional certificate is for a home that has 'met the essential safety requirements' but not all requirements, normally up to 60 days; which requirements count as essential is not listed.",
+    "quote": "Prior to the child’s placement into the home, the income of the resource family home shall be sufficient to maintain an adequate standard of living for the family before the addition of a foster child.",
+    "citation": "HAR § 17-1625-19(a); see also §§ 17-1625-2, -10(b), -21, -22, -24",
+    "source_url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+    "notes": "DHS resource caregiver site: 'Income must cover usual household expenses. A resource caregiver must be able to show that regular household expenses to not exceed their monthly household income.' Relative brochure lists 'Proof of financial stability' among requirements to 'be completed within 90 days'. No dollar or square-footage threshold is stated."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Monthly foster board per DHS 'Resource Family Basics' (10-17-2022): ages 0-5 $649; 6-11 $742; 12 and older $776. (The rule itself still states a floor of $529 effective July 1, 2008.) I could not confirm whether these amounts have changed since 2022.",
+    "what_if_kin_cannot_be_licensed": "Not stated. The provisional certificate is 'not to exceed sixty days, unless otherwise approved by the department'; the rules do not say what happens to the placement or the payment if the relative never meets full licensing requirements.",
+    "detail": "Foster care maintenance payments are payable for children placed in 'provisionally licensed resource family homes' as well as fully licensed homes, and the rule requires the study of a child-specific home to be started on or before the placement date. So a relative who is provisionally licensed at placement is paid the foster board rate while completing licensure. This depends on the provisional certificate actually being issued at placement; the rules do not cover a relative who has the child with no provisional certificate.",
+    "quote": "Foster care maintenance payments shall be made for the care and maintenance of eligible children in out-of-home care under the placement responsibility of the department in provisionally licensed resource family homes, licensed resource family homes, emergency shelter homes and child caring institutions",
+    "citation": "HAR § 17-1617-3(b); § 17-1617-2 (definition of provisionally licensed resource family home); § 17-1625-10(b)",
+    "source_url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1617-Final-12-9-10.pdf",
+    "notes": "Quote taken from OCR of the scanned rule. Other subsections (17-1617-12(a)(1)(B), -13(a)) speak of a 'licensed resource family home' without mentioning provisional homes, so the rule is not perfectly consistent. The relative brochure lists 'Monthly Foster Board Reimbursement (based on child's age)' as support for relative resource caregivers."
+  },
+  "recent_or_pending_changes": "None found. The posted rules date from December 9, 2010; I found no adopted kin-specific licensing standard or amendment on the DHS rules page.",
+  "confidence": "medium",
+  "open_questions": "1) Is a provisional child-specific certificate always issued on the day of placement, or are some relatives holding children with no certificate and no payment? 2) Current board rates (latest official figure found is dated 2022). 3) Whether the online application asks for citizenship/immigration status. 4) HRS ch. 587A and the CWS procedures manual could not be read (403 / not posted).",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2011-04-01; agency GAP total computable $6,162,304, FFP $3,640,663; IV-E GAP caseload 552.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

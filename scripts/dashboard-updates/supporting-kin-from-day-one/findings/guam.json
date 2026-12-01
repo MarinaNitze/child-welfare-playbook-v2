@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Guam",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "what": "Guam Administrative Rules, Title 26, Div. 1, Ch. 1, Article 9 'Family Foster Homes' (Standards for Family Foster Homes), official Compiler of Laws copy",
+      "citation": "26 GAR §§ 1901-1907",
+      "effective_or_revision_date": "Added by P.L. 23-143 (Jan. 2, 1997); amended and renumbered by P.L. 35-034 (Sept. 4, 2019); Compiler copy dated 4/18/2022"
+    },
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/10gc002.pdf",
+      "what": "10 GCA Ch. 2 (Division of Public Welfare), Art. 4 child care facility / foster family home licensing statute, official Compiler copy",
+      "citation": "10 GCA §§ 2401-2403, 2407",
+      "effective_or_revision_date": "Compiler copy dated 2025-12-23 (includes P.L. 38-025, June 17, 2025)"
+    },
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/19gc013.pdf",
+      "what": "19 GCA Ch. 13 Child Protective Act (official Compiler copy; same chapter as the Justia starting address)",
+      "citation": "19 GCA §§ 13101, 13316, 13320-13321",
+      "effective_or_revision_date": "Compiler copy dated 2025-12-23"
+    },
+    {
+      "url": "https://guamlegislature.gov/38th_Guam_Legislature/Public_Laws_38th/Public%20Law%2038-56.pdf",
+      "what": "Public Law 38-56, Foster Care Bill of Rights (adds 19 GCA §§ 13321.1, 13321.2)",
+      "citation": "P.L. 38-56",
+      "effective_or_revision_date": "Signed July 28, 2025"
+    },
+    {
+      "url": "https://www.guamchildcare.com/sites/default/files/relative_-_in-home_child_care_provider_faq.pdf",
+      "what": "Starting address: DPHSS Bureau of Child Care Services FAQ for relative/in-home child care (CCDF subsidy) providers. Off-topic: it is about day-care subsidy, not foster care.",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://statecodesfiles.justia.com/guam/2024/title-19/division-1/chapter-4/chapter-4.pdf",
+      "what": "Starting address: 19 GCA Ch. 4 Parent and Child (Justia copy). Off-topic for kin foster placement.",
+      "citation": "19 GCA Ch. 4",
+      "effective_or_revision_date": "COL 6/21/2023"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "unknown",
+    "detail": "I could not find or read any Guam DPHSS / Child Protective Services placement policy, kin assessment form or emergency placement form (none is posted; dphss.guam.gov foster pages and the 2024 foster brochure URL now redirect to the home page or return 404). The only governing text found is the foster home certification rule, which requires every certification applicant to be a U.S. citizen or resident alien and says relatives 'will be required to apply for foster parent certification'. Whether status is asked at the moment a child is placed with a not-yet-certified relative is not stated anywhere I could read.",
+    "quote": "",
+    "citation": "26 GAR § 1902.1(e), (h)",
+    "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+    "notes": "Certification rule text (26 GAR § 1902.1(e)): 'All applicants must be residents of Guam, unless they qualify as active duty military or their dependents; United States citizens, or resident aliens.' The 19 GCA Ch. 13 placement statute says nothing about caregiver status. Background-check consent items in § 1902.1(d) (police clearance, NCIC, medical history, employment information, recent check stub) do not mention a Social Security number."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "unknown",
+    "detail": "No placement-stage policy or kin assessment form could be found. The certification rule that relatives are told to apply under sets an income standard, asks for a recent check stub and employment information, caps the home at six children including the caregiver's own (unless the Bureau approves more), and sets sleeping-arrangement standards. The rule does not say whether these must be met before a child is placed with a relative; it allows a certificate for 'a specific child ... already living in the foster home' with the study finished within two months of the Bureau learning of the placement, and a 60-day provisional certificate.",
+    "quote": "",
+    "citation": "26 GAR §§ 1901.3(b), 1902.1(d), 1902.3(b),(d), 1906(b), 1907",
+    "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+    "notes": "Certification rule text (26 GAR § 1906(b)(1)): 'Income of the foster family shall be reasonably steady and sufficient to maintain an adequate standard of living. The foster family shall have an income adequate to meet their needs from a source other than Bureau payments for the care of foster children.' § 1901.3(b): care 'shall be for no more than six (6) children in one (1) home, including the number of children of the foster parents, unless otherwise approved'. By statute the child-care-facility licensing article 'does not apply: (a) to the care of a relative's, friend's or neighbor's child or children, with or without compensation' (10 GCA § 2403(a))."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "No current Guam foster care rate schedule could be found on an official site. The rule gives no amounts.",
+    "what_if_kin_cannot_be_licensed": "Not addressed in the rule. The rule's only stated route for relatives is referral to public assistance (AFDC, now TANF) retroactive to the application date, plus 'foster care supplemental payments' to 'eligible applicants' (eligibility not defined).",
+    "detail": "The foster home rule sends relative applicants to the Bureau of Economic Security for AFDC (cash assistance) rather than stating that they receive the foster care payment, and adds that foster care supplemental payments go to eligible applicants. It does not say what an unlicensed relative is paid between placement and certification, or whether a certified relative then gets the full foster rate.",
+    "quote": "Relative applicants will be referred to the Bureau of Economic Security (BES) for Aid to Families with Dependent Children (AFDC). (1) AFDC compensation is retroactive to the day of application. (2) Foster care supplemental payments will be made to eligible applicants.",
+    "citation": "26 GAR § 1902.1(h)",
+    "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+    "notes": "The rule's own definition in (h) is garbled: it reads 'Relative applicants (persons who are not related to the foster child by blood or through marriage) will be required to apply for foster parent certification.' Classification rests on the TANF referral; the 'supplemental payments' sentence could mean some foster-funded top-up, so this is low confidence. A DPHSS web page that search results describe as saying DPHSS processes 'foster care maintenance payments to licensed foster families, relative foster homes' could not be opened (redirects to the DPHSS home page), so it is not used as evidence."
+  },
+  "recent_or_pending_changes": "P.L. 38-56 (signed July 28, 2025) added a Foster Children's Bill of Rights and Foster Parents' Bill of Rights (19 GCA §§ 13321.1-13321.2); it does not change kin placement or payment rules. P.L. 35-034 (2019) last amended the Family Foster Home standards. News coverage (not official text) describes a separate GEDA/DPHSS relative-care stipend/grant run through the child care bureau; I found no official rule text for it.",
+  "confidence": "low",
+  "open_questions": "1) What does DPHSS/CPS actually require at the time of an emergency relative placement (no policy manual or form is posted)? 2) Is the citizen/resident-alien requirement applied to relatives, and is it waivable? 3) What do 'foster care supplemental payments' in 26 GAR § 1902.1(h)(2) amount to, and what is the current foster care rate? 4) Does the 10 GCA § 2403(a) relative exclusion mean relatives may keep a foster child without certification indefinitely?",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). This territory does not operate a title IV-E program.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans). The page states that only the 50 states, D.C., Puerto Rico, the Virgin Islands and tribes with approved title IV-E plans are eligible for GAP awards; this territory is not among them.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

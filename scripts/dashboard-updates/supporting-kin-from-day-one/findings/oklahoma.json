@@ -1,0 +1,98 @@
+{
+  "jurisdiction": "Oklahoma",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04fc001e.pdf",
+      "what": "OKDHS Form 04FC001E, Initial Kinship Application and Placement Agreement (completed and signed before a child is placed in a not-yet-approved kinship home)",
+      "citation": "Form 04FC001E",
+      "effective_or_revision_date": "7/28/2026"
+    },
+    {
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "what": "Oklahoma Statutes Title 10A (Children and Juvenile Code), complete title from the Legislature's site; read Kinship Foster Care Program and foster parent training sections",
+      "citation": "10A O.S. § 1-9-106; 10A O.S. § 1-9-116",
+      "effective_or_revision_date": "Current compiled title as downloaded 2026-12-01 (§ 1-9-116 last amended Laws 2015, c. 173)"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
+      "what": "OKDHS Form 04AF001E, Resource Family Application (also required at initial kinship placement)",
+      "citation": "Form 04AF001E",
+      "effective_or_revision_date": "6/24/2026"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "what": "OKDHS Form 04AF004E, House Assessment (sleeping arrangements, number of bedrooms)",
+      "citation": "Form 04AF004E",
+      "effective_or_revision_date": "5/28/2026"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af052e.pdf",
+      "what": "OKDHS Form 04AF052E, Initial Kinship Safety Evaluation and Assessment Tool (skimmed for income, space and status items; none found)",
+      "citation": "Form 04AF052E",
+      "effective_or_revision_date": "6/26/2026"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af010e.pdf",
+      "what": "OKDHS Form 04AF010E, Resource Family Financial Assessment (used in the full resource family assessment)",
+      "citation": "Form 04AF010E",
+      "effective_or_revision_date": "3/27/2026"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af043e.pdf",
+      "what": "OKDHS Form 04AF043E (other adult household member form; asks 'Are you a U.S. citizen?')",
+      "citation": "Form 04AF043E",
+      "effective_or_revision_date": "Not confirmed"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24",
+      "what": "UNOFFICIAL third-party copy of OAC 340:75-7-24 (kinship placement), 340:75-7-18 (resource family assessment), 340:75-7-10.1 and 340:75-7-52, used only as a locator because the official texts could not be read (see open_questions). Not evidence.",
+      "citation": "OAC 340:75-7-24, 340:75-7-18, 340:75-7-10.1, 340:75-7-52",
+      "effective_or_revision_date": "LII labels the 340:75-7-24 version 'Effective 9/14/2025'"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "The Initial Kinship Application and Placement Agreement, which is signed at placement, asks each kinship applicant 'Are you a U.S. citizen?' (Yes/No) next to date of birth and Social Security number, and collects a Social Security number for every household member. Its closing checklist of documents the resource specialist obtains from applicants within two business days includes a copy of each applicant's Social Security card and verification of lawful residence for anyone not born in the United States. The form does not say what happens if lawful residence cannot be verified, and I found no text saying status cannot be a barrier for kin.",
+    "quote": "Verification of lawful residence when not born in the United States, when applicable",
+    "citation": "OKDHS Form 04FC001E (7/28/2026), 'Required Forms and Verification Documents', p. 11; citizenship question at 'Kinship Applicant(s)', p. 2",
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04fc001e.pdf",
+    "notes": "SSN is collected for applicants and all household members and a copy of the Social Security card is required for each applicant; this goes beyond background-check use. The same citizenship question appears on Form 04AF001E (Resource Family Application) and Form 04AF043E (other adults in the home). The unofficial copy of OAC 340:75-7-24 I read does not itself mention citizenship; the requirement is visible only on the forms."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "On the day of placement the checks are disclosure-style: the initial kinship form asks whether the applicant has adequate sleeping space for the additional child(ren) and records approximate monthly income and number of people supported, with no stated minimum. But placement is only the first step toward mandatory approval as a kinship resource home, and the form states that placement is not approval. According to the unofficial copy of the rule, every kinship resource home 'whether paid or non-paid' must meet the same requirements as a traditional (non-relative) resource home, which include sufficient income without relying on the maintenance payment, a cap of five children in OKDHS custody and six children in total, a separate bed per child and bedroom-sharing limits, with case-by-case exceptions to non-safety requirements for kin.",
+    "quote": "Does applicant have adequate sleeping space for an additional child(ren)?",
+    "citation": "OKDHS Form 04FC001E (7/28/2026), 'Assessment Information', p. 6; see also 'Applicant's approximate monthly income is: ___ and supports ___ people' on the same page",
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04fc001e.pdf",
+    "notes": "The 'same requirements' statement (OAC 340:75-7-24(g)), the income standard (340:75-7-10.1(c), 340:75-7-18(g)), the five/six child limits (340:75-7-18(d)) and bedroom rules (340:75-7-18(c)(8)) were read ONLY in the Cornell LII copy, because OKDHS's online policy library returned 404 for every page and the Secretary of State's rules site blocked automated access. Treat the status as resting on an unofficial copy plus the official forms (04AF004E House Assessment asks number of bedrooms and whether an individual bed is available for each child; 04AF010E is a full income/expense worksheet). If only the day-of-placement step is considered, the official forms support 'disclosure_only_no_threshold'."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "No foster care maintenance payment before final approval. Foster care rates and the one-time kinship start-up and training stipend amounts are in OKDHS Appendix C-20 (Child Welfare Services Rates Schedule), which I could not locate online. The existence of the start-up stipend (for each child placed 14 consecutive days) is known to me only from the unofficial rule copy.",
+    "what_if_kin_cannot_be_licensed": "They receive no foster care maintenance payment. Statute requires an immediate TANF referral for the child and family while approval is pending; the initial kinship form also lists SNAP, SSI/SSA and WIC. The unofficial rule copy says a kinship parent may be approved for payment through a case-by-case exception to a non-safety requirement.",
+    "detail": "Statute bars any foster care payment to a kinship foster parent until OKDHS gives final approval; once finally approved the family gets the full foster care rate. The initial kinship placement form has the applicant acknowledge that payments begin on the date of final approval and may not be retroactive to the placement date. Final approval requires a completed and approved kinship resource family assessment and fingerprint-based national criminal history results for all adults.",
+    "quote": "A kinship foster parent shall not be entitled to any payments for providing foster care until such foster parent receives final approval from the Department to be a kinship foster parent.",
+    "citation": "10A O.S. § 1-9-106(D)(1); see also § 1-9-106(G) and § 1-9-116(B)(2), (C); OKDHS Form 04FC001E 'Maintenance Payments'",
+    "source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+    "notes": "Form 04FC001E (7/28/2026): 'the right to receive foster care maintenance payments begins on the date of final approval of the home as a kinship home and may not be retroactive to the date of the child(ren)'s placement.' 10A O.S. § 1-9-106(G)(2): 'If a child is placed with a kinship foster parent prior to the home's final approval as a foster care home, the Department shall immediately refer the child and family for assistance through the Temporary Assistance for Needy Families Program.' The form says a 'relative kinship applicant' may apply for TANF; non-relative kin are pointed to SNAP only."
+  },
+  "recent_or_pending_changes": "The LII copy shows OAC 340:75-7-24 and related sections with a version 'Effective 9/14/2025' following emergency rules effective 10/10/2024 that expired 9/14/2025; I could not read the official rule to see what changed. Forms 04FC001E, 04AF052E and 04AF004E were all reissued between May and July 2026. As of 2026-12-01 the whole OKDHS online policy library (oklahoma.gov/okdhs/library/policy/current/... and /proposed/...) returns 404, including both starting addresses, which suggests the library has been moved or taken down. A June 2026 Pennsylvania advocacy fact sheet (not an official source) lists Oklahoma among states with federally approved kin-specific licensing standards; I could not check this against Oklahoma's own rules.",
+  "confidence": "medium",
+  "open_questions": "Official text of OAC 340:75-7-24, 340:75-7-18 and the Instructions to Staff could not be read: the OKDHS policy library pages all returned 404 (tried the starting addresses, the chapter and subchapter index pages, the proposed-policy pages, and a headless browser), rules.ok.gov blocked automated access, and the Internet Archive was unreachable from this environment. So the 'same requirements as traditional homes' rule, the kinship start-up/training stipend, and the non-safety exception route are unverified against official text. Dollar amounts in Appendix C-20 not found. What OKDHS does when a kin applicant answers 'No' to the citizenship question or cannot verify lawful residence is not stated in anything I could read.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-07-01; agency GAP total computable $2,627,611, FFP $1,762,602; IV-E GAP caseload 1058.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

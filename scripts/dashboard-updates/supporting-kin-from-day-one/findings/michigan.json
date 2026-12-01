@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "Michigan",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "what": "MDHHS Children's Foster Care Manual, Relative Engagement and Placement (relative approval, MDHHS-5770 safety screen, DHS-3130A home study)",
+      "citation": "FOM 722-03B (FOB 2024-003)",
+      "effective_or_revision_date": "2024-03-01"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/MDHHS-5770.dotx?rev=50755518751f43c0bd6fd20c7673574c&hash=D079CBB19D9377816ED17ED5D4A7887F",
+      "what": "MDHHS-5770 Relative Placement Safety Screen (form completed before placement with unlicensed relative)",
+      "citation": "MDHHS-5770",
+      "effective_or_revision_date": "not stated in extracted text"
+    },
+    {
+      "url": "https://www.michigan.gov/-/media/Project/Websites/mdhhs/Folder3/Folder95/Folder2/Folder195/Folder1/Folder295/DHS-3130-A.dotx?rev=ab77e455147a44f283a2a3cad58eb310",
+      "what": "DHS-3130A Relative Placement Home Study (due within 30 days of emergency placement)",
+      "citation": "DHS-3130A",
+      "effective_or_revision_date": "not stated in extracted text"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03E.pdf",
+      "what": "Placement Exception Requests and Approvals (placement limitations for foster and relative homes)",
+      "citation": "FOM 722-03E (FOB 2026-002)",
+      "effective_or_revision_date": "2026-03-01"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03.pdf",
+      "what": "Placement Selection and Standards",
+      "citation": "FOM 722-03 (FOB 2024-012)",
+      "effective_or_revision_date": "2024-09-01"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/903-03.pdf",
+      "what": "Payment for Foster Family/Relative Care",
+      "citation": "FOM 903-03 (FOB 2025-004)",
+      "effective_or_revision_date": "2025-08-01"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/905-3.pdf",
+      "what": "Foster Care Rates",
+      "citation": "FOM 905-3 (FOB 2025-004)",
+      "effective_or_revision_date": "2025-08-01 (rates effective 2024-10-01)"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/902.pdf",
+      "what": "Funding Determinations and Title IV-E Eligibility",
+      "citation": "FOM 902 (FOB 2025-003)",
+      "effective_or_revision_date": "2025-07-01"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-12.pdf",
+      "what": "Financial Supports (child care for paid/unpaid relative placements)",
+      "citation": "FOM 722-12",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Adult-and-Childrens-Services/Foster-Care/DHS-Pub-114.pdf?rev=1380212e994946e2b9a0f287f55e8ca5&hash=341E8DD4F3CB9292FFDD2A6361968B4A",
+      "what": "Relative Caregiving: What You Need to Know (caregiver handbook; out of date on payment)",
+      "citation": "DHS-Pub-114 (Rev. 1-16)",
+      "effective_or_revision_date": "2016-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Neither FOM 722-03B, the MDHHS-5770 safety screen nor the DHS-3130A home study asks for the caregiver's or household members' citizenship or immigration status. Identity must be verified, but any document that establishes identity must be accepted (driver's license, wage stub, passport, birth record, etc.), or a collateral contact if no document is available. Both forms have a field 'Social Security or Tax ID Number'.",
+    "quote": "Any document for which establishes the caregiver’s identity must be accepted. If documentary evidence is not readily available, use a collateral contact to verify identity.",
+    "citation": "MDHHS-5770, Relative Placement Safety Screen, Clearances - Verification of Identity",
+    "source_url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/MDHHS-5770.dotx?rev=50755518751f43c0bd6fd20c7673574c&hash=D079CBB19D9377816ED17ED5D4A7887F",
+    "notes": "The forms collect 'Social Security or Tax ID Number' for the caregiver (alternative of a tax ID is offered); no text makes it a condition of placement. The word 'immigration' appears in FOM 722-03 only in an unrelated list. No explicit statement that status cannot be a barrier was found."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "No dollar income threshold, bedroom count or square footage. But the pre-placement MDHHS-5770 checklist requires the worker to verify 'adequate' sleeping spaces, egress window in children's rooms, and 'adequate household resources'; a 'No' must be addressed in the recommendation/safety plan. The same numeric capacity limits that apply to licensed foster homes apply to relative homes (more than 3 foster children, more than 5 total children, or more than 3 children under age 3 requires a Placement Exception Request approved by the county/child welfare director). The 30-day DHS-3130A home study asks whether there are adequate resources to support the placement and, if not, for a plan to obtain them.",
+    "quote": "A PER must be completed if placement will result in any of the following: More than three foster children in the foster home or relative caregiver's home. More than five total children, including the foster family or relative caregiver's biological and adopted children. More than three children under the age of three residing in the foster home or relative caregiver's home.",
+    "citation": "FOM 722-03E, Placement Limitations (3-1-2026); MDHHS-5770 Placement Consideration Checklist items 1, 2, 13",
+    "source_url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03E.pdf",
+    "notes": "Classified as threshold because the capacity caps (3 foster / 5 total) are below the federal limit of 6 foster children and apply equally to unlicensed relatives, though they are waivable by exception request. The income item is a yes/no adequacy judgment with no threshold: MDHHS-5770 item 13 reads 'Are there adequate household resources (earned/unearned income, monetary/non-monetary assistance or benefit) to maintain the household?'. A reader who treats waivable caps as not a threshold would code this disclosure_only_no_threshold."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Same schedule for foster family and relative care (FOM 905-3, effective 10/1/2024): age 0-12 $22.35/day ($312.90 biweekly); age 13-18 $26.69/day ($373.66 biweekly); semiannual clothing $157 / $172; Determination of Care supplements $5-$18/day (Levels I-III), Level IV negotiated up to $150/day.",
+    "what_if_kin_cannot_be_licensed": "Payment does not depend on licensure: an unlicensed relative who is 'approved' (MDHHS-5770 safety screen, then fingerprint-based final approval) keeps receiving the foster care payment. Only the fund source differs (title IV-E can be claimed only for approved/licensed homes; other fund sources such as State Ward Board and Care are used otherwise). The policy does not spell out what is paid to a relative who is placed by court order but never approved.",
+    "detail": "FOM 903-03 is titled 'Payment for Foster Family/Relative Care' and applies one maintenance rate schedule to foster parents and relative caregivers; it states relatives' payments are not related to the license. All relatives unlicensed at placement must be 'approved'; initial approval is the MDHHS-5770 completed before placement. I did not find a sentence that states in so many words that payment begins on the placement date for unlicensed relatives.",
+    "quote": "Note: There should not be a gap in payments for relatives because their payments are not related to the license.",
+    "citation": "FOM 903-03, When a Caregiver Moves, p. 2 (8-1-2025); rates in FOM 905-3",
+    "source_url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/903-03.pdf",
+    "notes": "The caregiver handbook DHS-Pub-114 (Rev. 1-16) still says relatives must become licensed and describes FIP (TANF) grants for those who are not; that predates the current payment policy and conflicts with FOM 903-03. FOM 722-12 still refers to 'an unlicensed relative placement that does not meet payment eligibility requirements', so some unpaid unlicensed relative placements evidently exist (likely unapproved homes)."
+  },
+  "recent_or_pending_changes": "FOM 903-03 and 905-3 reissued 8-1-2025 (FOB 2025-004); FOM 722-03E reissued 3-1-2026 (FOB 2026-002). FOM 722-03B on the public site is still the 3-1-2024 version. No pending change identified.",
+  "confidence": "medium",
+  "open_questions": "Exact start date of payment for an unlicensed relative (placement date vs. date of initial/final approval) is not stated in FOM 903-03; FOM 902 says title IV-E can be retroactive only to the first of the month in which relative approval was completed. Whether a relative placed by court order against MDHHS recommendation (never approved) is paid.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $5,329,777, FFP $3,470,622; IV-E GAP caseload 506.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

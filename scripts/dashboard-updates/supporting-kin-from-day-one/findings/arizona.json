@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Arizona",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+      "what": "DCS Program Policy Manual, Kinship Care (requirements, emergency placement assessment, benefits, documentation)",
+      "citation": "DCS Program Policy, Chapter 4, Section 3, Kinship Care",
+      "effective_or_revision_date": "Effective September 14, 2024"
+    },
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S10%20Out-of-Home%20Care%20Rates,%20Allowances%20%26%20Payments.htm",
+      "what": "DCS Program Policy Manual, Out-of-Home Care Rates, Allowances & Payments",
+      "citation": "DCS Program Policy, Chapter 4, Section 10",
+      "effective_or_revision_date": "Effective October 8, 2024"
+    },
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Practice%20Guides%20%26%20Additional%20Info/Links/Guides/Practice%20Guidelines%20-%20Assessing%20and%20Supporting%20Kinship%20Families.pdf",
+      "what": "DCS Practice Guidelines: Assessing and Supporting Kinship Families",
+      "citation": "Practice Guidelines - Assessing and Supporting Kinship Families",
+      "effective_or_revision_date": "April 16, 2021"
+    },
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-07%20Kinship%20Waiver%20Policy.pdf",
+      "what": "DCS administrative policy on licensing waivers for kinship foster homes",
+      "citation": "DCS 15-07 Kinship Waivers for Foster Homes",
+      "effective_or_revision_date": "Revised August 7, 2025"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/8/00514-03.htm",
+      "what": "Statute: kinship foster care requirements and financial services",
+      "citation": "A.R.S. 8-514.03",
+      "effective_or_revision_date": "current as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/8/00514-07.htm",
+      "what": "Statute: relative identification and notification",
+      "citation": "A.R.S. 8-514.07",
+      "effective_or_revision_date": "current as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.azjlbc.gov/27AR/dcs.pdf",
+      "what": "Joint Legislative Budget Committee FY 2027 Appropriations Report, Department of Child Safety (kinship stipend footnote and background)",
+      "citation": "FY 2027 Appropriations Report, DCS, General Appropriations Act footnote 9; Kinship Care line item",
+      "effective_or_revision_date": "FY 2027 (July 2026 - June 2027)"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "The kinship care policy tells the DCS Specialist to document each potential kinship caregiver's citizenship status in a Relative Information note. Practice guidelines say undocumented relatives can be considered and that immigrant status is weighed with other factors in relation to the child's safety and best interest. So status is recorded but is not stated as a bar.",
+    "quote": "Document the following about potential kinship caregivers using a Relative Information type Note: legal name, DOB (do not include the Social Security Number); address and telephone number; citizenship status;",
+    "citation": "DCS Program Policy, Chapter 4, Section 3, Kinship Care, Documentation",
+    "source_url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+    "notes": "Practice Guidelines: 'Undocumented relatives can be considered for kinship care.' and 'Consider DCS history, criminal history, immigrant status, and the physical environment of the home in relation to the particular child's safety and best interest.' The background check does not depend on an SSN: 'When a person does not have a social security number, the DPS Criminal Records Check shall still be completed.' Licensing is different: DCS 15-07 cites A.R.S. 41-1080, defining Authorized Presence as a rule 'that prohibits the issuance of a license ... if the individual does not provide documentation of citizenship or alien status', so a caregiver without documents can be placed with but apparently not licensed. I could not open the Home Safety Checklist (CSO-1014A) or Kinship Placement Agreement (CSO-1129A); the links go to a SharePoint site that needs sign-in."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Statute and policy list the requirements for an unlicensed kinship caregiver: at least 18, fingerprint and criminal history clearance for adults in the home, DCS central registry check, two references, interviews, at least one home visit with a home safety checklist, and ability to meet the child's health and safety needs. No income, bedroom-count, square-footage or capacity condition is stated. Bedroom and bedroom-sharing rules appear only in licensing rules, where they can be waived for kin.",
+    "quote": "A kinship caregiver shall be at least 18 years of age, be fingerprinted and cleared by a criminal history records check, be cleared by a Department of Child Safety records check of child abuse and neglect reports and history, and able to meet the child's needs including health and safety.",
+    "citation": "DCS Program Policy, Chapter 4, Section 3, Kinship Care, Policy; A.R.S. 8-514.03(B)",
+    "source_url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+    "notes": "The Home Safety Checklist for Kinship Foster Caregiver Household (CSO-1014A) could not be read (sign-in required), so its items are unverified; policy describes it as covering safety hazards such as unlocked firearms, medications and pool fencing. A caregiver unable or unwilling to remedy safety hazards cannot be recommended."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Kinship stipend of $300 per month per child for unlicensed kinship caregivers (relative or fictive kin), no application required, plus the child's monthly personal and clothing allowance and special allowances; child-only TANF can be received at the same time. For comparison the budget report gives an average licensed foster home cost of $1,406 per placement per month in FY 2026.",
+    "what_if_kin_cannot_be_licensed": "The caregiver keeps receiving the $300 monthly stipend, the child's allowances and, if they apply, child-only TANF; the foster care rate is paid only on licensure (including a restricted license under A.R.S. 8-509(C)). Kinship licensing waivers exist for non-safety requirements.",
+    "detail": "Unlicensed kinship caregivers get a kinship stipend rather than the foster care daily rate. The foster rate is paid only if they become licensed.",
+    "quote": "foster care reimbursement will be the same rate as a non-relative family foster home only if they become licensed as foster parents;",
+    "citation": "DCS Program Policy, Chapter 4, Section 3, Kinship Care; Chapter 4, Section 10; A.R.S. 8-514.03(D); FY 2027 General Appropriations Act footnote as reported by JLBC",
+    "source_url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+    "notes": "Rates policy: 'Unlicensed, kinship caregivers will receive a kinship stipend and may receive other financial supports as outlined in Kinship Care.' JLBC FY 2027 report: 'The amount appropriated for kinship care shall be used for a stipend of $300 per month for a relative caretaker ... The department shall provide the stipend on behalf of all children placed with an unlicensed kinship foster care parent. The unlicensed kinship foster care parent is not required to file an application to receive the stipend.' The policy texts do not say whether the foster rate is back-dated to placement once licensed."
+  },
+  "recent_or_pending_changes": "The $300 stipend is set by annual budget footnote (FY 2027 unchanged from FY 2026); DCS must report to JLBC before changing eligibility or the amount, and must report by March 31, 2027 on children with fictive-kin caretakers in the stipend program. No kin-specific licensing standard or payment change was found in the policy texts read (kinship policy last revised September 14, 2024).",
+  "confidence": "medium",
+  "open_questions": "Contents of forms CSO-1014A and CSO-1129A (behind SharePoint sign-in). dcs.az.gov refused automated reading (Cloudflare check), so the public kinship pages and current foster rate sheet were not read. Whether Arizona has adopted or is drafting kin-specific licensing standards under the 2023 federal rule.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "jurisdiction": "Maine",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://legislature.maine.gov/statutes/22/title22sec4005-G.html",
+      "what": "Department responsibilities regarding kinship and sibling placement",
+      "citation": "22 M.R.S. §4005-G",
+      "effective_or_revision_date": "PL 2017, c. 411"
+    },
+    {
+      "url": "https://legislature.maine.gov/statutes/22/title22sec4005-H.html",
+      "what": "Relatives; visitation or access; placement by court",
+      "citation": "22 M.R.S. §4005-H",
+      "effective_or_revision_date": "PL 2017, c. 411"
+    },
+    {
+      "url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.27%20Relative%20Placement%20and%20Kinship%20Care%20Including%20Fictive%20Kin.pdf",
+      "what": "OCFS Child and Family Services Manual, Relative Placement and Kinship Care Including Fictive Kin, with the Relative Placement/Kinship Care Assessment (listed on the OCFS page as 3.23; file and header say 3.27)",
+      "citation": "OCFS Policy 3.27 (3.23)",
+      "effective_or_revision_date": "February 28, 2007"
+    },
+    {
+      "url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.4%20Selection%20of%20Substitute%20Care%20Placement.pdf",
+      "what": "OCFS policy 3.4 Selection of Substitute Care Placement",
+      "citation": "OCFS Policy 3.4, item 6",
+      "effective_or_revision_date": "August 8, 2008"
+    },
+    {
+      "url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.6%20Levels%20of%20Care.pdf",
+      "what": "OCFS policy 3.6 Levels of Care",
+      "citation": "OCFS Policy 3.6",
+      "effective_or_revision_date": "January 27, 2010"
+    },
+    {
+      "url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/5.1%20Resource%20Licensing%20Policy.pdf",
+      "what": "OCFS policy 5.1 Resource Home Licensing",
+      "citation": "OCFS Policy 5.1",
+      "effective_or_revision_date": "latest revision July 29, 2025"
+    },
+    {
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/148c014.doc",
+      "what": "Levels of Care rule (rates in it are the 2010 figures)",
+      "citation": "10-148 C.M.R. ch. 14",
+      "effective_or_revision_date": "2010"
+    },
+    {
+      "url": "https://legislature.maine.gov/doc/11644",
+      "what": "OCFS Director's update to the Legislature, slide 'Board Rates'",
+      "citation": "OCFS Update, Bobbi L. Johnson",
+      "effective_or_revision_date": "February 5, 2025"
+    },
+    {
+      "url": "https://legislature.maine.gov/doc/8681",
+      "what": "DHHS/OCFS written response to the Legislature listing daily board rates",
+      "citation": "OCFS letter, item 13",
+      "effective_or_revision_date": "undated in extract; earlier than the 2025 update"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "For an immediate relative placement the caseworker gathers names, addresses, dates of birth and Social Security numbers for background checks and completes the Relative Placement/Kinship Care Assessment and a safety inspection. The policy and the assessment questions do not ask for citizenship or immigration status. A keyword search of the Resource Home Licensing policy (5.1) also found no citizenship or immigration requirement.",
+    "quote": "The caseworker begins by having a one-on-one conversation with the potential resource, to gather names, address, dates of birth, and social security numbers. This information is used to check Child Protective history, Bureau of Motor Vehicles history, request a State Bureau of Investigation report",
+    "citation": "OCFS Policy 3.27 (Relative Placement and Kinship Care), procedure section",
+    "source_url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.27%20Relative%20Placement%20and%20Kinship%20Care%20Including%20Fictive%20Kin.pdf",
+    "notes": "Social Security numbers are collected expressly for background checks. The licensing rule itself (10-148 C.M.R. ch. 16) was not read: the starting address was a third-party copy and the official file was not found."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "The Relative Placement/Kinship Care Assessment has yes/no items including 'Household has sufficient resources to provide the basic necessities' and 'Home has appropriate sleeping arrangements', and interview questions on employment and financial situation. No income amount, bedroom count or square footage is set for placement.",
+    "quote": "What is your financial situation (worker may inquire about employment history, child support obligations, bankruptcy history, stable income, living within means and ability to meet basic shelter needs?)",
+    "citation": "OCFS Policy 3.27, Relative Placement/Kinship Care Assessment",
+    "source_url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.27%20Relative%20Placement%20and%20Kinship%20Care%20Including%20Fictive%20Kin.pdf",
+    "notes": "Licensed-home standards follow quickly: policy 5.1 says 'The standards that apply to resource parents also apply for relative caregivers, unless a specific standard is waived by the Resource Parent Program Manager', the application is due within 30 days, and 22 M.R.S. §4005-G(6) says the department need not continue placement with a relative whose licence application is denied. Policy 5.1 lists income verification among application documents."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "OCFS February 2025 board-rate slide: Unlicensed $18.50/day; Level A $26.25; B $36.75; C $47.25; D $63.00 (an earlier OCFS letter gave Unlicensed $18.50, A $25.00, B $35.00, C $45.00, D $60.00, E $75.00, Medical $70.00). The posted Levels of Care policy (2010) still states the unlicensed 'Level U' rate as $10.00.",
+    "what_if_kin_cannot_be_licensed": "Payment is conditional on pursuing licensure: policy 3.6 pays the unlicensed rate for the first 30 days and requires good-faith efforts toward approval for payment to continue; policy 5.1 suspends the board payment if the application is not returned within 30 days. Under 22 M.R.S. §4005-G(6) the department is not required to continue the placement if the licence is denied.",
+    "detail": "Unlicensed homes are paid a flat unlicensed rate regardless of the child's level of care, below the lowest licensed rate. Once licensed or approved, kin get the same rate as non-kin homes (policy 5.1).",
+    "quote": "In all situations where a child is placed in an unlicensed home, the Level U rate of $10.00 per diem is made payable to the provider, regardless of the child’s assessed level of care, for the first 30 days of placement.",
+    "citation": "OCFS Policy 3.6 (Unlicensed Resource Homes); OCFS Policy 5.1 (Relative/Kinship Families, c and e); OCFS Update 2/5/2025",
+    "source_url": "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.6%20Levels%20of%20Care.pdf",
+    "notes": "The dollar figure in the quoted policy is out of date; $18.50 is the figure OCFS reported to the Legislature in February 2025. No current official rate schedule was found, so the 2026 unlicensed rate is unconfirmed."
+  },
+  "recent_or_pending_changes": "Policy 5.1 Resource Home Licensing was revised July 29, 2025. The relative placement policy (2007), placement selection policy (2008) and Levels of Care policy (2010) posted on the OCFS site are old and may not reflect current practice.",
+  "confidence": "medium",
+  "open_questions": "Current unlicensed and licensed daily rates for 2026; whether the unlicensed rate still stops after 30 days absent a licence application; text of the licensing rule 10-148 C.M.R. ch. 16 (immigration, income and space standards) and whether Maine has adopted separate kin licensing standards.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-01-01; agency GAP total computable $1,756,468, FFP $1,090,197; IV-E GAP caseload 180.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

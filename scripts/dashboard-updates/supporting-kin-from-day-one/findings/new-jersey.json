@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "New Jersey",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.nj.gov/dcf/documents/providers/licensing/laws/DCF-Kinship-Resource-Manual.pdf",
+      "what": "Manual of Requirements for Kinship Resource Family Providers (new kin-specific licensing chapter; approval to care for a child before a license; income, capacity, caregiver assessment)",
+      "citation": "N.J.A.C. 3A:51A (esp. 3A:51A-2.1, 2.2, 4.5, 5.1, 5.2)",
+      "effective_or_revision_date": "Effective January 20, 2026; expires January 20, 2033"
+    },
+    {
+      "url": "https://www.nj.gov/dcf/documents/providers/licensing/laws/RFmanual.pdf",
+      "what": "Manual of Requirements for Resource Family Parents (general licensing chapter; legal residency documentation at 3A:51-5.3). The posted copy shows an expiry of July 13, 2026; the starting address /dcf/providers/licensing/laws/RFmanual.pdf returned 404.",
+      "citation": "N.J.A.C. 3A:51",
+      "effective_or_revision_date": "Effective July 5, 2019; operative August 19, 2019; posted copy says expires July 13, 2026"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-125.pdf",
+      "what": "CP&P policy: Placing Children with Kinship Caregivers (pre-placement protocol, presumptive eligibility and payments)",
+      "citation": "CP&P-IV-B-2-125",
+      "effective_or_revision_date": "Effective 4.1.2009; revised 8.31.2020"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-A-11-200.pdf",
+      "what": "CP&P policy: Placement of Children with Kinship Caregivers Who Are Undocumented Immigrants",
+      "citation": "CP&P-IV-A-11-200",
+      "effective_or_revision_date": "Effective 7-21-14; revised 2-19-19"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-D-1-100.pdf",
+      "what": "CP&P policy: Overview of Services to Children Placed with Kin by the Division (resource care payments to kin; referral to TANF when not eligible)",
+      "citation": "CP&P-IV-D-1-100",
+      "effective_or_revision_date": "Effective 10-24-11; revised 10-04-2021"
+    },
+    {
+      "url": "https://www.nj.gov/njfosteradopt/kinship",
+      "what": "DCF Kinship Care web page",
+      "citation": "",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://pub.njleg.gov/bills/2000/al01/250_.HTM",
+      "what": "P.L.2001, c.250 (kinship legal guardianship act) - off topic for placement; skimmed only",
+      "citation": "P.L.2001, c.250",
+      "effective_or_revision_date": "2001"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "A dedicated CP&P policy allows placement, including same-day presumptive placement, with kin who are undocumented or who have undocumented household members, but the caregiver's undocumented status has to be reported to and approved by the Local Office Manager and Area Director before the child is placed, and a waiver of the licensing rule requiring a visa or USCIS documentation must be approved. So status is not a bar, but it is identified and escalated at placement. All caregivers must also prove identity before placement from a list of documents (photo ID, passport, birth certificate, Social Security card, utility bill, etc.).",
+    "quote": "The Local Office Manager and Area Director shall be notified of the undocumented status of the kinship caregiver and shall approve the placement before the child can be placed in the home.",
+    "citation": "CP&P-IV-A-11-200, Policy B (Presumptive Eligibility), rev. 2-19-19",
+    "source_url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-A-11-200.pdf",
+    "notes": "Same policy, section A: 'A child may be placed with kinship caregivers who are undocumented immigrants or otherwise do not have permanent legal status in the United States when the placement is in the child's best interests.' It also asks the undocumented caregiver to name a back-up adult. The policy cites the general licensing rule N.J.A.C. 3A:51-5.3(a)(1)(ii) (visa or USCIS documentation if not a citizen). The new kin-specific chapter N.J.A.C. 3A:51A (effective January 20, 2026) contains no citizenship, immigration or legal-residency documentation requirement at all (its caregiver assessment asks for 'Proof of identity'); the 2019 policy has not been revised to match, so the waiver step may now be moot while the manager-approval step remains on the books. A Social Security card is one optional identity document, not a requirement; an ITIN is required for payment (see payment section)."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "Kin may be approved to care for a child before a license issues if a Safety and Needs Assessment shows no health, safety or fire hazards, child abuse records and court records are clear, and a licensing application is filed. CP&P policy describes this 'presumptive eligibility' as the home preliminarily meeting licensing standards, checked by a pre-placement inspection. The kin licensing standards include sufficient income before placement (no dollar threshold; a statement of income is part of the caregiver assessment) and a capacity cap of four children in placement and six children in total, which can be exceeded for sibling groups or the child's best interests. Non-safety (Level II) standards can be waived for kin.",
+    "quote": "After identities are confirmed, and prior to the child being placed, a RFSW, or on-going Worker, conducts a preliminary inspection of the home to ascertain that it will meet licensure standards.",
+    "citation": "CP&P-IV-B-2-125 (rev. 8.31.2020), Pre-Placement Protocol; N.J.A.C. 3A:51A-2.1(e), 3A:51A-4.5(a), 3A:51A-5.1(a)7",
+    "source_url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-125.pdf",
+    "notes": "This status is a judgment call. Read narrowly, the regulation's conditions for pre-license approval (N.J.A.C. 3A:51A-2.1(e)) are only hazards, abuse-record and criminal checks, and a timely application, which would be closer to 'disclosure_only_no_threshold'. Rule text: 'The kinship resource family provider or applicant shall have sufficient income or other means of financial support prior to the placement of a child' (3A:51A-5.1(a)7, a Level I requirement) and capacity 'No more than four children in placement' / 'No more than six children in total, including children in placement and all other children residing in the home' (3A:51A-4.5(a)1), with (b) allowing more 'if necessary to keep sibling groups intact or to serve the best interests of the children'. The cap of four children in placement is below the federal limit of six. Bedroom-sharing rules in the kin chapter were not read in detail."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Not found. Policy refers to a 'Level of Care Rate Table' (monthly maintenance payment by child's age and level of care, plus clothing allowance) that I could not locate on an official page.",
+    "what_if_kin_cannot_be_licensed": "Regulation: if the licensing application is denied, 'the Division shall identify an appropriate alternative placement for the child.' Kin who do not meet the criteria for resource care payments are referred to the County Board of Social Services for WFNJ-TANF and to probation for child support. Undocumented caregivers who cannot obtain an ITIN are not paid at all.",
+    "detail": "A kin caregiver who passes the pre-placement protocol is 'presumptively eligible' and receives the resource family care payment on the child's behalf before licensure, until the home study is completed (target 90-100 days). Payment starts once the presumptive eligibility packet (standards agreement, licensing application, release, approval form) is completed and signed, which is due within five working days of placement. The policy does not say in terms that the first payment is back-dated to the placement day, and does not state a different rate for presumptive homes.",
+    "quote": "\"Presumptive Eligibility\" means a kinship caregiver preliminarily meets licensing standards and is, therefore, eligible for resource family care payment, on behalf of the child in his or her care, based on the initial assessment, until the Home Study is completed.",
+    "citation": "CP&P-IV-B-2-125 (rev. 8.31.2020), Key Terms and Presumptive Eligibility 3(b)-(d)",
+    "source_url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-125.pdf",
+    "notes": "Exception: CP&P-IV-A-11-200 E: 'Undocumented immigrants cannot be paid a resource or adoption subsidy until they have obtained an Individual Taxpayer Identification Number (ITIN) from the IRS. No subsidy shall be paid or owed to caregivers unable to obtain an ITIN.' So the 'every kin caregiver' test is not met for undocumented kin without an ITIN, and no back pay is owed to them. Older overview policy CP&P-IV-D-1-100 J says kin receive resource care benefits 'if the home meets resource home licensing standards and a license is issued', which reads as license-first but cross-refers to the presumptive eligibility policy. Start date (placement date vs. packet approval date) is not explicit."
+  },
+  "recent_or_pending_changes": "A new chapter, N.J.A.C. 3A:51A Manual of Requirements for Kinship Resource Family Providers, took effect January 20, 2026 (proposed as PRN 2025-105, 57 N.J.R. 1750, comment period Aug-Oct 2025). It creates kin-specific licensing standards, issues the license for the identified kin child(ren), carries forward approval to care for a child before licensure, and omits the legal-residency documentation item found in the general chapter. The general chapter N.J.A.C. 3A:51 posted online shows an expiry of July 13, 2026; I could not confirm its readoption. CP&P policies on kin placement (2019-2021) have not been revised to reflect chapter 51A.",
+  "confidence": "medium",
+  "open_questions": "Whether presumptive eligibility payments are back-dated to the placement date; current board rate table; whether CP&P-IV-A-11-200 (manager approval and waiver for undocumented kin) and CP&P-IV-B-2-125 are being rewritten for chapter 51A; readoption status of N.J.A.C. 3A:51; current forms (CP&P 4-10, 4-11, 5-2, 4-19) were not available to read. The dcfpolicy.nj.gov index page would not render for an automated browser, so policies were found by issuance number; other relevant issuances may exist. The N.J.S.A. 30:4C-12.1 starting address was a Justia copy and was not used.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $9,466,442, FFP $4,733,223; IV-E GAP caseload 766.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Ohio",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+      "what": "Rule on PCSA and PCPA approval of placements with relative and nonrelative substitute caregivers (the governing placement rule for uncertified kin)",
+      "citation": "Ohio Adm.Code 5180:2-42-18 (formerly 5101:2-42-18)",
+      "effective_or_revision_date": "Effective July 1, 2021; page last updated November 30, 2026; five-year review date 12/28/2026"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:3-13-18.2",
+      "what": "Kinship support program rule (eligibility, six-month limit, when foster care maintenance starts for kin who become certified)",
+      "citation": "Ohio Adm.Code 5180:3-13-18.2 (formerly 5101:2-42-18.2)",
+      "effective_or_revision_date": "Effective October 3, 2025; page last updated September 18, 2026"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/chapter-5180",
+      "what": "Revised Code chapter 5180: kinship caregiver definition (5180.50), kinship support program (5180.53 to 5180.536), foster care maintenance for certified kinship caregivers (5180.57)",
+      "citation": "R.C. 5180.50, 5180.531, 5180.532, 5180.533, 5180.534, 5180.535, 5180.57 (former R.C. 5101.85, 5101.881 to 5101.889)",
+      "effective_or_revision_date": "Renumbered/amended by H.B. 96, effective September 30, 2025"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5103.0329",
+      "what": "Waiver of non-safety standards for kinship caregivers seeking foster home certification",
+      "citation": "R.C. 5103.0329",
+      "effective_or_revision_date": "Effective September 30, 2025"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5153.161",
+      "what": "Definition of qualified nonrelative; places where a PCSA may provide care",
+      "citation": "R.C. 5153.161",
+      "effective_or_revision_date": "Effective October 3, 2023"
+    },
+    {
+      "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/FCL156KSPCostofLivingAdjustment2024.pdf",
+      "what": "Families and Children Letter #156: Kinship Support Program cost-of-living adjustment for 2024",
+      "citation": "FCL #156",
+      "effective_or_revision_date": "December 13, 2023 (rate effective January 1, 2024)"
+    },
+    {
+      "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/OFC/ProtectOHIO%20Kinship%20Supports%20Intervention%20Manual%20122921.pdf",
+      "what": "ProtectOHIO Kinship Supports Intervention Manual (starting address; downloaded but it is a practice manual for a county intervention, not placement or payment policy, and was not relied on)",
+      "citation": "",
+      "effective_or_revision_date": "12/29/2021"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The placement rule lists what the agency must collect and check before (or, in an emergency, within five business days after) placing a child with an uncertified relative or qualified nonrelative. It does not mention citizenship or immigration status. It does require a Social Security number for the prospective caregiver and all household members as 'identifying information', alongside fingerprint-based BCI/FBI checks for all adults. Nothing in the rule says status cannot be a barrier, and nothing says what happens if a household member has no SSN.",
+    "quote": "Collect identifying information (first name, last name, maiden name, aliases, social security number, address, telephone number, place of employment) on the prospective caregiver and all household members.",
+    "citation": "Ohio Adm.Code 5180:2-42-18(B)(1)",
+    "source_url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+    "notes": "SSN is collected as general identifying information for every household member, not expressly limited to background checks. I could not read the assessment form the rule requires (JFS 01447, Assessment of Relative or Nonrelative Substitute Caregiver, and JFS 01447-I instructions): the old forms address now redirects to a FormsCentral site that requires a log-in, and emanuals.jfs.ohio.gov reset the connection / returned 503. The 'not_asked' status therefore rests on the rule text alone."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Approval of an uncertified kin placement turns on background checks, SACWIS abuse/neglect history, and a home safety check (cleanliness, hazards, storage of dangerous materials, heat/light/ventilation, plumbing, smoke alarm on each level, weapons storage, adequacy of each child's bedding, access to a telephone), plus the caregiver's ability and willingness to provide care. The rule sets no income level, bedroom count, square footage or capacity limit. Place of employment is collected as identifying information only.",
+    "quote": "Adequacy of each child's bedding and appropriateness to his or her needs.",
+    "citation": "Ohio Adm.Code 5180:2-42-18(B)(6)(h); see also (B)(6)(a)-(i) and (B)(9)",
+    "source_url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+    "notes": "JFS 01447 form not readable (see above), so I cannot rule out that the form asks about income or sleeping space in more detail. The rule requires the agency to tell kin how foster certification requirements 'differ from the requirements for approval as a relative or nonrelative substitute caregiver', which confirms licensed-home standards do not apply to uncertified kin."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Kinship Support Program (KSP): statutory base of $10.20 per child per day, increased each January 1 by the cost-of-living adjustment; $12.10 per child per day effective January 1, 2024 (latest official figure found; 2025 and 2026 adjusted amounts not located). Paid for no more than six months from the placement date. Foster care per diem for certified homes is set by each custodial agency and was not looked up.",
+    "what_if_kin_cannot_be_licensed": "KSP stops six months after placement. After that an uncertified kin caregiver of a child in agency custody receives no state foster payment; the placement rule directs agencies to explain Ohio Works First (TANF) child-only assistance and Medicaid. Kin may ask the recommending agency to seek a waiver of non-safety certification standards (R.C. 5103.0329).",
+    "detail": "Kin caregivers without foster home certification who have a child in PCSA (or Title IV-E agency) custody placed with them receive the KSP daily payment, which is lower than the foster care rate and time-limited. Once certified, a kinship caregiver is paid foster care maintenance at the rate the agency would pay a non-kin foster home, but only from the certification date forward (no back pay to the placement date).",
+    "quote": "If a kinship caregiver becomes a certified foster caregiver pursuant to Chapters 5180:2-5 and 5180:2-7 of the Administrative Code, or the equivalent in another state, after the child was placed with the kinship caregiver, the PCSA or other Title IV-E agency is to pay FCM effective the date the kinship caregiver becomes certified as a foster caregiver.",
+    "citation": "Ohio Adm.Code 5180:3-13-18.2(I); R.C. 5180.532, 5180.533, 5180.534, 5180.535, 5180.57",
+    "source_url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:3-13-18.2",
+    "notes": "R.C. 5180.534: 'Kinship support program payments shall be made to kinship caregivers for not more than six months after the date of placement of a child with the kinship caregiver.' R.C. 5180.533 makes payments subject to 'the extent funds are available'. The KSP rule also ends payment if the home assessment under 5180:2-42-18 is denied."
+  },
+  "recent_or_pending_changes": "H.B. 96 (effective September 30, 2025) moved the kinship statutes from R.C. chapter 5101 to chapter 5180 (Department of Children and Youth); the batch's starting address for R.C. 5101.85 now returns 'Number Not Found' (now R.C. 5180.50). The KSP rule was reissued as Adm.Code 5180:3-13-18.2 effective October 3, 2025, as part of a new chapter 5180:3-13 that is replacing chapter 5180:2-42 rule by rule. The placement rule 5180:2-42-18 has not yet been moved and reaches its five-year review date on 12/28/2026, so a rewritten version may be imminent.",
+  "confidence": "medium",
+  "open_questions": "Content of form JFS 01447 / 01447-I (could not be read without logging in). Current (2026) KSP daily amount after cost-of-living adjustments. Whether a replacement for rule 5180:2-42-18 has been filed for early 2027.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: full plan approval (footnote 4), effective 4/1/20 & 7/1/22; total KNP claims $8,568,258 total computable, $4,284,131 FFP.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective `1/1/2023; agency GAP total computable $3,215,166, FFP $2,076,997; IV-E GAP caseload 436.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}
