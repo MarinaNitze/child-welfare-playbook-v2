@@ -3,7 +3,6 @@ _tmp/
 .DS_Store
 node_modules/
 .vscode/
-package-lock.json
 .env
 .cache
 
