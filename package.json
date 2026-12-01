@@ -19,13 +19,13 @@
     "js-yaml": "^4.1.0",
     "markdown-it": "^14.1.0",
     "markdown-it-attrs": "^4.3.1",
-    "remove-markdown": "^0.6.2"
+    "remove-markdown": "^0.8.2"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.1",
     "clean-css": "^5.3.3",
-    "eleventy-auto-cache-buster": "^0.8.1",
+    "eleventy-auto-cache-buster": "^0.9.2",
     "eleventy-plugin-svg-sprite": "^2.4.5",
     "http-server": "^14.1.1",
     "linkinator": "^8.1.0",
