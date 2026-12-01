@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Kansas",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Pages/Adam-Walsh-Legislation.aspx",
+      "what": "DCF page 'Adam Walsh Child Protection and Safety Act of 2006 Central Registry Requests' - section 'Child Welfare Record Request: Out of State Child Welfare Agencies' plus general registry fee/submission rules",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Documents/OBI_1011_CAN_ROI.pdf",
+      "what": "Child Abuse and Neglect Central Registry Release of Information form (linked from the page as 'Registry Release Form')",
+      "form_number_and_revision_date": "OBI 1011, 9/2018"
+    },
+    {
+      "url": "https://wkrp.dcf.ks.gov/WKRP_Public_Portal/",
+      "what": "Kansas Abuse and Neglect Central Registries Portal entry page (starting URL). Shows only a confidentiality acknowledgement; not referenced by the Adam Walsh page",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "unknown",
+    "portal_requires_account_registration": "unknown",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Emailed or mailed to the requester (the OBI 1011 form offers 'Encrypted email' or 'Postal Mail'). For letterhead requests from state agencies the return method is not stated.",
+    "notes": "State child welfare agencies: written request on state agency letterhead, emailed (subject line 'Out-of-State Child Welfare'), faxed or mailed. Private agencies fall under the general process: signed OBI 1011 release plus $10 fee, email preferred, fax accepted; check/money order payments must go by mail. A separate DCF 'Central Registries Portal' (WKRP) exists, but the Adam Walsh page does not direct out-of-state agencies to it and I did not go past its acknowledgement screen."
+  },
+  "where_requests_go": {
+    "destination": "DCF.CentralRegistry@ks.gov (subject line: Out-of-State Child Welfare); Fax 785.296.8609; DCF Child Abuse/Neglect Central Registry, P.O. Box 2637, Topeka, KS 66601",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "$0 for state government agencies; $10 per release form for private agencies",
+    "who_is_exempt": "Any state government agency. State contracting and sub-contracting agencies are not exempt, so private licensed partners pay $10 per release form.",
+    "evidence_quote": "State child welfare agencies making such requests are not required to submit a signed release form or a processing fee. ... No fee for any state government agency (state contracting and sub-contracting agencies not included). $10 per release form for private agencies and general public."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "Requests from state child welfare agencies should be submitted in writing on state agency letterhead. For each subject, please include full name, aliases, gender, DOB and SSN."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "State child welfare agencies making such requests are not required to submit a signed release form or a processing fee. ... Central Registry requests from the public or private agencies provided for under the 2006 Adam Walsh legislation will not be granted without a signed release."
+  },
+  "other_requirements": "State agency letterhead; for each subject full name, aliases, gender, DOB and SSN. Private agencies instead send form OBI 1011 signed by the applicant (no blanks - use N/A; 'printing legibly in ink'; no notary or witness block on the form) with the $10 fee or online payment receipt.",
+  "stated_response_time": "Not stated",
+  "confidence": "high",
+  "open_questions": "The consent answers above describe state child welfare agencies. A licensed private partner agency is treated as a private agency: signed release (OBI 1011) required and $10 fee. Role of the WKRP public portal for out-of-state requesters not confirmed. Response time not published."
+}

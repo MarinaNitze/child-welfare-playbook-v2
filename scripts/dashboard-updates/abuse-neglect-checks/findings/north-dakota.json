@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "North Dakota",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00433.pdf",
+      "what": "Request form: Child Abuse and Neglect Background Inquiry (has 'Foster Parent Licensing' and 'Adoption Study' purpose boxes)",
+      "form_number_and_revision_date": "SFN 433 (12-2022)"
+    },
+    {
+      "url": "https://www.hhs.nd.gov/providers/criminal-background-checks/out-state-registry-checks",
+      "what": "ND HHS 'Out of State Registry Checks' page, section 'Interstate Child Abuse and Neglect (CAN) Registry Check' (written for out-of-state child care facilities, but points to the same SFN 433 form)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Not stated outright. The state office completes Part IV of the same form ('State Office Use Only'); the form asks the requesting agency for 'Email Address and/or Fax Number', which implies return by email or fax.",
+    "notes": "Web page: 'Requestors complete SFN433 and submit to Children and Family Services via email or fax to make a request.' The form's last block lists a mailing address, phone, email and fax under 'Submit the completed form to:'. Form states 'A photocopy of this authorization is as effective as the original.' ND HHS moved its own (in-state) background checks to the ND Gateway Portal on 3 Nov 2025, but the out-of-state registry page still directs requestors to SFN 433 by email/fax."
+  },
+  "where_requests_go": {
+    "destination": "Children and Family Services, 600 East Boulevard Avenue, Dept. 325, Bismarck, ND 58505; email cfs_cani@nd.gov (as printed on form SFN 433) / dhscfs_cani@nd.gov (as printed on the HHS web page); fax 701-328-3538; phone 701-328-2316",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The form and the web page print two different email addresses (cfs_cani@nd.gov vs dhscfs_cani@nd.gov). Could not confirm which is current or whether both work."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none",
+    "who_is_exempt": "n/a (no fee listed for anyone)",
+    "evidence_quote": "Fees: NA"
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Applicant's own physical signature or a PKI e-signature (DocuSign/VeriSign type); no notary or witness block on the form.",
+    "evidence_quote": "This document must be physically signed by the applicant or signed with a Public Key Infrastructure (like VeriSign or DocuSign). A typed signature is not accepted."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I grant permission to the Department of Health and Human Services and its authorized agents (Human Service Zones) to conduct a search of my name on the North Dakota Child Abuse/Neglect Information Index and to disclose the results of the search to the agency/organization indicated on this form."
+  },
+  "other_requirements": "Subject must list birth name, aliases and other married names used in the last ten years (or tick 'no additional names'), current physical address and last North Dakota address. SSN is voluntary. Two subject signature lines: (a) consent to search and disclose result, (b) optional authorization to disclose underlying records. Consent is valid 90 days from signature. Only one purpose box may be ticked. Result covers only the state Index, not tribal registries; names stay on the Index 10 years.",
+  "stated_response_time": "unknown (none stated on form or web page)",
+  "confidence": "high",
+  "open_questions": "Which email address is current (form and web page differ). How results are sent back is not stated explicitly. The web page is addressed to out-of-state child care facilities; no separate page for foster/adoptive requests was found, but SFN 433 itself lists Foster Parent Licensing and Adoption Study as purposes."
+}

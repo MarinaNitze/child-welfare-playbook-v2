@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Tennessee",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.tn.gov/dcs/public-records-requests/child-protective-services-history-check.html",
+      "what": "Current DCS page 'Child Protective Services History Check Request' (the old /dcs/program-areas/qi/cps-history.html is 404; /dcs/i-want-to/request-a-cps-history-check.html redirects here). Section 'For Out-of-State Requests - Requests made per Adam Walsh Child Protection and Safety Act of 2006'",
+      "form_number_and_revision_date": "n/a (web page)"
+    },
+    {
+      "url": "https://www.tn.gov/content/dam/tn/dcs/documents/quality_improvement/cps/0741.docx",
+      "what": "Form 'Tennessee Department of Children's Services Database Search Results' (Word request/results form)",
+      "form_number_and_revision_date": "CS-0741 Rev. 9/19 (RDA 2993)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Not stated explicitly. DCS completes the 'Section below to be completed by DCS ONLY' results block on the same Word form 0741; the form collects the requester's email, fax and address (email return is implied by the email-only process).",
+    "notes": "Email is the only method given. Form 0741 must be typewritten and sent as a Word file (not PDF); every attachment must be a separate document, not one combined PDF; one submission per applicant. Email subject line must say 'Out of State Request' plus the applicant's first initial and last name."
+  },
+  "where_requests_go": {
+    "destination": "EI_DCS_CPS_CentralRegistryCheck@tn.gov",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox for out-of-state foster and adoption clearances (Adam Walsh), Family First requests and open-investigation requests. Out-of-state DAYCARE requests go to a different mailbox (CPS.Background.Check@tn.gov); in-state providers use EI-DCS-Provider.Backgroundcheck@tn.gov."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none stated",
+    "who_is_exempt": "n/a - no fee or payment is mentioned on the DCS page or on form 0741",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Form 0741 has no signature, notary or witness block at all. The subject's consent is shown by attaching the requesting agency's own signed authorization-to-release form.",
+    "evidence_quote": "A copy of the person’s signed “authorization to release information” specifically stating information is to be shared from the Tennessee Department of Children’s Services with your agency. NOTE: This is NOT a TN form."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "A copy of the person’s signed “authorization to release information” specifically stating information is to be shared from the Tennessee Department of Children’s Services with your agency."
+  },
+  "other_requirements": "For each applicant send: (1) form 0741 typewritten in Word format with 'Reason for Search Request' set to Adam Walsh (page spells it 'Adam Welsh'; the form's dropdown reads 'Adam Walsh'); (2) a cover letter (notice) on agency letterhead stating the reason for the central registry search; (3) copy of current agency license if a CPA/private adoption agency, or proof of approval as a home study writer for independent home study writers; (4) the person's signed authorization to release information (agency's own form, naming TN DCS as releasing to the agency). Form asks for full name with maiden/alias/alternate last names, address, phone, SSN, DOB, and has a 'Release on file with Agency: Yes/No' dropdown. Requests only from persons completing foster home studies or similar authorized persons.",
+  "stated_response_time": "Not stated. Form 0741 results block includes: 'DCS was unable to complete your request at this time. Final results may take 30-60 days.'",
+  "confidence": "high",
+  "open_questions": "Fee recorded as 'no' because nothing on the page or form mentions a fee; not affirmatively stated. How results are returned is not spelled out. The form has a 'Release on file with Agency' Yes/No field, but the Adam Walsh instructions still require the signed release to be attached, so attestation alone was not recorded as sufficient."
+}

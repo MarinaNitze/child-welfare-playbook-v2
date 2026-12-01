@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Illinois",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dcfs.illinois.gov/for-providers/background-checks/background-checks-for-staff-and-contractors-not-licensed-by-dcfs.html",
+      "what": "DCFS page 'Background Checks for Staff and Contractors not Licensed by DCFS': says CFS 689 is used for 'Out of state placements, foster care, adoptions' and that these are also called Adam Walsh checks",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-600/cfs-689-authorization-for-background-check-for-programs-not-licensed-by-dcfs-fillable.pdf",
+      "what": "CFS 689 Authorization for Background Check, Child Abuse and Neglect Tracking System (CANTS), For Programs NOT Licensed by DCFS (the request form)",
+      "form_number_and_revision_date": "CFS 689, Rev 7/2012 (PDF file modified 2025-04-08)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/for-providers/background-checks.html",
+      "what": "DCFS Background Checks landing page",
+      "form_number_and_revision_date": "n/a"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Returned to the 'submitting agency' block on the form (agency fax number, email address and postal address are all collected); the exact channel is not stated",
+    "notes": "No separate process for out-of-state child welfare agencies: they use the general CFS 689 process, which the DCFS page says covers 'Out of state placements, foster care, adoptions.' The form says 'Submit by mail OR fax OR email'; the web page lists only fax and email. Handwritten or digital applicant signature accepted."
+  },
+  "where_requests_go": {
+    "destination": "Email DCFS.689Background@illinois.gov (per web page) / CFS689Background@illinois.gov (per form); fax 217-782-3991; mail Department of Children and Family Services, 406 E. Monroe - Station # 30, Springfield, IL 62701",
+    "kind": "general_mailbox_or_portal",
+    "notes": "DISCREPANCY: the web page gives DCFS.689Background@illinois.gov while the form (Rev 7/2012) prints CFS689Background@illinois.gov. The web page is the more recently maintained source. Questions: State Central Register Production Control Unit, 217-557-0758."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "none stated",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee or payment is mentioned on the CFS 689 form or on the DCFS web page; the form is submitted by fax or email with no payment instructions."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Only the applicant's signature and date; no notary block or witness line on the form.",
+    "evidence_quote": "The form must be signed (handwritten signature or digitally) by the applicant."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I hereby authorize the Illinois Department of Children and Family Services to conduct a search of the Child Abuse and Neglect Tracking system (CANTS) to determine whether I have been a perpetrator of an indicated incident of child abuse and/or neglect or involved in a pending investigation."
+  },
+  "other_requirements": "Subject's name, date of birth, gender, race, current address, maiden/other names. If currently out of state: ALL Illinois addresses where the person lived, with dates (not limited to 5 years); if currently in Illinois: all addresses for the past five years. 'Submitting agency' block (agency name, contact person, address, fax, email) must be completed fully ('Please type, use bold letters or label') so results reach the right agency. No SSN requested. Check covers indicated findings and pending investigations.",
+  "stated_response_time": "unknown (none stated on the form or page)",
+  "confidence": "high",
+  "open_questions": "Which of the two email addresses is live (page vs. form differ by 'DCFS.' vs 'CFS' prefix). Fee is not mentioned anywhere (appears to be free but not stated). Response time and return channel not stated. Older URLs for this page (about-us/... and background-checks-for-unlicensed-providers) now return 404 after a 2026 site reorganisation."
+}

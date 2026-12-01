@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Iowa",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://hhs.iowa.gov/family-community/abuse-registry",
+      "what": "Iowa HHS 'Abuse Registry' page (page dated November 2026): state agencies or their contractors use the Request for Child and Dependent Adult Abuse Information form; send by mail, fax or email; processing time",
+      "form_number_and_revision_date": "n/a (page calls the form '460-0643', apparently a typo for 470-0643)"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/4596/download",
+      "what": "Request for Child and Dependent Adult Abuse Information (Word .doc; the request form for agencies with authorized access)",
+      "form_number_and_revision_date": "470-0643 (Rev. 06/25)"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/5037/download",
+      "what": "Authorization for Release of Child and Dependent Adult Abuse Information (used when the requester has no independent access under Iowa law; subject signs)",
+      "form_number_and_revision_date": "470-3301 (Rev. 12/24)"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/code/235A.15.pdf",
+      "what": "Iowa Code 235A.15(2)(e)(5): access for 'a public or licensed child-placing agency of another state responsible for an adoptive or foster care preplacement or placement evaluation'",
+      "form_number_and_revision_date": "Iowa Code 2026"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "By the requester's chosen method ticked on the form: postal address, fax, or email",
+    "notes": "No separate out-of-state foster/adoptive process is published; the Abuse Registry page tells 'State Agencies or those contracted with the State Agency' to use form 470-0643 (its examples are about child care checks). The form is for 'Persons for agencies with authorized access'; Iowa Code 235A.15 gives that access to public or licensed child-placing agencies of another state doing foster/adoptive evaluations."
+  },
+  "where_requests_go": {
+    "destination": "iowaabuseregistry@hhs.iowa.gov ; fax (515) 564-4112 ; mail Iowa Department of Health and Human Services, FWBP/CPS/Operations/Registry, 321 E. 12th Street, Des Moines, IA 50319",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Central Abuse Registry phone 515-362-7404."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "none stated",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee or payment is mentioned on form 470-0643, form 470-3301 or the Abuse Registry page (the same page does state a fee for the separate criminal history check)."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Form 470-0643 carries only the requester's signature; no notary block or witness line (same for 470-3301, which adds the subject's signature).",
+    "evidence_quote": "Any forms lacking required signatures will be returned, unprocessed."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I have read and understand the legal provisions for handling child or dependent adult abuse information which is printed on the second page of this form. I understand that this request will not be approved unless I have authorized access."
+  },
+  "other_requirements": "On 470-0643 the requester (not the subject) signs, and must state the agency name, relationship to the person, purpose for request, and 'the Iowa Code section that allows access to the child or dependent adult abuse information requested' (for out-of-state foster/adoptive agencies this appears to be 235A.15(2)(e)(5)). Subject details: name, county, birth date, Social Security number, address, maiden/previous/alias names; several people can be listed on one form. Tick 'Child abuse request'. A dependent adult abuse check additionally needs form 470-3301 signed by the subject. Requesters without independent access must use 470-3301 (subject's signature required, one form per person). Redissemination limits apply.",
+  "stated_response_time": "5-10 business days on average (page also posts the receipt date currently being processed: 'forms received on November 25, 2026' as of 2026-12-01)",
+  "confidence": "medium",
+  "open_questions": "The Abuse Registry page does not mention foster/adoptive or Adam Walsh requests by name; that out-of-state child welfare agencies use 470-0643 (no subject signature) rather than 470-3301 (subject signature) is inferred from the page's 'State Agencies or those contracted' wording plus Iowa Code 235A.15, not stated outright. A private licensed agency may be asked for 470-3301 instead. No fee is stated anywhere (not confirmed as free)."
+}

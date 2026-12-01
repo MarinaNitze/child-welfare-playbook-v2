@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Kentucky",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dcbs/Pages/walsh.aspx",
+      "what": "CHFS/DCBS page 'Adam Walsh Requirements and Forms' - 'Out of State Agencies' paragraph",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://kog.chfs.ky.gov/home/",
+      "what": "Kentucky Online Gateway; now redirects to KYID (https://kyid.ky.gov/). The application itself is at https://prd.webapps.chfs.ky.gov/can/ and redirects to the KYID sign-in",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dcbs/dafm/Documents/DPP-157%2010-2024.pdf",
+      "what": "DPP-157 Background Check Request for Adolescent or Cabinet Exempt Household Members or Individuals Not Enrolled in KARES (has an 'Out of State Check' box, applicant signature and witness signature lines)",
+      "form_number_and_revision_date": "DPP-157, 10/24"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-5-2.aspx",
+      "what": "Standards of Practice Manual C9.5.2 'Child Abuse/Neglect Central Registry Requests from Another State' (effective 11/18/2015 - older than the portal instruction)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dcbs/dcc/Pages/nationalbackgroundcheck.aspx",
+      "what": "Division of Child Care page describing the same 'CAN and Adam Walsh Verification' application for other states' child care agencies ($10 fee, results viewed in KYID) - child care context, not foster/adoptive",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "Not stated for foster/adoptive requests. The Division of Child Care page says, for child care agencies using the same application, that the requester gets a system-generated email and views results by logging into KYID.",
+    "notes": "The current Adam Walsh page says out-of-state agencies 'must' use the CAN and Adam Walsh Verification application via KOG/KYID. The 2015 manual section C9.5.2 still describes the old route (DPP-157 faxed to Records Management at 502-564-9554); the DPP-157 10/24 form also lists email CHFSDCBS.RMS@ky.gov and a mailing address. Whether those are still accepted from out-of-state agencies is not confirmed. I did not create an account, so the inside of the application was not seen."
+  },
+  "where_requests_go": {
+    "destination": "CAN and Adam Walsh Verification application via Kentucky Online Gateway / KYID: https://kog.chfs.ky.gov/home/ (redirects to https://kyid.ky.gov/). Help: Records Management, CHFSDCBS.RMS@ky.gov, 502-564-3834",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Records Management Section, 275 E. Main St., 3E-G, Frankfort, KY 40621"
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "unknown ($10 is charged in the same application for child care CAN checks)",
+    "who_is_exempt": "unknown",
+    "evidence_quote": "There are no fee requirements for the other states requesting a Kentucky CA/N check. [SOP C9.5.2, effective 11/18/2015] ... Submit the CAN application along with a $10 processing fee using a credit/debit card. [Division of Child Care page, child care requests]"
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "The DPP-157 (10/24) has no notary block but has a 'Signature of witness' line under the applicant's signature. Not confirmed whether the portal asks for this form.",
+    "evidence_quote": "Signature of the individual (or parent/guardian of household member age 12-17) requesting the check (date)* ... Signature of witness (date)"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "unknown",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "Out of state agencies seeking to complete an Adam Walsh check for an individual who previously resided in Kentucky must submit this check through the CAN and Adam Walsh Verification application, which is accessed through the Kentucky Online Gateway (KOG) portal."
+  },
+  "other_requirements": "Requester needs a KOG/KYID account ('log in to your account ... or click \"Create New Account\"'). DPP-157 asks for addresses for the last five years and states the applicant's authorization expires in 60 days.",
+  "stated_response_time": "Not stated",
+  "confidence": "low",
+  "open_questions": "Only the channel (portal with account) is confirmed. What the portal asks for (signed consent/DPP-157 upload, witness, ID), whether a fee is charged to out-of-state child welfare agencies, how results come back and the turnaround could not be confirmed without logging in; no official user guide for out-of-state foster/adoptive requesters was found on chfs.ky.gov. A Kentucky CAN User Guide (9/2025) exists on an Arkansas state site but that host was not reachable from this session and it is not a Kentucky source. Official sources conflict on fee: 2015 SOP says no fee for other states; the child care page says $10 in the same application."
+}

@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Utah",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dcfs.utah.gov/wp-content/uploads/CHILD-ABUSE-CHECK-CONSENT-FORM-November-2025.pdf",
+      "what": "Current 'Authorization and Consent to Release Information - Utah Child Abuse Central Registry Request' form, linked as 'Child abuse registry request form' on the DCFS records page; has the reason box 'Out of State Foster Care/Out of State Adoption/ICPC (Adam Walsh Act 42 USC § 671)'",
+      "form_number_and_revision_date": "no form number; November 2025"
+    },
+    {
+      "url": "https://dcfs.utah.gov/resources/records-request/",
+      "what": "DCFS 'Records request & forms' page, which links the current form under 'Client & provider forms'",
+      "form_number_and_revision_date": "n/a (web page)"
+    },
+    {
+      "url": "https://dcfs.utah.gov/wp-content/uploads/CHILD-ABUSE-CHECK-CONSENT-FORM-July-2022.pdf",
+      "what": "Starting-address form, now superseded (it listed a fax option and said digital signatures would not be accepted)",
+      "form_number_and_revision_date": "July 2022 (obsolete)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "On the same form (DCFS completes the results block). Sent to the applicant only unless the 'Return to a 3rd Party' section is completed with an individual/agency name and an email address or mailing address.",
+    "notes": "Email is the preferred method; mail is the alternative. The November 2025 form dropped the fax option that was on the July 2022 form. A handwritten or digitally verified signature is accepted (typed names or unverified digital signatures are not), so a scanned copy can be emailed."
+  },
+  "where_requests_go": {
+    "destination": "Email (preferred): dcfscentralregistry@utah.gov. Mail: Division of Child & Family Services, Attn: Child Abuse Background Screening, 195 N 1950 W, Salt Lake City, UT 84116",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Form lists contact people for questions (Angelita Florez 801-540-0833; Sarena Thomas 385-226-1545) but requests go to the unit mailbox."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none stated",
+    "who_is_exempt": "n/a - no fee or payment is mentioned on the form or the DCFS page",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "No notary or witness; identity is verified by a copy of a current photo ID submitted with the form.",
+    "evidence_quote": "Submit form with a LEGIBLE and CURRENT copy of one of the following photo identifications: a. Valid Driver License b. State Identification Card c. Passport"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "THIS REQUEST CANNOT BE PROCESSED WITHOUT A SIGNATURE OF THE PERSON BEING CHECKED [...] Handwritten or Digitally Verified Signature of Applicant: (Typed names or unverified digital signatures will not be accepted)"
+  },
+  "other_requirements": "Print legibly or type. Copy of a current, legible driver license, state ID card or passport (expired or illegible ID is a listed reason for rejection). Exactly one 'Reason for Request' must be selected. Full middle name, former names/aliases, DOB, SSN, phone, email, current address. Use the current form version: 'Previous versions of this form are obsolete and may not be accepted.'",
+  "stated_response_time": "Not stated",
+  "confidence": "high",
+  "open_questions": "Fee recorded as 'no' because no fee is mentioned anywhere on the form or page; not affirmatively stated. Processing time is not stated. What counts as a 'digitally verified' signature is not defined. The starting-address July 2022 form is still online but obsolete."
+}

@@ -1,0 +1,81 @@
+{
+  "jurisdiction": "South Carolina",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dss.sc.gov/about/child-abuseneglect-registry-checks/",
+      "what": "DSS 'Child Abuse/Neglect Registry Checks' page describing the Online Central Registry and Database System, linking the two guides below",
+      "form_number_and_revision_date": "n/a (web page)"
+    },
+    {
+      "url": "https://providerportal.dss.sc.gov/#/login",
+      "what": "DSS Provider Portal landing page (rendered with a browser): account creation for Child Welfare Providers and the no-login 'Central Registry (One Time Request)'",
+      "form_number_and_revision_date": "n/a (portal)"
+    },
+    {
+      "url": "https://dss.sc.gov/media/wpvl5f1f/dss-resource-2978-central-registry-provider-portal-account-guide-72226.pdf",
+      "what": "Provider Portal Account Guide ('Creating an Account', incl. section 4 'Submit a Request as a Child Welfare Provider')",
+      "form_number_and_revision_date": "DSS Resource 2978 (7/22/2026)"
+    },
+    {
+      "url": "https://dss.sc.gov/media/sqihw0ys/dss-resource-2979-central-registry-one-time-request-72226.pdf",
+      "what": "Guide 'Submitting a Central Registry One-Time Request'",
+      "form_number_and_revision_date": "DSS Resource 2979 (7/22/2026)"
+    },
+    {
+      "url": "https://dss.sc.gov/media/ffyjcrxj/dss-form-3072-91925.pdf",
+      "what": "Paper form 'Request for Central Registry and/or Child Abuse Record Check' (version linked from the DSS forms-by-number page)",
+      "form_number_and_revision_date": "DSS Form 3072 (9/19/25)"
+    },
+    {
+      "url": "https://dss.sc.gov/media/fz1blqji/central-registry-sfy2024-2025.pdf",
+      "what": "DSS Central Registry request statistics SFY 2024-25 with fee categories; says DSS serves statewide and out-of-state requests",
+      "form_number_and_revision_date": "Sept 2025"
+    },
+    {
+      "url": "https://dss.sc.gov/child-well-being/out-of-state-records-request/",
+      "what": "'Out-of-State Records Request' page - covers child welfare case RECORDS for other states' agencies (letterhead request emailed to CWSrecordsrequest@dss.sc.gov), not registry checks",
+      "form_number_and_revision_date": "n/a"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "A separate results letter (no longer on Form 3072) returned by email, to the portal user account, or by mail, depending on the delivery method chosen / route used.",
+    "notes": "South Carolina publishes no separate process for out-of-state child welfare agencies; the general Central Registry process applies. Routes: (a) Provider Portal 'One Time Request' - no login, electronic only, paid by credit card, subject completes and e-signs via emailed secure link; (b) Provider Portal account as a 'Child Welfare Provider' (needs a DSS SSO account and DSS approval; the guide asks for a DSS Foster License Number, so it is unclear whether an out-of-state agency can get one) - account holders can use e-signature or upload a paper Form 3072 with ink signature; (c) mail paper DSS Form 3072 with check/money order and a stamped addressed envelope to the DSS Cashier. Wet ink is required only on the paper form."
+  },
+  "where_requests_go": {
+    "destination": "Portal: https://providerportal.dss.sc.gov/ (Create Central Registry / One Time Request). Mail (Form 3072 with payment): South Carolina Department of Social Services, Attention: Cashier, 1535 Confederate Avenue, P.O. Box 1520, Columbia, SC 29202-1520. Questions (child welfare: adoptions, foster homes): CentralRegistryInfo@dss.sc.gov; form help (803) 898-7318 ext. 4.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "CentralRegistryInfo@dss.sc.gov is given for questions, not as a place to email requests."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$8.00 (Foster Care/Adoption, State Agency, Non-Profit Entity categories); $25.00 for For Profit Entity and Private Adoption Investigation. Portal: credit card via SC.GOV; paper: check or money order only.",
+    "who_is_exempt": "Only child care licensing requests for employment in a child care facility (in SC or another state) are fee-waived; no exemption for out-of-state child welfare or government agencies is stated",
+    "evidence_quote": "Fee note: Fees are waived only for Child Care Licensing requests for employment in a child care facility in South Carolina or another state."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Electronic portal requests: applicant e-signs via secure link; no witness or notary step is described. Paper DSS Form 3072 only: the applicant's signature must be witnessed OR notarized by a person 18 or older (so on the paper route a witness signature is required unless notarized).",
+    "evidence_quote": "Your signature MUST be witnessed or notarized by an individual 18 years of age or older."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "The applicant or staff person will receive a secure email link to complete their information, provide consent, and sign electronically. The secure link is available for 72 hours."
+  },
+  "other_requirements": "Full Social Security number (no X's) and date of birth required; full names, no initials (use NMN/NLN/NA if none); previous addresses for past five years if current address is under five years; place of birth; applicant email. Paper route: do not alter form; include stamped addressed envelope; ink ('original') signature - electronic signatures cannot be used on uploaded paper forms. Portal: paying the invoice does not submit the request; user must return to the portal and select Submit.",
+  "stated_response_time": "Not stated. Form 3072 results section includes an option that 'An additional thirty to sixty days may be required to respond to the request.'",
+  "confidence": "medium",
+  "open_questions": "No official SC source addresses Adam Walsh / out-of-state child welfare agency requests specifically, so which route such an agency is expected to use (one-time request vs. Child Welfare Provider account vs. mailed Form 3072) is not confirmed; in particular whether an out-of-state agency without a DSS Foster License Number can be approved for a portal account. Fee recorded as charged because the only stated waiver is for child care licensing and the fee table has $8 'State Agency' and 'Foster Care/Adoption' categories; a 2012 DSS statistics sheet apparently treated out-of-state requests as a no-fee category, which I could not confirm in current material. No photo ID requirement is stated, but the electronic link's screens could not be viewed without submitting data."
+}

@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Florida",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.myflfamilies.com/public-records/",
+      "what": "Florida DCF 'Records Requests & Public Records' page; pop-up 'Child Abuse History Record Request for Child Placement - Adam Walsh' under 'I Reside Outside of Florida'",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.myflfamilies.com/documents/26356.pdf",
+      "what": "Child Abuse History Record Request for Child Placement - Adam Walsh (request form)",
+      "form_number_and_revision_date": "FAH Form 1651a; no revision date printed (PDF last modified 2025-03-24)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "unknown (not stated; the form collects the requesting agency's fax and email)",
+    "notes": "Dedicated out-of-state foster/adoption process. The form must be submitted by the requesting agency, not the applicant. One applicant per form, one form per attachment, one attachment per email or fax. The web page gives both an email address and a fax number; the form itself says 'Please return to DCF via email'. A different form/mailbox (hqw.cpi.requests@myflfamilies.com) exists for abuse/neglect investigations and ongoing cases - not for licensing."
+  },
+  "where_requests_go": {
+    "destination": "hqw.fs.adamwalsh.requests@myflfamilies.com (Attention: Adam Walsh Record Requests); fax (850) 487-6064; helpline (855) 776-2729",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none",
+    "who_is_exempt": "No fee for anyone.",
+    "evidence_quote": "There is not a fee for an abuse history search from the Florida Department of Children and Families."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "Please complete the form, have it signed by both your agencies representative and the applicant, then return it to us for processing. We do accept electronic signatures and forms with typed information."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "By signing this form, I, as an applicant for child placement and/or adoption, authorize a search for reports of abuse, neglect or abandonment investigated in which my name appears and there were “verified findings” of maltreatment of a child(ren) and I am listed as the “Caregiver Responsible”."
+  },
+  "other_requirements": "Applicant signs the form (electronic signatures accepted; the state does not send a signing link). Requesting agency representative also prints name and signs. Form asks for full SSN, date of birth, race, sex, prior names, current non-Florida address and previous Florida addresses with dates. Form should be typed and legible. Requesting agency may be the adoption agency, foster licensing agency, child placing agency, or the state child welfare agency. No ID is requested.",
+  "stated_response_time": "5 - 10 business days; ask for a status update if 10 days pass.",
+  "confidence": "high",
+  "open_questions": "How results are sent back is not stated. Whether postal mail is accepted is not stated (no mailing address is given for these requests)."
+}

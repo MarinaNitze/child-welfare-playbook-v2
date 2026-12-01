@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Wyoming",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dfs.wyo.gov/about/central-registry/",
+      "what": "DFS Central Registry page: lists a dedicated online application for 'Non-Wyoming Child Protection Agencies ONLY [foster care; adoption; home study; ICPC/ICJ]', fee statement, processing time, contacts",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dfsgovcloud.my.site.com/wydfs/s/dfsapplicantinfo?applicantType=Child%20Protection%20Agency%20Outside%20of%20Wyoming",
+      "what": "The online 'Application for Child & Adult Abuse/Neglect Central Registry Screen' for Child Protection Agencies Outside of Wyoming (first screen with instructions and requester fields)",
+      "form_number_and_revision_date": "online equivalent of paper form SS-26; no revision date shown"
+    },
+    {
+      "url": "https://dfsgovcloud.my.site.com/wydfs/s/",
+      "what": "Central Registry portal main page (status checker using CRSR ID; screen-type list includes 'Child Protection Agency Outside of Wyoming')",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://drive.google.com/file/d/1munQ-O81EWDSTJUBIvXcZ-yYA6AQi-nT/view?usp=drive_link",
+      "what": "DFS 'Online Application Instructions - Screens for Non-Invoiced Employers, Agents, Entities, and Individuals' (linked from the DFS page; describes the 3-step emailed-link process, payment and return of results)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://drive.google.com/file/d/1FhR3d2FHg5c-DaXmtfyfZqU5-UnoUv2Y/view?usp=drive_link",
+      "what": "DFS 'Online Application Instructions - DFS Screens - All Types' (same process for foster care/adoption/home study/ICPC screens, with no payment step) - for comparison",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Electronically: the requester gets an email with a link to retrieve the completed screen. Results showing the applicant IS listed on the Central Registry are sent as hard copy by postal mail.",
+    "notes": "Wyoming has a dedicated online application for non-Wyoming child protection agencies (foster care, adoption, home study, ICPC/ICJ). No account or login: (1) the agency opens the public application, enters the name and email of each person to be screened plus the agency's own details and reason for screen, and submits; (2) each person receives an email with a unique link and one-time passcode and completes the form and Authorization of Release online; (3) the agency receives an email, verifies the applicant's SSN/DOB using its CRSR number, and makes the final submission. Status can be checked on the portal with the CRSR ID and the person's last name. Paper applications are accepted only 'on a limited, emergency basis' by arrangement with centralregistry@wyo.gov."
+  },
+  "where_requests_go": {
+    "destination": "https://dfsgovcloud.my.site.com/wydfs/s/dfsapplicantinfo?applicantType=Child%20Protection%20Agency%20Outside%20of%20Wyoming (main portal: https://dfsgovcloud.my.site.com/wydfs/s/). Questions: centralregistry@wyo.gov; Central Registry Specialists (307) 777-8538 and (307) 777-5894",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Two named Central Registry Specialists are listed for questions, but requests go through the portal and the shared mailbox."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "$10 per screen is the general published fee (plus an online processing fee of $1.50 or 2.49%, whichever is larger)",
+    "who_is_exempt": "Not stated. The DFS page states the $10 fee for Central Registry screens without listing exemptions; DFS's own internal foster/adoption screens have no payment step. Whether the out-of-state child protection agency application ends in a payment step could not be seen without submitting.",
+    "evidence_quote": "Central Registry screens have a fee of $10 per screen. Payment is due at the time of final application submittal online. A minimum processing fee of $1.50 or 2.49%, whichever is larger, will be added to all up-front and invoiced payments made online."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "The requesting agency is told to verify the person's SSN and DOB against a driver's licence or other ID itself.",
+    "evidence_quote": "Verify SSN and DOB with a driver’s license or other means of identification and obtain a copy for your records."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "The applicant (ie person(s) to be screened) will receive an email and a link to complete the Central Registry form and authorization (same as the SS-26) online."
+  },
+  "other_requirements": "The person being screened must have an email address (the agency enters it to trigger the link). Authorization is valid for only sixty (60) days from the date signed. The agency keeps (does not send) a copy of the ID used to verify SSN/DOB. Requester fields: organization/agency, contact person, mailing address, phone, organization email, contact person email, and 'Reason for screen' (options: Foster Care/Adoption, Home Study, ICPC/ICJ, Child Care Subsidy Program, 24 Hour Substitute Care Certification). Applying under the wrong screen type may lead to denial. By submitting electronically the agency agrees to receive results electronically and to abide by confidentiality laws. Screens cover Wyoming only. Fuller CPS history (beyond the registry screen) is a separate request on agency letterhead to DFS-cpsrecords@wyo.gov.",
+  "stated_response_time": "\"CURRENT CENTRAL REGISTRY PROCESSING TIME IS 3-4 BUSINESS DAYS\" (as posted on the DFS page on the check date)",
+  "confidence": "medium",
+  "open_questions": "Whether the $10 fee is actually charged on the out-of-state child protection agency application (the 'instructions' link for that category just points to the application itself; the general instructions show a 'Pay' step, the DFS-internal ones do not). The applicant-side screen (what the Authorization of Release looks like and how it is signed - typed name, checkbox, or drawn signature) is only reachable through the emailed link and was not viewed. The portal page needed a workaround to render in my environment; text was read from the rendered public page only, nothing was entered or submitted."
+}

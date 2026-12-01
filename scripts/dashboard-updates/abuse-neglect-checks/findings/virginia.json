@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Virginia",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.dss.virginia.gov/media/vdss/business-operations/documents/Central_Registry_Form_01.01.2026.pdf",
+      "what": "Central Registry Release of Information Form with instructions (purpose-of-search boxes include 'Adam Walsh Law', 'Adoptive Parent', 'Foster Parent')",
+      "form_number_and_revision_date": "032-02-0151-12-eng (12/25)"
+    },
+    {
+      "url": "https://www.dss.virginia.gov/office-of-background-investigations/",
+      "what": "VDSS Office of Background Investigations (OBI) home page: unit contacts, mailing address, link to OBI Provider Portal and current form",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dss.virginia.gov/office-of-background-investigations/employers-and-individuals/",
+      "what": "OBI page directing employers or individuals needing a central registry search to the OBI Provider Portal",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dss.virginia.gov/office-of-background-investigations/resources/obi-provider-portal/create-a-central-registry-request-crs-user-guide/",
+      "what": "Create A Central Registry Request (CRS) User Guide for the OBI Provider Portal (wet-signature upload vs. electronic submission via emailed link; payment by eCheck/card)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dss.virginia.gov/office-of-background-investigations/resources/obi-provider-portal/",
+      "what": "OBI Provider Portal resources page (says users may also print and complete the paper form)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://centralregistry.dss.virginia.gov/crs/s/?language=en_US",
+      "what": "OBI Provider Portal (login/registration; the page would not render in my environment, so its registration screens were not read)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "yes",
+    "how_results_are_returned": "Paper route: mailed to the agency/individual named in the 'MAIL SEARCH RESULTS TO' block of the form. Portal route: determination letter emailed to the provider's primary contact email and available in the portal.",
+    "notes": "Two routes. (1) Paper: mail the signed form plus payment to OBI; original signature required, no copies. (2) OBI Provider Portal (Salesforce site, username/password after registration): the requester either downloads the CRS form, gets the applicant's wet signature and uploads it, or uses 'Electronic Submission (Recommended)' where the applicant gets a secure email link and signs electronically. There is no separate process for out-of-state child welfare agencies; they use the same form (ticking 'Adam Walsh Law'/'Foster Parent'/'Adoptive Parent') or the same portal. I could not open the portal's registration screen to confirm that an out-of-state agency can self-register; the OBI page says 'If you are an employer or individual needing a central registry search request, please visit the OBI Provider Portal'. 'original_or_wet_ink_document_required' = yes applies to the paper route only."
+  },
+  "where_requests_go": {
+    "destination": "Portal: https://centralregistry.dss.virginia.gov/ ; Mail: Virginia Department of Social Services, Office of Background Investigations, 2nd Floor, 5600 Cox Road, Glen Allen, VA 23060. Questions: crs_operations@dss.virginia.gov, 804-726-7549",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Central Registry Search Unit; the email address is for questions, not for submitting forms."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$12.00 per search",
+    "who_is_exempt": "Only agencies/programs meeting an exception defined in the Code of Virginia; the form states no out-of-state submissions are exempt.",
+    "evidence_quote": "Payment is required with every search form unless your agency/facility or program meets an exception as defined in the Code of Va. No out of state submissions are exempt from payment."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "THE NOTARY REQUIREMENT HAS BEEN REMOVED AND IS NO LONGER NEEDED."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Sign the Central Registry Release of Information Form. Only original signatures will be accepted on the request form. No copies of the form will be accepted."
+  },
+  "other_requirements": "Paper form: print in black ink or type; no strike-outs, correction tape or white-out (form is rejected). Mandatory: full legal first/middle/last name (NMN if no middle name), maiden name, DOB, SSN, current address and ALL prior addresses with start/end dates, plus names and DOBs of current and all previous spouses and all children (including adult, step and foster children). Requester contact e-mail is required. Paper payment only by money order, company/business check or cashier's check payable to Virginia Department of Social Services (no personal checks or cash); portal payment by eCheck or debit/credit card (up to 10 requests per payment). Parent/guardian signature needed for subjects under 18. Electronic signing via emailed link is available only in the portal (user guide: 'The system sends the applicant a secure email link... The applicant completes and electronically signs the application').",
+  "stated_response_time": "unknown (none stated on the form or OBI pages)",
+  "confidence": "medium",
+  "open_questions": "Could not render the portal (centralregistry.dss.virginia.gov) to confirm that out-of-state child welfare agencies can register and which account/agency type they select; OBI pages describe portal users generally as providers, employers and individuals. No published turnaround time. An older VDSS licensing guidance document says requesters may submit copies of the form, which conflicts with the current form's 'no copies' instruction; I followed the current form (12/25)."
+}

@@ -1,0 +1,81 @@
+{
+  "jurisdiction": "Nebraska",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://ecmp.nebraska.gov/DHHS-CR/",
+      "what": "Child/Adult Abuse and Neglect Central Registry portal home page (organization register/login, self-check, continue check, help links)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/Central-Registry-FAQs.aspx",
+      "what": "DHHS Central Registry FAQs: portal vs mail, fees, identity verification, processing times, organization enrollment",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/Central-Registry-Business.aspx",
+      "what": "Central Registry Information for Organizations and Agencies",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://public-dhhs.ne.gov/Forms/DisplayPDF.aspx?item=2975",
+      "what": "Paper Central Registry Check Request form (mail-in alternative), with notary block and payment instructions",
+      "form_number_and_revision_date": "CFS-5 8/2026"
+    },
+    {
+      "url": "https://public-dhhs.ne.gov/Forms/DisplayPDF.aspx?item=3717",
+      "what": "Identity Verification notary form uploaded to a portal request",
+      "form_number_and_revision_date": "CFS-400 Rev. 2/2024"
+    },
+    {
+      "url": "https://dhhs.ne.gov/Child%20Care%20Documents/Central%20Registry%20-%20Fee%20Increase.pdf",
+      "what": "Central Registry Fee Increase FAQ (fee $3.00 to $5.00 effective September 1, 2026)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dhhs.ne.gov/Documents/Completing%20a%20Check-Portal%20Guide.pdf",
+      "what": "'Submitting a Central Registry check on the Central Registry Portal' guide (shows older fee amounts)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "On the portal: the organization sees results in its portal account; the applicant views them with request number and PIN (PDF can be saved/printed). For mailed forms, results appear on the portal if the organization's Portal ID is on the form, otherwise they are returned to the individual's address.",
+    "notes": "No separate out-of-state or foster/adoptive process; the same portal serves all organizations and agencies. The requesting organization must enroll on the portal (each user needs a State of Nebraska user account) and sends the applicant an invitation link; the applicant - who needs no account, only an email address and a self-chosen PIN - enters their own information, verifies identity and submits. Invitations expire after 30 days; a started request must be submitted within 60 days. Mail-in alternative: notarized form CFS-5 with a $5.00 check or money order. Portal should not be used from a mobile device. Applicants with addresses outside the United States must use the paper form."
+  },
+  "where_requests_go": {
+    "destination": "Portal: https://ecmp.nebraska.gov/DHHS-CR/ . Mail-in form CFS-5 with payment: DHHS Accounting, P.O. Box 94906, Lincoln, NE 68509. Questions: dhhs.cfscentralregistry@nebraska.gov, (402) 471-9272.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The email address is for questions only; checks are not accepted by email or fax."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "Portal with online ID verification: $8.00 ($5.00 DHHS fee + $1.50 ID questions + $1.50 payment processing). Portal with uploaded notary form: $6.50 ($5.00 + $1.50 processing). Mail-in: $5.00 per release form. Another $5.00 if a mailed form is returned incomplete.",
+    "who_is_exempt": "None stated; agencies are expressly included. The fee may be paid by the organization or by the applicant.",
+    "evidence_quote": "Anyone requesting a Central Registry check, including individuals, employers, and agencies, will be subject to the updated fee of $5.00. The $1.50 identity verification fee applies only to online requests and is optional."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Portal: online identity verification quiz OR upload of a notarized Identity Verification form (CFS-400); a notarized signature becomes necessary if the quiz is failed, if the requesting organization restricts verification to notary, or if the applicant is under 19 (parent/guardian signs). Mail-in requests always require a notarized signature.",
+    "evidence_quote": "Central Registry checks submitted via the portal have two options for identity verification: Online Identity Verification Correctly answer a number of questions, based on information submitted in the Central Registry check Upload Notarized Signature Print the Notary form when it is presented on the Portal"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "If you are submitting your check to a Business or Organization, then you will be provided with a separate link to begin your Central Registry Check. This link will either be sent to your email address or given to you as a URL."
+  },
+  "other_requirements": "The applicant personally completes the request through the organization's link: full name, DOB, SSN (or 'No SSN'), current address, phone, other names, names and birthdates of their children and children who lived with them, and all previous cities of residence (no time limit); every field must be completed. Notary form and paper-form authorization are valid for 6 months. Organizations are not required to pay the $100 annual Nebraska.gov subscription.",
+  "stated_response_time": "Online submissions: average 5-10 business days. Mailed submissions: allow up to 3 weeks.",
+  "confidence": "high",
+  "open_questions": "No official text addresses out-of-state child welfare agencies specifically, or says whether any government-to-government fee waiver exists; the general process is reported. With the online quiz route the applicant gives consent by completing and submitting the request themself rather than by a drawn signature. The portal guide PDF and an older fee FAQ still show superseded amounts ($2.50/$3.00 DHHS fee, $1.00 ID fee); the live FAQ page, the 9/1/2026 fee notice and form CFS-5 (8/2026) agree on $5.00. An older DHHS licensure document for out-of-state requests (www.dhhs.ne.gov/licensure/...) could not be downloaded (502)."
+}

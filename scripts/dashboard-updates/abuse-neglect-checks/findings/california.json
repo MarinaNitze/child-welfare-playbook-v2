@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "California",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://oag.ca.gov/childabuse/outofstatefosteradoption",
+      "what": "California DOJ page \"Inquiries From Out-of-State Foster and Adoption Agencies\" (Child Abuse Central Index, CACI)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://oag.ca.gov/system/files/media/bcia-4057.pdf",
+      "what": "Current request form linked from that page: CACI Inquiry Request for Out-of-State Foster Care & Adoption Agencies",
+      "form_number_and_revision_date": "BCIA 4057 (Rev. 06/2024)"
+    },
+    {
+      "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/bcia4057.pdf",
+      "what": "The starting URL: still online but it is the superseded edition of the same form",
+      "form_number_and_revision_date": "BCIA 4057 (orig. 9/08; rev. 9/09) - superseded"
+    },
+    {
+      "url": "https://www.oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/bcia4057_instructions.pdf",
+      "what": "Older stand-alone instructions for BCIA 4057 (same requirements; W-9 requests by phone/fax)",
+      "form_number_and_revision_date": "BCIA 4057 instructions (orig. 9/08; rev. 8/09)"
+    },
+    {
+      "url": "https://oag.ca.gov/childabuse/forms",
+      "what": "DOJ CACI forms index confirming BCIA 4057 is the form for out-of-state foster/adoption agencies",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "yes",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "Secured email to the address on the form if one is given; otherwise postal mail. DOJ marks the result box on the submitted form.",
+    "notes": "Dedicated process for out-of-state foster care and adoption agencies. Mail is the only method described, and a check or money order must be enclosed with each request. The CACI email address is offered only for W-9 requests and questions, not for submitting requests. The form is a fillable PDF that must be typed; whether the agency representative signature must be in ink is not stated."
+  },
+  "where_requests_go": {
+    "destination": "California Department of Justice, Bureau of Criminal Information and Analysis, Child Abuse Central Index, P.O. Box 903387, Sacramento, CA 94203-3870",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The form itself words the same P.O. box as \"Department of Justice, BCIA - Child Protection Program\". Questions / W-9 requests: CACI-inquiry@doj.ca.gov, (916) 210-4092 (CACI Response Unit)."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$15.00 per individual inquiry, by check or money order payable to the California Department of Justice",
+    "who_is_exempt": "None stated. The statute (Penal Code 11170(e)(3)) says the department \"shall charge the out-of-state agency making the request a fee\", with no exemption for government agencies.",
+    "evidence_quote": "Include a check or money order for $15.00 per individual inquiry, payable to the California Department of Justice."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "The only signature on the form is the requesting agency representative's; there is no notary block or witness line.",
+    "evidence_quote": "Signature of Agency Representative   Date"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I certify that continual compliance will be maintained with the requirement in paragraph (20) of subdivision (a) of section 671 of title 42 of the United States Code that requires the state to have in place safeguards to prevent the unauthorized disclosure of information in any child abuse and neglect registry"
+  },
+  "other_requirements": "Form must be typewritten; handwritten forms are returned. One form (and one $15 payment) per person - prospective foster parent, adoptive parent, or adult resident of the home. No consent or signature from the person being checked is asked for at all; the agency representative signs a certification about federal confidentiality safeguards. Subject data requested: name, DOB, sex, SSN, driver licence/ID number, maiden name, aliases, previous California residences. A possible match returns only the reporting agency, report date and report number/case name; the requesting agency must then obtain the original investigative report from that California agency itself. If information is missing DOJ emails the agency and may reject and mail back the request and payment after seven days without a reply.",
+  "stated_response_time": "\"Please allow at least 30 days for processing requests.\"",
+  "confidence": "high",
+  "open_questions": "Whether a wet-ink agency signature is required is not stated. No fee exemption is mentioned for public agencies. CACI is run by the Department of Justice, not the child welfare agency (CDSS); I found no separate CDSS/county child-welfare-records check that out-of-state agencies are told to request for Adam Walsh purposes, but did not search CDSS exhaustively."
+}

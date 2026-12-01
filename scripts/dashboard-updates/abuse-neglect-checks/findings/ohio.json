@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Ohio",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://ap.jfs.ohio.gov/Login.aspx",
+      "what": "OSAPS (Ohio SACWIS Alleged Perpetrator Search) portal login page, live, shows 'Version 2.1.1' and 'Log in from OH|ID'. https://ap.jfs.ohio.gov/OOSUserRequest.aspx redirects to this login page.",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/OSAPS-UserGuide-OutofState.pdf",
+      "what": "User guide 'Completing an Ohio SACWIS Alleged Perpetrator Search (OSAPS) for Public and Private Agencies' (29 pages)",
+      "form_number_and_revision_date": "no form number; PDF last modified July 2021"
+    },
+    {
+      "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/OSAPS-SACWIS-AllegedPerpetratorSearchFAQ.pdf",
+      "what": "'Request for Alleged Perpetrator Search of Ohio's SACWIS Registry on Child Abuse and Neglect - Frequently Asked Questions'",
+      "form_number_and_revision_date": "no form number; PDF dated August 2021"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5180.406",
+      "what": "Ohio Revised Code 5180.406 (eff. 9/30/2025): Department of Children and Youth sends a 'match' letter on search requests",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Results letter in the requester's OSAPS account; an email alert says the letter is available. FAQ: results are not given by telephone.",
+    "notes": "The FAQ gives OSAPS as the way to request ('To submit a SACWIS Registry Search Request via OSAPS: https://ap.jfs.ohio.gov') and describes no email, fax or mail route; an inquiry email (OSAPSRequest@jfs.ohio.gov) and fax number are listed only as contact information. Registration is two steps: create an OH|ID account, then submit an Agency User Registration (state, agency, supervisor contact, and an uploaded photo of a work lanyard/badge or state ID for employment verification) and wait for approval by email. Signed release and ID documents are uploaded as files."
+  },
+  "where_requests_go": {
+    "destination": "https://ap.jfs.ohio.gov/Login.aspx (OSAPS portal). Questions: OSAPSRequest@jfs.ohio.gov, 614-752-1298, fax 614-728-6726",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Guide and FAQ were issued by ODJFS Office of Families and Children, Bureau of Child & Adult Protection; the function now sits under the Ohio Department of Children and Youth (ORC 5180.406). Contact details in the 2021 FAQ may be stale."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Agency drafts its own consent/release document; the seven required elements listed by Ohio do not include notarization or a witness.",
+    "evidence_quote": "A consent document must be created by your agency and signed by the subject of the search."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "An agency will need to submit two forms of identification and a signed consent from the subject of the SACWIS search."
+  },
+  "other_requirements": "Subject's SSN is entered to start a request. Two ID documents must be uploaded: one proving the SSN (Social Security card, most recent W-2, or SSA-1099, not handwritten) and one of driver license/state ID, birth certificate, or passport. Request screens also collect date of birth, race, gender, phone/email, addresses, and all children of the applicant plus everyone living in the home. The agency-written release must contain 7 listed elements (subject's full name; agency name/address/contact; who and where results go; subject has read and understands; had opportunity to ask questions; is competent to consent; expressly authorizes release of results to the agency). FAQ (individual section) says to report all Ohio addresses regardless of date.",
+  "stated_response_time": "FAQ (in the section for individuals): 'allow 30 days for results to be returned'; processed in order received. No separate time stated for agencies.",
+  "confidence": "medium",
+  "open_questions": "Neither the guide nor the FAQ mentions any fee, and the step-by-step guide has no payment step, but no official statement that the search is free was found. Both documents date from 2021 (ODJFS era); no newer Department of Children and Youth page was found, and the sample consent form link in the FAQ (jfs.ohio.gov/ocf/OSAPS-SampleConsentForm.stm) now returns 404. Could not see inside the portal (login required), so current screens are unverified. Whether requests are accepted by email/fax/mail at all is not stated."
+}

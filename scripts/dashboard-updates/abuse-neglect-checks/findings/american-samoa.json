@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "American Samoa",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "unknown",
+  "sources": [
+    {
+      "url": "https://childcareta.acf.hhs.gov/interstate-child-care-background-check-contact-list",
+      "what": "US HHS/ACF (federal, not territorial) interstate background-check contact list; gives a DHSS Children and Family Services Division contact for the \"Interstate Child Abuse and Neglect Registry\" for American Samoa. Written for child care checks, not foster/adoptive.",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.childwelfare.gov/resources/establishment-and-maintenance-central-registries-child-abuse-or-neglect-reports-american/",
+      "what": "US HHS Child Welfare Information Gateway summary (January 2024) of American Samoa statute: Ann. Code 45.2020 establishes a central registry within the Child Protection Agency",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "http://dhss.as/index.html",
+      "what": "American Samoa Department of Human and Social Services site (address given by ACF). COULD NOT BE READ: https://dhss.as and https://www.dhss.as present a self-signed certificate and plain http did not resolve from this environment.",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "unknown",
+    "portal_requires_account_registration": "unknown",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "unknown",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "unknown",
+    "notes": "No official American Samoa Government page, form or instruction for out-of-state registry requests could be found or opened. The only government-published contact found is the federal ACF listing: Department of Human and Social Services, Children and Family Services Division, Executive Office Building, Pago Pago, AS 96799; Phone 684-633-7506; Fax 684-633-7449. Non-official compilations by other states (Illinois DCFS list updated 8/21/2024, seen only through search results) say the registry is local/not online and that the form must be requested by email from the CPS unit; that is not verified."
+  },
+  "where_requests_go": {
+    "destination": "unknown. Federal ACF listing: Department of Human and Social Services, Children and Family Services Division, Executive Office Building, Pago Pago, AS 96799; Phone 684-633-7506; Fax 684-633-7449",
+    "kind": "unknown",
+    "notes": "Other states' contact lists name individual CPS staff at dhss.as email addresses (i.e. named individuals rather than a unit mailbox), but this is third-party and unverified."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "",
+    "evidence_quote": ""
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "unknown",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": ""
+  },
+  "other_requirements": "unknown",
+  "stated_response_time": "unknown",
+  "confidence": "low",
+  "open_questions": "Everything. No territorial government source could be read. A federal summary of the territorial code says a central registry \"is established within the Child Protection Agency\" (Ann. Code 45.2020), which suggests a registry exists in law, but I left maintains_registry as unknown because no American Samoa source confirms how or whether it answers Adam Walsh requests. Next step is a phone call/email to DHSS Children and Family Services Division (684-633-7506). The dhss.as website needs a browser that will accept its self-signed certificate."
+}

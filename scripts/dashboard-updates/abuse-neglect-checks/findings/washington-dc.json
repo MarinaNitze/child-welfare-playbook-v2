@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Washington, D.C.",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://cfsa.dc.gov/service/child-protection-register-cpr",
+      "what": "CFSA Child Protection Register (CPR) page with notice that applications are paperless since October 1, 2024",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://octo.quickbase.com/nav/app/btuystm5d/action/appoverview",
+      "what": "'CFSA-CPR Public 2024' online application home page (instructions; 'Create New Application' button)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR-Application-Tutorial-Oct-2024.pdf",
+      "what": "How to Submit a DC CPR Check Application (tutorial describing all 9 sections of the online form)",
+      "form_number_and_revision_date": "October 2024"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR-Tipsheet-Photo-IDs-2022.pdf",
+      "what": "DC CPR Tipsheet: photo identification requirements",
+      "form_number_and_revision_date": "Aug 2022"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR_Check_Application_FINAL_030818_English_fillable.pdf",
+      "what": "Starting URL: old paper 'Request for a CPR Check' form. SUPERSEDED - CFSA says the fillable form is no longer used. (It required blue-ink signature, notarization, mail/hand delivery only.)",
+      "form_number_and_revision_date": "Rev. Feb 2018 (obsolete)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Encrypted email (Zix) to the requesting organization's email address entered on the form; the requester must create an account with the encrypted-mail service to open it, and the message expires after 30 days. Results are never given to the applicant.",
+    "notes": "No separate out-of-state agency process is described; the general online CPR application is used (purpose 'Child Welfare'). The form is written to be completed by the applicant, who enters the requesting agency's contact details. It cannot be saved and must be done in one sitting. CFSA says: never submit the application or ID by email. Separately, a state child welfare agency or court wanting the history of a family that lived in DC may call 202-671-SAFE."
+  },
+  "where_requests_go": {
+    "destination": "https://octo.quickbase.com/nav/app/btuystm5d/action/appoverview (online application, reached from https://cfsa.dc.gov/service/child-protection-register-cpr). Questions/status/expedite: cfsa.cpr@dc.gov, 202-727-8885.",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Uploaded government-issued photo ID is used to verify identity (the old 2018 paper form required a notary; the online process that replaced it has no notary step).",
+    "evidence_quote": "We will no longer use the fillable form application, and no hand-delivered, mailed or faxed applications will be accepted. Applications will be fully electronic and completed in an online form."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "The applicant must check the box on the application agreeing to have the CPR check done and to allow CFSA to share the results with the authorized requester, and third party if applicable."
+  },
+  "other_requirements": "Consent is a checkbox ticked by the applicant inside the online form (no emailed signing link, no ink signature). Upload a color copy of a government-issued photo ID showing name, photo and date of birth, with file named firstname-lastname-ID-year. Current address plus all addresses for the last 5 years, and the last DC address if the person left DC more than 5 years ago. All children (living at home or not) and all current household members. SSN if the person has one. Applicant's own email plus the requesting organization's contact name, email and phone (must not be the applicant's personal email). Chrome recommended; do not use autofill.",
+  "stated_response_time": "Initial checks take up to 14 calendar days; renewal checks up to 30 calendar days. Expedite requests by email to cfsa.cpr@dc.gov.",
+  "confidence": "medium",
+  "open_questions": "Fee: no fee or payment step is mentioned on the CPR page, the form home page or the tutorial, but nothing says 'no fee' outright. The sources do not address out-of-state child welfare agencies specifically: the 'Child Welfare' role list in the tutorial (CFSA Resource Parent, Back-Up Caregiver, Household Member, Birth Parent, Other) has no option named for another state's foster/adoptive applicant, and it is not stated whether agency staff may complete the form for the applicant. I did not open the application form itself beyond its home page."
+}

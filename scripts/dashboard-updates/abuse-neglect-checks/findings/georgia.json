@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Georgia",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dfcs.georgia.gov/services/child-abuse-neglect/georgia-adam-walsh",
+      "what": "Georgia DFCS 'Georgia Adam Walsh' page (out-of-state CPS request overview)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dfcs.georgia.gov/document/document/cps-history-request-form-and-instructionspdf/download",
+      "what": "Georgia Child Abuse Screening Request Form (Application) and Instructions",
+      "form_number_and_revision_date": "no form number; Revised December 2025"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Sent to the agency representative listed in Section A of the application (name, phone, email); the method is not stated outright.",
+    "notes": "Dedicated out-of-state process, email only. Each email must carry (1) a request on official agency letterhead (Word or PDF) and (2) one typed application per adult, as PDF only. One email per current household. Self-submissions are not accepted. The page describes this as a CPS history screening from the Georgia SHINES system rather than using the word 'registry'. Employment requests go to a separate portal and are not part of this process."
+  },
+  "where_requests_go": {
+    "destination": "georgiaadamwalshcheck@dhs.ga.gov",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "If the applicant's signature does not resemble their printed name, the agency includes a statement verifying the signature in the email or letterhead.",
+    "evidence_quote": "Applicant original signature, Docusign signature or other Digital signature (with a date/time stamp of digital signature) is required for all other requests"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "SECTION D: Applicant Original signature, Docusign signature or Digital signature with electronic time/date stamp is required for all requests that are not an open/on-going investigation."
+  },
+  "other_requirements": "Agency letterhead request must list every adult to be screened, one purpose only (foster parent, kinship, ICPC, adoption, new household member, etc.), and the associated minor children with ages/DOB. Application must be typed (no handwriting other than signature) and unmodified; exact date of birth and full SSN; current address identical on all applications in the email; at least the last known Georgia address. Applicant signature may be ink, DocuSign or other digital signature with date/time stamp - a typed signature is rejected (the requesting agency arranges any e-signature; Georgia sends no link). Photo ID is required only for unaccompanied-minor (UAC) requests. Private child placing agencies may request only for adoption, ICPC and new household members; for foster parents and kinship the state agency must submit, unless the letterhead states that the state agency does not submit on the private agency's behalf. Trackable subject line required. No checks for substitute caregivers, volunteers, frequent visitors.",
+  "stated_response_time": "unknown (none stated)",
+  "confidence": "high",
+  "open_questions": "No fee is mentioned on the page or form, but nothing says 'no fee' outright. Processing time is not stated. Results delivery method is implied (to the listed agency representative) but not spelled out."
+}

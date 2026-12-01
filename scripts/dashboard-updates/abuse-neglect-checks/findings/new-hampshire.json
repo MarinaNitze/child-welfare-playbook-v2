@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "New Hampshire",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.dhhs.nh.gov/programs-services/child-protection-juvenile-justice/central-registry",
+      "what": "DCYF Central Registry page (NOT opened - HTTP 403; content known only from search excerpts)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/dcyf-form-2501.pdf",
+      "what": "NH Child Abuse and Neglect Central Registry Authorization for Name Search and Release of Information to a Third Party (NOT opened - 403)",
+      "form_number_and_revision_date": "Form 2501, PD 25-10, May 2025 (2 pages)"
+    },
+    {
+      "url": "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/dcyf-form-2500.pdf",
+      "what": "Individual (self) search authorization form (NOT opened - 403)",
+      "form_number_and_revision_date": "Form 2500, PD 25-10, May 2025"
+    },
+    {
+      "url": "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/cclu-camp-central-registry-search-release.pdf",
+      "what": "'INSTRUCTIONS Central Registry Checks Third Party OUT-...' instruction sheet with older Form 2202a (April 2014) (NOT opened - 403)",
+      "form_number_and_revision_date": "Form 2202a (April 2014) - appears superseded by Form 2501"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "unknown",
+    "portal_requires_account_registration": "unknown",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "unknown",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "Apparently postal mail, in the self-addressed stamped envelope the requester must enclose (per search excerpts).",
+    "notes": "Search excerpts of the forms/instructions describe a mail-in process: completed, notarized form plus a cover letter explaining the purpose and a self-addressed, stamped envelope. No excerpt mentioned email, fax or a portal for requests, but the documents themselves could not be read."
+  },
+  "where_requests_go": {
+    "destination": "State of New Hampshire, Division for Children, Youth and Families, Central Registry, Thayer Building, 129 Pleasant Street, Concord, NH 03301 (per search excerpts)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Office mailing address. One excerpt mentioned a Central Registry email address (DHHS.DCYFCentralRegi@dhhs.nh.gov) but a second search could not confirm it, and nothing says requests may be emailed."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": "No official excerpt mentions a fee for the DCYF Central Registry check. (A third-party 2019 list cites $20; not evidence.)"
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "unknown",
+    "alternatives": "Form 2501 excerpt (truncated) reads 'Form must be signed in the presence of a notary OR employer/employer's representative OR ...' - so there may be a non-notary alternative, but its exact scope and whether it applies to out-of-state agencies could not be read.",
+    "evidence_quote": "In some circumstances a third party may submit the form on the individual's behalf but the form must be signed by the individual and notarized."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "Under NH law the only out-of-state entities that may request a third party check are: Another state's child welfare agency (Foster and Adoption purposes); A private adoption agency, or Child Care Development Fund (CCDF) Lead Agency."
+  },
+  "other_requirements": "Per search excerpts: 'All requests must be in writing on the requesting agency's letterhead, with explanation for the request.'; cover letter explaining the purpose; self-addressed, stamped (postage-paid) envelope; signature apparently must be within one year of submission (from rule He-C 6430.06 as excerpted). Incomplete or illegible forms are returned unchecked.",
+  "stated_response_time": "unknown",
+  "confidence": "low",
+  "open_questions": "COULD NOT OPEN THE OFFICIAL SOURCES DIRECTLY: this session's network is refused by the site (dhhs.nh.gov, nheasy.nh.gov and gc.nh.gov all return 403 / empty replies), and no workaround was attempted. Everything here comes from search-engine excerpts of the official pages/forms listed in sources; quotes are as the search tool reported them and were not checked against the documents. A person should open the listed URLs in a normal browser to confirm. Specifically unconfirmed: whether Form 2501 is the right form for an out-of-state child welfare agency (older instructions cite Form 2202a), the full wording of the notary alternative on Form 2501, any fee, whether email/fax is accepted, photo ID, and response time."
+}

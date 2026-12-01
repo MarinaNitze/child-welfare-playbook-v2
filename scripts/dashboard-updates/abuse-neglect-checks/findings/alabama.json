@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Alabama",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dhr.alabama.gov/child-protective-services/central-registry-clearance/",
+      "what": "DHR Central Registry Clearance page linking the forms and instructions",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2019/07/form1598.pdf",
+      "what": "Request form: Child Abuse/Neglect (CA/N) Central Registry Clearance",
+      "form_number_and_revision_date": "DHR-FCS-1598 (Revised December 2009)"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2026/10/Form-1598-Instructions-for-Central-Registry-Form.pdf",
+      "what": "Updated instructions for Form 1598; names Adam Walsh Act requests as a covered use and gives the email and mailing address",
+      "form_number_and_revision_date": "Instructions for DHR-FCS-1598, Revised October 14, 2026"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2026/10/Form-1598-B-Instructions.pdf",
+      "what": "Instructions for supplemental form 1598-B (daycare providers only; not for foster/adoptive) - read to rule it out and to cross-check the email address",
+      "form_number_and_revision_date": "DHR-FCS-1598-B instructions, Revised October 14, 2026"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "yes",
+    "how_results_are_returned": "Postal mail to the requester mailing address on the form (the DHR section of the same form is completed and mailed back). Email return is not described; the email field on the form is optional.",
+    "notes": "No separate out-of-state process: the general Form 1598 is used, and its instructions list \"Adam Walsh Act Requests\" as a purpose. If mailed: an original-signature form plus one copy (U.S. Mail, UPS or FedEx). If emailed: a scan of the form bearing an original signature. Form must reach DHR within 90 days of the applicant signing. Fax is not mentioned."
+  },
+  "where_requests_go": {
+    "destination": "CANclearance@dhr.alabama.gov  OR  State of Alabama DHR; Office of Child Protective Services; CA/N Central Registry; 50 N. Ripley Street; Montgomery, Alabama 36130",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The 1598 instructions print the address as \"_CANclearance@dhr.alabama.gov\" (leading underscore, apparently a typo); the 1598-B instructions print \"CANclearance@dhr.alabama.gov\"."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee, payment or check is mentioned anywhere on the web page, Form 1598, or its instructions (so probably free, but no source says so explicitly)."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "yes",
+    "alternatives": "Two witnessed signatures: one witness for the requestor signature and one for the applicant signature. No notary block on the form.",
+    "evidence_quote": "Signature of Witness: This person should see the applicant sign and date their signature on the 1598 form and then the Witness will then sign and date beside in the spot provided. Note: The date the applicant signs should be the same as the date the witness signs."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I authorize the Alabama Department of Human Resources to release information contained in the Child Abuse / Neglect Central Registry about me to the above named person/agency/organization."
+  },
+  "other_requirements": "Only the DHR-FCS-1598 (Revised December 2009) form is accepted. Every line must be filled (N/A if not applicable); black or blue ink or typed, blue preferred. Must state the applicant's specific role (e.g. \"foster parent, adoption\"). Requires names and DOBs of spouse/former spouses and of all children/stepchildren, aliases, and Alabama counties lived/worked in. Requestor cannot be the applicant; the requestor's witness cannot be the applicant or the requestor. Requestor type checkbox: \"Child Placing Agency\" or \"Other\". Must be submitted within 90 days of the applicant's signature.",
+  "stated_response_time": "Not stated for Form 1598.",
+  "confidence": "high",
+  "open_questions": "Fee: nothing official says whether a fee is charged (none is mentioned). Fax acceptance not stated. Whether results can be returned by email is not stated. Whether a typed/electronic signature would be accepted is not stated; instructions insist on an \"original signature\" even on scanned copies."
+}

@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Massachusetts",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.mass.gov/info-details/dcf-central-registry-background-check-adam-walsh",
+      "what": "DCF page 'DCF Central Registry Background Check (Adam Walsh)'",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.mass.gov/doc/adam-walsh-dcf-central-registry-record-request/download",
+      "what": "Department Central Registry Record Request for Child Placement, Employment or Licensure (PDF with instructions page)",
+      "form_number_and_revision_date": "No form number; Revised 6/2024"
+    },
+    {
+      "url": "https://www.mass.gov/department-of-children-families-record-requests",
+      "what": "DCF Record Requests landing page linking to the Adam Walsh page",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Not stated for state-agency letter requests. On the request form the requester chooses 'Secure Email' or 'Mail'.",
+    "notes": "State child welfare agencies: send a request from an official government email address, or mail/fax a signed request on official agency letterhead. Others (employers, licensing bodies, and by implication private agencies without a government email) use the Central Registry Record Request form: either the Adobe Sign web form started by the applicant, or the PDF form emailed, faxed or mailed. The Adobe Sign flow is applicant-initiated, so it is not counted here as a portal for agencies."
+  },
+  "where_requests_go": {
+    "destination": "MA.CPS.CHECK@Mass.Gov ; Fax 857-338-3045 ; Massachusetts Department of Children and Families, Attn: Background Record Check Unit, 2 Boylston Street, 5th Floor, Boston MA 02111",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Questions: Background Record Check Unit, 857-338-3030"
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "None stated",
+    "who_is_exempt": "Not stated. Neither the page nor the form mentions any fee or payment method.",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "State agency route: no form. Form route: a staff member of the requester verifies the applicant's identity and signs the Requestor Certification; no notary block.",
+    "evidence_quote": "As part of this consent, the applicant's/employee's identity must be verified by a staff member of the requestor and that staff member must sign the certification on page 2."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "State child welfare agencies and/or law enforcement agencies may request a check of the Department's Central Registry by submitting the request from an official government email address or by mailing or faxing a written signed request on the agency's official letterhead using the contact information below."
+  },
+  "other_requirements": "State agency route: official government email address, or signed letter on official agency letterhead; required data elements are not listed (the form collects name, DOB, place of birth, last 4 of SSN, mother's maiden name, prior names, addresses for the past 5 years). Form route (non-government requesters): applicant signs consent, requester staff certifies identity; in the Adobe Sign version the applicant uploads proof of identity and signs electronically.",
+  "stated_response_time": "Not stated",
+  "confidence": "medium",
+  "open_questions": "Consent answers describe the state child welfare agency route, where the sources ask only for a government-email or signed letterhead request and do not mention the applicant's consent; that is absence of a stated requirement, not an explicit waiver. A licensed private agency would have to use the form: applicant signature required, staff identity certification, and (Adobe Sign version) applicant signs electronically and uploads ID. Fee and response time are not published. www.mass.gov blocks plain curl; pages and the form were read with a headless browser."
+}

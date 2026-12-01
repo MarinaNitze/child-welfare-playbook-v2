@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Vermont",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dcf.vermont.gov/registry/child-protection/checks/out-of-state",
+      "what": "DCF page 'Requests From Out-Of-State Employers' (also covers staffing agencies / third-party background checking agencies); the only published route for organizations outside Vermont",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Registries/CPR-Selfcheck.pdf",
+      "what": "Request for a Child Protection Registry Check: SELF - the form out-of-state organizations are told to have the individual complete",
+      "form_number_and_revision_date": "Request for a Child Protection Registry Check: SELF (01/11/21)"
+    },
+    {
+      "url": "https://dcf.vermont.gov/registry/child-protection/checks",
+      "what": "Child Protection Registry Checks landing page listing the three request categories (individuals, Vermont employers, out-of-state employers/staffing/third-party agencies)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dcf.vermont.gov/registry/child-protection/checks/vt-employers",
+      "what": "Vermont employers page; states organizations located outside Vermont may email a registry check form",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Registries/CPR-Protocol.pdf",
+      "what": "Registry Protocol for Out-of-State and Screening/Placement Organizations (old; September 2011)",
+      "form_number_and_revision_date": "September 2011"
+    },
+    {
+      "url": "https://dcf.vermont.gov/contacts/public-records",
+      "what": "DCF records page: separate route for another state's child protection agency seeking a family's records (not a registry check)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "In writing, by the method ticked on the form: postal mail in a self-addressed stamped envelope supplied by the requester, or email to the person/company and address written on the form",
+    "notes": "Vermont publishes no separate process for out-of-state child welfare agencies / Adam Walsh foster-adoptive requests. The general route for any organization outside Vermont is: the individual completes the SELF form, has it notarized, and it is mailed (US Postal Service only, no couriers) or clearly scanned and emailed. The SELF form itself only says 'Mail your completed form'; the email option is on the web page. The online subscription service (ABC) is only for organizations located in Vermont. The fax number (802) 241-3301 appears only on the Vermont-employer form, not on the form out-of-state requesters use."
+  },
+  "where_requests_go": {
+    "destination": "Email: AHS.ChildAdultAbuseRegistry@vermont.gov ; Mail: DCF - Child Protection Registry, HC 1 North Bldg. B, 280 State Drive, Waterbury, Vermont 05671-1080 (phone (802) 241-0880)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox and office address."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none stated",
+    "who_is_exempt": "No fee is mentioned for anyone on the form or on any of the registry-check pages; the only thing requesters are told to enclose is a self-addressed stamped envelope (if results are wanted by mail).",
+    "evidence_quote": "If they've chosen to get the results by mail, include a self-addressed, stamped envelope."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "no",
+    "alternatives": "none stated",
+    "evidence_quote": "Print clearly. Sign before an official notary public. Mail your completed form. Incomplete forms will not be processed."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Have the individual you're requesting a search for complete the Request for a Child Protection Registry Check: SELF. Have the form notarized by an official notary public."
+  },
+  "other_requirements": "Form asks for last 4 digits of SSN, other names used, and all previous Vermont addresses. If results are wanted by mail a self-addressed stamped envelope must be enclosed. Mail must go by U.S. Postal Service, not private courier. Identity is verified by the notary (notary block states the applicant 'provided satisfactory evidence'); no ID copy is sent to DCF.",
+  "stated_response_time": "\"we'll do our best to complete it within 25 business days\"",
+  "confidence": "medium",
+  "open_questions": "No official Vermont page mentions Adam Walsh, foster or adoptive requests from other states' child welfare agencies; the route recorded is the published one for 'Out-of-State Employers, Staffing Agency, Third-Party Background Checking Agency'. Whether DCF runs an unpublished agency-to-agency channel (e.g. a request on letterhead without a notarized form) could not be confirmed. The no-fee finding rests on the absence of any fee language, not on an explicit 'no fee' statement. Page text says the out-of-state page applies to employers; the 2011 protocol narrowly defines eligible out-of-state employers, but it predates the current page."
+}

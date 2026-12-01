@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Mississippi",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.mdcps.ms.gov/connect-us/records-request",
+      "what": "MDCPS 'Records Request' page, section 'Child Abuse and Neglect Central Registry' with step-by-step instructions (page blocks curl with 403; read in a headless browser)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://na2.docusign.net/member/PowerFormSigning.aspx?PowerFormId=648d8b01-c287-45f5-9d43-31f10f7a915f",
+      "what": "DocuSign PowerForm 'Child Abuse/Neglect Central Registry Application' - only the public first screen (requestor name/email, applicant name/email) was viewed; the form body cannot be seen without starting a signing session",
+      "form_number_and_revision_date": "not shown"
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dcbs/AWStateReqs/Mississippi.pdf",
+      "what": "NOT official/current: Kentucky-hosted 2014 copy of the old paper 'CA/N Common Central Registry Application'; shows a requester category 'Out of State/International Foster/Adoption' and applicant + witness signature lines. Used only as background",
+      "form_number_and_revision_date": "old MDHS paper form, c. 2014"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "no",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Email to the requester and to the applicant, with the results enclosed.",
+    "notes": "Request is a DocuSign PowerForm, no account needed: the requester enters their own and the applicant's name and email, validates an emailed access code, completes the requester fields, attaches an agency license or agency ID badge, and finishes; DocuSign then emails the applicant, who completes their part. Time limits: applicant should complete within 24 hours or the application expires; page also says the completed application 'must be opened within 48 hours'. The page offers no paper, email, fax or mail alternative. The page describes the form in employment terms; there is no separate process for out-of-state foster/adoptive requests, so this general form is the one available (the old paper form it replaced had an 'Out of State/International Foster/Adoption' requester box)."
+  },
+  "where_requests_go": {
+    "destination": "DocuSign PowerForm linked from https://www.mdcps.ms.gov/connect-us/records-request (https://na2.docusign.net/member/PowerFormSigning.aspx?PowerFormId=648d8b01-c287-45f5-9d43-31f10f7a915f); routed to the MDCPS Child Abuse and Neglect Central Registry unit. MDCPS main phone 601-359-4368; 750 N State St, Jackson, MS 39202",
+    "kind": "general_mailbox_or_portal",
+    "notes": "No unit email address or mailing address for registry requests is published on the page."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "unknown",
+    "alternatives": "Requester must attach an agency license or agency ID badge. The 11 published steps contain no notary step; the old paper form had a witness signature line, and whether the DocuSign version keeps one could not be seen.",
+    "evidence_quote": "Step 7: Attach an Agency License or Agency ID Badge."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "Step 9: An email will be sent to the applicant's email. That's where the applicant will complete their portion of the form."
+  },
+  "other_requirements": "Requester and applicant each need a working email address. Requester must upload an agency license or agency ID badge. MDCPS no longer runs sex offender registry checks for outside agencies as part of this request. A different DocuSign form ('Child Protection Historical Background Records Search') is for other states' CPS investigations, not for licensing checks.",
+  "stated_response_time": "Not stated.",
+  "confidence": "medium",
+  "open_questions": "Fee: the page and its 11 steps mention no fee or payment, but the form body could not be opened without starting a DocuSign session, so 'no fee' is not confirmed. Also unconfirmed for the same reason: whether a witness signature or applicant ID is required, what applicant data (address history) is collected, and whether the form has an explicit foster/adoption or out-of-state requester option. Page does not address out-of-state foster/adoption requesters by name."
+}

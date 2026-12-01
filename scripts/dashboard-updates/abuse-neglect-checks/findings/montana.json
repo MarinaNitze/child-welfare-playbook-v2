@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Montana",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dphhs.mt.gov/cfsd/BackgroundChecks",
+      "what": "DPHHS Child and Family Services Division 'Child Protective Service Background Check' page: who may request, which form, where to send, response time, fees",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/cfs-lic-018releaseofinformation.pdf",
+      "what": "Release of Information - Criminal/Motor Vehicle/Protective Service Background Checks (the form the page assigns to foster care, adoption, guardianship, kinship applicants and adult household members)",
+      "form_number_and_revision_date": "DPHHS CFSD-LIC-018, Rvsd May 16, 2022"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/CFS-400.pdf",
+      "what": "Release of Information Protective Service Background Checks (for employees/volunteers not covered by LIC-018; not the foster/adoptive form)",
+      "form_number_and_revision_date": "CFS-400, New 12/11"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "no",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "By mail (page asks for a stamped return envelope addressed to the requestor) or by fax to the return fax number supplied with a faxed request.",
+    "notes": "Montana has no central registry by that name and no separate out-of-state process; it runs a 'Child Protective Service Background Check' on receipt of a notarized release. The page names only mail and fax for requests; the division email address is offered for questions and status inquiries only. Fax is accepted and the form states 'A copy of this form is as valid as the original', so no original is needed."
+  },
+  "where_requests_go": {
+    "destination": "Mail: Records Request, DPHHS/CFSD, P.O. Box 8005, Helena, MT 59604-8005. Fax: DPHHS/CFSD, ATTN: Records Request, (406) 841-2046. Questions/status: ChildFamilyServicesDiv@mt.gov or (406) 841-2400.",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "$0",
+    "who_is_exempt": "Everyone (no fee for any requester)",
+    "evidence_quote": "There is currently no cost for Child Protective Service Background Checks."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "no",
+    "alternatives": "None stated. Requests older than six months from the notarization date are not processed.",
+    "evidence_quote": "The release must be notarized to ensure the identification of the applicant has been verified, and the applicant has signed the release."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "A request for a Child Protective Service Background Check is made by submitting a completed, signed and notarized Montana Release of Information form to CFSD by mail or fax"
+  },
+  "other_requirements": "Form CFSD-LIC-018 asks for every place of residence since age 18 (city, county, state, dates), plus SSN, driver's license number, aliases, physical and mailing address, and the requesting agency's name and address. Every section must be filled; write that a section does not apply rather than leaving it blank, or the form is returned. Faxed requests need a return fax number and a cover sheet with contact name and phone. A stamped, addressed return envelope speeds mailed replies. The form's notary block is pre-printed 'State of Montana County of'. Results only say whether information indicating a risk to children was found, not the specifics, and exclude tribal and BIA records.",
+  "stated_response_time": "No fixed time: processed in the order received; 'Please allow at least ten working days' before asking for status.",
+  "confidence": "high",
+  "open_questions": "The page and form are written for Montana licensing and employers and never mention out-of-state agencies; LIC-018 is reported as the general form such an agency is pointed to (its authorization releases results to DPHHS and 'any Licensed Child Placing Agency ... in the State of Montana', and its notary block says 'State of Montana'), so it is not confirmed how CFSD treats an out-of-state notary or addresses the reply to an out-of-state agency. Whether emailed requests are accepted in practice is not stated."
+}

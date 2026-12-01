@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Maine",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.maine.gov/dhhs/ocfs/provider-resources/ocfs-background-check-unit",
+      "what": "OCFS Background Check Unit page - section 'Adam Walsh Background Checks for Foster and Adoptive Parents / Requesting an Adam Walsh Background check' (the process for state or local child welfare agencies)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://apps1.web.maine.gov/cgi-bin/online/carbc/user/start",
+      "what": "Child Abuse Registry Background Check Request online service (general $15 portal for employers, agencies and individuals)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://apps1.web.maine.gov/online/carbc/documents/AuthForm.docx",
+      "what": "Authorization Release of Confidential Substantiated Maine Child Abuse and Neglect Records Information (used with the general portal)",
+      "form_number_and_revision_date": "No form number; no revision date shown (a header in the file reads 'Updated 2012')"
+    },
+    {
+      "url": "https://apps1.web.maine.gov/online/carbc/faqs.html",
+      "what": "Portal FAQs (email authorization link, DocuSign rules, 5 business days, 60-day signature validity)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://apps1.web.maine.gov/online/carbc/documents/agency_instructions.pdf",
+      "what": "Agency instructions for the portal, dated June 1, 2023",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Email (topline result only: has / does not have substantiated findings in Maine)",
+    "notes": "State or local child welfare agencies: email only, a letterhead request to ADAMWALSH.DHHS@maine.gov. Maine also runs a general online portal (no account needed; credit card or optional InforME subscriber account; $15 per check; signed authorization form uploaded or subject authorizes by emailed link). That portal is the route for requesters who are not a state or local child welfare agency; whether a licensed private agency may use the Adam Walsh mailbox is not stated."
+  },
+  "where_requests_go": {
+    "destination": "ADAMWALSH.DHHS@maine.gov",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Background Check Unit questions: (207) 624-7965, DHHS.CPSClearance@maine.gov. General portal: https://apps1.web.maine.gov/cgi-bin/online/carbc/user/start"
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "None stated for the Adam Walsh email route; $15 per individual on the general portal",
+    "who_is_exempt": "Not stated. The Adam Walsh section lists no fee and no way to pay; the $15 is stated only for the online Child Abuse Registry check.",
+    "evidence_quote": "An online request for an Child Abuse Registry check can be submitted here. The cost is $15 per individual child protective history check."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "None required on the Adam Walsh route. The portal authorization form has only the subject's signature line.",
+    "evidence_quote": "Requests must be made on agency letterhead; Requests must include requestors name, job title, phone number, fax/mail/email address; Requests must include the name(s), aliases, and date(s) of birth for the individual(s) to be searched; and Requests must cite the Adam Walsh Child Protection and Safety Act of 2006."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Any State or local child welfare agency can make a request. Requests must be submitted by email to ADAMWALSH.DHHS@maine.gov, and must include all of the following: Requests must be made on agency letterhead"
+  },
+  "other_requirements": "Agency letterhead; requester's name, job title, phone, fax/mail/email address; subject name(s), aliases, date(s) of birth; must cite the Adam Walsh Act (sample language: 'This background check is being requested in compliance with the Adam Walsh Child Protection and Safety Act of 2006.'). On the general portal instead: signed authorization (hand-signed, or DocuSign with tracking document; typed names rejected; signature valid 60 days) or subject authorizes through an emailed link within 30 days.",
+  "stated_response_time": "Results will be emailed back within 5-10 business days (Adam Walsh route). Portal: up to 5 business days.",
+  "confidence": "high",
+  "open_questions": "No consent or fee is listed for the Adam Walsh email route, so 'no signed release' and 'requester may attest' reflect that nothing is asked for, not an explicit statement. Fee for that route is not stated either way. Not stated whether a licensed private agency acting for a state counts as a 'State or local child welfare agency'; if not, it would use the $15 portal, where the subject's signed authorization or emailed-link authorization is required."
+}

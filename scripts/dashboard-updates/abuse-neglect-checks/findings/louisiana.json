@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Louisiana",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dcfscans.dcfs.la.gov/",
+      "what": "DCFS Child Abuse/Neglect Clearance System (CANS) login/landing page with instructions, fee list and steps",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dcfscans.dcfs.la.gov/Downloads/CPS-CANS-Form-A.pdf",
+      "what": "Child Abuse and Neglect Request and Consent Form A (for out-of-state CPS agencies and out-of-state agencies certifying foster/adoptive homes)",
+      "form_number_and_revision_date": "CPS CANS Form-A, Rev. 8/25"
+    },
+    {
+      "url": "https://dcfscans.dcfs.la.gov/Downloads/Form-A-instructions.pdf",
+      "what": "Form A instructions",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dcfscans.dcfs.la.gov/Downloads/UploadedDocumentRequirements.pdf",
+      "what": "Uploaded Document Requirements table (user approval and per-request uploads by entity type)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Portal: the agency receives an email with directions for obtaining the clearance results from the CANS system.",
+    "notes": "The only described route for out-of-state home-study agencies is CANS. The agency user must first be approved: create a user ID and upload agency license or employment-verification letter on letterhead, plus the user's driver's licence/state ID or government employee badge. Then each request is a scanned Form A plus required documents uploaded in the system. Email/fax/mail are not offered on the CANS page (recorded as 'no' on that basis)."
+  },
+  "where_requests_go": {
+    "destination": "https://dcfscans.dcfs.la.gov/ (questions: DCFS.ChildAbuseNeglectClearances@la.gov)",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "$0 (the $25 fee applies only to the highlighted entity types)",
+    "who_is_exempt": "Out of State Agencies conducting home studies for foster children or as part of an open child welfare case, and out-of-state CPS agencies investigating, are not among the highlighted fee-paying entities. Out-of-state licensed residential facilities and child care facilities pay $25.",
+    "evidence_quote": "The following entities/agencies may utilize this system (entities highlighted are required to pay a non-refundable $25.00 fee for each clearance requested) [in the page markup, 'Out of State Agencies conducting home studies for foster children or as part of an open child welfare case' is not highlighted]"
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Form A has only 'Signature of Applicant' and 'Signature of Requestor' lines; handwritten or secure digital signature (Adobe Digital Signature or DocuSign).",
+    "evidence_quote": "Form A and Form B can be signed using either a handwritten signature or a secure digital signature through one of the following methods: Adobe Digital Signature or DocuSign."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "The consent form must be signed and dated by the foster or adoptive parent applicant. For CPS investigations, client signature is not mandatory"
+  },
+  "other_requirements": "Per request: Form A (mandatory), applicant's state ID or driver's licence (mandatory for home-study agencies), and either a current agency license or the request on agency letterhead. Form A asks for SSN, place of birth, ID number, marital status with current and previous spouses' names/DOB/race, email, previous addresses for the past 5 years, and children the applicant has been responsible for. Requestor also signs. Consent expires one year from signature. One application per applicant. The agency keeps the original form; a copy is uploaded.",
+  "stated_response_time": "Louisiana strives to complete all clearances within 10 business days (appeals of findings may delay).",
+  "confidence": "high",
+  "open_questions": "Fee exemption rests on which list items carry the 'highlight' style in the page source; the home-study entity type is not highlighted. Did not register, so the screens inside CANS were not seen. 'subject signs electronically via link' is 'no' in the sense that the state sends no link; the applicant may sign Form A with DocuSign/Adobe arranged by the requester."
+}

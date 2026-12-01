@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Idaho",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://healthandwelfare.idaho.gov/bcu",
+      "what": "Idaho DHW Background Check Unit page; 'Idaho Child Protection Central Registry' box links the request form; BCU contact details",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18184&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "what": "Authorization and Consent to Release Information from the Idaho Child Abuse and Neglect Central Registry (the request form; has a 'Foster Care/Adoption/ICPC (Adam Walsh Act)' reason box)",
+      "form_number_and_revision_date": "REV 02/2026 (no form number)"
+    },
+    {
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=11696&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "what": "'Requests for Child Protection Central Registry Checks' instruction sheet: BCU does checks for Foster Care/Adoption/ICPC (Adam Walsh Act compliance)",
+      "form_number_and_revision_date": "PDF dated 2024-08-23"
+    },
+    {
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18617&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "what": "Invoicing for Health and Welfare Background Check Unit services (agency invoicing instead of check; letterhead authorization letter template)",
+      "form_number_and_revision_date": "Current as of 03182026"
+    },
+    {
+      "url": "https://adminrules.idaho.gov/rules/current/16/160506.pdf",
+      "what": "IDAPA 16.05.06.125 Idaho Child Protection Central Registry Checks (methods, $20 fee, 14-day response)",
+      "form_number_and_revision_date": "section dated 3-28-23"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families/child-protection-and-foster-care/about-idaho-child-protection",
+      "what": "About the Idaho Child Protection Central Registry page",
+      "form_number_and_revision_date": "Page last updated 12-15-2025"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "yes",
+    "how_results_are_returned": "Email if an email address is given on the form (default); otherwise to the postal address or fax number given",
+    "notes": "CONFLICT: the current form (REV 02/2026) gives only a mailing address ('Mail completed forms and payment to'), while the administrative rule IDAPA 16.05.06.125.01 says the request 'must be submitted on the Department form by mail, facsimile transmission, or e-mail attachment'. Email/fax are marked yes on the strength of the rule; in practice they would only work with agency invoicing since a check cannot be faxed. The form requires a hand (ink) signature; electronic signatures are refused except through an approved eNotary service. Whether a scan of the ink-signed form is accepted is not stated."
+  },
+  "where_requests_go": {
+    "destination": "IDHW - Background Check Unit, ATTN: CWIS, P.O. Box 83720, Boise, Idaho 83720 (BCU general contacts: bcu@dhw.idaho.gov, fax 208-332-7991, phone 208-332-7990)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The form names only the P.O. Box. The email and fax are the BCU's general contact details from the BCU page, not printed on the form as submission addresses."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$20.00 per person checked",
+    "who_is_exempt": "None stated; no exemption for government agencies. Agencies may be invoiced monthly instead of sending a check (authorization letter on agency letterhead required with each request).",
+    "evidence_quote": "Include a check, money order, or appropriate invoice in the amount of $20.00 payable to: “idaho Department of Health and Welfare” or “IDHW”. DO NOT SEND CASH."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "no",
+    "alternatives": "Approved eNotary service is accepted in place of in-person notarization.",
+    "evidence_quote": "THIS REQUEST CANNOT BE PROCESSED WITHOUT THE NOTARIZED SIGNATURE OF THE PERSON BEING CHECKED"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "It must be signed by the person that is being checked, or by their parent/guardian if the individual is under eighteen (18) years of age. Electronic signatures are not accepted (except through an approved eNotary service)."
+  },
+  "other_requirements": "Form must be filled out electronically (typed) then hand-signed; handwritten, obsolete or incomplete forms are returned ('PREVIOUS VERSIONS OF THIS FORM ARE OBSOLETE AND WILL BE REJECTED'). Requires subject's SSN, date of birth, maiden/former names/aliases; requester ticks the reason 'Foster Care/Adoption/ICPC (Adam Walsh Act 42 USC 16961 Section 152)'. Payment or invoice authorization must accompany the request; to be invoiced, the agency first sets up an invoicing account with the Central Revenue Unit (CentralRevenueUnit@dhw.idaho.gov) and encloses a signed authorization letter on agency letterhead naming the person. No address history is requested.",
+  "stated_response_time": "Within 14 days of receipt (IDAPA 16.05.06.125.03); the form itself states no time.",
+  "confidence": "high",
+  "open_questions": "Whether BCU today actually accepts the form by email or fax (rule says yes; the 02/2026 form lists only the P.O. Box). Whether a scanned copy of the notarized ink-signed form is acceptable or the paper original must arrive."
+}
