@@ -1,0 +1,126 @@
+{
+  "jurisdiction": "Washington",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020",
+      "what": "Kin-specific licensing rules, chapter 110-149 WAC (Licensing requirements for kinship caregivers), definitions section. Whole chapter also read at https://app.leg.wa.gov/wac/default.aspx?dispo=true&cite=110-149&full=true",
+      "citation": "WAC 110-149-0020",
+      "effective_or_revision_date": "WSR 25-12-071, filed 5/30/25, effective 6/30/25"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=13.36.020",
+      "what": "Statutory definitions of 'relative' and 'suitable person' that the rule and the child-specific license statute refer to",
+      "citation": "RCW 13.36.020(5), (6)",
+      "effective_or_revision_date": "2017 3rd sp.s. c 6 s 419; 2017 3rd sp.s. c 6 s 310; prior 2010 c 272 s 2"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.020",
+      "what": "Statute listing relatives excluded from the definition of 'agency' (second cross-reference in the rule)",
+      "citation": "RCW 74.15.020(2)(a)",
+      "effective_or_revision_date": "last amended 2023 c 441 s 4; 2023 c 408 s 3"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.010",
+      "what": "Guardianship act definition of 'relative' (third cross-reference in the rule)",
+      "citation": "RCW 11.130.010(32)",
+      "effective_or_revision_date": "2022 c 243 s 5; 2020 c 312 s 301; 2019 c 437 s 102"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.125",
+      "what": "Statute authorising child-specific licenses, which the rule says a kinship license is",
+      "citation": "RCW 74.15.125(7)",
+      "effective_or_revision_date": "as shown on the legislature's site on 2026-12-01"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/washington-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing Washington's kin-specific licensing documents",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Licensed kinship care / licensed kinship caregivers",
+      "text": "\"Licensed kinship care\" or \"licensed kinship caregivers\" means the full-time care of children or youth by licensed relatives, suitable persons, or relatives defined by tribal code or custom.",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020",
+      "citation": "WAC 110-149-0020"
+    },
+    {
+      "term": "Relatives",
+      "text": "\"Relatives\" means the same as defined in RCW 13.36.020(5), described in RCW 74.15.020(2) and 11.130.010(32), or caregivers of Indian children or youth who are defined by their tribal code or custom as relatives or extended family.",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020",
+      "citation": "WAC 110-149-0020"
+    },
+    {
+      "term": "Suitable persons",
+      "text": "\"Suitable persons\" means nonrelatives with whom the child or youth, or the child's or youth's family, has a preexisting relationship; who have completed all required criminal history background checks and otherwise appear to be suitable and competent to provide care for the child or youth, and with whom they have been placed, per RCW 13.34.130.",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020",
+      "citation": "WAC 110-149-0020"
+    },
+    {
+      "term": "Kinship licenses",
+      "text": "\"Kinship licenses\" means child-specific licenses as defined in RCW 74.15.125.",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020",
+      "citation": "WAC 110-149-0020"
+    },
+    {
+      "term": "Relative (statute)",
+      "text": "(5) \"Relative\" means a person related to the child in the following ways: (a) Any blood relative, including those of half-blood, and including first cousins, second cousins, nephews or nieces, and persons of preceding generations as denoted by prefixes of grand, great, or great-great; (b) stepfather, stepmother, stepbrother, and stepsister; (c) a person who legally adopts a child or the child's parent as well as the natural and other legally adopted children of such persons, and other relatives of the adoptive parents in accordance with state law; (d) spouses of any persons named in (a), (b), or (c) of this subsection, even after the marriage is terminated; (e) relatives, as named in (a), (b), (c), or (d) of this subsection, of any half sibling of the child; or (f) extended family members, as defined by the law or custom of the Indian child's tribe or, in the absence of such law or custom, a person who has reached the age of eighteen and who is the Indian child's grandparent, aunt or uncle, brother or sister, brother-in-law or sister-in-law, niece or nephew, first or second cousin, or stepparent who provides care in the family abode on a twenty-four hour basis to an Indian child as defined in 25 U.S.C. Sec. 1903(4);",
+      "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=13.36.020",
+      "citation": "RCW 13.36.020(5)"
+    },
+    {
+      "term": "Suitable person (statute)",
+      "text": "(6) \"Suitable person\" means a nonrelative with whom the child or the child's family has a preexisting relationship; who has completed all required criminal history background checks and otherwise appears to be suitable and competent to provide care for the child; and with whom the child has been placed pursuant to RCW 13.34.130.",
+      "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=13.36.020",
+      "citation": "RCW 13.36.020(6)"
+    },
+    {
+      "term": "Relative (guardianship act)",
+      "text": "(32) \"Relative\" means any person related by blood or by law to the person subject to guardianship, conservatorship, or other protective arrangements.",
+      "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.010",
+      "citation": "RCW 11.130.010(32)"
+    },
+    {
+      "term": "Persons related to the child (agency exclusion)",
+      "text": "(a) Persons related to the child, expectant mother, or person with developmental disability in the following ways:\n(i) Any blood relative, including those of half-blood, and including first cousins, second cousins, nephews or nieces, and persons of preceding generations as denoted by prefixes of grand, great, or great-great;\n(ii) Stepfather, stepmother, stepbrother, and stepsister;\n(iii) A person who legally adopts a child or the child's parent as well as the natural and other legally adopted children of such persons, and other relatives of the adoptive parents in accordance with state law;\n(iv) Spouses of any persons named in (a)(i), (ii), or (iii) of this subsection (2), even after the marriage is terminated;\n(v) Relatives, as named in (a)(i), (ii), (iii), or (iv) of this subsection (2), of any half sibling of the child; or\n(vi) Extended family members, as defined by the law or custom of the Indian child's tribe or, in the absence of such law or custom, a person who has reached the age of eighteen and who is the Indian child's grandparent, aunt or uncle, brother or sister, brother-in-law or sister-in-law, niece or nephew, first or second cousin, or stepparent who provides care in the family abode on a twenty-four-hour basis to an Indian child as defined in 25 U.S.C. Sec. 1903(4);",
+      "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.020",
+      "citation": "RCW 74.15.020(2)(a)"
+    },
+    {
+      "term": "Who may get a child-specific license (statute)",
+      "text": "(7)(a) The department may issue a child-specific license to:\n(i) A relative, as defined in RCW 13.36.020, or a suitable person, as defined in RCW 13.36.020, who opts to become licensed for placement of a specific child and that child's siblings or relatives in the department's care, custody, and control; or\n(ii) An Indian child's family or extended family member as defined in RCW 13.38.040 who opts to become licensed for placement of a specific Indian child and that child's siblings or relatives in the custody of an Indian tribe as defined in RCW 43.376.010 or the tribe's child placing agency.",
+      "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.125",
+      "citation": "RCW 74.15.125(7)(a)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "Blood relatives are uncapped: 'Any blood relative, including those of half-blood, and including first cousins, second cousins...' (the named relatives are examples after 'including'). The rule also brings in RCW 11.130.010(32), 'any person related by blood or by law'. Step and marriage ties in RCW 13.36.020(5) are a list (stepfather, stepmother, stepbrother, stepsister; spouses of the named persons, even after the marriage ends; relatives of a half sibling), but anyone outside it with a preexisting relationship still qualifies as a 'suitable person'."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "caregivers of Indian children or youth who are defined by their tribal code or custom as relatives or extended family",
+    "notes": "Also in the definition of licensed kinship care ('relatives defined by tribal code or custom') and in RCW 13.36.020(5)(f) ('extended family members, as defined by the law or custom of the Indian child's tribe'). The tribal route is tied to Indian children."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "nonrelatives with whom the child or youth, or the child's or youth's family, has a preexisting relationship",
+    "restriction": "The test is a 'preexisting relationship', not a significant or emotional one. The person must also have 'completed all required criminal history background checks', 'otherwise appear to be suitable and competent', and be someone 'with whom they have been placed, per RCW 13.34.130' (a court-ordered dependency placement)."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "nonrelatives with whom the child or youth, or the child's or youth's family, has a preexisting relationship",
+    "restriction": "Parents are not named; the text says 'the child's or youth's family'. Same conditions as above."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "nonrelatives with whom the child or youth, or the child's or youth's family, has a preexisting relationship",
+    "restriction": "Covered by 'the child's or youth's family'. Same conditions as above."
+  },
+  "recent_or_pending_changes": "Chapter 110-149 WAC is new: all 41 sections carry the single history note WSR 25-12-071, filed 5/30/25, effective 6/30/25, with no later amendment shown on the legislature's site on 2026-12-01. I did not search the Washington State Register for proposals filed after that.",
+  "confidence": "high",
+  "open_questions": "DCYF Policy 3.15 Kinship Care (listed on grandfamilies.org) was not read; it may restate these definitions. 'Preexisting relationship' is not defined in the rule or statute."
+}

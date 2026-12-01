@@ -1,0 +1,102 @@
+{
+  "jurisdiction": "Louisiana",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Louisiana-Kin-Specific-Licensing-Standards",
+      "what": "grandfamilies.org page listing Louisiana's kin-specific licensing documents",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "what": "DCFS Child Welfare policy, Chapter 9 Home Development, 9-551 Relative/Kin Certification (copy hosted on grandfamilies.org)",
+      "citation": "DCFS Policy 9-551, I. Statement of Policy",
+      "effective_or_revision_date": "Effective Date April 1, 2024 (document header)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/9-210-Parent-Qualifications.doc",
+      "what": "DCFS Child Welfare policy 9-210 Qualifications of the Foster and Adoptive Parents (copy hosted on grandfamilies.org); repeats the same two definitions",
+      "citation": "DCFS Policy 9-210, I. Statement of Policy",
+      "effective_or_revision_date": "Not extractable from the .doc header"
+    },
+    {
+      "url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "what": "Louisiana Administrative Code Title 67 (official compilation from Division of Administration); §7316 exempts DCFS-certified relative/kinship homes from listed foster home standards and defers the definition to child welfare policy",
+      "citation": "LAC 67:V.7316",
+      "effective_or_revision_date": "LR 50:1446 (October 2024), effective November 1, 2024"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/LA-Statute-46-286_1.pdf",
+      "what": "Kinship Foster Care Program statute (copy hosted on grandfamilies.org, printed from legis.la.gov 5/17/25)",
+      "citation": "La. R.S. 46:286.1",
+      "effective_or_revision_date": "Acts 1997, No. 1374; Acts 2000, 1st Ex. Sess., No. 22"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative",
+      "text": "For the purposes of foster home certification, a relative is defined as someone related to the child by biological, legal or marital connection.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "citation": "DCFS Policy 9-551, I. Statement of Policy (same sentence in 9-210)"
+    },
+    {
+      "term": "Kin (kin relationship)",
+      "text": "A kin relationship is where there is a psychological, cultural or emotional relationship between the child and/or the child’s family and the foster caregiver(s) and there is no legal, biological or marital connection between the child and foster caregiver.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "citation": "DCFS Policy 9-551, I. Statement of Policy (same sentence in 9-210)"
+    },
+    {
+      "term": "Who may express interest (context sentence)",
+      "text": "Relatives who are not legally responsible for a child in foster care or friends of the child or the child’s family may express an interest in becoming certified a relative/kin foster caregiver for the child.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "citation": "DCFS Policy 9-551, I. Statement of Policy"
+    },
+    {
+      "term": "Relative (FR) / Kin (FK) provider subtypes",
+      "text": "Enter the subtype (FR) for relative if the applicant is related to the child by biological, legal or marital connection. Enter the subtype (FK) for kin if the relationship is where there is a psychological, cultural or emotional relationship between the child or the child’s family and the foster caregiver(s) and there is no legal, biological or marital connection between the child and foster caregivers.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "citation": "DCFS Policy 9-551, II. Procedures"
+    },
+    {
+      "term": "Relative/kinship family homes (rule, defers to policy)",
+      "text": "Pursuant to federal register 88 FR 66700, Sections 7315.A.1-10, 7315.A.12-14, 7315.B.-C., 7315.E.1.k, 7315.E.4-5, 7315.F.12, 7315.G.1-4, 7315.G.10-15, 7315.N, 7315.P.–R. shall not apply to relative/kinship family homes as defined by child welfare policy and certified by DCFS for foster placement. These homes shall only be required to follow the certification standards detailed in child welfare policy.",
+      "source_url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "citation": "LAC 67:V.7316.A"
+    },
+    {
+      "term": "Kinship foster parent eligibility (statute)",
+      "text": "Relatives within at least the second degree to the parent or step-parent of a child who may be related through blood or marriage may be eligible for approval as a kinship foster parent.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/LA-Statute-46-286_1.pdf",
+      "citation": "La. R.S. 46:286.1(D)(1)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "The certification policy (9-551/9-210), which LAC 67:V.7316 makes the governing definition, covers anyone 'related to the child by biological, legal or marital connection' with no degree cap. The older Kinship Foster Care Program statute, R.S. 46:286.1(D)(1), speaks of 'Relatives within at least the second degree to the parent or step-parent of a child'; that is a statutory eligibility standard for the kinship foster care program, not the definition used in the kin-specific certification policy."
+  },
+  "tribal_custom": {
+    "status": "cultural_only",
+    "language": "A kin relationship is where there is a psychological, cultural or emotional relationship between the child and/or the child’s family and the foster caregiver(s)",
+    "notes": "'cultural' relationship is named; no reference to tribes, tribal custom or ICWA in the definition."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "A kin relationship is where there is a psychological, cultural or emotional relationship between the child and/or the child’s family and the foster caregiver(s) and there is no legal, biological or marital connection between the child and foster caregiver.",
+    "restriction": ""
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "a psychological, cultural or emotional relationship between the child and/or the child’s family and the foster caregiver(s)",
+    "restriction": "Parents are not named; the text says 'the child’s family'."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "a psychological, cultural or emotional relationship between the child and/or the child’s family and the foster caregiver(s)",
+    "restriction": ""
+  },
+  "recent_or_pending_changes": "LAC 67:V.7316 (DCFS Certified Relative/Kinship Foster Homes) was promulgated LR 50:1446 (October 2024), effective November 1, 2024, following 2024 emergency rules. Policy 9-551 copy is dated April 1, 2024.",
+  "confidence": "medium",
+  "open_questions": "I could not confirm that the April 1, 2024 version of 9-551 (and the undated 9-210) on grandfamilies.org is still the current text in DCFS's live policy library (public.powerdms.com/LADCFS is a JavaScript document tree; I did not locate the live 9-551 document there, and dcfs.louisiana.gov did not resolve from this environment). How DCFS reconciles the policy definition with the 'second degree' language of R.S. 46:286.1(D)(1) is not stated in the texts read.",
+  "checked_on": "2026-12-01"
+}

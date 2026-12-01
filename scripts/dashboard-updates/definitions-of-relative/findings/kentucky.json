@@ -1,0 +1,102 @@
+{
+  "jurisdiction": "Kentucky",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Kentucky-Kin-Specific-Licensing-Standards",
+      "what": "grandfamilies.org page listing Kentucky's kin-specific licensing documents (links to SOP C9.9, 922 KAR 1:350, SOP C8.3)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "what": "Administrative regulation governing approval of DCBS foster/adoptive homes; Section 1 definitions and Section 3 'General Requirements for a Relative or Fictive Kin Foster or Adoptive Parent'",
+      "citation": "922 KAR 1:350, Sections 1(9), 1(14), 1(16), 3",
+      "effective_or_revision_date": "Last amendment eff. 11-18-2024 (51 Ky.R. 405, 932); LRC chapter index lists the regulation as 'Current'"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56122",
+      "what": "Statutory definition of fictive kin (adoption/child welfare chapter), cross-referenced by 922 KAR 1:350",
+      "citation": "KRS 199.011(10) (the regulation still cites it as 199.011(9); renumbered)",
+      "effective_or_revision_date": "Effective June 27, 2025 (2025 Ky. Acts ch. 26, sec. 1)"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57485",
+      "what": "Statutory definition of fictive kin (Unified Juvenile Code), cross-referenced by 922 KAR 1:350",
+      "citation": "KRS 600.020(28)",
+      "effective_or_revision_date": "Effective July 15, 2026 (2026 Ky. Acts ch. 68, sec. 3 and ch. 69, sec. 9)"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "what": "DCBS Standards of Practice Manual, C9.9 Approval and Denial of Relative and Fictive Kin Foster and Adoptive Homes",
+      "citation": "SOP C9.9",
+      "effective_or_revision_date": "Not shown in the fetched page (the 'Effective:' field was blank)"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative",
+      "text": "\"Relative\" means an individual related to a child by blood, marriage, or adoption.",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "citation": "922 KAR 1:350, Section 1(16)"
+    },
+    {
+      "term": "Fictive kin (regulation)",
+      "text": "\"Fictive kin\" is defined by KRS 199.011(9) and 600.020(28).",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "citation": "922 KAR 1:350, Section 1(9)"
+    },
+    {
+      "term": "Fictive kin (statute)",
+      "text": "\"Fictive kin\" means an individual who is not related by birth, adoption, or marriage to a child, but who has an emotionally significant relationship with the child, or an emotionally significant relationship with a biological parent, siblings, or half-siblings of the child in the case of a child from birth to twelve (12) months of age, prior to placement;",
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56122",
+      "citation": "KRS 199.011(10)"
+    },
+    {
+      "term": "Fictive kin (statute)",
+      "text": "\"Fictive kin\" means an individual who is not related by birth, adoption, or marriage to a child, but who has an emotionally significant relationship with the child, or an emotionally significant relationship with a biological parent, siblings, or half-siblings of the child in the case of a child from birth to twelve (12) months of age, prior to placement;",
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57485",
+      "citation": "KRS 600.020(28)"
+    },
+    {
+      "term": "Nonfamilial",
+      "text": "\"Nonfamilial\" means: (a) Not related; and (b) Not fictive kin.",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "citation": "922 KAR 1:350, Section 1(14)"
+    },
+    {
+      "term": "Relative or fictive kin foster home (policy)",
+      "text": "A relative or fictive kin foster home is an approved Department for Community Based Services (DCBS) family foster home that provides placement for children related to the foster parent by blood, marriage, adoption, or fictive kin. Relative and fictive kin foster homes go through a separate approval process from other DCBS foster homes.",
+      "source_url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "citation": "SOP C9.9, Introduction"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "922 KAR 1:350 Sec. 1(16) covers any 'individual related to a child by blood, marriage, or adoption' with no degree cap or list."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "Neither the regulation's definitions nor the statutory fictive kin definition mention tribes, tribal custom, or ICWA extended family."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "an individual who is not related by birth, adoption, or marriage to a child, but who has an emotionally significant relationship with the child",
+    "restriction": "Relationship must exist 'prior to placement'. SOP C9.9 footnote: if the family 'does not meet the statutory definition of fictive kin' it must complete the non-familial home study requirements."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "restricted",
+    "language": "or an emotionally significant relationship with a biological parent, siblings, or half-siblings of the child in the case of a child from birth to twelve (12) months of age, prior to placement",
+    "restriction": "Only for a child from birth to 12 months of age; only a 'biological parent'; relationship must predate placement."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "restricted",
+    "language": "or an emotionally significant relationship with a biological parent, siblings, or half-siblings of the child in the case of a child from birth to twelve (12) months of age, prior to placement",
+    "restriction": "Only siblings or half-siblings (no other family members), and only for a child from birth to 12 months of age."
+  },
+  "recent_or_pending_changes": "922 KAR 1:350 was last amended eff. 11-18-2024 (the amendment that created the separate Section 3 for relative/fictive kin applicants); an earlier draft term 'Child specific foster home' was struck before the rule was finalised. KRS 199.011 amended eff. June 27, 2025 and KRS 600.020 amended eff. July 15, 2026; the fictive kin wording is identical in both current texts. I did not compare against pre-amendment versions to see whether the fictive kin wording itself changed. No pending amendment to 922 KAR 1:350 was shown on the LRC page.",
+  "confidence": "high",
+  "open_questions": "The regulation's cross-reference (KRS 199.011(9)) is out of step with the statute's current numbering (199.011(10)). The statutory phrase 'prior to placement' could be read as applying only to the infant clause or to both clauses; the text does not resolve this. SOP C9.9's effective/revision date was not visible.",
+  "checked_on": "2026-12-01"
+}

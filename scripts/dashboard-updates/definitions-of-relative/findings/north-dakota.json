@@ -1,0 +1,108 @@
+{
+  "jurisdiction": "North Dakota",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://ndlegis.gov/cencode/t50c11.pdf",
+      "what": "North Dakota Century Code ch. 50-11 (Foster Care Homes for Children and Adults), definitions section, current codified text on the Legislative Assembly site",
+      "citation": "N.D.C.C. § 50-11-00.1(11)",
+      "effective_or_revision_date": "Current codified text as downloaded 2026-12-01 (PDF created 2025-07-01, i.e. reflects the 2025 session)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "what": "ND HHS Foster Care for Children Licensing Standards, Manual Chapter 622-05 (copy published on grandfamilies.org as the state's kin-specific licensing document)",
+      "citation": "ND HHS Policy Manual 622-05-05 (Definitions) and 622-05-15-17 (Identified Relative Licensure)",
+      "effective_or_revision_date": "Revised 4/1/2024 (ML #3803 and ML #3807)"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_05.htm",
+      "what": "Live ND HHS online policy manual, Definitions 622-05-05 (manual build time 1/2/2026); the Identified Relative definition is the same as in the grandfamilies.org copy",
+      "citation": "ND HHS Policy Manual 622-05-05",
+      "effective_or_revision_date": "Section still marked 'Revised 4/1/2024 ML #3803'"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm",
+      "what": "Live ND HHS online policy manual, Identified Relative Licensure",
+      "citation": "ND HHS Policy Manual 622-05-15-17",
+      "effective_or_revision_date": "Revised 4/1/24 ML #3807"
+    },
+    {
+      "url": "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "what": "N.D. Administrative Code ch. 75-03-14 (Family Foster Home for Children)",
+      "citation": "N.D. Admin. Code §§ 75-03-14-01(6), 75-03-14-09",
+      "effective_or_revision_date": "75-03-14-09 amended effective April 1, 2024"
+    },
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00844.pdf",
+      "what": "SFN 844, Identified Relative License - Family Foster Homes (form); cites NDCC 50-11-00.1(11) as the definition",
+      "citation": "SFN 844 (4-2024)",
+      "effective_or_revision_date": "4-2024"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Identified relative / kinship relative (statute)",
+      "text": "\"Identified relative\" or \"kinship relative\" means: a. The child's grandparent, great-grandparent, sibling, half-sibling, aunt, great-aunt, uncle, great-uncle, nephew, niece, or first cousin; b. An individual with a relationship to the child, derived through a current or former spouse of the child's parent, similar to a relationship described in subdivision a; c. An individual recognized in the child's community as having a relationship with the child similar to a relationship described in subdivision a; or d. The child's stepparent.",
+      "source_url": "https://ndlegis.gov/cencode/t50c11.pdf",
+      "citation": "N.D.C.C. § 50-11-00.1(11)"
+    },
+    {
+      "term": "Identified Relative (licensing manual)",
+      "text": "Identified Relative: The child’s grandparent, great-grandparent, sibling, half-sibling, step-parent, aunt, great-aunt, uncle, great-uncle, nephew, niece or first cousin. An individual with a relationship to the children, derived through a current or former spouse of the child’s parent, similar to a relationship described in the first sentence. An individual recognized in the child’s community as having a relationship with the child. (NDCC 50-11)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "citation": "ND HHS Policy Manual 622-05-05, item 16"
+    },
+    {
+      "term": "Identified relative foster care provider (licensing manual)",
+      "text": "Identified relative foster care provider: An individual residing in a private residence providing temporary care and safety services to no more than six relative children placed out of the home, unless otherwise approved by the department.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "citation": "ND HHS Policy Manual 622-05-05, item 17"
+    },
+    {
+      "term": "Identified relative foster care provider (rule)",
+      "text": "\"Identified relative foster care provider\" means an individual residing in a private dwelling providing temporary care and safety services to no more than six relative children placed out of the home, unless otherwise approved by the department.",
+      "source_url": "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "citation": "N.D. Admin. Code § 75-03-14-01(6)"
+    },
+    {
+      "term": "Identified relative licensing, approval, and waiver (rule that applies the definition)",
+      "text": "Applicants who meet the definition of identified relative, who apply to be an identified relative foster care provider shall comply with this chapter and standards for relative licensing prescribed by the department. The department may grant a waiver from a provision of this chapter to an applicant to provide foster care for children if the applicant is an identified relative of a child in foster care. A waiver may not be issued if it would result in a danger to the health and safety of any child in foster care cared for by the child's identified relatives. The department shall prescribe the terms of the waiver. A refusal to grant or revoke an identified relative waiver is not subject to appeal.",
+      "source_url": "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "citation": "N.D. Admin. Code § 75-03-14-09"
+    },
+    {
+      "term": "Cross-reference in Identified Relative Licensure section",
+      "text": "North Dakota may waive non-safety related licensing standards in order to eliminate barriers to place children safely with identified relatives as defined in NDCC 50-11-00.1.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "citation": "ND HHS Policy Manual 622-05-15-17"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "The child's grandparent, great-grandparent, sibling, half-sibling, aunt, great-aunt, uncle, great-uncle, nephew, niece, or first cousin;",
+    "notes": "Closed list of named relatives (stops at first cousin), plus the child's stepparent (subdivision d) and 'An individual with a relationship to the child, derived through a current or former spouse of the child's parent, similar to a relationship described in subdivision a' (subdivision b, i.e. step-relatives). More distant relatives would have to come in under the community-recognition clause (subdivision c)."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "The definition does not mention tribal law or custom, ICWA or cultural ties. The nearest language is subdivision c: 'An individual recognized in the child's community as having a relationship with the child similar to a relationship described in subdivision a'. Separately, the manual provides for homes approved by a Tribe through a Tribal Affidavit, which is a different approval route, not part of the relative definition."
+  },
+  "significant_relationship_with_child": {
+    "status": "restricted",
+    "language": "An individual recognized in the child's community as having a relationship with the child similar to a relationship described in subdivision a; or",
+    "restriction": "No general 'significant/emotional relationship' or fictive-kin clause. A non-relative qualifies only if recognized in the child's community as having a relationship with the child, and (statute) that relationship must be 'similar to' one of the listed relative relationships (grandparent, sibling, aunt/uncle, niece/nephew, first cousin etc.). The licensing manual's version omits the 'similar to' qualifier: 'An individual recognized in the child’s community as having a relationship with the child.'"
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "The only parent-linked clause is for people related through marriage: 'An individual with a relationship to the child, derived through a current or former spouse of the child's parent, similar to a relationship described in subdivision a'. A friend of the parents with no relationship to the child is not covered."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "not_included",
+    "language": "",
+    "restriction": ""
+  },
+  "recent_or_pending_changes": "The codified statute now defines the combined term '\"Identified relative\" or \"kinship relative\"' and 50-11-01 lists both 'The home of an identified relative' and 'The home of a kinship relative'; the licensing manual sections (last revised 4/1/2024) and SFN 844 (4-2024) still say only 'identified relative'. The 2024 changes (ML #3803/#3807, N.D. Admin. Code 75-03-14-09 amended eff. April 1, 2024) created the identified-relative license level. I did not trace which session law added 'kinship relative' and did not search for bills pending for the 2027 session.",
+  "confidence": "high",
+  "open_questions": "The manual's wording of the third prong is broader than the statute's (it drops 'similar to a relationship described in subdivision a'); the manual and rule both defer to NDCC 50-11-00.1, so the statute should control. How HHS applies 'recognized in the child's community' in practice (e.g. for tribal kinship or family friends) is not explained in the text."
+}

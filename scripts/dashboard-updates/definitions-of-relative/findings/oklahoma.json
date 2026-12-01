@@ -1,0 +1,126 @@
+{
+  "jurisdiction": "Oklahoma",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510",
+      "what": "Oklahoma Statutes, Kinship Foster Care Program (the document linked from Oklahoma's grandfamilies.org page), read on the Oklahoma State Courts Network",
+      "citation": "10A O.S. § 1-9-106",
+      "effective_or_revision_date": "Last amended and renumbered by Laws 2009, HB 2028, c. 233, eff. May 21, 2009"
+    },
+    {
+      "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456",
+      "what": "Oklahoma Children's Code definitions (kinship care, kinship relation, relative, foster family home), OSCN",
+      "citation": "10A O.S. § 1-1-105(41), (43), (59)",
+      "effective_or_revision_date": "OSCN shows three 2026 enactments: SB 2184 (eff. May 6, 2026), HB 3586 (eff. November 1, 2026) and SB 633 (eff. January 1, 2027); the quoted definitions read the same in all three versions"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24",
+      "what": "Oklahoma Administrative Code / OKDHS Child Welfare rule on kinship placement, which enumerates 'kinship relationships'. READ FROM A THIRD-PARTY REPUBLICATION (Cornell LII) because the official sources could not be read: every OKDHS policy-library page under oklahoma.gov/okdhs/library/policy/current/oac-340 returned 404 on 2026-12-01 and rules.ok.gov blocked automated access",
+      "citation": "OAC 340:75-7-24(a)-(b)",
+      "effective_or_revision_date": "LII labels this version '[Effective 9/14/2025]'; last listed amendment is an emergency rule eff. 10/10/2024, exp. 9/14/2025"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-2",
+      "what": "Oklahoma Administrative Code / OKDHS foster care definitions (kinship foster care; relative). Read from Cornell LII for the same reason",
+      "citation": "OAC 340:75-7-2",
+      "effective_or_revision_date": "LII labels this version '[Effective 9/14/2025]'"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Oklahoma-Kin-Specific-Licensing-Documents",
+      "what": "grandfamilies.org state page; links only to 10A O.S. § 1-9-106 and says related policies and forms will be added as they become available",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Who may be approved as a kinship foster care parent",
+      "text": "E. A person related by blood, marriage, adoption, and by tie or bond to a child, and/or to whom has been ascribed a family relationship role with the child's parents or the child may be eligible for approval as a kinship foster care parent.",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510",
+      "citation": "10A O.S. § 1-9-106(E)"
+    },
+    {
+      "term": "Kinship placement duty",
+      "text": "C. 1. When a child has been removed from the child's home and is in the care and custody of the Department, the Department shall attempt to place the child with a person determined by the Department to have a kinship relationship with the child if such placement is in the best interests of the child.",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510",
+      "citation": "10A O.S. § 1-9-106(C)(1)"
+    },
+    {
+      "term": "Kinship care",
+      "text": "\"Kinship care\" means full-time care of a child by a kinship relation;",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456",
+      "citation": "10A O.S. § 1-1-105(41)"
+    },
+    {
+      "term": "Kinship relation / kinship relationship",
+      "text": "\"Kinship relation\" or \"kinship relationship\" means relatives, stepparents, or other responsible adults who have a bond or tie with a child or to whom has been ascribed a family relationship role with the child's parents or the child; provided, however, in cases where the Indian Child Welfare Act applies, the definitions contained in 25 U.S.C., Section 1903 shall control;",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456",
+      "citation": "10A O.S. § 1-1-105(43)"
+    },
+    {
+      "term": "Relative",
+      "text": "\"Relative\" means a grandparent, great-grandparent, brother or sister of whole or half blood, aunt, uncle or any other person related to the child;",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456",
+      "citation": "10A O.S. § 1-1-105(59)"
+    },
+    {
+      "term": "Foster family home",
+      "text": "\"Foster family home\" means the private residence of a foster parent who provides foster care services to a child. Such term shall include a nonkinship foster family home, a therapeutic foster family home, or the home of a relative or other kinship care home;",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456",
+      "citation": "10A O.S. § 1-1-105(29)"
+    },
+    {
+      "term": "Kinship relationships (administrative rule; text as republished by Cornell LII, version labelled effective 9/14/2025)",
+      "text": "(b) Kinship relationships. Kinship relationships are identified in (1) through (5) of this subsection. (1) Related by blood. Maternal and paternal blood relatives considered as kinship, including half-blood relatives, are: (A) siblings; (B) grandparents including those denoted by prefixes of great and great-great; (C) aunts and uncles including those denoted by prefixes of great and great-great or by degree of relationship; (D) nieces and nephews including those denoted by prefixes of grand and great-grand; and (E) cousins. (2) Related by marriage. Relationships created by marriage, as described in (1) of this subsection, whether by common-law or ceremony include: (A) step-relations; and (B) the previous relationship designation prior to the termination of the marriage by death or divorce. (3) Related by adoption. Relatives by adoption as described in (1) and (2) of this subsection are considered kinship. (4) Related by emotional tie or bond. An emotional tie or bond exists when a child or the child's parent acknowledges and accepts a person as part of the extended family or in the family's close network of friends and relationships. The family or child relationship role must exist prior to the necessity for the child's initial out-of-home placement. Individuals with whom a child in OKDHS custody establishes a relationship after the child's out-of-home placement may be considered as a non-relative kinship placement after an assessment of the child's case and an exception to kinship placement is granted. (A) When the child is in protective or OKDHS emergency custody, OKDHS gives priority to the child's noncustodial parent for placement, unless the placement is not in the child's best interests. (B) When the child cannot be placed with the noncustodial parent, the child's placement is made, per 10A O.S. § 1-4-204. (5) Parent not considered kinship. A kinship placement does not include: (A) the child's custodial or noncustodial parent with whom the child is placed or to whom the child is returned; or (B) a parent whose parental rights are terminated.",
+      "source_url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24",
+      "citation": "OAC 340:75-7-24(b)"
+    },
+    {
+      "term": "Kinship foster care (administrative rule; text as republished by Cornell LII, version labelled effective 9/14/2025)",
+      "text": "(ii) kinship foster care, which is continuous care for the child requiring out-of-home placement provided by a relative, stepparent, or other responsible adult who has a bond or tie with the child or a family relationship role with the child's parent or the child prior to the child's entry into foster care. In cases where the Indian Child Welfare Act (ICWA) applies, the definitions, per 25 U.S.C. § 1903 are used;",
+      "source_url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-2",
+      "citation": "OAC 340:75-7-2 (definition of foster care, (B)(ii))"
+    },
+    {
+      "term": "Relative (administrative rule; Cornell LII copy)",
+      "text": "\"Relative\" means a grandparent, great-grandparent, brother, or sister of whole or half-blood, aunt, uncle, or any other person related to the child.",
+      "source_url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-2",
+      "citation": "OAC 340:75-7-2(17)"
+    },
+    {
+      "term": "ICWA placement preference (administrative rule; Cornell LII copy)",
+      "text": "(3) When the Indian Child Welfare Act (ICWA) applies, ICWA placement preferences are followed. The Indian child in foster care is placed in the following order of preference, absent good cause to the contrary, with: (A) a member of the Indian child's extended family as specified by the child's tribe; (B) a foster home licensed, approved, or specified by the Indian child's tribe; (C) an Indian foster home licensed or approved by an authorized non-Indian licensing authority; or (D) an institution for children approved by an Indian tribe or operated by an Indian organization that has a program suitable to meet the Indian child's needs. If the Indian child's tribe has established by resolution a different order of preference, the tribe's placement preferences must be applied.",
+      "source_url": "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24",
+      "citation": "OAC 340:75-7-24(a)(3)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "Statute: 'Relative' ends with the catch-all 'or any other person related to the child', and § 1-9-106(E) says 'A person related by blood, marriage, adoption' with no cap. The rule (OAC 340:75-7-24(b), LII copy) does enumerate blood relatives (siblings; grandparents; aunts and uncles 'or by degree of relationship'; nieces and nephews; 'cousins'), but 'cousins' is not capped by degree, and relatives by marriage and adoption are included."
+  },
+  "tribal_custom": {
+    "status": "indian_child_reference",
+    "language": "provided, however, in cases where the Indian Child Welfare Act applies, the definitions contained in 25 U.S.C., Section 1903 shall control;",
+    "notes": "No mention of 'tribal custom' as such. 25 U.S.C. § 1903 defines 'extended family member' by the law or custom of the Indian child's tribe. The rule (LII copy) adds a placement preference for 'a member of the Indian child's extended family as specified by the child's tribe'."
+  },
+  "significant_relationship_with_child": {
+    "status": "restricted",
+    "language": "other responsible adults who have a bond or tie with a child or to whom has been ascribed a family relationship role with the child's parents or the child",
+    "restriction": "The statute itself states no restriction. The administrative rule, in the version Cornell LII labels effective 9/14/2025, requires the tie to pre-date removal: 'An emotional tie or bond exists when a child or the child's parent acknowledges and accepts a person as part of the extended family or in the family's close network of friends and relationships. The family or child relationship role must exist prior to the necessity for the child's initial out-of-home placement. Individuals with whom a child in OKDHS custody establishes a relationship after the child's out-of-home placement may be considered as a non-relative kinship placement after an assessment of the child's case and an exception to kinship placement is granted.' The emergency version in force 10/10/2024-9/14/2025 did not contain the pre-existing-relationship sentence or the exception requirement. I could not confirm on an official source which wording is in force today; if the looser wording was made permanent, this field would be 'included'."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_explicitly",
+    "language": "to whom has been ascribed a family relationship role with the child's parents or the child",
+    "restriction": "Same caveat as above: under the rule text labelled effective 9/14/2025 the role 'must exist prior to the necessity for the child's initial out-of-home placement'. Rule wording: 'a child or the child's parent acknowledges and accepts a person as part of the extended family or in the family's close network of friends and relationships.'"
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "Neither the statute nor the rule names a relationship with siblings or extended family members. The rule speaks of a person accepted 'as part of the extended family or in the family's close network of friends and relationships', but the acceptance has to come from 'a child or the child's parent'."
+  },
+  "recent_or_pending_changes": "10A O.S. § 1-1-105 was amended three times in 2026 (SB 2184 eff. May 6, 2026; HB 3586 eff. November 1, 2026; SB 633 eff. January 1, 2027); none changes the wording of 'kinship relation' or 'relative'. OAC 340:75-7-2 and 340:75-7-24 were amended by emergency rule effective 10/10/2024 (expiring 9/14/2025); Cornell LII shows a different text labelled effective 9/14/2025. The differences in 340:75-7-24(b)(4): the emergency text read 'Individuals with whom a child in OKDHS custody establishes a relationship after the child's out-of-home placement may be considered as a non-relative kinship placement after an assessment of the child's case.' (no pre-existing-relationship requirement, no exception requirement). In 340:75-7-2 the emergency text ended the kinship foster care definition at 'a family relationship role with the child's parent' while the 9/14/2025 text adds 'or the child prior to the child's entry into foster care'. Whether a permanent rule adopted in 2025 or 2026 superseded these could not be verified.",
+  "confidence": "medium",
+  "open_questions": "(1) Official rule text unverified: the OKDHS policy library (oklahoma.gov/okdhs/library/policy/current/oac-340/...) returned 404 for every chapter 75 page, rules.ok.gov and the Westlaw-hosted address given in the brief returned Cloudflare blocks, so OAC 340:75-7-2 and 340:75-7-24 are quoted from Cornell LII, a third-party republication, and their currency after 9/14/2025 is uncertain. OKDHS 'Instructions to Staff' could not be read at all. (2) Oklahoma's grandfamilies.org page links no kin-specific standards document, only the statute; whether OKDHS has a separate kin-specific licensing standards document with its own definition is unknown. (3) § 1-9-106(E) is oddly worded ('related by blood, marriage, adoption, and by tie or bond to a child, and/or ...'); read with § 1-1-105(43) it is treated here as listing alternatives."
+}

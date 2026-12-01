@@ -1,0 +1,96 @@
+{
+  "jurisdiction": "Tennessee",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "what": "DCS Administrative Policy 16.20, Custodial Relative/Kinship Foster Home Approval, current version on the department's public policy library (PowerDMS). Glossary defines Relative/Kinship Caregiver.",
+      "citation": "DCS Policy 16.20",
+      "effective_or_revision_date": "Current Effective Date: 02/09/2026; Supersedes: 03/07/2024; Last Review Date: 7/11/2025"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf",
+      "what": "Earlier version of DCS Policy 16.20 as posted on grandfamilies.org; same glossary definition word for word",
+      "citation": "DCS Policy 16.20",
+      "effective_or_revision_date": "Current Effective Date: 3/07/24; Supersedes: DCS 16.20, 11/30/22"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/TN-DCS-Protocol-for-Kin-Placement.pdf",
+      "what": "DCS Protocol for Statewide Custodial Relative/Kinship Placement, supplemental to Policy 16.20. No glossary; introduction repeats the policy statement.",
+      "citation": "Protocol for Statewide Custodial Relative/Kinship Placement",
+      "effective_or_revision_date": "Original Effective Date: 2/9/2026; Supersedes: None"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/16_4.pdf",
+      "what": "DCS Policy 16.4, Foster Home Selection and Approval (general foster home policy); describes the Relative/Kin foster home sub-type",
+      "citation": "DCS Policy 16.4, section L.1.b",
+      "effective_or_revision_date": "Current Effective Date: 9/08/23; Supersedes: DCS 16.4, 3/31/23 (copy on grandfamilies.org; a later version may exist)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf",
+      "what": "Statute creating the Kinship Foster Care Program, with its own eligibility clause for relatives",
+      "citation": "Tenn. Code Ann. § 37-2-414",
+      "effective_or_revision_date": "2024 Tennessee Code; last amendment shown: 2024 Tenn. Acts, ch. 688, s 123, eff. 7/1/2024"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Tennessee-Kin-Specific-Licensing-Standards",
+      "what": "Grandfamilies.org page listing Tennessee's kin-specific licensing documents",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative/Kinship Caregiver",
+      "text": "Individuals related to a child by blood, marriage, tribal custom, and/or adoption and other individuals who have an emotionally significant relationship with the child or the child’s parents or other family members.",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "citation": "DCS Policy 16.20, Glossary (eff. 02/09/2026)"
+    },
+    {
+      "term": "Policy Statement (who the policy covers)",
+      "text": "When the child cannot safely remain in his or her home, the Department of Children’s Services will seek to place a child with persons whom the child and/or child’s family has had a significant relationship to minimize the trauma of a custodial episode. This policy is also applicable to relatives and kin who are prospective placement resources for children under the Interstate Compact on the Placement of Children (ICPC).",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "citation": "DCS Policy 16.20, Policy Statement (eff. 02/09/2026)"
+    },
+    {
+      "term": "Relative/Kin (foster home sub-type)",
+      "text": "Relative/Kin- relative placement by blood, marriage or adoption, or non-relative with an established relationship to the child/family;",
+      "source_url": "https://www.grandfamilies.org/Portals/0/16_4.pdf",
+      "citation": "DCS Policy 16.4, section L.1.b (eff. 9/08/23)"
+    },
+    {
+      "term": "Kinship foster parent eligibility (statute)",
+      "text": "(A) Relatives within the first, second or third degree to the parent or stepparent of a child who may be related through blood, marriage or adoption may be eligible for approval as a kinship foster parent.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf",
+      "citation": "Tenn. Code Ann. § 37-2-414(b)(3)(A)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "The kin-specific standard (DCS Policy 16.20) has no cap: 'Individuals related to a child by blood, marriage, tribal custom, and/or adoption'. The older statute for the Kinship Foster Care Program is narrower on its face: 'Relatives within the first, second or third degree to the parent or stepparent of a child who may be related through blood, marriage or adoption may be eligible for approval as a kinship foster parent' (§ 37-2-414(b)(3)(A)). The policy does not cite § 37-2-414(b)(3) as limiting who may be approved (it lists TCA 37-5-106 and TCA 37-4-201 et seq. as authority and quotes only § 37-2-414(e)), and it plainly covers non-relatives, so I have recorded the policy's unlimited wording as governing and flagged the statute."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "Individuals related to a child by blood, marriage, tribal custom, and/or adoption",
+    "notes": "Named directly in the definition, for any child (not limited to Indian children)."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "other individuals who have an emotionally significant relationship with the child or the child’s parents or other family members",
+    "restriction": ""
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_explicitly",
+    "language": "other individuals who have an emotionally significant relationship with the child or the child’s parents or other family members",
+    "restriction": ""
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "other individuals who have an emotionally significant relationship with the child or the child’s parents or other family members",
+    "restriction": ""
+  },
+  "recent_or_pending_changes": "Policy 16.20 was reissued effective 02/09/2026 (superseding the 03/07/2024 version that grandfamilies.org still hosts) and much of its procedure moved into a new Protocol for Statewide Custodial Relative/Kinship Placement, also effective 2/9/2026. The glossary definition of Relative/Kinship Caregiver is unchanged word for word between the 2024 and 2026 versions. The old address files.dcs.tn.gov/policies/chap16/16.20.pdf now returns 'not found'; the policy lives on public.powerdms.com.",
+  "confidence": "high",
+  "open_questions": "The statute's 'first, second or third degree to the parent or stepparent' clause (§ 37-2-414(b)(3)(A)) sits uneasily with the policy's broader definition; I found nothing explaining how DCS reconciles them. The statute copy read is the 2024 code as posted on grandfamilies.org; I did not confirm whether § 37-2-414 was amended in 2025 or 2026. The current version of Policy 16.4 was not checked (only the 9/08/23 copy)."
+}

@@ -1,0 +1,96 @@
+{
+  "jurisdiction": "Wisconsin",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "what": "Wis. Admin. Code ch. DCF 56, Foster Home Care for Children (official published chapter, copy hosted on grandfamilies.org): definitions in DCF 56.03 and the relative/like-kin licensing section DCF 56.25",
+      "citation": "Wis. Admin. Code §§ DCF 56.03(24m), 56.03(34n), 56.25",
+      "effective_or_revision_date": "Register November 2025 No. 839; CR 25-043, eff. 12-1-25"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20DCF%2056_25%20-%20Excerpted%20Relative%20and%20Like-Kin%20Provisions_1.pdf",
+      "what": "DCF publication DCF-P-5928, Excerpted Relative and Like-Kin Provisions of DCF Chapter 56 (same text; also at https://dcf.wisconsin.gov/files/publications/pdf/5928.pdf)",
+      "citation": "DCF-P-5928 (N. 11/2025)",
+      "effective_or_revision_date": "November 2025"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%202025-23.pdf",
+      "what": "DCF Division of Safety and Permanence memo announcing the revised DCF 56 and the new relative/like-kin licensing pathway",
+      "citation": "DSP Numbered Memo Series 2025-23",
+      "effective_or_revision_date": "November 21, 2025; rule effective December 1, 2025"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2024-19i.pdf",
+      "what": "DCF information memo on 2023 Wisconsin Act 119 (like-kin legislation); summarises the change to the statutory definition of relative and gives DCF's rendering of the statutory like-kin definition",
+      "citation": "DSP Information Memo 2024-19i",
+      "effective_or_revision_date": "2024; says Act 119 takes effect January 1, 2025"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/48/i/02/15",
+      "what": "NOT READ. Wis. Stat. 48.02(15) 'relative' and 48.02(12c) 'like-kin'. The legislature's site (docs.legis.wisconsin.gov) could not be reached from this session (connection reset on every attempt), and no other official copy of the statute text was found.",
+      "citation": "Wis. Stat. § 48.02(12c), (15)",
+      "effective_or_revision_date": "unknown (not read)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Wisconsin-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing Wisconsin's kin-specific licensing documents",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Like-kin",
+      "text": "(24m) “Like-kin” means an individual who has a significant emotional relationship with a child or the child’s family that is similar to a familial relationship and who is not and has not previously been the child’s foster parent. For an Indian child, “like-kin” includes individuals identified by the child’s tribe according to tribal tradition, custom or resolution, code, or law.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "citation": "Wis. Admin. Code § DCF 56.03(24m)"
+    },
+    {
+      "term": "Relative",
+      "text": "(34n) “Relative” has the meaning given in s. 48.02 (15), Stats., except that it does not include a parent.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "citation": "Wis. Admin. Code § DCF 56.03(34n)"
+    },
+    {
+      "term": "Relative or like-kin foster homes: applicability",
+      "text": "(1) APPLICABILITY. This section applies to a relative or like-kin of a child who is proposing to provide or is providing foster care for the child.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "citation": "Wis. Admin. Code § DCF 56.25(1)"
+    },
+    {
+      "term": "Like-kin (statute, as rendered in a DCF memo; not the statute itself)",
+      "text": "Wisconsin Stat. ch. 48.02(12c) “like-kin” means an individual who has a significant emotional relationship with a child or the child’s family that is similar to a familial relationship and who has not previously been the child’s licensed foster parent. For an Indian child, “like-kin” includes individuals identified by the child’s tribe according to tribal tradition, custom or resolution, code, or law.",
+      "source_url": "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2024-19i.pdf",
+      "citation": "DSP Information Memo 2024-19i, quoting Wis. Stat. § 48.02(12c)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "",
+    "notes": "NOT VERIFIED WORD FOR WORD, so no limiting language is quoted. The rule defines relative only by reference: '“Relative” has the meaning given in s. 48.02 (15), Stats., except that it does not include a parent.' I could not open the statute. Evidence that it is a closed list of named relatives: DCF's memo 2024-19i says 2023 Act 119 'Adds “first cousin once removed” to the definition of relative in Wis. Stat. 48.02(15)', which only makes sense for a list; and a web search result showed the section beginning '\"Relative\" means a parent, stepparent, brother, sister, stepbrother, stepsister, half brother, half sister, brother-in-law, sister-in-law, first cousin, first cousin once removed, 2nd cousin, nephew, niece, uncle, aunt, stepuncle,' before cutting off. The rest of the list (believed to run on to stepaunt and to preceding generations with the prefixes grand, great and great-great, plus spouses of those named, and special provisions for Indian children's extended family) must be confirmed against the statute. Anyone outside the list can still qualify as like-kin."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "For an Indian child, “like-kin” includes individuals identified by the child’s tribe according to tribal tradition, custom or resolution, code, or law.",
+    "notes": "The tribal route is in the like-kin definition and is tied to Indian children. The statutory definition of relative (48.02(15)) is believed also to bring in extended family members under the Wisconsin Indian Child Welfare Act, but that text was not read."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "an individual who has a significant emotional relationship with a child or the child’s family that is similar to a familial relationship and who is not and has not previously been the child’s foster parent",
+    "restriction": "The relationship must be 'similar to a familial relationship', and the person must not be, or ever have been, the child's foster parent."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "an individual who has a significant emotional relationship with a child or the child’s family that is similar to a familial relationship and who is not and has not previously been the child’s foster parent",
+    "restriction": "Parents are not named; the text says 'the child’s family'. Same conditions: similar to a familial relationship; not a current or former foster parent of the child."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "an individual who has a significant emotional relationship with a child or the child’s family that is similar to a familial relationship and who is not and has not previously been the child’s foster parent",
+    "restriction": "Covered by 'the child’s family'. Same conditions as above."
+  },
+  "recent_or_pending_changes": "Both pieces are recent. 2023 Wisconsin Act 119 (signed March 14, 2024; in effect January 1, 2025 according to DCF) created the statutory like-kin definition and added first cousin once removed to the definition of relative. The revised chapter DCF 56, including the like-kin and relative definitions (cr. (24m), cr. (34n)) and the new section DCF 56.25, took effect December 1, 2025 (CR 25-043, Register November 2025 No. 839). No later change was found, but the legislature's site could not be searched.",
+  "confidence": "medium",
+  "open_questions": "1. The full text of Wis. Stat. § 48.02(15) must be read from docs.legis.wisconsin.gov (blocked from this session) to confirm the list of relatives and any Indian-child or sibling's-parent provisions. 2. The wording of the foster-parent exclusion differs between sources: the rule says 'is not and has not previously been the child’s foster parent'; DCF's memo renders the statute as 'has not previously been the child’s licensed foster parent'. The statute's exact words were not read. 3. Wis. Admin. Code ch. DCF 58 (kinship care), also listed on grandfamilies.org, is on the same unreachable site and was not read."
+}

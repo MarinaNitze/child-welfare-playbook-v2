@@ -1,0 +1,228 @@
+[
+  {
+    "jurisdiction": "Colorado",
+    "findings_file": "findings/colorado.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Colorado-Kin-Specific-Licensing-Documents",
+      "https://olls.info/crs/crs2026-title-26.pdf",
+      "https://olls.info/crs/crs2026-title-19.pdf",
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12253&fileName=12%20CCR%202509-1",
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "https://www.grandfamilies.org/Portals/0/CO-SB-24-008.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "findings_file": "findings/delaware.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Delaware-Kin-Specific-Licensing-Documents",
+      "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "https://kids.delaware.gov/policies/dfs-policies/",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "https://delcode.delaware.gov/title13/c023/sc01/index.html"
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "findings_file": "findings/illinois.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Illinois-Kin-Specific-Licensing-Documents",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "https://ilga.gov/agencies/JCAR/EntirePart?titlepart=08900415"
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "findings_file": "findings/iowa.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Iowa-Kin-Specific-Licensing-Documents",
+      "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "https://www.legis.iowa.gov/docs/code/232.2.pdf",
+      "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "https://hhs.iowa.gov/media/19283/download",
+      "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
+      "https://www.legis.iowa.gov/docs/iac/chapter/441.113.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "findings_file": "findings/kansas.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Kansas-Kin-Specific-Licensing-Documents",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "https://www.ksrevisor.gov/statutes/chapters/ch38/038_022_0002.html",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Child%20Placing%20Agency%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Family%20Foster%20Home%20Laws%20and%20Regulations%20June%202024-A.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "findings_file": "findings/kentucky.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Kentucky-Kin-Specific-Licensing-Standards",
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56122",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57485",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "findings_file": "findings/louisiana.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Louisiana-Kin-Specific-Licensing-Standards",
+      "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "https://www.grandfamilies.org/Portals/0/9-210-Parent-Qualifications.doc",
+      "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "https://www.grandfamilies.org/Portals/0/LA-Statute-46-286_1.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "findings_file": "findings/maryland.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Maryland-Kin-Specific-Licensing-Documents",
+      "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "https://www.law.cornell.edu/regulations/maryland/COMAR-07-02-09-03",
+      "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gcj&section=3-801&enactments=false",
+      "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "findings_file": "findings/michigan.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Michigan-Kin-Specific-Licensing-Standards",
+      "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-712A-13a",
+      "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-722-111",
+      "https://www.grandfamilies.org/Portals/0/MDHHS%205770_1.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "findings_file": "findings/nebraska.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Nebraska-Kin-Specific-Licensing-Links",
+      "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1503",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1311.02"
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "findings_file": "findings/nevada.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Nevada-Kin-Specific-Licensing-Standards",
+      "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "https://www.leg.state.nv.us/NRS/NRS-432B.html",
+      "https://www.leg.state.nv.us/NRS/NRS-424.html"
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "findings_file": "findings/north-dakota.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/North-Dakota-Kin-Specific-Licensing-Documents",
+      "https://ndlegis.gov/cencode/t50c11.pdf",
+      "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_05.htm",
+      "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm",
+      "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn00844.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "findings_file": "findings/oklahoma.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Oklahoma-Kin-Specific-Licensing-Documents",
+      "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510",
+      "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456",
+      "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24",
+      "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-2"
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "findings_file": "findings/oregon.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Oregon-Kin-Specific-Licensing-Standards",
+      "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=8907"
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "findings_file": "findings/south-carolina.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/South-Carolina-Kin-Specific-Licensing-Documents",
+      "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "https://www.scstatehouse.gov/code/t63c007.php",
+      "https://www.grandfamilies.org/Portals/0/SC%20Kinship%20Foster%20Family%20Home%20Standards%20Policy.pdf",
+      "https://www.grandfamilies.org/Portals/0/SC-SB-415.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "findings_file": "findings/south-dakota.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/South-Dakota-Kin-Specific-Licensing-Documents",
+      "https://sdlegislature.gov/Rules/Administrative/67:42:18:01",
+      "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "https://sdlegislature.gov/Statutes/26-7A-19"
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "findings_file": "findings/tennessee.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Tennessee-Kin-Specific-Licensing-Standards",
+      "https://public.powerdms.com/TNDCS/documents/2099489",
+      "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf",
+      "https://www.grandfamilies.org/Portals/0/TN-DCS-Protocol-for-Kin-Placement.pdf",
+      "https://www.grandfamilies.org/Portals/0/16_4.pdf",
+      "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "findings_file": "findings/texas.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Texas-Kin-Specific-Licensing-Documents",
+      "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226470&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226468&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.573.htm"
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "findings_file": "findings/washington.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/washington-Kin-Specific-Licensing-Documents",
+      "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=13.36.020",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.020",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.010",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.125"
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "findings_file": "findings/wisconsin.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Wisconsin-Kin-Specific-Licensing-Documents",
+      "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "https://www.grandfamilies.org/Portals/0/WI%20DCF%2056_25%20-%20Excerpted%20Relative%20and%20Like-Kin%20Provisions_1.pdf",
+      "https://www.grandfamilies.org/Portals/0/WI%202025-23.pdf",
+      "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2024-19i.pdf",
+      "https://docs.legis.wisconsin.gov/statutes/statutes/48/i/02/15"
+    ]
+  }
+]

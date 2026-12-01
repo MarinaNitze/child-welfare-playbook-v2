@@ -1,0 +1,132 @@
+{
+  "jurisdiction": "Illinois",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Illinois-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page; states Illinois' amended IV-E plan was approved August 2025 and links Part 415 and the KIND Act",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "what": "89 Ill. Adm. Code 415, Relative Home Certification, as published by DCFS (official agency copy of the rule)",
+      "citation": "89 Ill. Adm. Code 415.30 (Definitions), 415.35(f)-(g)",
+      "effective_or_revision_date": "Adopted at 49 Ill. Reg. 9346, effective July 7, 2025; DCFS transmittal PT 2025.09 dated July 21, 2025"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "what": "Public Act 103-1061 (HB 4781), Kinship in Demand (KIND) Act, enrolled text (copy hosted on grandfamilies.org)",
+      "citation": "P.A. 103-1061, amending 20 ILCS 505/4d and adding 225 ILCS 10/2.36, 2.37, 2.38, 2.39",
+      "effective_or_revision_date": "Effective July 1, 2025 (certain Juvenile Court Act changes effective on becoming law)"
+    },
+    {
+      "url": "https://ilga.gov/agencies/JCAR/EntirePart?titlepart=08900415",
+      "what": "JCAR copy of Part 415 - COULD NOT BE READ (ilga.gov not reachable from this session: TLS/network failure)",
+      "citation": "89 Ill. Adm. Code 415",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative (rule)",
+      "text": "\"Relative\" means a person who is: Related to a child by blood marriage, tribal custom, adoption, civil union, or to a child's sibling in any of the foregoing ways, even though the person is not related to the child, when the child and the child's sibling are placed together with that person, or Fictive kin as defined in this Part. For children who have been in the guardianship of the Department following the termination of their parents' parental rights, been adopted or placed in subsidized or unsubsidized guardianship, and are subsequently returned to the temporary custody or guardianship of the Department, \"Relative\" also includes any person who would have qualified as a relative under this Section prior to the termination of the parents' parental rights if the Department determines, and documents, or the court finds that it would be in the child's best interests to consider this person a relative, based upon the factors for determining best interests set forth in subsection (4.05) of Section 1-3 of the Juvenile Court Act of 1987. [705 ILCS 405]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Fictive kin (rule)",
+      "text": "\"Fictive kin\" means a person who is unrelated to a child by birth, marriage, tribal custom, or adoption who is shown to have significant and close personal or emotional ties with the child or the child's family. [20 ILCS 505/4d]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Certified relative caregiver (rule)",
+      "text": "\"Certified relative caregiver\" means a person responsible for the care and supervision of a child placed in a certified relative caregiver home by the Department, other than the parent, who is a relative. [225 ILCS 10/2.36]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Certified relative caregiver home (rule)",
+      "text": "\"Certified relative caregiver home\" means a placement resource meeting the standards for a certified relative caregiver home under Section 3.4 of the Child Care Act of 1969, which is eligible to receive payments from the Department under State or federal law for room and board for a child placed with a certified relative caregiver. [225 ILCS 10/2.37]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Certification / Certified (rule)",
+      "text": "\"Certification\" or \"Certified\" means a relative home wherein the caregiver is related to the youth in care and has met the standards prescribed by 225 ILCS 10/3.4 and this Part.",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Relative caregiver (rule)",
+      "text": "\"Relative caregiver\" means a person responsible for the care and supervision of a child placed by the Department, other than the parent, who is a relative. [20 ILCS 505/4d]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Relative home (rule)",
+      "text": "\"Relative home\" means a home of a relative that is not a foster family home or a certified relative caregiver home but provides care to a child placed by the Department who is a relative of a household member of the relative's home. [20 ILCS 505/4d]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.30"
+    },
+    {
+      "term": "Godparent considered as fictive kin (rule)",
+      "text": "When considering a godparent as a placement resource, the placing worker may identify the relationship by contacting one or both parents to confirm that they did designate the person as the youth in care's godparent. If the parents are unavailable, the placing worker shall contact other close family members to identify the relationship. When the youth in care can understand, the youth in care shall also be asked to help identify their godparent. When family members are not available or cannot confirm this relationship, and formal documentation is not available a person claiming to be the youth in care's godparent may be considered for placement as fictive kin.",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.35(f)"
+    },
+    {
+      "term": "Fictive kin: prior relationship check (rule)",
+      "text": "When considering fictive kin for placement and certification, the placing worker must determine the fictive kin established a close caring relationship with the youth in care or family prior to placing with and certifying the fictive kin.",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "citation": "89 Ill. Adm. Code 415.35(g)"
+    },
+    {
+      "term": "Fictive kin (statute)",
+      "text": "\"Fictive kin\" means a person who is unrelated to a child by birth, marriage, tribal custom, or adoption who is shown to have significant and close personal or emotional ties with the child or the child's family.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "citation": "20 ILCS 505/4d (as amended by P.A. 103-1061); incorporated by 225 ILCS 10/2.38"
+    },
+    {
+      "term": "Relative (statute, Children and Family Services Act)",
+      "text": "\"Relative\" means a person who is: (i) related to a child by blood, marriage, tribal custom, adoption, or to a child's sibling in any of the foregoing ways, even though the person is not related to the child, when the child and the child's sibling are placed together with that person or (ii) fictive kin. For children who have been in the guardianship of the Department following the termination of their parents' parental rights, been adopted or placed in subsidized or unsubsidized guardianship, and are subsequently returned to the temporary custody or guardianship of the Department, \"relative\" includes any person who would have qualified as a relative under this Section prior to the termination of the parents' parental rights if the Department determines, and documents, or the court finds that it would be in the child's best interests to consider this person a relative, based upon the factors for determining best interests set forth in subsection (4.05) of Section 1-3 of the Juvenile Court Act of 1987.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "citation": "20 ILCS 505/4d (as amended by P.A. 103-1061)"
+    },
+    {
+      "term": "Certified relative caregiver (statute, Child Care Act)",
+      "text": "\"Certified relative caregiver\" means a person responsible for the care and supervision of a child placed in a certified relative caregiver home by the Department, other than the parent, who is a relative. As used in this definition, \"relative\" means a person who is: (i) related to a child by blood, marriage, tribal custom, adoption, or to a child's sibling in any of the foregoing ways, even though the person is not related to the child, when the child and the child's sibling are placed together with that person or (ii) fictive kin. For children who have been in the guardianship of the Department following the termination of their parents' parental rights, been adopted or placed in subsidized or unsubsidized guardianship, and are subsequently returned to the temporary custody or guardianship of the Department, a \"relative\" shall include any person who would have qualified as a relative under this Section prior to the termination of the parents' parental rights if the Department determines, and documents, or the court finds that it would be in the child's best interests to consider this person a relative, based upon the factors for determining best interests set forth in subsection (4.05) of Section 1-3 of the Juvenile Court Act of 1987.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "citation": "225 ILCS 10/2.36 (added by P.A. 103-1061)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "No degree cap or list: 'related to a child by blood, marriage, tribal custom, adoption' (the rule adds 'civil union' and prints 'blood marriage' without the comma). Also covers persons related in those ways to the child's sibling when the siblings are placed together, and pre-termination relatives of children who re-enter care. The KIND Act replaced the earlier closed list (grandparent, sibling, great-grandparent, first cousin, second cousin, godparent, etc.)."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "related to a child by blood, marriage, tribal custom, adoption, or to a child's sibling in any of the foregoing ways",
+    "notes": "Also in the fictive kin definition: 'unrelated to a child by birth, marriage, tribal custom, or adoption'."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "a person who is unrelated to a child by birth, marriage, tribal custom, or adoption who is shown to have significant and close personal or emotional ties with the child or the child's family",
+    "restriction": "Ties must be 'shown'; under 415.35(g) the worker must determine the fictive kin 'established a close caring relationship with the youth in care or family prior to placing with and certifying the fictive kin'."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "significant and close personal or emotional ties with the child or the child's family",
+    "restriction": "Parents are not named in the definition; 'the child's family'. Same prior-relationship check in 415.35(g)."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "significant and close personal or emotional ties with the child or the child's family",
+    "restriction": "Separately, a person related (by blood, marriage, tribal custom, adoption) to the child's sibling qualifies as a relative only 'when the child and the child's sibling are placed together with that person'."
+  },
+  "recent_or_pending_changes": "KIND Act (P.A. 103-1061) took effect July 1, 2025 and replaced the former closed list of relatives with the current open definition including tribal custom and fictive kin. 89 Ill. Adm. Code 415 was newly adopted at 49 Ill. Reg. 9346, effective July 7, 2025; the federal IV-E plan amendment was approved August 2025 (per grandfamilies.org). I could not check JCAR/ilga.gov for amendments to Part 415 after July 2025 or for later amendments to 20 ILCS 505/4d and 225 ILCS 10/2.36.",
+  "confidence": "medium",
+  "open_questions": "ilga.gov (the address given for Part 415 and the official statute site) could not be reached from this session, so the rule text comes from the DCFS-published copy dated July 21, 2025 and the statute text from the enrolled Public Act; neither could be checked against the current compiled versions for amendments made between mid-2025 and December 2026. The enrolled Act PDF loses strike-through formatting, so only wholly new sections (4d definitions, 2.36-2.39) are quoted."
+}

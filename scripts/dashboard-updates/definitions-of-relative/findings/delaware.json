@@ -1,0 +1,84 @@
+{
+  "jurisdiction": "Delaware",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Delaware-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing Delaware's kin-specific licensing document (only Policy 1309)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "what": "DSCYF Division of Family Services Policy 1309 - Approval of Kinship Care Providers (copy hosted on grandfamilies.org)",
+      "citation": "DFS Policy 1309, section A",
+      "effective_or_revision_date": "Effective 3/14/2024"
+    },
+    {
+      "url": "https://kids.delaware.gov/policies/dfs-policies/",
+      "what": "Official DFS policy index. Lists 'POLICY 1309 - Approval of Kinship Care Families - COMING SOON' and 'POLICY 1310 - Monitoring and Supporting Kinship Care Families - COMING SOON' with no document linked",
+      "citation": "",
+      "effective_or_revision_date": "page read 2026-12-01"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "what": "DFS Policy 308 Relative/Non-Relative Home Assessment (placement assessment, not licensing); uses 'relative or non-relative (kin) caregiver' without defining it",
+      "citation": "DFS Policy 308",
+      "effective_or_revision_date": "Revised 2/26/2026"
+    },
+    {
+      "url": "https://delcode.delaware.gov/title13/c023/sc01/index.html",
+      "what": "Delaware Code Title 13 ch. 23 (guardianship of a child) definitions - checked and found NOT to govern foster licensing",
+      "citation": "13 Del. C. 2302(16)",
+      "effective_or_revision_date": "current online code"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Kin / fictive kin",
+      "text": "Kin is broadly defined as relatives or non-relatives, referred to as fictive kin, which includes any individual with a significant, positive relationship and emotional connection with the child and/or family.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "citation": "DFS Policy 1309, section A (Policy)"
+    },
+    {
+      "term": "Policy statement on separate kin licensing standard (context)",
+      "text": "The Division of Family Services (DFS) recognizes that children have better outcomes and healthier childhoods living with kin or fictive kin when they must enter out of home care. Pursuant to Section 471(a)(11) of the Social Security Act; 45 C.F.R. 1355.20; 45 C.F.R. 1356.21(m), the Division has adopted a separate standard for licensing kinship caregivers as Foster Parents.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "citation": "DFS Policy 1309, section A (Policy)"
+    },
+    {
+      "term": "Relative (guardianship statute only - not the licensing definition)",
+      "text": "\"Relative\" means any sibling, grandparent, uncle, aunt, first cousin, first cousin once removed, great-grandparent, grandaunt or granduncle, half sibling, stepparent, stepsibling, stepaunt or stepuncle, or stepgrandparent of the child who is the subject of a guardianship petition.",
+      "source_url": "https://delcode.delaware.gov/title13/c023/sc01/index.html",
+      "citation": "13 Del. C. 2302(16)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "Policy 1309 says only 'relatives or non-relatives' and does not define or cap 'relatives'. The closed list in 13 Del. C. 2302(16) applies to guardianship petitions ('of the child who is the subject of a guardianship petition') and Policy 1309 does not refer to it."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "No mention of tribes, tribal custom or culture in Policy 1309."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "any individual with a significant, positive relationship and emotional connection with the child and/or family",
+    "restriction": ""
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "any individual with a significant, positive relationship and emotional connection with the child and/or family",
+    "restriction": "Parents are not named; the text says 'the child and/or family'."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "any individual with a significant, positive relationship and emotional connection with the child and/or family",
+    "restriction": ""
+  },
+  "recent_or_pending_changes": "The only text found is Policy 1309 effective 3/14/2024 (grandfamilies.org copy). The official DFS policy index currently shows Policy 1309 (retitled 'Approval of Kinship Care Families') and Policy 1310 as 'COMING SOON' with no document posted, which suggests a revised version is being prepared or re-posted; its content could not be read. No statutory or regulatory definition of kin/fictive kin for foster licensing was found in the Delaware Code sections checked (Title 31 ch. 3 subch. I, III, IV; Title 29 ch. 90; Title 13 ch. 23).",
+  "confidence": "medium",
+  "open_questions": "Whether the 3/14/2024 Policy 1309 is still in force unchanged, given the official site lists it as 'coming soon'. Whether DFS applies any internal definition of 'relative'. The DELACARE child placing agency regulations were not read."
+}

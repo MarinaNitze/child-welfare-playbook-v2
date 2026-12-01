@@ -1,0 +1,120 @@
+{
+  "jurisdiction": "Texas",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "what": "Texas Administrative Code as published by the Secretary of State (official online TAC, viewed as of 11/30/2026): Chapter 749 Minimum Standards for Child-Placing Agencies, Subchapter W Kinship Foster Homes, Division 1, definitions",
+      "citation": "26 Tex. Admin. Code § 749.4401",
+      "effective_or_revision_date": "adopted to be effective November 6, 2025, 50 TexReg 7107"
+    },
+    {
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226470&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "what": "Scope of Subchapter W (which other subchapters apply to a kinship foster home verification)",
+      "citation": "26 Tex. Admin. Code § 749.4403",
+      "effective_or_revision_date": "adopted to be effective November 6, 2025, 50 TexReg 7107"
+    },
+    {
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226468&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "what": "Chapter 745 Licensing, Subchapter J Waivers and Variances, definitions (a second definition of kinship foster home)",
+      "citation": "26 Tex. Admin. Code § 745.8301",
+      "effective_or_revision_date": "adopted to be effective October 16, 2023, 48 TexReg 5739; amended to be effective November 6, 2025, 50 TexReg 7107"
+    },
+    {
+      "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.573.htm",
+      "what": "Government Code provisions that the rule cites for consanguinity and affinity",
+      "citation": "Tex. Gov't Code §§ 573.022, 573.024",
+      "effective_or_revision_date": "Added by Acts 1993, 73rd Leg., ch. 268, Sec. 1, eff. Sept. 1, 1993"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Texas-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing Texas's kin-specific licensing documents. Its two rule links could not be read: hhs.texas.gov returned 'Access Denied' and the Texas Register pages on sos.texas.gov / sos.state.tx.us returned 403, so the same rules were read from the official TAC site instead.",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Kinship foster parent",
+      "text": "(7) Kinship foster parent--A foster parent who:\n(A) Is related to a foster child by consanguinity or affinity;\n(B) Has a longstanding and significant relationship with a foster child or the child's family before the child is placed; or\n(C) Is the spouse of a foster parent who has a longstanding and significant relationship with the foster child or the foster child's family.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 749.4401(7)"
+    },
+    {
+      "term": "Kinship foster child",
+      "text": "(4) Kinship foster child--A child in the care of a kinship foster home who:\n(A) Is related to the kinship foster parents by consanguinity or affinity; or\n(B) Has, or whose family has a longstanding and significant relationship with the kinship foster parent.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 749.4401(4)"
+    },
+    {
+      "term": "Kinship foster home",
+      "text": "(5) Kinship foster home--A foster family home that has a kinship foster parent or parents.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 749.4401(5)"
+    },
+    {
+      "term": "Kinship foster home verification",
+      "text": "(6) Kinship foster home verification--A verification for a kinship foster home. A kinship foster home must meet certain requirements for a non-expiring foster home verification, as provided in this subchapter, and may only care for kinship foster children.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 749.4401(6)"
+    },
+    {
+      "term": "Affinity",
+      "text": "(1) Affinity--Related by marriage, as set forth in Texas Government Code §573.024.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 749.4401(1)"
+    },
+    {
+      "term": "Consanguinity",
+      "text": "(2) Consanguinity--Two individuals are related to each other by consanguinity if one is a descendant of the other, or they share a common ancestor. An adopted child is related by consanguinity for this purpose. Consanguinity is defined in Texas Government Code §573.022.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 749.4401(2)"
+    },
+    {
+      "term": "Kinship foster home (waiver and variance rules)",
+      "text": "(3) Kinship foster home--A foster family home with a foster parent or parents who:\n(A) Is related to a foster child by consanguinity or affinity; or\n(B) Has a longstanding and significant relationship with the foster child or the foster child's family.",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226468&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "citation": "26 Tex. Admin. Code § 745.8301(3)"
+    },
+    {
+      "term": "Determination of consanguinity (statute)",
+      "text": "(a) Two individuals are related to each other by consanguinity if:\n(1) one is a descendant of the other; or\n(2) they share a common ancestor.\n(b) An adopted child is considered to be a child of the adoptive parent for this purpose.",
+      "source_url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.573.htm",
+      "citation": "Tex. Gov't Code § 573.022"
+    },
+    {
+      "term": "Determination of affinity (statute)",
+      "text": "(a) Two individuals are related to each other by affinity if:\n(1) they are married to each other; or\n(2) the spouse of one of the individuals is related by consanguinity to the other individual.\n(b) The ending of a marriage by divorce or the death of a spouse ends relationships by affinity created by that marriage unless a child of that marriage is living, in which case the marriage is considered to continue as long as a child of that marriage lives.",
+      "source_url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.573.htm",
+      "citation": "Tex. Gov't Code § 573.024(a)-(b)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "'Is related to a foster child by consanguinity or affinity' with no degree stated. The rule's own definition of consanguinity (descendant or common ancestor, adoption included) has no cap. Affinity is narrower than 'any relation by marriage': under Gov't Code § 573.024 it covers a spouse and the spouse's blood relatives (and one's blood relatives' spouses), and ends on divorce or death unless a child of the marriage is living."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "§ 749.4401 and § 745.8301 do not mention tribal law or custom, tribes, or Indian children."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "Has a longstanding and significant relationship with a foster child or the child's family before the child is placed",
+    "restriction": "The relationship must be both 'longstanding and significant' and must exist 'before the child is placed'. The spouse of such a person also qualifies (§ 749.4401(7)(C))."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "Has a longstanding and significant relationship with a foster child or the child's family before the child is placed",
+    "restriction": "Parents are not named; the text says 'the child's family'. Must be longstanding and significant, and predate placement."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "Has a longstanding and significant relationship with a foster child or the child's family before the child is placed",
+    "restriction": "Covered by 'the child's family'; no family members singled out. Must be longstanding and significant, and predate placement."
+  },
+  "recent_or_pending_changes": "Subchapter W is new, effective November 6, 2025 (50 TexReg 7107). The same rulemaking amended § 745.8301(3): the earlier text (effective October 16, 2023) read 'Has a longstanding and significant relationship with the foster child before the child is placed with the foster parent', so November 2025 added 'or the foster child's family'. The official TAC viewed as of 11/30/2026 shows no later amendment to either section. The February 13, 2026 Texas Register proposed rules for Title 26 contain no change to §§ 749.4401-749.4403 or § 745.8301.",
+  "confidence": "high",
+  "open_questions": "The HHSC PDF named in the starting addresses (chapter-749-rule-changes-nov-2025.pdf) and the October 31, 2025 Texas Register adoption preamble could not be opened (access denied / 403), so I could not read HHSC's explanation of 'longstanding and significant relationship' or check its wording against the TAC. I did not search every 2026 Texas Register issue for later proposals."
+}
