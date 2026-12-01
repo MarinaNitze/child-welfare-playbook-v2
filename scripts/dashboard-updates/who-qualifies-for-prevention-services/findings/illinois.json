@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Illinois",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/illinois_title_iv_e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/illinois-Title-IV-E-Prevention-Plan",
+    "title": "Illinois Department of Children & Family Services - Family First Prevention Services Act Title IV-E Prevention Plan",
+    "plan_period": "ACF lists FY 2027-2031; the cover is dated October 1, 2026 (the first day of FY 2027) and the document does not otherwise print a plan period",
+    "version_or_approval_date": "Cover: 'October 1, 2026' (Director Heidi E. Mueller). PDF created 2026-05-01, modified 2026-09-23; ACF page publication date September 23, 2026. No approval date printed.",
+    "pages": 127,
+    "copy": "acf",
+    "amendments_read": "The single document ACF posts as the current plan. No separate amendment documents are linked on the ACF page."
+  },
+  "candidacy_definition_quote": "the Steering Committee ultimately selected three target categories of families [...] 1. Children being served by: a) Intact Family Services, b) Intact Family Recovery Services, and c) the Extended Family Support Program (EFSP) [...] 2. Children in: a) recently reunified families (within the 6 months), b) adoption families who request services, and c) families who obtained subsidized guardianship or are relatives [...] 3. Pregnant and Parenting Youth in care and recently aged out",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan has no general community pathway and does not use that term. Candidates are limited to children already served, or recently served, by named DCFS programs. Two of those programs reach families with no open investigation, in-home case or court case: (1) the Extended Family Support Program (EFSP), for relatives caring for children voluntarily placed by their parents, which the plan describes as 'no formal child welfare involvement', with eligibility determined by the Extended Family Support Worker; and (2) adoptive and subsidized-guardianship families who call the post-adoption hotline asking for services, whose prevention plan is developed by a community provider with a Post-Adoption Worker's approval. Coded 'limited' because the no-case route exists only for those named programs. Most EFSP referrals still arrive through the DCFS hotline. Family Advocacy Centers are described as upstream supports, not as a candidacy route.",
+      "quote": "DCFS has determined the prevention caseload sizes can be maintained at their current rates given that the candidates for prevention services will initially be limited to the population of children who are already or have recently received services through other programs.",
+      "page": "PDF p. 94 (printed p. 93); EFSP at PDF pp. 18-19 and 67 (printed 18-19, 66)",
+      "notes": "EFSP quote (printed p. 18): 'Extended Family Support (EFSP) is a kinship navigator program that provides support for short-term services offered to relatives caring for children who have not experienced child abuse or neglect investigations but have been voluntarily placed by their parents.' Table 9 (printed p. 66) lists EFSP's initial context as 'Post-investigation, no formal child welfare involvement', which sits awkwardly with the 'have not experienced [...] investigations' wording. Table 3 (printed p. 36) gives the staff who determine eligibility for each subgroup. The plan does not say whether Extended Family Support Workers are DCFS employees or contracted provider staff."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Families in the Extended Family Support Program (relatives and fictive kin caring for children voluntarily placed by their parents, outside foster care) are an explicit candidate subgroup. 'Informal kinship living arrangement' is also listed among the concerns the eligibility assessment tools look for.",
+      "quote": "Given these overall findings, Illinois has opted to include families involved in EFSP as a candidate subgroup for Family First.",
+      "page": "PDF p. 19 (printed p. 19); 'Informal kinship living arrangement' at PDF p. 38 (printed p. 37)",
+      "notes": "Introduction (printed p. 5): EFSP 'supports families in which children are voluntarily placed with relatives'."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Reunified: children who exited care through reunification within the past 6 months and may be at risk of re-entry (the same 6-month window applies to recent guardianships and recent permanency with relatives). Adoption/guardianship: adoptive and subsidized-guardianship families who call the post-adoption hotline requesting services, with no recency limit; questions about subsidies alone do not qualify. The plan uses 'at-risk of re-entry' and 'request services' rather than the statutory 'disruption or dissolution' test.",
+      "quote": "Recent reunified, guardianship, or achievement of permanency with relative candidates will be defined as those who exited care within 6 months, as this group has the highest re-entry rate.",
+      "page": "PDF p. 19 (printed p. 19); post-adoption at PDF p. 21 (printed p. 21); Table 3 at PDF p. 37 (printed p. 36)",
+      "notes": "Post-adoption quote (printed p. 21): 'In contrast to other subgroups in this category, eligibility for the post-adoption subgroup will not be defined based on the recency of the adoption period.' Table 3 (printed p. 36): 'Children who have exited care through adoption or guardianship and may be at-risk of re-entry'. Introduction (printed p. 7): 'children in subsidized guardianships at-risk of placement disruption receive evidence-based program support'."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Siblings of children in foster care who remain at home are not named as a candidate group. 'Sibling' appears only in data tables about the Intact Family Services population (Appendix C), an evaluation data form, and reference citations.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "NARROW EXTENSION ONLY. The plan does not make expectant parents in the general population, or infants before birth, eligible. It extends the pregnant-and-parenting-youth category beyond the statute to former youth in care aged 18-21 who recently opted out of care or exited to permanency. Coded 'named' only because a pregnant youth who has left foster care is outside the statutory category of youth in foster care; a reader counting states that serve expectant parents generally should treat Illinois as not doing so. The narrative describing this group speaks of former youth who already 'have a child', so prenatal eligibility for them rests on the 'pregnant or parenting' label in the tables.",
+      "quote": "In addition to the at-risk subgroups, pregnant and parenting youth in care or who have recently exited will be uniquely eligible, and thus all will be assessed to support their healthy parenting and any behavioral health needs they may have.",
+      "page": "PDF p. 38 (printed p. 37); Table 1 at PDF p. 15; Table 3 at PDF p. 37 (printed p. 36)",
+      "notes": "Table 1 (p. 15): '3. Pregnant and Parenting Youth in care and recently aged out [...] b) Pregnant and Parenting Transition Age Youth 18-21 years old who recently opted out of care (TAY)'. Table 3: 'Pregnant or parenting youth currently in care or who have exited care through age 21'. Table 15 (printed p. 93) adds 'with children in care' to the same row. Narrative (printed p. 23): 'there are 98 former youth in care, aged 18-21, who have a child on their own'."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children and family members referred to Intact Family Services",
+    "Children and family members eligible for Intact Family Recovery (i.e. substance-exposed infants; children with family members who have substance use disorder)",
+    "Children who recently obtained guardianship or reached permanency with relatives (exited care within 6 months)",
+    "Pregnant and Parenting Transition Age Youth 18-21 years old who recently opted out of care",
+    "Concerns the eligibility tools look for: identified risk of harm; unsafe living conditions; complex psychological and/or behavioral needs; substance use disorder; complex medical needs; victims of trafficking; informal kinship living arrangement"
+  ],
+  "confidence": "medium",
+  "open_questions": "The document ACF posts for FY 2027-2031 carries a new cover date (October 1, 2026) but its eligibility chapter still reads as the original plan (FY18/CY18 counts, 'In early 2019', a governance figure dated August 2020, programs 'proposed' for 2020-2025), and no approval date is printed; I could not tell from the document whether the target population was reconsidered for the new period. The plan gives no single definitional sentence for 'candidate'; the quote is assembled from the target-population overview and Table 1. The 'families without an open case' item is a judgment call (no general community pathway, but EFSP and post-adoption requests need no open case). The 'expectant parents' item is coded 'named' on a narrow reading (youth who recently left care); recode if the intended test is expectant parents in the general population."
+}

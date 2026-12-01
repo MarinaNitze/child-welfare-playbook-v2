@@ -1,0 +1,394 @@
+[
+  {
+    "jurisdiction": "Arizona",
+    "findings_file": "findings/arizona.json",
+    "urls": [
+      "https://acf.gov/Arizona-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/arizona_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Arkansas",
+    "findings_file": "findings/arkansas.json",
+    "urls": [
+      "https://acf.gov/Arkansas-Title%20IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/arkansas_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "California",
+    "findings_file": "findings/california.json",
+    "urls": [
+      "https://acf.gov/california_title_iv-e_prevention_plan",
+      "https://acf.gov/system/files/documents/california_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Colorado",
+    "findings_file": "findings/colorado.json",
+    "urls": [
+      "https://acf.gov/Colorado-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/colorado-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "findings_file": "findings/connecticut.json",
+    "urls": [
+      "https://acf.gov/connecticut-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/connecticut_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "findings_file": "findings/delaware.json",
+    "urls": [
+      "https://acf.gov/Delaware-Title%20IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/delaware_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Washington, D.C.",
+    "findings_file": "findings/washington-dc.json",
+    "urls": [
+      "https://acf.gov/Washington-DC-Title%20IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/washington_dc_title_iv_e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Florida",
+    "findings_file": "findings/florida.json",
+    "urls": [
+      "https://acf.gov/Florida-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/florida_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Georgia",
+    "findings_file": "findings/georgia.json",
+    "urls": [
+      "https://acf.gov/Georgia-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/georgia-title-iv-e-prevention-plan_0.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Hawaii",
+    "findings_file": "findings/hawaii.json",
+    "urls": [
+      "https://acf.gov/Hawaii-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/hawaii-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Idaho",
+    "findings_file": "findings/idaho.json",
+    "urls": [
+      "https://acf.gov/Idaho-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/idaho_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "findings_file": "findings/illinois.json",
+    "urls": [
+      "https://acf.gov/illinois-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/illinois_title_iv_e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Indiana",
+    "findings_file": "findings/indiana.json",
+    "urls": [
+      "https://acf.gov/Indiana-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/indiana_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "findings_file": "findings/iowa.json",
+    "urls": [
+      "https://acf.gov/Iowa-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/iowa_title_iv_e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "findings_file": "findings/kansas.json",
+    "urls": [
+      "https://acf.gov/Kansas-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/kansas-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "findings_file": "findings/kentucky.json",
+    "urls": [
+      "https://acf.gov/kentucky-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/kentucky_title_iv_e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "findings_file": "findings/louisiana.json",
+    "urls": [
+      "https://acf.gov/Louisiana-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/louisiana_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Maine",
+    "findings_file": "findings/maine.json",
+    "urls": [
+      "https://acf.gov/Maine-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/maine-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "findings_file": "findings/maryland.json",
+    "urls": [
+      "https://acf.gov/Maryland-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/maryland-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "findings_file": "findings/massachusetts.json",
+    "urls": [
+      "https://acf.gov/massachusetts-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/massachusetts_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "findings_file": "findings/michigan.json",
+    "urls": [
+      "https://acf.gov/Michigan-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/michigan_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "findings_file": "findings/minnesota.json",
+    "urls": [
+      "https://acf.gov/Minnesota-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/minnesota_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Mississippi",
+    "findings_file": "findings/mississippi.json",
+    "urls": [
+      "https://acf.gov/Mississippi-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/mississippi-title-iv-e-prevention-plan_0.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Missouri",
+    "findings_file": "findings/missouri.json",
+    "urls": [
+      "https://acf.gov/Missouri-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/missouri_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Montana",
+    "findings_file": "findings/montana.json",
+    "urls": [
+      "https://acf.gov/Montana-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/Montana-Title-IV-E-Prevention-Plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "findings_file": "findings/nebraska.json",
+    "urls": [
+      "https://acf.gov/Nebraska-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/nebraska-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "findings_file": "findings/nevada.json",
+    "urls": [
+      "https://acf.gov/Nevada-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/nevada_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Hampshire",
+    "findings_file": "findings/new-hampshire.json",
+    "urls": [
+      "https://acf.gov/New-Hampshire-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/new_hampshire_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Jersey",
+    "findings_file": "findings/new-jersey.json",
+    "urls": [
+      "https://acf.gov/New-Jersey-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/new_jersey_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Mexico",
+    "findings_file": "findings/new-mexico.json",
+    "urls": [
+      "https://acf.gov/New-Mexico-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/new_mexico_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New York",
+    "findings_file": "findings/new-york.json",
+    "urls": [
+      "https://acf.gov/New-York-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/new_york_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "findings_file": "findings/north-carolina.json",
+    "urls": [
+      "https://acf.gov/North-Carolina-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/north_carolina_family_first_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "findings_file": "findings/north-dakota.json",
+    "urls": [
+      "https://acf.gov/North-Dakota-Title%20IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/north_dakota_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Ohio",
+    "findings_file": "findings/ohio.json",
+    "urls": [
+      "https://acf.gov/Ohio-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/ohio_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "findings_file": "findings/oklahoma.json",
+    "urls": [
+      "https://acf.gov/oklahoma-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/oklahoma_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "findings_file": "findings/oregon.json",
+    "urls": [
+      "https://acf.gov/Oregon-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/oregon_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "findings_file": "findings/pennsylvania.json",
+    "urls": [
+      "https://acf.gov/pennsylvania-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/pennsylvania_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Puerto Rico",
+    "findings_file": "findings/puerto-rico.json",
+    "urls": [
+      "https://acf.gov/Puerto-Rico-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/puerto_rico_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Rhode Island",
+    "findings_file": "findings/rhode-island.json",
+    "urls": [
+      "https://acf.gov/rhode_island-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/rhode-island-title-iv-e-prevention-plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "findings_file": "findings/south-carolina.json",
+    "urls": [
+      "https://acf.gov/South%20Carolina-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/south_carolina_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "findings_file": "findings/tennessee.json",
+    "urls": [
+      "https://acf.gov/Tennessee-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/tennessee_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "findings_file": "findings/texas.json",
+    "urls": [
+      "https://acf.gov/Texas-Title%20IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/texas_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Utah",
+    "findings_file": "findings/utah.json",
+    "urls": [
+      "https://acf.gov/Utah-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/utah_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Vermont",
+    "findings_file": "findings/vermont.json",
+    "urls": [
+      "https://acf.gov/Vermont-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/vermont_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Virginia",
+    "findings_file": "findings/virginia.json",
+    "urls": [
+      "https://acf.gov/Virginia-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/sites/default/files/documents/cb/virginia_title_iv_e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "findings_file": "findings/washington.json",
+    "urls": [
+      "https://acf.gov/Washington-Title%20IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/washington_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "West Virginia",
+    "findings_file": "findings/west-virginia.json",
+    "urls": [
+      "https://acf.gov/west_virginia-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/west_virginia_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "findings_file": "findings/wisconsin.json",
+    "urls": [
+      "https://acf.gov/Wisconsin-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/wisconsin_title_iv-e_prevention_plan.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "findings_file": "findings/wyoming.json",
+    "urls": [
+      "https://acf.gov/Wyoming-Title-IV-E-Prevention-Plan",
+      "https://acf.gov/system/files/documents/wyoming_title_iv-e_prevention_plan.pdf"
+    ]
+  }
+]

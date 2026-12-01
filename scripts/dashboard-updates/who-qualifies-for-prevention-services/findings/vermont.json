@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Vermont",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/vermont_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Vermont-Title-IV-E-Prevention-Plan",
+    "title": "Vermont's Family First Prevention Services Act Prevention Plan",
+    "plan_period": "FY 2022-2026 (per ACF); plan describes a 5-year plan with Years 1-5 and carries no period on its cover",
+    "version_or_approval_date": "Submission date 10/1/2021 (cover); ACF page publication date April 20, 2026; no approval date printed in the document",
+    "pages": 55,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; the plan says amendments would be submitted to add candidacy populations after Year 1, but none were found at the ACF link"
+  },
+  "candidacy_definition_quote": "The target populations within Vermont's candidacy definition are described as follows: Children and Families Served by FSD In-Home (non-court involved cases) [...] Children Served by FSD In-Home with Sibling in Care [...] Community Pathways Without DCF Involvement [...] Court-Involved Families [...] Children and Families Who Have Exited Foster Care (post-permanency) [...] FSD In-Home Juvenile Probation Youth [...] Children in Established Adoptions or Guardianships at Risk of Disruption, including Kin Caregivers",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "'Community Pathways Without DCF Involvement' is one of the seven target populations in the candidacy definition, but implementation is expressly deferred until after all other populations, with a goal of starting by Year 3. The initial submission seeks approval only for the Year 1 populations (open family support cases and Conditional Custody Orders).",
+      "quote": "Vermont has chosen to defer implementation of this target population once Family Services and community providers have had experience with Family First, additional EBPs are selected, and effective policies and protocols are in place.",
+      "page": "12 (also 9-10, 55)",
+      "notes": "p.9: 'our goal is to begin implementation of this population by Year 3 of our IV-E Prevention Plan'. p.9: 'we are seeking approval for the candidacy populations described in Year 1 (below)'. p.22 mentions 'considering future development of a universal prevention plan template for the community pathway candidacy group that would be used by contracted partners if the case does not open with FSD.'"
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Kin appear in two places: (a) the target population 'Children in Established Adoptions or Guardianships at Risk of Disruption, including Kin Caregivers', identified among other ways through caregivers contacting the Kinship Navigation resource (Vermont Kin as Parents / 2-1-1); (b) court-involved families under Conditional Custody Orders, which the plan describes as including a child in the conditional custody of 'a parent or other relative'. The plan does not use the words 'informal' or 'diversion' for kinship arrangements.",
+      "quote": "Children and youth within this target population will be identified through various ways, such as caregivers contacting Vermont's Kinship Navigation resource (Vermont Kin as Parents and/or accessing 2-1-1), making a request for assistance through a contracted post-permanency provider",
+      "page": "12-13 (also 22, 54)",
+      "notes": "The kin-caregiver group is a Year 2 population (not among the Year 1 populations for which approval was sought). p.54: 'cases where young children are in the Conditional Custody of a parent or other relative but could result in custody without adequate resources'. p.22: 'FSD is currently in the process of expanding its traditional candidates for foster care to also include CCOs to kin/relatives, family friends, and other non-parents.' Kin are named chiefly as guardians/adoptive caregivers and conditional custodians, not as informal caregivers; graded 'named' on that basis."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Two separate target populations: 'Children and Families Who Have Exited Foster Care (post-permanency)' (exits to reunification, guardianship, adoption or another planned living arrangement) and 'Children in Established Adoptions or Guardianships at Risk of Disruption, including Kin Caregivers'. Both are scheduled for Year 2.",
+      "quote": "Children and youth within this target population will be identified through discharge planning and case closure when a child exits foster care, either to reunification, guardianship, adoption, or another planned living arrangement.",
+      "page": "12 (also 10, 13)",
+      "notes": "Both are Year 2 populations; the plan says it seeks approval only for Year 1 populations and will amend for others. p.13: 'Vermont considers any family formed by adoption or guardianship as eligible for post-permanency services. [...] the child does not have to be adopted from foster care to be eligible for post-permanency services.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "'Children Served by FSD In-Home with Sibling in Care' is a named target population (Year 2), identified through DCF's involvement with a sibling in foster care.",
+      "quote": "Children and youth within this target population will be identified through DCF's involvement with a sibling in foster care.",
+      "page": "12 (also 10)",
+      "notes": "Year 2 population; not among the Year 1 populations for which approval was sought in this submission."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based eligibility group is pregnant and parenting youth in foster care ('categorically eligible'). The plan separately describes FSD practice of assessing expectant parents on open cases (Policy 78) but does not name expectant parents as a candidate group.",
+      "quote": "In addition to the above target populations, pregnant and parenting youth in foster care are categorically eligible for Family First prevention services.",
+      "page": "13 (also 24)",
+      "notes": "p.24: 'FSD strives to begin planning as soon as we become aware that a client (youth or adult) is expecting a new baby' - describes casework on open cases, not an eligibility category."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children and Families Served by FSD In-Home (non-court involved cases) - open family support cases, and assessments/investigations meeting SDM risk/safety criteria",
+    "Families involved in a CHINS B assessment with a 'moderate' or higher risk rating",
+    "Families experiencing parental substance use disorders and/or children experiencing mental health or behavioral health concerns",
+    "Court-Involved Families (Conditional Custody Orders)",
+    "FSD In-Home Juvenile Probation Youth (YASI high/very high risk, or moderate risk with low protective factors)"
+  ],
+  "confidence": "medium",
+  "open_questions": "The plan says approval is sought only for Year 1 populations (in-home non-court cases and Conditional Custody Orders) and that later populations (siblings, post-permanency, adoption/guardianship incl. kin, juvenile probation, community pathways) would be added by amendment. No amendment is posted at the ACF link, so whether those later populations are federally approved and in effect could not be confirmed from the plan text. The 'visual' of target populations on p.8 is an image and was not machine-readable; the same populations are listed in text on pp.10-13."
+}

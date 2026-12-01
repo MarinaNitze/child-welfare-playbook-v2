@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "New Mexico",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/new_mexico_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/New-Mexico-Title-IV-E-Prevention-Plan",
+    "title": "New Mexico Family First Prevention Services Act Title IV-E Prevention Plan (CYFD)",
+    "plan_period": "Not stated in the document; ACF lists FY 2026-2030",
+    "version_or_approval_date": "Undated. PDF created August 31, 2025; text refers to 2025 legislation and FY26 rollout.",
+    "pages": 46,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page (one PDF only)."
+  },
+  "candidacy_definition_quote": "To be eligible for prevention services under FFPSA, children/youth must be in one of the following categories: Children/Youth who are candidates for foster care; Youth in foster care who are pregnant or parenting; or Children who have existed foster care through reunification, guardianship, or adoption and may be at risk for re-entry. Under the FFPSA Title IV-E plan, New Mexico is further defining it’s foster care candidacy definition to include a child who has been identified as “Safe” with High Risk or “Safe with a plan” via the current safety and risk assessment tool (Structured Decision Making).",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "A community pathway is stated as a future amendment. Under the plan as written, candidacy is determined only by CYFD personnel using the SDM safety and risk tool, and the claimable services (Motivational Interviewing, SafeCare) are delivered by CYFD family support specialists; community-provider programs are expressly 'Not at this time' claimable. Candidates are identified through investigation, multi-level (differential) response, or an 'Alternate Candidate Determination' for families receiving CYFD Family Services who did not come through either route; in that last route CYFD still completes a family assessment and the SDM tool.",
+      "quote": "New Mexico plans to create a community pathway in our FFPSA plan via an amendment in the future to enhance support for families throughout the state.",
+      "page": "8-9",
+      "notes": "PDF pp.8-9 are printed pages 7-8. PDF p.8: 'Community programs will be included in an FFPSA amendment at a future date.' PDF p.18: 'CYFD personnel will be making the determination for foster care candidacy.' PDF p.19 (Alternate Candidate Determination) shows a candidate need not have an investigation, but agency assessment is required. If only current rules are graded, this is requires_agency_case_or_report."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for children in informal or diversion kinship arrangements. Kin caregivers appear in the statutory definition, in the description of what a prevention plan must contain, and in background on kinship care goals.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The third eligibility category covers children who exited foster care through reunification, guardianship or adoption and may be at risk of re-entry. The plan also says eligibility is based on 'risk of re-entry into foster care due to an adoption or guardianship disruption or dissolution'.",
+      "quote": "Children who have existed foster care through reunification, guardianship, or adoption and may be at risk for re-entry.",
+      "page": "17",
+      "notes": "'existed' is the plan's wording (sic, for 'exited'). PDF p.17 is printed page 16. Second quote is on PDF p.19."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based category is youth in foster care who are pregnant or parenting. The CARA discussion concerns newborns after birth.",
+      "quote": "Youth in foster care who are pregnant or parenting; or",
+      "page": "17",
+      "notes": "PDF p.14: 'A child born substance exposed may be determined eligible to be a foster care candidate and FFPSA claiming would occur if eligible and receiving SafeCare curriculum and/or Motivational Interviewing.' The state-law summary on PDF p.13 mentions plans of care offered to pregnant individuals, but not as FFPSA eligibility."
+    }
+  },
+  "other_candidate_groups_named": [
+    "a child who has been identified as “Safe” with High Risk or “Safe with a plan” via the current safety and risk assessment tool (Structured Decision Making)",
+    "A child born substance exposed [who] may be determined eligible to be a foster care candidate (CARA Plan of Safe Care)",
+    "Screened in, non-emergent reports of neglect routed to multi-level response (Track 2), beginning in San Juan and McKinley counties in FY26"
+  ],
+  "confidence": "high",
+  "open_questions": "Whether to grade the stated plan for a future community pathway (coded here) or the current rule that CYFD staff determine candidacy and deliver the services. The document does not state its plan period or approval date. Page numbers given are PDF pages; printed page numbers are one lower."
+}

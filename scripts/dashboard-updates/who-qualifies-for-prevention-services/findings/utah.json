@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Utah",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/utah_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Utah-Title-IV-E-Prevention-Plan",
+    "title": "Title IV-E Prevention Program Plan FFY 2025-2029 (Utah Department of Health and Human Services)",
+    "plan_period": "FFY 2025 through FFY 2029 (cover and PDF p.5); matches ACF listing FY 2025-2029",
+    "version_or_approval_date": "\"Revised: October 7, 2024\" (cover and every page footer). PDF created 2024-10-10; ACF page publication date April 20, 2026. No ACF approval date is stated in the document.",
+    "pages": 54,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; the single PDF (revised October 7, 2024) was read. The plan says future amendments may add services and community pathways. The attachments listed in the table of contents (pre-print, assurances, SafeCare evaluation appendix) are not included in the posted 54-page PDF."
+  },
+  "candidacy_definition_quote": "For the purposes of the Title IV-E Prevention Program, a child under age 18 is a prevention candidate when at imminent risk of entering or reentering foster care, but able to remain safely in the home or residing with a kin caregiver as long as services to prevent the need for removal are provided to the child, parent or kin caregiver. To be eligible for the Title IV-E Prevention Program, the child must have an open child welfare or juvenile justice case and a finalized prevention plan prior to provision of services.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "The plan states that the child must have an open child welfare or juvenile justice case and a finalized prevention plan before services are provided. Candidacy is determined by Division of Child and Family Services (DCFS) or Juvenile Justice and Youth Services (JJYS) caseworkers. Community pathways are mentioned only as something future amendments may add.",
+      "quote": "To be eligible for the Title IV-E Prevention Program, the child must have an open child welfare or juvenile justice case and a finalized prevention plan prior to provision of services.",
+      "page": "PDF p.48 (printed p.48)",
+      "notes": "Future-only language, PDF pp.5-6: \"Future amendments may also include extending prevention services through community pathways to children at imminent risk of entering foster care that are not currently receiving ongoing services through the child welfare or juvenile justice systems\". PDF p.42: \"Plans are underway to participate in a larger prevention continuum as future amendments to Utah’s Title IV-E Prevention Program Plan are considered, including community pathways.\" Scored as requiring a case rather than as a planned pathway because the current plan sets an explicit open-case rule and the pathway is only a possibility for a later amendment. One nuance: an open JJYS Youth Services case counts, and those are voluntary and can start from a referral \"from any source, such as a school, DCFS, a grandparent, or a neighbor\" (PDF p.52), so a family with no child welfare case can qualify, but only by opening a case with the state juvenile justice agency. Voluntary in-home (\"collaborative\") child welfare cases also count."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "\"Kinship services cases (child not in state custody)\" is a listed type of in-home case that makes a child eligible, and the candidate definition covers a child \"residing with a kin caregiver\". The plan adds that children in state placement and care who are placed with kin are in foster care and are not candidates. An open DCFS kinship services case is still required; purely informal arrangements with no case are not covered.",
+      "quote": "Kinship services cases (child not in state custody)",
+      "page": "PDF p.49 (printed p.49)",
+      "notes": "PDF p.50: \"Children who are under the placement and care responsibility of the state are, by definition, in foster care and are not prevention candidates when placed with a kin caregiver.\" Kin caregiver is defined by Utah Code 80-3-102, plus unrelated people with \"an emotionally significant relationship with the child\", plus the ICWA definition for Indian children (PDF pp.49-50). The prevention plan process can begin \"when a child transitions from foster care back home or to the home of a kinship caregiver\" (PDF p.50)."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "All listed as eligible open-case types: post-reunification services cases (former foster child at risk of reentry), adoption assistance cases at risk of disruption, and guardianship assistance cases at risk of disruption. On the juvenile justice side, voluntary services cases for former foster youth at risk of reentry into state custody are also listed.",
+      "quote": "Post-reunification services cases (former foster child at risk of reentry into in state custody) [...] Adoption assistance cases (at risk of disruption) [...] Guardianship assistance cases (at risk of disruption)",
+      "page": "PDF p.49 (printed p.49)",
+      "notes": "The quote joins three list items from the same list; [...] marks one omitted item (kinship services cases). The plan says \"disruption\" and does not use the word dissolution. Process for adoption/guardianship cases, PDF pp.51-52: \"a caseworker collaborates with the family to develop the child’s prevention plan to prevent reentry into foster care\". Adoption and guardianship are framed as \"assistance cases\", i.e. families receiving adoption or guardianship assistance."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Siblings of children in foster care are not named as a candidate group. The word sibling appears only inside the statutory definition of kin caregiver.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only pregnant or parenting foster youth are eligible on that basis; candidates are otherwise defined as \"a child under age 18\" with an open case.",
+      "quote": "Pregnant or parenting foster youth are also eligible for prevention services when services are designated in the child’s foster care plan prior to provision of services.",
+      "page": "PDF p.49 (printed p.49)",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "\"Court-ordered protective supervision cases\"",
+    "\"Voluntary in-home services (collaborative cases)\"",
+    "Juvenile justice \"Youth services cases\"",
+    "Juvenile justice \"Voluntary services cases (former foster youth at risk of reentry into state custody)\"",
+    "\"Pregnant or parenting foster youth\""
+  ],
+  "confidence": "high",
+  "open_questions": "The plan describes itself as \"simplified and slightly scaled back from the prior plan\" and says the candidate determination process \"has been simplified\"; what the prior plan covered was not checked because only the current plan counts. The attachments named in the table of contents are not in ACF's posted PDF and could not be searched. No ACF approval date appears in the document."
+}

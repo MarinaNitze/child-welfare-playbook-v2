@@ -1,0 +1,60 @@
+{
+  "jurisdiction": "North Carolina",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/north_carolina_family_first_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/North-Carolina-Title-IV-E-Prevention-Plan",
+    "title": "North Carolina Title IV-E Prevention Services Plan",
+    "plan_period": "FY 2022-2026 (as listed by ACF)",
+    "version_or_approval_date": "Cover: July 15, 2022; Amendment June 2025. No approval date printed. ACF page shows publication date April 20, 2026.",
+    "pages": 56,
+    "copy": "acf",
+    "amendments_read": "The June 2025 amendment is integrated into the posted document (adds Sobriety Treatment and Recovery Teams, START). It does not change the candidacy definition."
+  },
+  "candidacy_definition_quote": "Children who meet the definition to be candidates for foster care as outlined in section 471(e)(4)(A)(i) and (ii) of the Family First Act. North Carolina understands these children must be at imminent or serious risk of foster care and will document their candidacy through a written case plan that:",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is determined by county child welfare social workers and supervisors only during a CPS assessment or during CPS In-Home Services, using the safety assessment (Safe with a Plan plus listed factors) or the structured risk assessment (moderate/high plus listed factors). The plan says the state hopes to explore broader candidacy populations in future phases through later plan updates, but describes no community pathway.",
+      "quote": "As North Carolina implements FFPSA, social workers and their supervisors will be able to determine candidacy and refer to EBPs during a CPS assessment or during CPS In-Home Services.",
+      "page": "9",
+      "notes": "The only use of 'community pathways' is a passing contract-language reference on p.50 ('all administrative activities allowable for the community pathways post closure of the child welfare agency case'); it is not described anywhere as a way to establish candidacy. p.41 restates the target population as 'children receiving in-home services, and pregnant and parenting youth in foster care'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "Kin, kinship, relative and diversion do not appear as a candidate group. The nearest reference is a safety-plan factor ('The safety plan involves use of a temporary safety provider', p.9) that suggests imminent risk during a CPS assessment; the plan does not say who the temporary safety provider is.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "neither_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Reunification appears only in descriptions of the Homebuilders model and assessment tools; adoption, guardianship, disruption and dissolution do not appear as candidacy terms.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only pregnant and parenting youth who are in foster care are named.",
+      "quote": "Per the Family First legislation, pregnant or parenting youth in foster care do not need to meet the imminent risk criteria or be designated a candidate for foster care to be eligible for services.",
+      "page": "11",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children identified as candidates during a CPS assessment (safety assessment 'Safe with a Plan' with listed additional factors)",
+    "Children receiving CPS In-Home Services (structured risk assessment moderate or high coupled with a listed risk factor)"
+  ],
+  "confidence": "high",
+  "open_questions": "ACF lists the plan period as FY 2022-2026, which ended September 30, 2026; ACF still shows this as the current plan as of the check date."
+}

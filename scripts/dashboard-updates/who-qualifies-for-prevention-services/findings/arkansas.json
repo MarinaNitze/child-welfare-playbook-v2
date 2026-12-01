@@ -1,0 +1,64 @@
+{
+  "jurisdiction": "Arkansas",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/arkansas_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Arkansas-Title%20IV-E-Prevention-Plan",
+    "title": "Arkansas Title IV-E Prevention Program Five Year Plan: 2024 - 2029",
+    "plan_period": "2024 - 2029 (cover); ACF lists FY 2024 - 2029",
+    "version_or_approval_date": "No approval date in the document. PDF file created 2025-11-25; ACF page publication date April 20, 2026. Text still says the state \"is seeking approval\" for Healthy Families America and Motivational Interviewing; ACF lists both as programs in the current approved plan.",
+    "pages": 73,
+    "copy": "acf",
+    "amendments_read": "None posted separately. The posted document appears to be an amended version of the 2024-2029 plan (adds HFA, MI and the Community Pathways track)."
+  },
+  "candidacy_definition_quote": "Arkansas utilizes a single, unified definition of “candidate for foster care”, consistent with federal law (42 U.S.C. § 675 (13). A candidate is defined as a child at imminent risk of entering foster care but who can remain safely at home or in a kinship placement with the provision of Title IV-E prevention services. This same definition applies across all referral pathways, including DCFS cases and the Community Pathways track; the only difference is in the operational workflow, not in the definition itself.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan has a Community Pathways track: operational criterion 3 makes a candidate of \"A child assessed as needing a specific evidence-based practice, regardless of child welfare involvement.\" Families can self-refer or be referred to a state-contracted EBP provider, which does an intake assessment and an SDM risk assessment and writes the prevention plan; the DCFS In-Home Unit makes the final candidacy determination. The track is tied to two named services: Healthy Families America (in 17 counties) and Motivational Interviewing through Restore Hope/100 Families Alliance (in 19 counties), and much of it is written in the future tense.",
+      "quote": "Arkansas’ vision for prevention includes a community pathway for families at risk of child welfare involvement to access services prior to a call being made to the child abuse hotline and to utilize federal funding to expand EBP models for families to access when direct involvement with DCFS is unnecessary.",
+      "page": "PDF p.31 (printed p.29); see also PDF p.14, p.27, p.33, p.72 (Appendix D)",
+      "notes": "Judgment call between \"in effect\" and \"limited\". Classed as limited because the pathway runs only through two named providers/services in a minority of counties and the text uses planning language (\"will be contracted by the state\", \"The Division plans to partner with Restore Hope/100 Families Alliance\", HFA statewide expansion \"is still in the planning phase\"). The eligibility rule itself (criterion 3) is unconditional and needs no open case or hotline report. Community pathway families still get an SDM risk assessment, done by the provider, not the agency."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for children in informal or diversion kinship arrangements. The core definition says a candidate can \"remain safely at home or in a kinship placement\", and \"parents or caregivers\" living with the candidate are eligible, but kin arrangements are not listed among the five operational criteria.",
+      "quote": "",
+      "page": "",
+      "notes": "Searched for kin, kinship, relative, fictive, informal, diversion. \"Diversion\" appears only in the Intercept service description (PDF p.12)."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both appear, but as examples inside the open-case criteria rather than as stand-alone groups. Reunified: a child returning home from foster care while the case stays open is given as an example of a child who can be screened in as a candidate. Adoption/guardianship: Supportive Services cases opened when a caregiver \"reaches a breaking point\" and asks for post-adoption or post-guardianship support are described as children at imminent risk.",
+      "quote": "A child returning home from foster care while the case remains open. [...] Some cases are opened because a caregiver reaches a breaking point and voluntarily requests services, including post adoption or post guardianship support.",
+      "page": "PDF p.33 (printed p.31) for the first sentence; PDF p.29 (printed p.27) for the second",
+      "notes": "The plan does not use the words disruption or dissolution for this group. PDF p.29 continues: \"These caregivers often do not want to relinquish custody to DCFS but lack access to the necessary support. These children are at imminent risk of entering foster care.\" Both groups require an open DCFS case as written."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "HFA can start prenatally, but for families outside foster care the plan starts eligibility and claiming no earlier than the date of birth. The only pregnant people named as eligible are pregnant or parenting youth in foster care.",
+      "quote": "If service enrollment and provision begin before the child is born, DCFS will use the later of the service/prevention plan start date or the date of birth as the start date for service eligible and claiming.",
+      "page": "PDF p.34 (printed p.32)",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child who has an open Differential Response (DR), Protective Service (PS), or Supportive Service (SS) case",
+    "A child for whom maltreatment has not been substantiated but has a Structured Decision Making (SDM) risk score of moderate to very high",
+    "A child assessed as needing a specific evidence-based practice, regardless of child welfare involvement",
+    "A child who is a confirmed or suspected victim of human trafficking or at high risk of becoming a victim of human trafficking, or whose parent or caregiver is a confirmed victim of human trafficking",
+    "A pregnant or parenting youth in foster care",
+    "Parents or caregivers of those candidates residing in the same home at the time of identification"
+  ],
+  "confidence": "medium",
+  "open_questions": "Whether the Community Pathways track is operating or still being stood up cannot be told from the plan text (it mixes present and future tense and \"seeking approval\" language). The in-effect vs limited call for families without an open case should be reviewed."
+}

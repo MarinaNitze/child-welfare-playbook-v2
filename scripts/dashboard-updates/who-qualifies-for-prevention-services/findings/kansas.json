@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Kansas",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/kansas-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/Kansas-Title-IV-E-Prevention-Plan",
+    "title": "Kansas Title IV-E Prevention Plan, Five-Year Plan: 2025-2029",
+    "plan_period": "2025-2029 (ACF lists FY 2025-2029)",
+    "version_or_approval_date": "Cover: \"Submitted To: U.S. Department of Health and Human Services, November 14, 2024\". No approval date printed. PDF last modified 2024-12-30.",
+    "pages": 114,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; only the single plan PDF was available and read."
+  },
+  "candidacy_definition_quote": "Family First Candidacy of Care is defined as: A child(ren) or youth who is determined at imminent risk of foster care and out of home placement but can be safe at home with prevention services. A child(ren) or youth who exited foster care to adoption or permanent custodianship or guardianship, or who was reunified with parents is at risk of entering foster care and out of home placement. A child or youth temporarily or permanently residing with a relative or kin caregiver. A child(ren) or youth living with parents but needs to be with a relative caregiver with prevention services in place. Pregnant and parenting youth in foster care and in an out of home placement. A child remaining in the home whose siblings are in foster care. (p. 10; repeated in PPM 0160 Glossary, p. 91)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The eligibility section describes only one route: a report to the Kansas Protection Report Center (KPRC), assignment to a DCF Prevention and Protection Services (PPS) practitioner, a Family-Based Assessment, and a candidacy determination and referral by the child protection specialist; PPS then keeps an open case while Family First services are delivered. A community pathway is described only as something being co-designed and as a Family Council suggestion for \"future enhancements\"; the evaluation plan includes questions about \"introducing a community access point for Family First service referral\" during 2025-2029. No operating rules for a community pathway (who determines candidacy, how) are given. The state-funded Family Resource Centers that need no DCF contact are explicitly not claimed to title IV-E.",
+      "quote": "The Family Council has made suggestions for future enhancements to our Kansas Prevention Plan to include a community pathway for referral and the other following ideas:",
+      "page": "43 (see also 5, 7, 39, 41, 58, 73)",
+      "notes": "Current rule in the plan, p.39: \"PPS maintains an open case and collaborates with the Family First service provider as needed to ensure child safety and risk throughout the life of the open case.\" p.5: Family First and Family Preservation \"require formal family engagement and assessment with DCF child protective services through the Kansas Protection and Reporting Center (KPRC) hotline to access services.\" p.7: DCF partnered with the Family Council and KU \"in co-designing a community pathway for services.\" p.73: \"with adoption of a community access point as a pathway to Family First services\". If the grader treats an undeveloped, aspirational pathway as not counting, the fallback status is requires_agency_case_or_report."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Children living with a relative or kin caregiver are a named candidate group, as are children living with parents who need to move to a relative caregiver with prevention services in place. The wording does not use \"informal\" or \"diversion\".",
+      "quote": "A child or youth temporarily or permanently residing with a relative or kin caregiver. A child(ren) or youth living with parents but needs to be with a relative caregiver with prevention services in place.",
+      "page": "10 (also 91, 94)",
+      "notes": "State-funded kinship navigation (Kansas Legal Services Kids2Kin) is part of the service array but is listed as not meeting Clearinghouse criteria and state funded (pp. 13, 19)."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "One candidate group covers children who exited foster care to adoption, permanent custodianship or guardianship, or who were reunified with parents, and are at risk of entering foster care.",
+      "quote": "A child(ren) or youth who exited foster care to adoption or permanent custodianship or guardianship, or who was reunified with parents is at risk of entering foster care and out of home placement.",
+      "page": "10 (also 91, 94)",
+      "notes": ""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Siblings remaining at home are a named candidate group.",
+      "quote": "A child remaining in the home whose siblings are in foster care.",
+      "page": "10 (also 91, 94)",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The candidacy definition names only \"Pregnant and parenting youth in foster care and in an out of home placement\". The plan itself records, as a policy limitation raised by its advisory board, that parents of unborn children have been deemed ineligible. Separately, the safety-monitoring section says KPRC report types \"Pregnant Woman using Substances (PWS)\" are eligible for service referral, but the candidacy definition has no category for an unborn child, and policy 2753 requires at least one child identified as a candidate (or a pregnant/parenting youth in custody).",
+      "quote": "Further, this limitation prevents pregnant mothers without other children living in the home from accessing services. Parents of unborn children have been deemed ineligible for services",
+      "page": "41",
+      "notes": "Possible tension, p.39: \"Service referrals are not limited to abuse/neglect assessments; FINA and Pregnant Woman Using Substances case types are also eligible to receive services.\" The plan does not explain how a PWS case with no born child would meet candidacy; read with p.41 and p.92, I take it to apply where there is another child who is a candidate. HFA and PAT are listed as serving \"Prenatal to 5 years\"/\"Prenatal to 3 years\" (p.13) as program age ranges, not candidacy."
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child(ren) or youth who is determined at imminent risk of foster care and out of home placement but can be safe at home with prevention services",
+    "A child(ren) or youth living with parents but needs to be with a relative caregiver with prevention services in place",
+    "Pregnant and parenting youth in foster care and in an out of home placement",
+    "Referral form asks whether the referral is due to a Juvenile Offender case (form PPS 4311, p.101) - not a separately defined candidate group"
+  ],
+  "confidence": "high",
+  "open_questions": "Whether the community access point was actually launched during the plan period cannot be told from the plan; the plan treats it as being introduced/co-designed without operating rules. The PWS (Pregnant Woman using Substances) eligibility sentence on p.39 is not reconciled with the p.41 statement that parents of unborn children are ineligible."
+}

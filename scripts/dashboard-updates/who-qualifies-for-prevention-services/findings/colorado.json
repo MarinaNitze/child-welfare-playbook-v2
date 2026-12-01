@@ -1,0 +1,70 @@
+{
+  "jurisdiction": "Colorado",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/colorado-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/Colorado-Title-IV-E-Prevention-Plan",
+    "title": "Colorado Five-Year Family First Prevention Services Plan (Resubmitted September 2024)",
+    "plan_period": "Not stated as fiscal years in the document. ACF lists FY 2027-2031.",
+    "version_or_approval_date": "Cover: \"RESUBMITTED SEPTEMBER 2024\". PDF metadata title \"Colorado-FFPSA-Prevention-Plan-Community-Pathways-November-2024.pdf\"; file created 2026-04-16; ACF page publication date June 22, 2026. No approval date in the document.",
+    "pages": 107,
+    "copy": "acf",
+    "amendments_read": "None posted separately. The posted file is the September 2024 resubmission that adds the SafeCare community pathway."
+  },
+  "candidacy_definition_quote": "A child/youth is a candidate to receive Title IV-E prevention services when they are at serious risk of entering or re-entering foster care and who can remain safely at home or with kin, with the support and provision of mental health, substance use treatment, or in-home parenting services for the child/youth, parent or kin caregiver. Youth in foster care who are pregnant or parenting are also candidates.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "Phased. Phase one limits candidates for claiming to families with open child welfare or juvenile justice involvement. Phase two builds community pathways one service at a time for families who meet the candidacy criteria but have no open involvement; so far one exists, for SafeCare Colorado. For other services the appendices in the file say only children in an open child welfare case can be claimed (Child First, Fostering Healthy Futures).",
+      "quote": "To date, Colorado has established a community pathway for one service - SafeCare® Colorado.",
+      "page": "PDF p.24 (printed p.22); same sentence at PDF p.19 (printed p.17)",
+      "notes": "PDF p.19: \"These pathways will help ensure that families who meet the candidacy criteria, but do not have open child welfare or juvenile justice involvement, are able to proactively access evidence-based prevention services.\" The plan points to Appendix I for how SafeCare candidacy is determined, but the Appendix I narrative is not in the ACF file (see open questions)."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "The definition covers children who can remain \"at home or with kin\" and services to a kin caregiver, and the target population list of open child welfare involvements names children placed with kin without removal, court involved or not.",
+      "quote": "Child/youth placed with kin (without removal; court involved or non-court involved)",
+      "page": "PDF p.24 (printed p.22); definition at PDF p.17 (printed p.15)",
+      "notes": "As listed, this is a type of open child welfare involvement (phase one), so it still requires an open case. Kin is defined broadly (relative, person with a family-like relationship, or prior significant relationship) at PDF p.17."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The candidacy definition covers risk of \"entering or re-entering\" foster care and lists reunification, adoption or guardianship arrangements at risk of disruption as a circumstance. The target population list names children in an open case after reunification, adoption cases and Relative Guardianship Assistance cases with imminent risk of out-of-home placement.",
+      "quote": "Reunification, adoption or guardianship arrangements that are at risk of disruption",
+      "page": "PDF p.17 (printed p.15); list at PDF p.24 (printed p.22)",
+      "notes": "PDF p.24 list items: \"Child/youth in an open case after reunification (court involved)\"; \"Adoption case with imminent risk of child entering OOH\"; \"Relative Guardianship Assistance case with imminent risk of child entering OOH\"."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": "The candidacy risk factors are about circumstances of the child, parent or kin caregiver; siblings are not listed."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnant people named as candidates are youth in foster care. Several listed programs enroll prenatally, but the plan does not make expectant parents outside foster care candidates.",
+      "quote": "Youth in foster care who are pregnant or parenting are also candidates.",
+      "page": "PDF p.17 (printed p.15)",
+      "notes": "The PDF p.24 target population list says \"Parenting teen in foster care\"."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Risk circumstances: Substance use disorder or addiction",
+    "Mental illness",
+    "Lack of parenting skills",
+    "Limited capacity or willingness to function in parenting roles",
+    "Parents’ inability, or need for additional support, to address serious needs of a child/youth or related to the child/youth’s behavior or physical or intellectual disability",
+    "Developmental delays",
+    "Open involvements: In home cases (court involved and non-court involved)",
+    "Voluntary cases child/youth in the home (non court involved)",
+    "Parenting teen in foster care",
+    "DR FAR open for services with identified risk of out-of-home placement",
+    "Youth in Transition cases",
+    "Open juvenile justice involvement (delinquent youth)"
+  ],
+  "confidence": "medium",
+  "open_questions": "(1) ACF lists the current plan as FY 2027-2031 but the posted document is the plan resubmitted September 2024, built on the original plan (it uses an October 1, 2021 baseline); no renewed plan text was posted. (2) The ACF file is incomplete: the table of contents lists Appendices A-I, but only the Appendix A (Child First) and B (Fostering Healthy Futures) narratives and assorted evaluation documents are in the 107 pages. Appendix I, which the plan says explains how SafeCare community pathway candidacy is determined, is missing (only SafeCare evaluation briefs are included), so the mechanics of the one community pathway could not be read. The two-column layout meant quotes were reassembled from column text."
+}

@@ -1,0 +1,65 @@
+{
+  "jurisdiction": "North Dakota",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/north_dakota_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/North-Dakota-Title%20IV-E-Prevention-Plan",
+    "title": "2025-2030 Title IV-E Prevention Services and Programs Plan (North Dakota)",
+    "plan_period": "ACF lists FY 2025-2029; the document's own cover says 2025-2030",
+    "version_or_approval_date": "No submission or approval date printed. PDF created July 23, 2025; ACF page shows publication date April 20, 2026.",
+    "pages": 77,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page."
+  },
+  "candidacy_definition_quote": "North Dakota’s definition of a candidate for foster care: A candidate for foster care is a child who is at risk of out of home placement and has an active case plan to maintain the child in the child’s home. A child may be at risk of entering foster care based on circumstances and characteristics of the family as a whole and/or circumstances and characteristics of the child or the parent/kinship caregiver’s ability to safely care for and nurture their child.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "Anyone (parent, caregiver, case manager, service provider, private or public agency, juvenile court) can submit an eligibility referral/application. A state title IV-E eligibility worker approves or denies it; an approved child is a candidate and is served by an approved title IV-E provider under a Provider Agreement, and the provider holds the prevention plan and manages the case. No CPS report or open child welfare case is required; a CPS report is filed only if the eligibility worker suspects abuse or neglect.",
+      "quote": "In North Dakota, the defined population for Title IV-E prevention services includes a larger group of prospective candidates greater than just child welfare clients. North Dakota will extend prevention services to families earlier and more broadly. Therefore, North Dakota allows for any individual to complete the online application for Title IV-E eligibility.",
+      "page": "8 (printed page 7)",
+      "notes": "The plan also says the web-based portal is 'in the process of' being developed (pp.8 and 61), while describing the application and eligibility-worker review in the present tense. p.54: 'This allows our state to serve children both in the child welfare system and to prevent children and families from entering the child welfare system.' p.56 refers to 'cases that are outside the child welfare system served by an approved provider through the Provider Agreement'. Candidacy still requires 'an active case plan' with a service provider, and the state agency (not the provider) makes the candidacy determination. Page numbers given are PDF pages; the printed page number is one lower."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Kin caregivers are named in the candidacy definition itself and in the list of qualifying circumstances; the plan does not use the words informal or diversion.",
+      "quote": "Parent/Custodian/Guardian/Kin Caregiver with limited parental capacity to meet educational, medical, safety, or basic needs of child(ren) due to:",
+      "page": "61 (printed page 60)",
+      "notes": "Named as a caregiver type within the definition rather than as a stand-alone candidate group. 'Prior out of home placement' also lists 'relative placement'."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are listed circumstances for eligibility, in the plan text and on the eligibility referral form (Appendix E).",
+      "quote": "5. Child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement;",
+      "page": "61 (printed page 60)",
+      "notes": "Reunified quote, same page: '10. Reunification has occurred;'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Listed as a qualifying circumstance, with no further explanation of whether the sibling must be at home.",
+      "quote": "7. Siblings in foster care;",
+      "page": "61 (printed page 60)",
+      "notes": "The plan gives only these four words; it is read here as a child who has siblings in foster care."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The definition is of 'a child' under 18; the only pregnancy-related circumstance is a child in foster care who is pregnant or parenting. 'Substance Exposed Newborns' is listed but is after birth.",
+      "quote": "6. Child in foster care is pregnant or parenting a child(ren);",
+      "page": "61 (printed page 60)",
+      "notes": "Healthy Families and Parents as Teachers are described as serving expectant families, but that is the program model description, not an eligibility rule."
+    }
+  },
+  "other_candidate_groups_named": [
+    "DSM Diagnosis for an emotional, behavioral, or mental health disorder (including Serious Emotional Disturbance)",
+    "Significant interference or limitations of the child’s functioning in home, school or community",
+    "Difficulty interfering or limiting achievement or maintenance in one or more developmentally appropriate skill",
+    "Prior out of home placement (hospitalization, Psychiatric Residential Treatment Facility, attendant care, relative placement, respite care, residential treatment, QRTP, detention, prior Department of Juvenile Services custody, assessment center)",
+    "Currently involved in two or more community services/agencies",
+    "Inadequate Supervision based on family and youth circumstances",
+    "Parent/Custodian/Guardian/Kin Caregiver with limited parental capacity due to: behavioral health concern; incarceration of one parent; inability to address serious needs of the child; physical or intellectual disability; debilitating or life-threatening medical needs; homeless or substandard living conditions; verbalization of no longer wanting their child; Substance Exposed Newborns"
+  ],
+  "confidence": "high",
+  "open_questions": "Plan period mismatch: ACF lists FY 2025-2029, the cover says 2025-2030. Item 4 on PDF p.62 says DHHS or its agents' involvement 'must be for the specific purpose of either satisfying the reasonable efforts requirement...', which sits oddly with the open application route; the plan does not reconcile the two. Whether the web portal is live is not stated."
+}

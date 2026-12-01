@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Rhode Island",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/rhode-island-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/rhode_island-Title-IV-E-Prevention-Plan",
+    "title": "Title IV-E Prevention Services Plan (running header: \"Rhode Island DCYF Family First Prevention Plan\")",
+    "plan_period": "ACF lists FY 2027-2031. The document's own cover reads \"FFY2022–FFY2027\" and \"September 2021\"; no other period is stated in the text.",
+    "version_or_approval_date": "Cover date September 2021, but the PDF file was generated 2026-05-14 (ACF page publication date April 20, 2026). No version number or ACF approval date is stated in the document.",
+    "pages": 87,
+    "copy": "acf",
+    "amendments_read": "None posted separately on the ACF page; the single PDF was read. Its program list (BSFT, Intercept, FFT, MI, MST, PCIT, Homebuilders, Familias Unidas, Strong African American Families) matches the programs ACF lists for the current approved plan."
+  },
+  "candidacy_definition_quote": "A candidate for prevention services is a child who can remain safely at home with the provision of mental health treatment, substance use treatment, or in-home parenting services for the child, parent, or relative caregiver. To be eligible, the child must be identified as a candidate in the child’s prevention plan and have an identified need for mental health prevention and treatment, substance use prevention and treatment, or in-home skill-based parenting services to maintain safety, permanency, and/or well-being of the child or to maintain the child safely at home.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan sets up two candidate pathways: families connected through DCYF and families connected through Community Pathways. The community pathway covers children 0-17 and families referred by a community-based organization or by self-referral, served mainly through the contracted Family Care Community Partnerships (FCCPs). The plan states that about 46 percent of the candidate population are served by FCCPs rather than having an open DCYF case. The community partner collects the family information and submits a referral form; DCYF's Central Referral Unit (CRU) reviews the form, determines candidacy and authorises the service. No open DCYF investigation or case is required.",
+      "quote": "Of the children included in these candidate populations, approximately 54 percent of youth and their families have an open case with DCYF, while the other 46 percent are receiving services from FCCPs.",
+      "page": "PDF p.7 (printed p.4)",
+      "notes": "Population 6, PDF p.8 (printed p.5): \"Children ages 0-17 years and families referred to prevention services by a community-based organization or self-referral.\" Figure 3 (PDF p.10, printed p.7; an image, read visually) shows: community pathway partner collects information and completes a home-based services referral form, submits it to the DCYF CRU, and \"DCYF CRU reviews the referral form to assess and determine whether the child is a prevention candidate\". So eligibility is decided by the agency on paper, without opening a case. Table 1 gives CPS and the Support and Response Unit (SRU) as examples of referral sources into the community pathway. Not described as a pilot or limited by geography."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate population names children in informal or diversion kinship arrangements or children living with kin outside foster care. \"Relative caregiver\" appears only in the statutory sense of who may receive services alongside the child. The words kin and kinship do not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": "Searched for kin, kinship, relative, informal, diversion. The only relative references are to services for \"the child, parent, or relative caregiver\" (PDF p.6, p.13) and a mission statement about children being maintained \"in their homes or that of a relative\" (PDF p.74)."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Reunified children are candidate population 2 (DCYF pathway). Post-adoption and post-guardianship children appear as an example group within population 6 (community pathway), and the analysis that produced the populations lists children who are post-guardianship or post-adoption and at risk for disruption.",
+      "quote": "Children ages 0–17 years who have reunified with their families after removal from the home by DCYF",
+      "page": "PDF p.8 (printed p.5), population 2",
+      "notes": "Adoption/guardianship quotes: Table 1, PDF p.7 (printed p.4): \"Children and families referred to prevention services to remain safely at home (e.g., CPS, SRU, post-adoption or post-guardianship, FCCP).\" Same page, list of characteristics analysed: \"Children that are post-guardianship or post-adoption and are at risk for disruption.\" Post-adoption/post-guardianship is not its own numbered population; it is named as an example inside the community pathway population, and the fuller description of population 6 on PDF p.8 does not repeat it."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Candidate population 4: children or youth in-home with a sibling in foster care.",
+      "quote": "Children or youth in-home with a sibling in foster care and may include: Children ages 0–17 years who reside in the home while their sibling/s is in the care and custody of DCYF.",
+      "page": "PDF p.8 (printed p.5), population 4",
+      "notes": "Also in Table 1, PDF p.7. \"Sibling in Care\" is listed as a target population for most of the plan's evidence-based programs."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based eligibility category is pregnant and parenting youth in foster care (population 5, categorically eligible). \"Pregnant and parenting youth\" also appear as sub-bullets under the in-home and reunified populations, but those are youth who already belong to a candidate population; no expectant parents are made eligible before birth on that basis alone.",
+      "quote": "Youth who are pregnant or parenting while in foster care are categorically eligible for Title IV-E Prevention Service.",
+      "page": "PDF p.8 (printed p.5), population 5",
+      "notes": "The plan says DCYF is collaborating with the Department of Health's family visiting programs (HFA, NFP, PAT) \"in addition to the identified candidate populations\" (PDF p.8), and that those home visiting models were deliberately left out of the title IV-E plan to avoid duplicating federal funding (PDF p.77)."
+    }
+  },
+  "other_candidate_groups_named": [
+    "\"Children & families open to DCYF for in-home services\" (may include youth experiencing homelessness or who have run away, children with complex needs (e.g., SED), pregnant and parenting youth, youth at risk for trafficking, children 0-5 with elevated risk on the Family Functioning Assessment)",
+    "\"Children or youth engaged in in-home juvenile probation\" (typically ages 12-17)",
+    "\"Pregnant and parenting youth in foster care (categorically eligible for Family First services)\"",
+    "\"Children and families referred to prevention services to remain safely at home (e.g., CPS, SRU, post-adoption or post-guardianship, FCCP)\""
+  ],
+  "confidence": "medium",
+  "open_questions": "The document ACF posts as Rhode Island's current plan (listed as FY 2027-2031) still carries the original cover, \"FFY2022–FFY2027, September 2021\", and calls itself \"this initial Title IV-E Prevention Program Plan\". The PDF file was generated in May 2026 and its program list matches ACF's current-plan list, so it appears to be the renewed submission with an unchanged cover, but the document does not say so and that cannot be confirmed from the plan text. Findings are from this ACF copy. The two flow charts (Figures 2 and 3) are images with no text layer and were read visually."
+}

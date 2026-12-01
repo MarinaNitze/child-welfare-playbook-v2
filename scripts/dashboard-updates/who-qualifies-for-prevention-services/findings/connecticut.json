@@ -1,0 +1,69 @@
+{
+  "jurisdiction": "Connecticut",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/connecticut_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/connecticut-Title-IV-E-Prevention-Plan",
+    "title": "Connecticut Family First Prevention Plan (State of Connecticut Department of Children and Families, 2022)",
+    "plan_period": "Cover says 2022; ACF lists FY 2022-2026",
+    "version_or_approval_date": "Cover dated 2022. PDF file created 2022-01-07; ACF page publication date April 20, 2026. No approval date in the document.",
+    "pages": 89,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page."
+  },
+  "candidacy_definition_quote": "CTDCF's initial candidacy population for prevention services under Family First includes two sub-populations of children at risk of entry into foster care and their caregivers: children and families already \"known-to-CTDCF\" through calls to the CTDCF Careline or through prior foster care involvement and pregnant and parenting youth in foster care. Connecticut’s second population consists of children and their caregivers with particular needs or characteristics that ultimately may result in CTDCF-involvement and that are identified through a community pathway.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan defines a broad community pathways candidacy population to be served through a contracted Care Management Entity (CME) that assesses families and recommends candidacy, with CTDCF making the final determination. This is deferred to a second phase and conditioned on funding and infrastructure. The one exception served in the first phase is families accepted for Voluntary Care Management (a contracted provider; CTDCF opens no case, though families enter by calling the Careline).",
+      "quote": "Connecticut intends to serve these families in its second phase of implementation, with the exception of families accepted for Voluntary Care Management services who will be served in the initial phase due to its existing infrastructure.",
+      "page": "PDF p.25",
+      "notes": "PDF p.8: \"as available funding allows, CTDCF plans to contract with a Care Management Entity (CME)\". PDF p.32: CTDCF \"will require the partnerships, infrastructure, and resources be in place before contracting with the CME and serving community pathway families.\" A school-based prevention pilot in Waterbury is described (PDF p.32). First-phase \"known-to-CTDCF\" candidates are all families with accepted Careline calls."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for children living with kin outside foster care. Kin appear in the statutory phrase \"parents or kin caregivers\", in the prevention plan requirement (child may \"live temporarily with a kin caregiver until reunification can be safely achieved, or live permanently with a kin caregiver\", PDF p.47) and in a separate Kinship Navigator section (PDF p.18).",
+      "quote": "",
+      "page": "",
+      "notes": "Searched for kin, kinship, relative, informal, diversion. \"Diversion\" refers to juvenile justice diversion programs."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The plan names one group, \"Youth that have exited foster care\", within the community pathways population (Table 3 and Table 7). The narrative describes it as youth exiting to permanency and cites discharges to adoption, guardianship, relative placement and reunification, with the aim of reducing re-entry. The initial population also mentions families known through \"prior foster care involvement\".",
+      "quote": "Connecticut is hopeful that providing additional supports to families leaving CTDCF's care will contribute to increased stabilization and a reduced reentry rate for families, particularly during the first eight months following discharge.",
+      "page": "PDF p.27; tables at PDF p.26 and p.33",
+      "notes": "The plan does not use \"at risk of disruption or dissolution\"; adoption and guardianship are covered only as part of the general exited-foster-care group, so the adoption/guardianship rating is an inference from that group's description. This group sits in the community pathways population, which is deferred to phase two (identified by \"CME Staff with CTDCF\"). It is missing from the shorter community pathway list at PDF p.8. Appendix A (PDF p.87) describes this group's needs in independent-living terms."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "A \"known-to-CTDCF\" candidacy population in the first phase: youth who remain at home but have siblings in foster care (about 1,353 in 2021).",
+      "quote": "This heightened risk level indicates that siblings and their parents could benefit from access to services to strengthen the family and prevent more children from entering care.",
+      "page": "PDF p.24",
+      "notes": "Listed in Table 1 and Table 6 as \"Siblings of youth in foster care\"."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Pregnant people are named only as pregnant and parenting youth in foster care. The related community pathway group, infants born substance-exposed, starts at the birth notification.",
+      "quote": "Under Family First, pregnant and parenting youth in foster care are automatically eligible for Family First prevention services.",
+      "page": "PDF p.25",
+      "notes": "Program descriptions note HFA, NFP and PAT can enroll prenatally, and the EBP alignment tables say they \"could be offered to expectant or new mothers in foster care\" (PDF pp.59-62)."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Families with accepted Careline calls",
+    "Pregnant and parenting youth in foster care",
+    "Families accepted for Voluntary Services (Voluntary Care Management as of May 1, 2020)",
+    "Children who are chronically absent from preschool/school or are truant from school",
+    "Children of incarcerated parents",
+    "Trafficked youth",
+    "Unstably housed/homeless youth and their families",
+    "Families experiencing interpersonal violence",
+    "Youth who have been referred to juvenile review boards, youth service bureaus, or another diversion program or who have been arrested",
+    "Caregivers or children who have a substance use disorder, mental health condition, or disability that impacts parenting",
+    "Infants born substance-exposed (as defined by the state CAPTA notification protocol)"
+  ],
+  "confidence": "medium",
+  "open_questions": "ACF still lists FY 2022-2026 as Connecticut's current plan although that period ended September 30, 2026; no renewed plan is posted. The 2022 text cannot show whether the phase-two community pathway (the Care Management Entity) was ever stood up."
+}

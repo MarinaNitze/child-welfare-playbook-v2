@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Maine",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/maine-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/Maine-Title-IV-E-Prevention-Plan",
+    "title": "Maine Family First Prevention Services State Plan (Maine Department of Health and Human Services, Office of Child and Family Services)",
+    "plan_period": "ACF lists FY 2027-2031. The document itself prints no plan period; it is the plan first implemented October 1, 2021, marked \"Amended January 2026\".",
+    "version_or_approval_date": "Cover: \"Amended January 2026\". ACF page publication date April 20, 2026; PDF created 2026-05-14. No approval date printed.",
+    "pages": 87,
+    "copy": "acf",
+    "amendments_read": "The posted document is the consolidated plan as amended January 2026; no separate amendment files are posted on the ACF page."
+  },
+  "candidacy_definition_quote": "A candidate for foster care (making them eligible for FFPS) is defined as a child who is identified in a prevention plan as being at imminent risk of entering foster care but who can remain safely in the home with Title IV-E prevention services to prevent the entry of the child into foster care. Youth in foster care who are pregnant and parenting and children who have exited foster care through reunification, guardianship, or adoption and are at risk of re-entry are also considered candidates for foster care. Imminent risk is further defined as the presence of child maltreatment or risk factors for child maltreatment with the absence of prevention services to alleviate those risk factors. (p. 22)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is determined only by an OCFS caseworker with supervisor consultation, using Structured Decision Making safety and risk tools, during a child protective investigation, a Prevention Service case, or at reunification. The amended plan added families who were investigated and had risk factors but no maltreatment finding; these still come through an investigation, and the case \"may be closed with services in place\" after the candidacy determination. The plan's pathways graphic labels \"Community Pathways\" under primary prevention (\"Families not known to the Department\"), outside the Family First candidate tier.",
+      "quote": "Only child welfare investigations and Prevention Service cases will be considered for determining candidacy and eligibility for Family First Prevention Services.",
+      "page": "25 (see also 22, 23 graphic, 26, 35)",
+      "notes": "p.22: Maine \"identified an additional population of families who could benefit from prevention services: families that experience risk factors for child maltreatment, but following an investigation by child welfare, there are no present findings of child maltreatment.\" p.26: \"Once an investigation is complete and candidacy determination is made, the case may be closed with services in place or transferred to a Permanency caseworker for the opening of a Prevention Service case.\" So services can continue without an open case, but entry requires a screened-in report and investigation."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for children in informal or diversion kinship care. Kinship appears as a stakeholder-identified need, as state-funded kinship navigator/support services (no IV-E funds), and as a support type on the family plan form.",
+      "quote": "",
+      "page": "",
+      "notes": "p.38: \"At this time, no Title IV-E dollars will be used to support existing kinship navigator supports.\""
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The core definition treats children who exited foster care through reunification, guardianship or adoption and are at risk of re-entry as candidates. The decision points for determining candidacy, however, describe only the reunification route (when custody returns to a parent after a foster care stay); no process is described for identifying adopted or guardianship children.",
+      "quote": "Youth in foster care who are pregnant and parenting and children who have exited foster care through reunification, guardianship, or adoption and are at risk of re-entry are also considered candidates for foster care.",
+      "page": "22 (also 23 graphic; reunification decision point at 25 and 42)",
+      "notes": "Wording is \"at risk of re-entry\" rather than disruption or dissolution."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only youth in foster care who are pregnant and parenting are named. Prenatal references elsewhere concern substance-exposed infant notifications, Plans of Safe Care, and the age range of the Parents as Teachers curriculum (\"prenatal to age 3\"), not candidacy before birth.",
+      "quote": "Youth in foster care who are pregnant and parenting and children who have exited foster care through reunification, guardianship, or adoption and are at risk of re-entry are also considered candidates for foster care.",
+      "page": "22",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child who is identified in a prevention plan as being at imminent risk of entering foster care but who can remain safely in the home with Title IV-E prevention services",
+    "Families that experience risk factors for child maltreatment, but following an investigation by child welfare, there are no present findings of child maltreatment",
+    "Children with safety threats and risk factors that require a Safety Plan with the family in lieu of the child entering foster care",
+    "Children in an open Prevention Service case",
+    "Youth in foster care who are pregnant and parenting"
+  ],
+  "confidence": "high",
+  "open_questions": "ACF lists the current plan period as FY 2027-2031, but the posted document is the 2021 plan \"Amended January 2026\" with no period stated and much text still dated to 2021 planning; I could not confirm from the document that it is a renewal for 2027-2031. The Prevention Pathways graphic on p.23 is an image (text not extractable; read visually)."
+}

@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "Kentucky",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/kentucky_title_iv_e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/kentucky-Title-IV-E-Prevention-Plan",
+    "title": "Kentucky Cabinet for Health and Family Services, Department for Community Based Services, Title IV-E Prevention Plan 2025-2029",
+    "plan_period": "2025-2029 (ACF lists FY 2025-2029)",
+    "version_or_approval_date": "Cover marked \"7/24/26 Resubmission\". No approval date printed. PDF created 2026-07-24.",
+    "pages": 350,
+    "copy": "acf",
+    "amendments_read": "None posted separately on the ACF page. The posted document is the 7/24/26 resubmission, which includes appendices (Standards of Practice, provider contract example, pre-print) that were keyword-searched."
+  },
+  "candidacy_definition_quote": "A child meets the criteria for foster care candidacy when they are determined to be at imminent risk for removal and the identified risk and safety issues can be mitigated through the provision of child-specific preventive services [...]: 1. A victim of substantiated maltreatment with ongoing child welfare involvement; 2. A child for whom maltreatment has not been substantiated; however, the child has ongoing child welfare involvement; 3. A child who has recently been reunified for whom services to the family, and has ongoing child welfare involvement; 4. A child served through Alternative Response without ongoing child welfare involvement; or 5. A child without child welfare involvement. (p. 14)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The 2025-2029 plan expands candidacy to children \"without ongoing involvement with the child welfare system\": children at risk of adoption or guardianship dissolution, children served by the Community Response pathway (screened-out reports referred to community agencies), children with behavioral and emotional health needs, juvenile justice (status or public offense) youth, truant children, trafficking survivors or those at risk, and children served by Alternative Response. Candidacy category 5 is simply \"A child without child welfare involvement\". Community or contracted partners and adoption specialists identify the child; a designee of the state Division of Prevention and Community Well-Being (DPCW) makes the candidacy determination; the provider keeps the prevention plan in the Kentucky Online Gateway.",
+      "quote": "Candidates without an active DCBS involvement will be identified prior to child welfare involvement when community partners or adoptive families identify risks that may lead to maltreatment or out-of-home care entry. Once a potential candidate has been identified by a contracted provider, a Division for Prevention and Community Well-Being designee will make the determination of foster care candidacy",
+      "page": "39 (see also 9-10, 14, 36, 45)",
+      "notes": "Two cautions. (1) The text is written as a proposal (\"Kentucky is proposing to include the following populations of children without ongoing involvement with the child welfare system within its candidacy definition\", p.9) and in future tense; it is the document ACF posts as the current plan. (2) One of the named routes, Community Response, is geographically limited: \"a new 'community response' pathway that is being implemented in a limited number of communities\" (p.10), \"currently available in 12 counties\" (p.11). The other no-case categories are not described as geographically limited. A grader focused on the Community Response pathway alone could choose community_pathway_planned_piloted_or_limited."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group or pathway for children in informal or diversion kinship care is named in the eligibility section. Section 1 lists \"children's caregivers and kin caregivers\" as a population eligible to receive services (the statutory formula), not as a candidate group. Guardianship dissolution (often kin guardians) is named separately. The appended provider contract example says prevention services are available to relatives only if DCBS does not hold custody and the children meet the candidacy definition.",
+      "quote": "",
+      "page": "",
+      "notes": "Contract example, p.312: \"Family First Prevention Services (FFPS) are only available to relatives if DCBS does not hold custody, regardless of payment, and if the children meet the Foster Care (FC) candidacy definition.\" p.310 contract definition: \"Preservation services mean services for children and families (including adoptive and kinship care families) where the child is not in a paid placement)\". These show kin caregivers can be served but do not make kin arrangements a candidate group."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Recently reunified children with ongoing child welfare involvement are candidacy category 3, and the plan adds that candidates include children who have recently exited foster care whose families need services to prevent re-entry. Children at risk of adoption dissolution and children at risk of guardianship dissolution are each named as new candidate populations without ongoing child welfare involvement.",
+      "quote": "Candidates for foster care also include children who have recently exited foster care whose families are in need of services to prevent further maltreatment and re-entry into care, with identification of these children occurring prior to reunification.",
+      "page": "15 (reunified; also 14); 9-10 (adoption and guardianship dissolution)",
+      "notes": "p.9: \"children at risk of adoption dissolution, children at risk of guardianship dissolution\". p.10: \"Children at risk of dissolution of guardianship need services to stabilize them in their homes and mitigate out-of-home care placement in the absence of child welfare involvement.\" Reunified children are named with \"ongoing child welfare involvement\" (category 3)."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Not a candidate group. \"Sibling\" appears only in an assessment-tool risk item (\"Sibling of a child fatality/near fatality victim\", p.94), an EBP description, and Standards of Practice text.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan names three eligible populations: candidates, their caregivers and kin caregivers, and pregnant and parenting youth; the pregnant/parenting provisions refer to youth in out-of-home care. No eligibility for expectant parents or unborn children outside foster care was found.",
+      "quote": "Pregnant or parenting youth in out-of-home care (OOHC) do not require a candidacy determination to receive services. Pregnant youth in care are eligible for services, as are parenting youth in care when their child is in their custody and living with them.",
+      "page": "216 (Standards of Practice footnote); see also 8, 15",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "A victim of substantiated maltreatment with ongoing child welfare involvement",
+    "A child for whom maltreatment has not been substantiated; however, the child has ongoing child welfare involvement",
+    "A child served through Alternative Response without ongoing child welfare involvement",
+    "A child without child welfare involvement",
+    "children served by the Community Response pathway (report of dependency, abuse or neglect that does not meet the criteria for an investigation)",
+    "children with behavioral and emotional health needs",
+    "children and youth who have been declared to have committed a status or public offense by the juvenile justice system",
+    "children who meet the statutory definition of truancy due to chronic absenteeism from school",
+    "children who are survivors of or at risk for human trafficking",
+    "Pregnant and parenting youth (in out-of-home care)"
+  ],
+  "confidence": "medium",
+  "open_questions": "The ACF-posted file is labelled \"7/24/26 Resubmission\" and describes the expanded (no-case) candidacy as something Kentucky \"is proposing\"; the document carries no approval date, so I could not confirm from the text itself that the expanded definition was approved as written. Sentence on p.46 (\"Further use of IV-B and blending funding streams will be accessed in conjunction with implementation of an expanded candidacy definition\") suggests the expansion is still being implemented. How widely the no-case route operates beyond the 12 Community Response counties is not stated."
+}

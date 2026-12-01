@@ -1,0 +1,64 @@
+{
+  "jurisdiction": "Louisiana",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/louisiana_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Louisiana-Title-IV-E-Prevention-Plan",
+    "title": "Louisiana Title IV-E Prevention Program Five-Year Plan: 2023-2027 (Louisiana Department of Children & Family Services)",
+    "plan_period": "FFY 2023 through FFY 2027",
+    "version_or_approval_date": "No approval or version date printed. Internal data run through June 2023; PDF created 2023-06-28.",
+    "pages": 59,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; only the single plan PDF was available and read. (The posted PDF ends at page 59 of 59; the appendices listed in the table of contents are not included.)"
+  },
+  "candidacy_definition_quote": "Louisiana's definition for \"candidate for foster care\" is as follows: a child, under the age of 21, who is at imminent risk of foster care entry or re-entry, and one of the following exists: 1. A child whose family receives DCFS prevention services that reduce the likelihood of out-of-home placements or re-entry into Foster Care. 2. A child who has exited Foster Care through reunification, guardianship, or adoption who may be at risk of re-entry into Foster Care. 3. A child whose family has a substance abuse issue affecting the care and safety of the child or a child born exposed to substances. 4. A child whose parent/caretaker has verbalized an inability or unwillingness to continue parenting the child, or needs additional support to address the child's serious psychological and/or behavioral needs. 5. A child living with a relative or kin caregiver (not including those living with either parent or in Foster Care). 6. Siblings of children in Foster Care who reside at home and have assessed safety concerns. (pp. 19-20)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is determined by the DCFS caseworker with a supervisor, using the agency's safety assessment and Structured Decision-Making risk tools, and recorded on a Family First Eligibility Determination/Prevention Plan. The plan states candidates will initially be limited to children receiving In-Home Services and pregnant and parenting foster youth. The plan's pathway diagram places families \"not known to the Department\" under primary prevention, outside Family First candidacy. No community pathway for IV-E eligibility is described; the phrase does not appear.",
+      "quote": "Louisiana has determined that prevention caseload sizes can be maintained at their current rates given that candidates for prevention services will initially be limited to the population of children who receive In-Home Services and pregnant and parenting foster youth.",
+      "page": "58 (see also 25, 27, 8-9)",
+      "notes": "p.25: \"all children involved in a family treatment case meet criteria of risk of entering foster care\"; p.27: \"The caseworker, in conjunction with a supervisor, will complete a Family First Eligibility Determination/Prevention Plan\". The six-part definition on pp.19-20 is broader than the in-home population the plan says will be served \"initially\"."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Item 5 of the candidacy definition names children living with a relative or kin caregiver who are not in foster care.",
+      "quote": "A child living with a relative or kin caregiver (not including those living with either parent or in Foster Care).",
+      "page": "20",
+      "notes": "This category is in the six-part definition (p.20) but is not repeated in the shorter list of \"prevention candidacy eligibility categories\" on p.25, which does say \"the term family includes situations when children are living with kinship caregivers or other guardians\". Given the p.58 statement that candidates are initially limited to In-Home Services cases, it is unclear how kin-care children with no DCFS case would be reached."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Item 2 of the candidacy definition covers children who exited foster care through reunification, guardianship or adoption and may be at risk of re-entry.",
+      "quote": "A child who has exited Foster Care through reunification, guardianship, or adoption who may be at risk of re-entry into Foster Care.",
+      "page": "19 (also 8)",
+      "notes": "Wording is \"at risk of re-entry\" rather than disruption or dissolution."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Item 6 of the candidacy definition; repeated in the eligibility categories on p.25. Qualified by \"have assessed safety concerns\".",
+      "quote": "Siblings of children in Foster Care who reside at home and have assessed safety concerns.",
+      "page": "20 (also 25)",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Pregnancy appears only for pregnant/parenting youth in foster care (and in descriptions of non-IV-E programs for pregnant and parenting young adults). The definition names \"a child born exposed to substances\" (after birth), not unborn children or expectant parents.",
+      "quote": "Pregnant/parenting youth are eligible for services to support development of effective parenting practices and prevent the foster youth's child from entering the DCFS custody.",
+      "page": "25",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child whose family receives DCFS prevention services that reduce the likelihood of out-of-home placements or re-entry into Foster Care",
+    "A child whose family has a substance abuse issue affecting the care and safety of the child or a child born exposed to substances",
+    "A child whose parent/caretaker has verbalized an inability or unwillingness to continue parenting the child, or needs additional support to address the child's serious psychological and/or behavioral needs",
+    "A child who is a victim of maltreatment in which safety and risk factors can be mitigated by the provision of in-home services (p.8)",
+    "Pregnant and/or parenting youth in Foster Care",
+    "Office of Juvenile Justice youth are expressly not a target population at this time (p.8)"
+  ],
+  "confidence": "high",
+  "open_questions": "The plan has two lists that do not match: the six-part definition (pp.19-20) and a four-item list of eligibility categories (p.25) that omits post-permanency, kin-care and parent-unable categories; and p.58 says candidates will \"initially\" be limited to In-Home Services cases. The plan may have been amended since 2023, but no amendment is posted on the ACF page."
+}

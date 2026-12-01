@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Hawaii",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/hawaii-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/Hawaii-Title-IV-E-Prevention-Plan",
+    "title": "Title IV-E Prevention Plan - Family First Hawai'i: Keeping Families Together",
+    "plan_period": "ACF lists FY 2026-2030; the document does not print a plan period and its cover still reads 'Re-submitted in June 2021'",
+    "version_or_approval_date": "Cover: 'Re-submitted in June 2021'. PDF created 2026-03-18, modified 2026-03-24; body text refers to its 'approved' plan and lists trainings dated June-July 2025, so the file is a later revision that kept the 2021 cover. ACF page publication date April 20, 2026. No approval date printed.",
+    "pages": 141,
+    "copy": "acf",
+    "amendments_read": "The single document ACF posts as the current plan. No separate amendment documents are linked on the ACF page."
+  },
+  "candidacy_definition_quote": "A candidate for foster care is a child who CWSB determines is at imminent risk of entering foster care, but who can safely remain at home or in a kinship placement if CWSB provides evidence-based services that mitigate the identified risks and are necessary to prevent the entry into foster care. For purposes of FFH, a \"child\" is a child or adolescent under the age of 18, or a young adult under the age of 21 who is participating in Imua Kākou (IK), the voluntary extended foster care program.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "All six candidate categories are identified by caseworkers using the agency's safety and risk tools. The nearest thing to a community route is Family First Hawai'i Voluntary Case Management (FFH-VCM): families are served by a contracted community provider with no CWS case, but only after a hotline report that the CWSB intake unit screens as moderate risk, and a CWSB liaison must approve candidacy. One narrow exception with no report: adoptive parents and legal guardians can ask the agency or Permanency Strengthening Services (PSS) for help at any time, and a PSS caseworker can recommend candidacy for CWSB approval. The plan does not describe a community pathway for families in general.",
+      "quote": "The intake unit decision about which DRS service is appropriate begins when the intake worker receives a hotline call. The intake worker screens the report to identify appropriate responses for families with children who have been maltreated or are at risk of maltreatment.",
+      "page": "PDF p. 20 (printed p. 16)",
+      "notes": "Also printed p. 17: 'the VCM caseworker will recommend to the VCL that the child in the family is a candidate. [...] With oversight of a CWSB unit supervisor, the VCL will be responsible for either approving or rejecting the recommendation'. Table 2 (printed p. 14) lists Voluntary Case Management as 'Moderate risk, no safety factors indicated' with caseworker 'Community Provider'. PSS self-referral route: printed pp. 18-22 ('Through a request from the adoptive parents or legal guardians for PSS assistance'). The plan says it was scaled back for fiscal reasons and hopes 'an amended Title IV-E Prevention Plan will be approved to expand the reach' (printed pp. 10-11). 'Community pathway' does not appear."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "None of the six candidate categories is a kinship, informal-care or diversion group. Kin appear in the general definition ('at home or in a kinship placement') and as caregivers who can receive services once a child is a candidate, including kin 'caring for a candidate through a family arrangement'.",
+      "quote": "",
+      "page": "",
+      "notes": "Borderline. Printed p. 23 (PDF p. 27), under 'Parents and Kinship Caregivers of Candidates for Foster Care': 'Parents and kin caring for a candidate through a family arrangement are eligible for FFH services once the child is identified as a candidate.' This makes kin caregivers service recipients and acknowledges candidates may live with kin by family arrangement, but does not make such children a candidate group or pathway. 'Informal' appears only for assessments; 'diversion' does not appear."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Reunified children are candidates (within category 3, children who need ongoing CWSB monitoring in the home) when the family is in voluntary or court-involved family supervision status. 'Adoptions or Guardianships at Risk of Disruption' is candidate category 5, with four identification routes (offer of Permanency Strengthening Services at finalization, a new maltreatment report, a family request to CWSB, a family request to PSS); the plan treats every adoption or guardianship of a child who was a maltreatment victim as potentially at risk.",
+      "quote": "If the child was in foster care and is reunified with the family, the caseworker will identify the child as a candidate if the family is in voluntary family supervision status or court-involved family supervision status.",
+      "page": "PDF p. 21 (printed p. 17); adoption/guardianship at PDF pp. 22-26 (printed 18-22)",
+      "notes": "Adoption/guardianship quote (printed p. 18): 'A child \"whose adoption or guardianship arrangement is at risk of a disruption or dissolution such that it might result in a foster care placement (section 475(13) of the Act)\" is a candidate.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Candidate category 4. Conditions: the child in foster care has a case plan goal of reunification; the sibling lives with the parent(s) with whom that child will be reunified; and the sibling is included in the Family Service Plan. Includes a newborn born to the parent of a child in foster care.",
+      "quote": "Siblings of children in foster care are candidates for care when the following conditions exist: • The child in foster care has a case plan goal of reunification. • The sibling is living with the parent(s) with whom the child in foster care will be reunified. • The sibling living in the family home is included in the Family Service Plan.",
+      "page": "PDF p. 22 (printed p. 18)",
+      "notes": "Also: 'The caseworker learns that a child is born to the parent of a child in foster care and assesses that the newborn child is safe in the home with prevention services.'"
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Eligibility before birth is limited to 'expectant and parenting young people' (EPYP) in foster care, which Hawaii defines to include young adults in Imua Kākou, the voluntary extended foster care program, and expectant fathers. No eligibility for expectant parents outside foster care; home visiting models are described as starting prenatally but not as a basis for candidacy.",
+      "quote": "All expecting and parenting youth and young adults in foster care and IK (the extended foster care program) are categorically eligible for FFH services.",
+      "page": "PDF p. 27 (printed p. 23)",
+      "notes": "A newborn of a parent who has another child in foster care becomes a sibling-category candidate only after birth (printed p. 18)."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children Receiving In-home Crisis Response Team Services (CRT)",
+    "Children Participating in Family First Hawai'i Voluntary Case Management Services (FFH-VCM)",
+    "Children Who Need Ongoing CWSB Monitoring in the Home (voluntary or court-ordered family supervision; in-home safety plan)",
+    "Candidates Receiving Family First Hawai'i Ongoing Services (FFH-OS)"
+  ],
+  "confidence": "medium",
+  "open_questions": "Version: ACF lists this as the current FY 2026-2030 plan and the PDF was produced in March 2026, but the cover still says 'Re-submitted in June 2021' and the eligibility chapter reads like the original (SFY 2019-2020 data). I could not confirm from the document itself that the eligibility text was re-approved unchanged for 2026-2030, or whether a separate renewal narrative exists. The 'families without an open case' item is a judgment call: FFH-VCM families are served by community providers with no CWS case, but entry is through a hotline report screened by CWSB intake, and the only no-report route (PSS requests) is limited to adoptive and guardianship families."
+}

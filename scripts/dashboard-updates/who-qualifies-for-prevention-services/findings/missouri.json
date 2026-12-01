@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Missouri",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/missouri_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Missouri-Title-IV-E-Prevention-Plan",
+    "title": "Missouri Department of Social Services, Children’s Division - Family First Prevention Services Act Title IV-E Prevention Plan",
+    "plan_period": "FY 2023-2027 (as listed by ACF)",
+    "version_or_approval_date": "Cover: 'August 2022' / 'Revision 08/2022' (PDF created 2022-08-30)",
+    "pages": 64,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; none found."
+  },
+  "candidacy_definition_quote": "For the purposes of Title IV-E Prevention Services, children under the age of 18 identified as being candidates for foster care are those at imminent risk of entering foster care, but can remain safely in the home with family engagement in supportive services to address mental health, substance use, or in-home parenting services. Eligibility for Title IV-E Prevention Services must be defined in each child’s prevention plan.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidates are identified by Children's Division staff, mostly through the investigation/assessment process (also Birth Match newborn crisis assessments and Temporary Alternative Placement Agreements), using SDM safety and risk assessments, and are served through a 'Family-Centered Services Family First Prevention case' opened by the Division. No community pathway is described.",
+      "quote": "FCS Family First Prevention Services cases will be opened primarily as a result of an investigation or assessment after the child has been determined to be a candidate for foster care.",
+      "page": "p. 23",
+      "notes": "p. 18: 'the majority of the candidates for foster care will come to the attention of Children’s Division through the investigation/assessment process.' Target groups 3 and 4 (children of former foster youth; children who exited care within five years) are defined by history rather than by an open case, but the plan describes no route for them other than a Division-opened case."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Not one of the five numbered target population groups, but the plan names Temporary Alternative Placement Agreements (voluntary 'diversion placements' with a relative, agreed with the Division, up to 90 days, with an FCS case opened) as a way candidates come to the Division's attention. The link is stated loosely ('could be potential candidates').",
+      "quote": "Many individuals who meet the qualifications for TAPA could be potential candidates for foster care and coordination between FFPSA and TAPA should be coordinated.",
+      "page": "pp. 21-22",
+      "notes": "p. 18: 'Candidates for foster care may come to the attention of Children’s Division through the investigation/assessment process the Birth Match Program; or may be closely aligned with Children’s Division’s Temporary Alternative Placement Agreement (TAPA).' p. 20: 'These types of placements are called diversion placements.' TAPA is agency-arranged diversion, not informal kinship care arising without agency involvement; the core definition also says the child 'can remain safely in the home'. Borderline coding."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Target population group 4, with a five-year look-back from foster care case closure.",
+      "quote": "Children who have exited foster care through reunification, guardianship, or adoption within the past five years, and are at risk of disruption.",
+      "page": "p. 17",
+      "notes": ""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Target population group 5.",
+      "quote": "Siblings of children in foster care who still reside in the family home with identified safety concerns and are at risk of entering foster care.",
+      "page": "p. 17",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "Target population group 3 expressly includes 'pre ... natal infants' and reaches children of pregnant or parenting youth who have already left foster care (within five years), which is outside the statutory in-foster-care category. Group 2 also covers newborn crisis assessments based on a positive toxicology screen during pregnancy, though that group is identified at or after birth.",
+      "quote": "Children (including pre or post-natal infants) of pregnant or parenting youth currently in foster care, or who have exited foster care within the past five years.",
+      "page": "p. 16",
+      "notes": "p. 17: 'FFPSA provides the opportunity to serve pregnant and parenting youth in foster care as well as such youth who have exited foster care within the past five years as an eligible population for prevention services.' The extension is limited to current or former foster youth; expectant parents with no foster care history are not named."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children identified as needing services through an active investigation or assessment, or are already receiving services by the state agency, which can include both non-court and court-involved cases",
+    "Children involved in a newborn crisis assessment where the mother or child had a positive toxicology screening during pregnancy or at the time of birth",
+    "Infants identified through the Birth Match Program (newborn crisis assessment)"
+  ],
+  "confidence": "high",
+  "open_questions": "The plan introduces the five groups with 'may include', and ties TAPA to candidacy only loosely, so how firmly diversion placements count as a candidate pathway is uncertain. The plan does not say how former foster youth who are pregnant, or families whose child left care up to five years ago, reach the Division without a new report."
+}

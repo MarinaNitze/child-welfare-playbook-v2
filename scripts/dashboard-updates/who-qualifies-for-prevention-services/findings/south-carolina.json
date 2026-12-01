@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "South Carolina",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/south_carolina_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/South%20Carolina-Title-IV-E-Prevention-Plan",
+    "title": "South Carolina: Building Strong and Thriving Families - Title IV-E Prevention Plan FFY 2027-2031",
+    "plan_period": "FFY 2027-2031 (cover); matches ACF listing FY 2027-2031",
+    "version_or_approval_date": "No version or approval date stated in the document. PDF created 2026-11-05; ACF page publication date November 5, 2026. The plan says it follows program instruction ACF-ACYF-CB-PI-24-10.",
+    "pages": 117,
+    "copy": "acf",
+    "amendments_read": "None posted; this is a new five-year plan published 5 November 2026. The plan refers to amendments made under the previous plan (e.g. the first Community Pathway Plan Amendment), which it says it builds on and replaces."
+  },
+  "candidacy_definition_quote": "the Department has determined that a child meeting any one of the following criteria would be at imminent risk for entering foster care: A. All children under 18 named in an open Child Protective Services Investigation (not in Foster Care). B. All children under 18 who are receiving Family Preservation services. C. All children under 18 who have an open adoption preservation case or are at risk of experiencing a disrupted adoption (not in Foster Care). D. All pregnant or parenting youth in foster care. E. All children under 18 who are not a part of an open child protective services investigation, family preservation, adoption preservation, or foster care case and for whom at least one of the following risk factors is present or imminent:",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "Imminent-risk criterion E makes eligible any child under 18 with no open investigation, family preservation, adoption preservation or foster care case when a listed risk factor is present (unmet basic needs, caregiver substance misuse, child special needs the caregiver is struggling to meet, juvenile justice involvement, or otherwise determined by SCDSS). The plan has a full \"Community Pathway (Children without an Active or Open Child Welfare Case)\" section. Families reach it through screened-out intake reports with risk factors, referrals from law enforcement, courts or public agencies, self-report, or outreach by contracted partners such as Family Resource Centers. Eligibility is determined by SCDSS Family Support Navigators (agency employees) from risk factors and collateral information, without opening a child welfare case; they write the child-specific prevention plan and authorise a contracted provider. The pathway is described as existing (\"extant community pathways\") and as something the new plan widens.",
+      "quote": "All children under 18 who are not a part of an open child protective services investigation, family preservation, adoption preservation, or foster care case and for whom at least one of the following risk factors is present or imminent",
+      "page": "PDF p.85 (footer p.85), criterion E",
+      "notes": "Process, PDF p.87: \"SCDSS Family Support Navigators review relevant risk factors and available collateral information to determine whether the child meets the candidacy and imminent-risk criteria.\" Sources, PDF p.87: \"screened out intake reports where risk factors are present, as well as referrals from law enforcement, the courts, public agencies, or through self-report.\" Safety monitoring in this pathway is left to contracted providers as mandated reporters: \"South Carolina is seeking to avoid additional surveillance by the Department of families involved in prevention services\" (PDF p.69). Not described as a pilot or limited to counties, though some individual programs (e.g. Family Centered Treatment) are noted as available only in pilot counties."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidacy criterion names children in informal or diversion kinship care or children living with kin outside foster care. Kin caregivers appear only as people who may receive services once a child is eligible. The word kinship does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": "PDF p.85: \"When a child is determined to be eligible, the child, parent, and/or kin caregiver of the child may receive prevention services.\" Such children could fall under the general criteria (A, B or E) but are not named as a group."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Adoption: criterion C names children with an open adoption preservation case or at risk of a disrupted adoption. Guardianship is not mentioned in any candidacy criterion. Reunified: the plan does not use the word reunified in the candidacy criteria, but the candidacy determination table lists \"Exiting Foster Care and entering Family Preservation\" as one of three eligibility pathways for children receiving Family Preservation (criterion B), so children leaving foster care are eligible once they move to a Family Preservation case.",
+      "quote": "All children under 18 who have an open adoption preservation case or are at risk of experiencing a disrupted adoption (not in Foster Care).",
+      "page": "PDF p.85 (footer p.85), criterion C",
+      "notes": "Reunification quote, PDF p.86 table: \"Children under 18 being referred to or receiving Family Preservation with 1 or more imminent risk criteria, which can be determined via three (3) eligibility pathways\" ... \"3. Exiting Foster Care and entering Family Preservation\" ... \"Once transitioned to Family Preservation.\" This is scored as named because it is an explicit pathway for children exiting foster care, but it depends on an open Family Preservation case and the plan does not say \"reunified\"; a stricter reader could score reunified as not_named (making the status one_named). Adoption covers adoption only; guardianship at risk of disruption is not named."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear anywhere in the 117-page plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based category is pregnant or parenting youth in foster care (candidacy population 2 and criterion D). Every other criterion is written for \"children under 18\". Expectant parents appear otherwise only in descriptions of home visiting programs (HFA, NFP, PAT).",
+      "quote": "There are two broad candidacy populations eligible for Family First prevention services: 1) Children who are determined to be at imminent risk for foster care entry; and 2) Pregnant or parenting youth who are in foster care.",
+      "page": "PDF p.84 (footer p.84)",
+      "notes": "The reporting chapter calls the group \"Expectant or Parenting Youth in foster care\" (PDF p.79)."
+    }
+  },
+  "other_candidate_groups_named": [
+    "\"All children under 18 named in an open Child Protective Services Investigation (not in Foster Care)\"",
+    "\"All children under 18 who are receiving Family Preservation services\"",
+    "\"All pregnant or parenting youth in foster care\"",
+    "No open case, risk factor: \"Family needs assistance meeting basic food, clothing, safe sleep, and/or shelter needs\"",
+    "No open case, risk factor: \"Current caregiver substance misuse/abuse concerns\"",
+    "No open case, risk factor: \"The child has special educational, physical, or mental health needs, and the caregiver is struggling to meet those needs\"",
+    "No open case, risk factor: \"The child is involved with the juvenile justice system\"",
+    "No open case, risk factor: \"Otherwise determined by SCDSS to be at imminent risk of foster care entry\""
+  ],
+  "confidence": "high",
+  "open_questions": "The plan was posted by ACF on 5 November 2026 and carries no approval letter or date; ACF lists it as the current plan for FY 2027-2031. Page footers match PDF page numbers, but the table of contents is one page off (it puts Candidacy Population on p.83; it is on p.84), and the community pathway table refers to \"the imminent risk criteria defined on p. 91\" although they are on pp.84-85. The reunified score rests on the \"Exiting Foster Care and entering Family Preservation\" pathway rather than on a stand-alone reunified group."
+}

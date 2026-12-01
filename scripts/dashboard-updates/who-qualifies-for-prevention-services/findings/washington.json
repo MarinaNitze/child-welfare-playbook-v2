@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Washington",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/washington_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Washington-Title%20IV-E-Prevention-Plan",
+    "title": "Department of Children, Youth & Families Family First Prevention Services Act (FFPSA) Prevention Plan 2024 - 2029",
+    "plan_period": "ACF lists FY 2025-2029; plan cover reads '2024 - 2029'",
+    "version_or_approval_date": "Original Date: December 23, 2024 | Revised Date: November 6, 2025 (cover and page footers); no ACF approval date printed",
+    "pages": 96,
+    "copy": "acf",
+    "amendments_read": "The posted document is itself the revised version dated November 6, 2025; no separate amendment documents on the ACF page"
+  },
+  "candidacy_definition_quote": "DCYF utilizes the Social Security Act definition to determine eligibility for prevention service reimbursement: \"A child who is identified in a prevention plan under section 471(e)(4)(A) as being at imminent risk of entering foster care but who can remain safely in the child's home or in a kinship placement as long as services or programs specified in section 471(e)(1) that are necessary to prevent the entry of the child into foster care are provided.\" DCYF is additionally utilizing the flexibility given by the Children's Bureau to define eligibility for Title IV-E prevention services within this plan.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "Section 9 has a 'Family First Community-Based Pathway Eligibility' subsection and a 'Family First Community-Based Pathways' section. Families can self-refer or be referred by an entity under agreement with DCYF; a contracted local provider recommends eligibility and DCYF makes all determinations; 'a child protective services case will not be opened'. The eligibility text is in the present tense ('DCYF implements two ways'), but elsewhere the plan says the pathways are 'being designed and implemented through a phased approach', with an FRC-based pathway still being planned and a Plan of Safe Care referral route operating 'in select counties'.",
+      "quote": "Through a community-based pathway, families can self-refer or be referred by a public or private entity under agreement with DCYF for a community pathway. [...] Note: a child protective services case will not be opened.",
+      "page": "PDF p.29 (printed p.28); also PDF pp.17-19, 25, 30",
+      "notes": "Judgment call between in_effect and planned/phased. For 'in effect': PDF p.25 'Identifying child-specific eligibility for prevention services funded through the community-based pathway is accessed outside of being involved with the Title IV-E agency'; PDF p.29 'DCYF implements two ways to access community-based Title IV-E approved prevention services'. For 'phased': PDF p.17 'DCYF is working to grow and expand from established community-based pathways that are being designed and implemented through a phased approach'; PDF p.18 'DCYF is partnering with Family Resource Centers statewide to plan for implementation of an FRC-based community pathway in high-need communities'; PDF p.25 'DCYF will implement prevention identifiers as part of its eligibility criteria'. The list headed 'currently eligible' (PDF pp.24-25) is of DCYF-involved children, with Family Reconciliation Services flagged as 'also part of the community-based pathway'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Section 9 defines relative and kin caregivers (including fictive kin and Tribally recognized kin) and says they may receive prevention services when there is an eligible child in the home; risk circumstances are framed as those of 'the child, parent, or kin caregiver'. Kin households are not listed as a separate candidate group, and the words 'informal' or 'diversion' are not used for kinship arrangements.",
+      "quote": "Relative and kin caregivers are individuals connected to a child through blood, marriage, or adoption, as well as extended family members and may receive prevention services within this plan when there is an eligible child within the home.",
+      "page": "PDF p.24 (printed p.23)",
+      "notes": "Borderline: kin caregivers are named as eligible service recipients, conditional on an eligible child in the home, rather than children with kin being a distinct candidate group. The Kinship Navigator (WCMM) section at PDF p.15 is a separate IV-E program, not a candidacy group."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The list of currently eligible children involved in a DCYF program includes 'Children on trial return home following placement' and 'Adoption displacement'. Guardianship disruption is not named. Community-pathway referral is also possible 'at the dismissal of a dependency' or 'following a case being closed'.",
+      "quote": "Children on trial return home following placement [/] Adoption displacement",
+      "page": "PDF p.25 (printed p.24); also PDF p.29",
+      "notes": "Quote is two consecutive list items (line break marked [/]). 'Trial return home' is the plan's term for the reunified group; 'Adoption displacement' is not explained further in the plan. Guardianship at risk of disruption is not named, so the second group is named for adoption only."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": "Full-text search returned no hits for 'sibling'."
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "The list of currently eligible children 'involved in a DCYF program with in-home intervention or court ordered services' includes 'Pregnant or Parenting DCYF involved youth', a group distinct from the separate 'Pregnant and Parenting in Foster Care' category. This is limited to DCYF-involved youth; it is not a general expectant-parent group, and the plan states for NFP, PAT and Family Spirit that a child cannot be a candidate before birth.",
+      "quote": "Pregnant or Parenting DCYF involved youth",
+      "page": "PDF p.25 (printed p.24)",
+      "notes": "Narrow and borderline. PDF p.35: 'A child cannot meet the definition of a candidate for foster care prior to being born for purposes of IV-E reimbursement' (repeated at PDF pp.39, 72). PDF p.18 describes Plan of Safe Care referrals to Help Me Grow for pregnant women using substances 'in select counties' as part of the community-based pathway, without stating they are IV-E prevention eligible."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Family Assessment Response (FAR)",
+    "Child Protective Services (CPS) Investigation",
+    "Family Voluntary Services (FVS)",
+    "Family Reconciliation Services (FRS) - also part of the community-based pathway",
+    "State Juvenile Rehabilitation (JR) residential release",
+    "Children involved in a county juvenile court probation program and residential release",
+    "As defined by a Tribal Nation",
+    "Community pathway circumstances: current or recent (within 12 months) family involvement with the child welfare agency; frequent conflict or violence in family relationships; recent increase in substance use; recent plausible threat of serious physical harm; incarceration of the caregiver; child or youth participated in criminal activity"
+  ],
+  "confidence": "medium",
+  "open_questions": "Whether the community-based pathway is operating statewide or still being phased in is not clear from the plan (present-tense eligibility text versus 'phased approach' and FRC pathway 'plan for implementation'). 'Adoption displacement' and 'Pregnant or Parenting DCYF involved youth' are listed without definition. Kin grading rests on a paragraph naming kin caregivers as service recipients, not on a named kin candidate group."
+}

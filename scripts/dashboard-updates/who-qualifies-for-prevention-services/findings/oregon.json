@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Oregon",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/oregon_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Oregon-Title-IV-E-Prevention-Plan",
+    "title": "Oregon Title IV-E Prevention Plan",
+    "plan_period": "FY 2026-2030 (as listed by ACF; the document states no period)",
+    "version_or_approval_date": "Cover: Submission November 6, 2020; Resubmission February 26, 2021; Approved April 1, 2021; Resubmitted for Extension September 30, 2025. ACF page shows publication date April 20, 2026.",
+    "pages": 53,
+    "copy": "acf",
+    "amendments_read": "None posted separately. The posted document is the 2021 plan resubmitted for extension; its data and 'initial phase' language are unchanged from the original."
+  },
+  "candidacy_definition_quote": "Candidates eligible for Family First prevention services include six target population groups (see figure 3). The first five population groups are children at imminent risk of foster care entry or re-entry, while the sixth population group, pregnant and parenting youth in foster care, are eligible because they are explicitly so in the Family First legislation. [...] Observable family behaviors, conditions or circumstances that are occurring now and are likely to have a negative impact on a child’s physical, sexual, psychological, cognitive or behavioral development or functioning.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Only Oregon Child Welfare staff and Tribes with title IV-E agreements determine eligibility, and the population served is limited to families with an open CPS or Family Support Services (FSS) case. FSS cases include voluntary requests by caregivers, but they are still agency cases opened after an FSS assessment. Later phases are described only as serving 'an expanded population'; no community pathway is described.",
+      "quote": "For the initial phase of implementation, Oregon anticipates that this definition of candidacy and imminent risk will mean that the population served will be limited to children and their families who have open child protective services (CPS) or family support services (FSS) cases.",
+      "page": "12",
+      "notes": "p.12: 'Only Oregon Child Welfare staff and Tribes with title IV-E agreements with Oregon will determine child-specific eligibility for prevention services.' The phrase 'community pathway' does not appear in the plan."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "Kin caregivers are mentioned only as people who can receive services once a child is eligible (p.11); no candidate group covers children living with kin outside foster care. Informal and diversion do not appear.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Population group 3 (post-adoption or post-guardianship services requested by caregivers) and group 4 (exited to reunification, at risk of re-entry). For reunification, initial-phase eligibility is determined at the end of the trial reunification and only where an in-home safety plan is still needed.",
+      "quote": "4. Children who have exited the foster care system to reunification but are at risk of re-entry.",
+      "page": "17",
+      "notes": "Adoption/guardianship quote, p.16: '3. Children who have exited the foster care system whose caregivers have requested post-adoption or post-guardianship services.' The federal description on p.11 adds: 'This term also includes a child whose adoption or guardianship arrangement is at risk of disruption or dissolution.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Pregnant and parenting youth in foster care are group 6. 'New baby/pregnant' is one of the family stressors that qualifies a child already identified in a CPS assessment (group 1), but expectant parents are not themselves an eligible group.",
+      "quote": "Under Family First, pregnant and parenting youth in foster care are automatically eligible for Family First prevention services.",
+      "page": "17",
+      "notes": "Stressor list on p.15 includes 'New baby/pregnant'; it applies to 'all children identified in a CPS assessment'."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children identified in a CPS assessment with one or more of select family stressors (initial phase: children determined unsafe with an in-home services case)",
+    "Children who are at risk of voluntary placement through Child Welfare if their caregivers are unable to access appropriate services/assistance for the child",
+    "Children of youth/young adults transitioning out of the foster care system"
+  ],
+  "confidence": "high",
+  "open_questions": "The posted plan is the 2021 text 'Resubmitted for Extension September 30, 2025'; it still speaks of an 'initial phase' and later phases, so it does not show whether the planned expansions (children found safe after a CPS assessment; a longer post-reunification window) have taken effect."
+}

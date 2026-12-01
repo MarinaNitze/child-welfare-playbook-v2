@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Florida",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/florida_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Florida-Title-IV-E-Prevention-Plan",
+    "title": "Florida's 5 Year Family First Prevention Plan (cover: 'FFY 2021-2026'; PDF title 'Florida's 5 Year Family First Prevention Plan V7 3.10.2023 Clean')",
+    "plan_period": "Cover reads 'FFY 2021-2026'; ACF lists FY 2022-2026",
+    "version_or_approval_date": "Cover: 'Updated October 2022, January, February, and March 2023'; file name V7 3.10.2023; PDF created 2023-03-13. No approval date printed.",
+    "pages": 62,
+    "copy": "acf",
+    "amendments_read": "The single document ACF posts, which is itself the updated (March 2023) version. No separate amendment documents are linked on the ACF page."
+  },
+  "candidacy_definition_quote": "A Florida FFPSA candidate for the Title IV-E Prevention Program is defined as a child or youth, formally assessed through community engagement or abuse hotline reporting to be at-risk of entering foster care, who can remain safely in their home or in a kinship placement with evidence-based prevention services delivered by/through community-based service networks (CBCs, Children Services Councils, or other county prevention agencies) or the Department of Children and Families.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan does not use the term 'community pathway', but the candidate definition covers a child 'formally assessed through community engagement or abuse hotline reporting', and the 'Family Support (Prevention/Voluntary)' candidacy population includes families where no abuse or neglect has been alleged but the parent or caregiver requests help. Contracted Community-Based Care lead agencies (CBCs), their subcontractors, or community agencies such as Children Services Councils under an MOU complete the needs assessment for families 'not under dependency supervision or an active investigation'. The Department's designated staff still render the final candidacy decision, and candidacy is recorded in the state child welfare information system (CCWIS/FSFN) family support module.",
+      "quote": "to provide pre-crisis, early, upfront community-driven service referrals to families who are not under dependency supervision or an active investigation for alleged abuse, abandonment, or neglect, with oversight from the CBC.",
+      "page": "p. 35 (PDF and printed)",
+      "notes": "Supporting quotes: 'When a child has been assessed as safe as a result of an investigation or no abuse or neglect has been alleged, but the parent or caregiver is requesting assistance, the family will be offered care navigation services or provided family support services.' (p. 35); 'the contracted or subcontracted provider, or community stakeholder under a MOU, will complete a needs assessment summary in the CCWIS/FSFN family support services module, designed to determine if the child is an eligible candidate for foster care' (p. 36); 'The Department has designated staff to render the final decision of prevention candidacy eligibility.' (p. 8). The plan says Florida 'plans to' capture this in CCWIS 'Beginning October 1, 2021' (p. 34), i.e. it is written as the operating design, statewide, not a pilot."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "Children in informal or diversion kinship arrangements are not named as a candidate group or pathway. Kin appear only in the general definition (a child who can remain 'in their home or in a kinship placement') and as a caregiver whose circumstances can put a child at risk ('child, parent, or kin caregiver'). The four candidacy populations (Figure 9) are Family Support, In-Home Safety, Out of Home Care while Pregnant and Parenting, and Adoption Dissolution Prevention.",
+      "quote": "",
+      "page": "",
+      "notes": "Borderline: the core definition (p. 7) echoes the federal wording 'in their home or in a kinship placement', and p. 8 lists 'Circumstances or characteristics of the child, parent, or kin caregiver that could put children at imminent risk'. I did not treat that statutory-style phrase as naming a kin group. 'Informal' and 'diversion' do not appear in an eligibility context."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Reunified: the In-Home Safety Management population includes a child in the caregiver's care 'under post-reunification', and Figure 3 heads that column 'In-Home Dependency and Reunified (Post-Placement)'. Adoption/guardianship: 'Adoption Dissolution Prevention' is one of the four candidacy populations, and the list of risk circumstances names adoption or guardianship arrangements at risk of disruption. Guardianship appears only in that list; the dedicated population and workflow are for adoption.",
+      "quote": "Support of adoption or guardianship arrangements that are at risk of disruption.",
+      "page": "p. 8; also pp. 9, 35, 36, 37",
+      "notes": "Reunified quote (p. 36): 'At the time of assessment, the child must be in the care of their caregiver under post-reunification, under a judicial case that did not result in the removal and reunification of a child [...] or under a non-judicial case'. Adoption quote (p. 35, Figure 9): 'Households in which adoptive parents need supports to prevent dissolution/ entry into OOHC.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Siblings of children in foster care are not named. 'Sibling' appears only in service-description tables and reference citations.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan says outright that a child cannot be a candidate before birth; home visiting may start prenatally but title IV-E reimbursement begins at birth, except for pregnant youth in foster care.",
+      "quote": "A child cannot meet the definition of a candidate for foster care prior to being born for purposes of IV-E reimbursement. However, pregnant youth in foster care can potentially meet eligibility criteria prenatally for purposes of IV-E reimbursement.",
+      "page": "p. 12",
+      "notes": "Continues: 'Thus, with the exception of pregnant youth in foster care, enrollment in these programs may begin prenatally, but IV-E reimbursement for these home visiting programs would only be from birth'."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Family Support (Prevention/Voluntary): households with circumstances or characteristics that do not require safety management but are at risk of entry or re-entry into OOHC",
+    "In-Home Safety (Non Judicial/Judicial): households with active danger threats/abuse or neglect maltreatments in which safety is managed by the Department until safe case closure",
+    "Other Out of Home Care while Pregnant and Parenting Youth",
+    "Adoption Dissolution Prevention",
+    "Risk circumstances listed (not limited to): substance use or addiction; mental illness; need for in-home parenting support; limited capacity to function in parenting roles; serious child behavioral or medical needs; developmental delay; physical or intellectual disability; need for parental resiliency and/or concrete resources (family stressors, poverty)"
+  ],
+  "confidence": "medium",
+  "open_questions": "Plan period mismatch: the document's cover says FFY 2021-2026, ACF lists FY 2022-2026; this is the only document ACF posts. The plan never uses the phrase 'community pathway'; the in-effect coding rests on the 'community engagement' wording and the Family Support population, with the Department keeping the final candidacy decision. Kin coded not_named because kin appear only in the federal-style 'home or kinship placement' phrase; a reader applying a looser test could code it named."
+}

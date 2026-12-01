@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Montana",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/Montana-Title-IV-E-Prevention-Plan.pdf",
+    "acf_url": "https://acf.gov/Montana-Title-IV-E-Prevention-Plan",
+    "title": "Montana 2021-2025 Title IV-E Prevention Plan (Montana Department of Public Health & Human Services, Child & Family Services Division)",
+    "plan_period": "ACF lists FY 2027-2031; the document ACF posts is titled 'Montana 2021-2025' and says it is the five-year plan 'for calendar year 2021 through 2025'",
+    "version_or_approval_date": "No approval date in the document. Page footer reads 'MT Title IV-E Prevention Plan 2020'. ACF page gives publication date November 5, 2026 (PDF created the same day).",
+    "pages": 49,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page (one PDF only)."
+  },
+  "candidacy_definition_quote": "For the purposes of the Title IV-E Prevention Program, a child under age 18 is a prevention candidate when at serious risk of entering or reentering foster care, but able to remain safely in the home or with a relative as long as mental health, substance use disorder, or in-home parenting skill-based programs or services for the child, parent or kin caregiver are provided.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Four factors must all be met. The first is a report to Centralized Intake; the second is either an allegation that did not meet the statutory definition but the family needs services, or a report that requires investigation. Eligibility is then determined through assessments by CFSD caseworkers (immediate danger assessment, Family Functional Assessment), and the prevention case is managed by a CFSD Prevention Specialist. No community pathway is described; the phrase does not appear in the plan.",
+      "quote": "The child, parent/s or caregiver/s have come to the attention of CFSD or tribal agencies through a report to Centralized Intake.",
+      "page": "46",
+      "notes": "Factor 2(a) (p.46) reaches reports that do not meet the statutory definition of abuse or neglect, but a report to the agency and agency assessment are still required. p.47: eligibility 'is determined through assessments conducted by caseworkers for the Division of Child and Family Services (CFSD)'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for children in informal or diversion kinship arrangements. Kin appears only through the statutory wording (child able to remain 'in the home or with a relative' / 'in a kinship placement') and a definition of kin caregiver.",
+      "quote": "",
+      "page": "",
+      "notes": "Borderline. The third-factor list (p.46) includes 'Children with in-home and out-of-home protection plans', which the plan does not explain, and p.46 ends: 'Children who are under the placement and care responsibility of the state are, by definition, in foster care and are not prevention candidates when placed with a kin caregiver'. A reader could treat the definition's 'or with a relative' as naming children living with kin outside foster care; I did not, because it restates the federal wording rather than naming a group or pathway."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "One bullet in the third-factor list covers children who exited foster care through reunification (limited to the last 12 months), guardianship or adoption. They must also meet the other three factors, including a report to Centralized Intake.",
+      "quote": "Children who have exited foster care through reunification (within the last 12 months), guardianship or adoption",
+      "page": "46",
+      "notes": "The plan names children who exited to guardianship or adoption; it does not use the words 'disruption' or 'dissolution'. The core definition covers risk of 'entering or reentering foster care'."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Listed as one of the third-factor circumstances.",
+      "quote": "Children with siblings in foster care",
+      "page": "46",
+      "notes": "Still requires the other three factors (report to Centralized Intake, etc.)."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan states three times (PAT, HFA, NFP service descriptions) that prenatal enrollment is limited to pregnant or parenting youth in foster care. A candidate is defined as 'a child under age 18'.",
+      "quote": "Prenatal enrollment will only occur with pregnant or parenting youth in foster care",
+      "page": "14",
+      "notes": "Same sentence on pp.12, 14 and 17. The third-factor list (p.46) also has the bullet 'Pregnant adolescents and young adults (ages 18-23) or parenting youth (to age 18)', not expressly limited to foster care; it is a circumstance of a reported child or family, and the prenatal-enrollment restriction controls service before birth. 'Children born to mothers with a positive toxicology result' is a post-birth group."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children who have had a previous removal or report to Centralized Intake",
+    "Children with in-home and out-of-home protection plans",
+    "Children with in-home safety plans and no legal involvement",
+    "Children born with positive toxicology results",
+    "Children born to mothers with a positive toxicology result",
+    "Pregnant adolescents and young adults (ages 18-23) or parenting youth (to age 18)",
+    "Children of parents who have been in foster care",
+    "Children who live in a household where substance abuse, domestic violence or mental health impacts the daily functioning of the caregivers and/or children"
+  ],
+  "confidence": "medium",
+  "open_questions": "Plan period mismatch: ACF lists the current plan as FY 2027-2031 and published this PDF on November 5, 2026, but the document itself is the 2021-2025 plan (footer 'MT Title IV-E Prevention Plan 2020'). Either ACF re-posted the original plan under the new period or the renewed plan text was not changed; I could not tell which. Findings describe the text ACF posts. The Montana DPHHS site link labelled as the prevention plan (dphhs.mt.gov/assets/cfsd/TitleIV-EPreventionPlan.pdf) returned an unrelated Medicaid waiver document, so no state copy was available to compare."
+}

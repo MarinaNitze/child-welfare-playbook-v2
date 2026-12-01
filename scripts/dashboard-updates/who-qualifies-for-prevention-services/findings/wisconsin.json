@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Wisconsin",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/wisconsin_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Wisconsin-Title-IV-E-Prevention-Plan",
+    "title": "Wisconsin's Five-Year Prevention Plan (Department of Children and Families, Division of Safety and Permanence)",
+    "plan_period": "FY 2022-2026 (per ACF; no period printed on the cover)",
+    "version_or_approval_date": "No submission or approval date printed; PDF created October 18, 2022; ACF page publication date April 20, 2026",
+    "pages": 71,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. The plan says an amended plan would be submitted later to add the youth justice population; none found at the ACF link"
+  },
+  "candidacy_definition_quote": "Children identified as candidates for foster care (children who are at imminent risk of entering foster care) are children who meet one or more of the following criteria: Children who are being served by the local child welfare agency where it has been determined that there are existing danger threats that can be mitigated by the provision of services aimed at keeping children safe in-home and ameliorating the conditions that render children to be unsafe. Children who have been returned to their parent's care and services remain necessary to prevent re-entry. Children or youth that are engaged in the youth justice system with identified risk factors [...]. Children or youth engaged in the youth justice system who are returning to their parent's care post-removal and services remain necessary to prevent re-entry.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is limited to children served by the local child welfare agency and found unsafe under the SAFE safety framework; children found safe at the end of a CPS assessment are expressly not eligible. No community pathway is described.",
+      "quote": "Children who are considered safe at the conclusion of a CPS assessment would not meet the above definition and therefore, would not be eligible for Title IV-E Prevention Services.",
+      "page": "16 (also 19, 24)",
+      "notes": "p.24: 'Wisconsin's candidacy focuses specifically on families, not merely at risk of child maltreatment, but those who have had a screened-in report of child abuse or neglect.' p.19: prevention plans are developed by 'case workers employed by the local title IV-E implementing agency'. p.16: 'Wisconsin has chosen to define candidacy to better support the in-home population' rather than 'broadening or narrowing the front door'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for children living with kin outside foster care. Kin/relatives appear only as placement resources, in system data, and in the Kinship Navigator section.",
+      "quote": "",
+      "page": "",
+      "notes": "Searched kin, kinship, relative, informal, diversion. p.46 Kinship Navigator section concerns relative caregiver supports under Title IV-B, not prevention candidacy."
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Children returned to their parent's care where services remain necessary to prevent re-entry are a named candidate criterion. Adoption or guardianship at risk of disruption is not named.",
+      "quote": "Children who have been returned to their parent's care and services remain necessary to prevent re-entry.",
+      "page": "16",
+      "notes": "'Adopti-', 'guardianship', 'disruption' and 'dissolution' do not appear in any eligibility text (only a reference to the statewide public adoption program)."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": "Full-text search returned no hits for 'sibling'."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only expectant or parenting youth in out-of-home care are eligible before birth. For HFA, PAT and NFP the plan says that although the models serve families prenatally, a child is eligible only if at imminent risk of removal post-birth.",
+      "quote": "While HFA serves families prenatally, for the purposes of Title IV-E reimbursement, a child would be considered eligible if determined to be at imminent risk of removal post-birth. Pregnant and expecting youth in out of home care, would be eligible to receive services when expecting.",
+      "page": "24 (also 20, 29, 34)",
+      "notes": "Same limitation repeated for PAT (p.29) and NFP (p.34)."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children who are being served by the local child welfare agency where it has been determined that there are existing danger threats that can be mitigated by the provision of services (in-home, unsafe)",
+    "Children or youth that are engaged in the youth justice system with identified risk factors (in definition, but approval not sought and no claiming intended at this time)",
+    "Children or youth engaged in the youth justice system who are returning to their parent's care post-removal (same caveat)"
+  ],
+  "confidence": "high",
+  "open_questions": "Youth justice populations are in the definition but the plan says 'DCF is not seeking approval from the Children's Bureau at this time for this population' (p.18); no later amendment was found at the ACF link. The candidacy diagrams on pp.17-18 are images and were not machine-readable."
+}

@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Nevada",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/nevada_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Nevada-Title-IV-E-Prevention-Plan",
+    "title": "State of Nevada Family First Prevention Services Act (FFPSA) Prevention Plan",
+    "plan_period": "Not stated in the document; ACF lists FY 2022-2026",
+    "version_or_approval_date": "Resubmitted May 31, 2023, Revised July 24, 2023 (title page). No approval date in the document.",
+    "pages": 65,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page (one PDF only)."
+  },
+  "candidacy_definition_quote": "Consistent with 42 U.S.C. § 675(13), Nevada defines a “candidate for foster care” as a child who: a) Is at imminent risk of entering foster care and b) Can remain safely at home or in a kinship placement with receipt of [FFPSA] services or programs.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan names a 'traditional pathway' and a 'community pathway'. A family with no present or impending danger and no open case can be found eligible on a 'negative family factor' and have its prevention plan developed and administered by a community service provider. But entry is through the child welfare agency: the agency screens for candidacy with its Candidacy Tool, either after an intake report that would otherwise be 'Information Only' or when the Nevada Initial Assessment closes with no danger found, and 'Community providers play no role in the candidacy determination process.'",
+      "quote": "prevention-plan eligible children and families with no present or impending danger who do not have a current child welfare worker will have their prevention plan administered by a community service provider.",
+      "page": "46",
+      "notes": "Coding is a judgement call. I coded 'in effect' because a family with no open investigation, in-home case or court case can be found eligible and served by a community provider. It could instead be read as requiring an agency report, since every candidate comes through agency intake or assessment. p.10: 'The Title IV-E agency will make all eligibility determinations, regardless of whether services will ultimately be managed through the “traditional pathway” or the “community pathway.”' The plan writes in the future tense ('will') and gives no pilot or county limits."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group for informal or diversion kinship arrangements. Kin appears in the statutory 'kinship placement' wording and in the permanency group (guardianship with a relative or fictive kin).",
+      "quote": "",
+      "page": "",
+      "notes": "p.11 describes candidacy 'after a child’s permanent placement with relative or fictive kin on a guardianship or a post-adoptive placement' - that is the guardianship/adoption group, not informal kin care."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "A single imminent-risk criterion covers reunification, adoption and guardianship arrangements at risk of disruption ('Candidate Type 3', candidacy assessment to support and maintain permanency). Families may reach the agency through other contact points such as an adoption subsidy worker.",
+      "quote": "Has a reunification, adoption, or guardianship arrangement that is at risk of a disruption or dissolution that would result in foster care placement;",
+      "page": "9",
+      "notes": "Process described on p.11 and in Figure 3 (p.13)."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Listed as a negative family condition in the imminent-risk definition (Figure 2) and again on p.10.",
+      "quote": "The sibling or child of a child identified as in imminent risk of entering foster care or already in foster care for whom there are safety or well-being concerns;",
+      "page": "9",
+      "notes": "Qualified by 'for whom there are safety or well-being concerns'."
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "Limited group: a youth under 18 who is pregnant and/or parenting, was previously in foster care but is not currently in foster care, and needs support to prevent their child entering foster care ('Candidate Type 4'). The plan says such a youth may receive services during pregnancy. Expectant parents generally are not named.",
+      "quote": "A youth who meets these eligibility criteria may receive prevention services during pregnancy to increase the likelihood of the positive outcomes of services and decrease the risk of their child entering foster care.",
+      "page": "11",
+      "notes": "Criteria on p.11: under age 18; previously in foster care; pregnant and/or parenting; needs additional support. 'An infant with prenatal substance exposure' is a separate, post-birth group."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Is in present or impending danger due to dangerous family conditions",
+    "An infant with prenatal substance exposure",
+    "A caregiver who has a mental health and/or substance misuse disorder or other challenging condition or circumstance that impacts the caregiver’s capacity or ability to function and care for the child",
+    "Domestic violence or intimate partner violence in the home",
+    "Significant, unmanaged child behavioral challenges that the caregiver is unable to address and/or that pose a threat to the safety of other individuals in the home",
+    "A screened-in child abuse or neglect case eligible for an assessment and services under Differential Response",
+    "Experiencing human trafficking",
+    "Is under 18 years old, is pregnant and/or parenting, has a history of being in foster care but is not currently in foster care"
+  ],
+  "confidence": "medium",
+  "open_questions": "Whether Nevada's 'community pathway' should count as a community pathway for this study: providers deliver and manage the plan, but only the agency determines candidacy and families enter through agency intake. The document does not state its plan period; ACF's FY 2022-2026 listing is the only source for it. The document is a 2023 resubmission and does not say whether it was approved as written."
+}

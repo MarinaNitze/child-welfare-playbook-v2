@@ -1,0 +1,60 @@
+{
+  "jurisdiction": "Idaho",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/idaho_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Idaho-Title-IV-E-Prevention-Plan",
+    "title": "Idaho Family First Title IV-E Prevention Program Plan",
+    "plan_period": "ACF lists FY 2023-2027; the document does not print a plan period",
+    "version_or_approval_date": "Cover: 'Approved January 2023' (PDF title 'IV-E Prevention Plan.ID_Approved_January 2023.pdf', created 2023-02-23)",
+    "pages": 81,
+    "copy": "acf",
+    "amendments_read": "The single document ACF posts. No separate amendment documents are linked on the ACF page."
+  },
+  "candidacy_definition_quote": "Candidacy, in Idaho, includes four (4) target population groups (see Figure # 1). A child, under the age of 18, who although determined unsafe through a comprehensive safety assessment, can be safely maintained in the home of the parents or relatives/kin caretaker with a safety plan and prevention plan. A child, under the age of 18, whose adoption or guardianship arrangement is at risk of disruption or dissoultion that woudl result in a foster care placement. A youth, who is in foster care, and is pregnant and/or parenting. The parents or relative/kin caretakers of those listed.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "The plan says in terms that candidacy is limited to children and families with an open safety case. The route is a maltreatment report to Central Intake, assignment to a safety assessor, a Comprehensive Safety Assessment finding the child unsafe but able to be maintained at home with an in-home safety plan, then transfer to an in-home prevention case manager. Only Child and Family Services staff determine eligibility. No community pathway is described.",
+      "quote": "Idaho's current definition of candidacy will limit services to those children and their families who have an open safety case.",
+      "page": "p. 73 (PDF and printed)",
+      "notes": "Also p. 22: 'Only CFS staff will determine child-specific eligibility for prevention services.' 'Community pathway' does not appear in the plan."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No separate group or pathway for informal or diversion kinship arrangements. Kin appear in the first target group as one of the homes in which an unsafe child with an open safety case can be maintained ('home of the parents or relatives/kin caretaker'), and as caregivers who can receive services.",
+      "quote": "",
+      "page": "",
+      "notes": "Borderline: Figure 1 (p. 73) reads 'can be safely maintained in the home of the parents or relatives/kin caretaker with a safety plan and prevention plan', so a child living with a relative/kin caretaker under an open safety case can be a candidate; but the plan does not name children in informal or diversion kinship care as a group. 'Diversion' does not appear; 'informal' appears only for assessments and supports; 'kinship navigator' appears once in a coordination list (p. 41)."
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Adoption or guardianship at risk of disruption or dissolution is one of the four target population groups. Reunified children are expressly left for a future plan submission.",
+      "quote": "In future submissions of its Title IV-E Prevention Program Plan, Idaho will expand its definition to include children being reunified with their parents or caregivers following a placement in foster care.",
+      "page": "p. 73",
+      "notes": "Adoption/guardianship quote (Figure 1, p. 73, typos in original): 'A child, under the age of 18, whose adoption or guardianship arrangement is at risk of disruption or dissoultion that woudl result in a foster care placement.' Tension in the plan: the same page says the current definition limits services to families with an open safety case, so an adoption or guardianship family would apparently also need an open safety case."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Siblings of children in foster care are not named; the word 'sibling' does not appear in the eligibility sections.",
+      "quote": "",
+      "page": "",
+      "notes": "Searched both the PDF text layer and a full OCR of all 81 pages."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based eligibility is for a youth in foster care who is pregnant and/or parenting ('regardless of their gender'). The plan adds that a pregnant or parenting youth aged 18 to under 21 who is otherwise a candidate may qualify where a guardianship or adoption assistance agreement was finalized after age 16, or where the youth is in Extended Foster Care; this is not eligibility for expectant parents generally. A child born to a youth in foster care is assessed for candidacy after birth.",
+      "quote": "A pregnant and/or parenting youth in foster care will be determined eligible for prevention services once they are identified as pregnant or parenting.",
+      "page": "p. 22; also pp. 73-75",
+      "notes": "The home visiting descriptions (NFP, PAT) mention prenatal enrollment as a program feature only."
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child, under the age of 18, who although determined unsafe through a comprehensive safety assessment, can be safely maintained in the home of the parents or relatives/kin caretaker with a safety plan and prevention plan",
+    "The parents or relative/kin caretakers of those listed"
+  ],
+  "confidence": "high",
+  "open_questions": "The PDF's text layer silently drops many lines (those containing curly apostrophes), including parts of the candidacy definition, so I OCR'd all 81 pages and took quotes on pp. 72-75 from the OCR checked against the page images; minor OCR character errors are possible elsewhere. The plan names adoption/guardianship at risk as a target group while also limiting services to families with an open safety case; how those two statements fit together is not explained."
+}

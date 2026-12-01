@@ -1,0 +1,64 @@
+{
+  "jurisdiction": "Tennessee",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/tennessee_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Tennessee-Title-IV-E-Prevention-Plan",
+    "title": "Tennessee Title IV-E Prevention Plan, Tennessee Department of Children's Services, 2021-2026",
+    "plan_period": "ACF lists FY 2026-2030. The document's cover reads \"2021-2026\"; no other plan period is stated in the text.",
+    "version_or_approval_date": "No version or approval date stated. PDF created 2022-06-17; ACF page publication date April 20, 2026.",
+    "pages": 69,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; the single PDF was read. Its program list (PAT, MST, PCIT, Homebuilders, NFP, BSFT, Intercept) matches the programs ACF lists for Tennessee's current approved plan."
+  },
+  "candidacy_definition_quote": "There are two child populations eligible for Family First prevention services: children who are at imminent risk of entry into and determined to be candidates for foster care; and pregnant and parenting youth who are in foster care. [...] The Department will identify children at imminent risk of entering foster care and designate them as candidates using the following three (3) methods: 1) Assessment tools and safety/risk determination: a) Family Advocacy and Support Tool (FAST) Assessment [...] b) Child and Adolescent Needs and Strengths (CANS) Community Risk Assessment outcome is High Service Intensity 2) Child and Family Team Meeting (CFTM) held at specific case junctures [...] 3) Enactment of an Immediate Protection Agreement (IPA)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Every route to candidacy runs through a Department of Children's Services (DCS) case: a FAST or CANS assessment scored by a DCS case manager, a non-custody Child and Family Team Meeting on a CPS, Family Service Worker or Juvenile Justice case, or an Immediate Protection Agreement with DCS. Candidacy is recorded in the agency's case system (TFACTS) from caseworker entries. The plan describes no community pathway; the phrase does not appear, and the planning estimate counts only hotline referrals assigned to the CPS assessment or investigation tracks.",
+      "quote": "The Department will use existing functionality of TFACTS to determine if a child is a candidate for foster care based on the factors enumerated in the Department’s candidacy definition.",
+      "page": "PDF p.12 (printed p.12)",
+      "notes": "PDF p.9: the FAST is \"designed to be used with non-custodial children and families who have contact with Child Protective Services (CPS) and any ongoing non-custodial service\". PDF p.6: screened-out hotline referrals and those sent to community-based services (\"Resource linkage\") \"were not considered for candidacy\". The plan does say it \"anticipates fluctuations and expansion in the candidate population served over time as our partners and communities increasingly support identification of families\" (PDF p.6), but sets out no non-agency route."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "A child who is the subject of an Immediate Protection Agreement (IPA) is a candidate, and the plan describes the IPA as a voluntary agreement that can have the child stay with a relative or fictive kin caregiver without entering foster care, which is a kinship diversion arrangement. The child-specific prevention plan section also refers to children in \"informal kinship placements\" as a non-foster care placement from which the goal is to return home or remain safely.",
+      "quote": "The parents or legal custodians may agree to enter a voluntary IPA with the Department, restricting contact with certain individuals or allowing the child to stay with a relative or fictive kin caregiver when the parent or legal custodian lacks sufficient protective capacity to ensure the child is safe from abuse or neglect.",
+      "page": "PDF p.11 (printed p.11)",
+      "notes": "Preceding sentence, same page: \"A child or youth is determined to be at imminent risk of entering foster care and a candidate for foster care when they are the subject of an Immediate Protection Agreement (IPA).\" And: \"The IPA does not trigger the child entering foster care.\" PDF p.29: \"the permanency goal will be to remain at the home or return home if in non-foster care placement (e.g., informal kinship placements or Immediate Protection Agreement)\" and \"allow the child to remain safely in their current informal kinship home\". Kin care is named through the IPA mechanism rather than as a stand-alone population; informal kinship arrangements made without DCS are not a separate candidacy trigger."
+    },
+    "children_who_left_foster_care": {
+      "status": "neither_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Neither reunified children nor children whose adoption or guardianship is at risk are named as candidate groups. The words adoption, guardianship, disruption and dissolution do not appear in the eligibility section; reunification appears only in program descriptions (e.g. Homebuilders).",
+      "quote": "",
+      "page": "",
+      "notes": "The nearest reference is that the FAST is used with \"any non-custodial aftercare services\" cases (PDF p.9 and p.28), so a child in aftercare could become a candidate through a high FAST score, but aftercare or reunified children are not named as a candidate group."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Siblings of children in foster care are not named as a candidate group. \"Siblings\" appears only in a case-review checklist, a CANS item about siblings' delinquent behaviour, and a program description.",
+      "quote": "",
+      "page": "",
+      "notes": "The FAST covers \"All children and caregivers in the household, regardless of age\" (PDF p.9), but that is an assessment scope, not a sibling candidacy group."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan states outright that, for Family First purposes, only pregnant or parenting foster youth in custody can be enrolled before the child's birth.",
+      "quote": "For the purposes of Family First, Tennessee understands that only pregnant or parenting foster youth in custody could be enrolled in PAT prior to their child’s birth.",
+      "page": "PDF p.49 (printed p.49)",
+      "notes": "Eligible populations, PDF p.6: \"children who are at imminent risk of entry into and determined to be candidates for foster care; and pregnant and parenting youth who are in foster care.\""
+    }
+  },
+  "other_candidate_groups_named": [
+    "FAST \"Safety Assessment Component outcome is an Immediate Intervention Recommendation\"",
+    "FAST \"Risk and Service Need Component outcome is High Service Intensity\"",
+    "\"Child and Adolescent Needs and Strengths (CANS) Community Risk Assessment outcome is High Service Intensity\" (youth with delinquency-related risk)",
+    "Child determined at imminent risk at a non-custody Child and Family Team Meeting: \"Child Protective Services (CPS) – non-custody\", \"Family Service Worker (FSW) – non-custody\", \"Juvenile Justice (JJ) – non-custody\"",
+    "\"Enactment of an Immediate Protection Agreement (IPA)\"",
+    "\"pregnant and parenting youth who are in foster care\""
+  ],
+  "confidence": "medium",
+  "open_questions": "Period mismatch: ACF lists Tennessee's current plan as FY 2026-2030, but the document behind ACF's link is the original plan with cover dates 2021-2026 (PDF created June 2022, text refers to system changes \"anticipated to be completed before July 1, 2021\"). Either ACF's listing reflects a renewal for which the posted file was not replaced, or the renewed plan reuses this text; the document itself does not say. Findings describe the ACF-posted copy only. If a renewed FY 2026-2030 plan exists with different candidacy language (for example a community pathway), it is not what ACF has posted. The candidacy_definition_quote joins passages from PDF pp.6-8 with [...] marking omitted text."
+}

@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Oklahoma",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/oklahoma_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/oklahoma-Title-IV-E-Prevention-Plan",
+    "title": "Oklahoma Human Services Five-Year Title IV-E Prevention Program Plan FFY 2022-2026",
+    "plan_period": "ACF lists FY 2027-2031; the document posted there is titled and headed FFY 2022-2026 on every page",
+    "version_or_approval_date": "Submitted May 14th, 2021; Revised September 14th, 2021. No approval date printed (signature blocks blank). The PDF file was created September 2, 2026, the same day ACF published it.",
+    "pages": 159,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. Appendix F (proposed Oklahoma Administrative Code amendments, part of the plan document) was read for the candidate definition; it repeats the five groups."
+  },
+  "candidacy_definition_quote": "OKDHS defines a candidate for foster care as \"a child under age 18 at imminent risk of entering foster care, who can remain safely in his or her home or with kin caregivers with receipt of approved Title IV-E prevention services under the child's prevention plan that are necessary to prevent the child's entry into foster care\".",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidates are identified through the CPS safety evaluation and investigation that follows an accepted hotline report; when the child meets the definition a Family-Centered Services (FCS, prevention) case is opened with a signed Family Service Agreement. No community pathway is described.",
+      "quote": "When it is determined the child meets the candidacy definition, an FCS (prevention service) case will be opened.",
+      "page": "37",
+      "notes": "p.37: 'These described CPS safety evaluation and investigation processes will support the identification of candidates and the need for Family First prevention services in Oklahoma.' The phrase 'community pathway' does not appear."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "The core definition covers a child who can remain safely 'with kin caregivers', and group 1 covers unsafe homes where threats are managed through a safety plan, guardianship, non-custodial parent or court oversight. The plan does not use the words informal or diversion.",
+      "quote": "a child under age 18 at imminent risk of entering foster care, who can remain safely in his or her home or with kin caregivers with receipt of approved Title IV-E prevention services",
+      "page": "31",
+      "notes": "Named in the definition rather than as a separate numbered group; an open FCS case is still required."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are numbered eligible populations (4 and 5).",
+      "quote": "A child who has been reunified. The period following reunification is a vulnerable time for families. This includes a child reunified with his or her family following foster care and existing safety and risk factors, which would result in re-entry to foster care, can be mitigated.",
+      "page": "34",
+      "notes": "Adoption/guardianship quote, p.34: 'This category includes a child whose adoption or guardianship arrangement is at risk of disruption or dissolution and would result in a foster care placement.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Numbered eligible population 3; the text refers to siblings 'who remained in the home'.",
+      "quote": "Sibling(s) in Foster care. This category includes a child with a sibling in foster care and the home's existing safety and risk factors can be mitigated.",
+      "page": "34",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only pregnant and parenting youth in foster care are addressed; the candidate definition is of a child under 18. 'Expectant parents' appears once (p.40) describing the state's general home-visiting programs, not eligibility.",
+      "quote": "Identification of pregnant and parenting youth. OKDHS currently has some methods for identifying pregnant and parenting youth in foster care.",
+      "page": "37",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "Child of a substantiated allegation, determined unsafe with manageable safety threats (managed through a safety plan, guardianship, non-custodial parent, or court oversight)",
+    "Child of a substantiated allegation, determined safe (family behaviors, conditions, or situations have an \"imminent risk\" to manifest a threat)",
+    "Listed circumstances: children younger than 4; substance use or abuse; domestic violence; mental illness; history of child maltreatment; diminished protective capacity/parenting skills; child in need of special care and treatment"
+  ],
+  "confidence": "medium",
+  "open_questions": "Version problem: ACF lists Oklahoma's current plan as FY 2027-2031, but the only document on ACF's page is the FFY 2022-2026 plan (submitted May 2021, revised September 2021), in a PDF file created September 2, 2026. Either Oklahoma's renewal re-used the original text without updating the title, or ACF posted the earlier plan under the new period. The findings describe the document ACF posts; I did not look for a different FY 2027-2031 text on the state's site because ACF's copy opened."
+}
