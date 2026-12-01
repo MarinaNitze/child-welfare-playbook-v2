@@ -27,10 +27,8 @@
     "clean-css": "^5.3.3",
     "eleventy-auto-cache-buster": "^0.8.1",
     "eleventy-plugin-svg-sprite": "^2.4.5",
-    "fs": "^0.0.1-security",
     "http-server": "^14.1.1",
     "linkinator": "^8.1.0",
-    "luxon": "^3.6.1",
-    "path": "^0.12.7"
+    "luxon": "^3.6.1"
   }
 }

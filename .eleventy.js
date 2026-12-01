@@ -214,12 +214,12 @@ export default async function(eleventyConfig) {
   );
 
   // Old addresses that should forward to a page's current address.
-  // Each page lists its old addresses in redirectFrom. Netlify reads them from
-  // _redirects (see redirects.njk). GitHub Pages can't redirect on the server,
-  // so redirect-pages.njk also builds a small forwarding page at each one.
+  // Each page lists its old addresses in redirectFrom. GitHub Pages can't
+  // redirect on the server, so redirect-pages.njk builds a small forwarding
+  // page at each one.
   eleventyConfig.addCollection("redirects", (collectionsApi) => {
-    // Same order as _redirects, so that when two pages claim the same old
-    // address, the same one wins here as on Netlify (the first listed)
+    // A stable order, so that when two pages claim the same old address,
+    // the same one wins on every build (the first listed)
     const pages = collectionsApi.getAllSorted().filter((item) => item.url);
     const normalize = (urlPath) => urlPath.replace(/\/+$/, "") || "/";
     const taken = new Set(pages.map((item) => normalize(item.url)));

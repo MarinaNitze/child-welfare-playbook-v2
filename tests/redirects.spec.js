@@ -24,29 +24,19 @@ test("forwarding keeps the rest of the address", async ({ page }) => {
   await expect(page).toHaveURL(/\/dashboards\/abuse-neglect-checks\/\?from=newsletter#top$/);
 });
 
-test("every old address Netlify redirected has a forwarding page", () => {
-  const lines = fs.readFileSync("_site/_redirects", "utf8").split("\n").filter((line) => line.trim());
-  const missing = [];
-  const seen = new Set();
+test("every forwarding page points at a page that exists", () => {
+  const findForwardingPages = (folder) =>
+    fs.readdirSync(folder, { withFileTypes: true }).flatMap((entry) => {
+      const entryPath = `${folder}/${entry.name}`;
+      if (entry.isDirectory()) return findForwardingPages(entryPath);
+      if (entry.name !== "index.html") return [];
+      const target = fs.readFileSync(entryPath, "utf8").match(/http-equiv="refresh" content="0; url=([^"]+)"/);
+      return target ? [{ from: entryPath, to: target[1] }] : [];
+    });
 
-  for (const line of lines) {
-    const [source, target] = line.trim().split(/\s+/);
-    const from = source.replace(/^https?:\/\/[^/]+/i, "").replace(/\/+$/, "");
-    const to = target.replace(/\/+$/, "");
+  const forwardingPages = findForwardingPages("_site");
+  expect(forwardingPages.length).toBeGreaterThan(50);
 
-    // An address that redirects to itself needs no forwarding page
-    if (from === to) continue;
-    // One meeting lists a mangled address ("/https:/..."), which can't be a page
-    if (from.includes(":")) continue;
-    // When two pages claim the same old address, the first one listed wins
-    if (seen.has(from)) continue;
-    seen.add(from);
-
-    const file = `_site${from}/index.html`;
-    if (!fs.existsSync(file) || !fs.readFileSync(file, "utf8").includes(`url=${target}"`)) {
-      missing.push(`${from} -> ${target}`);
-    }
-  }
-
-  expect(missing).toEqual([]);
+  const broken = forwardingPages.filter(({ to }) => !fs.existsSync(`_site${to}index.html`));
+  expect(broken).toEqual([]);
 });

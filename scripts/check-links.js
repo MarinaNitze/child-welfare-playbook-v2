@@ -15,22 +15,6 @@ if (!fs.existsSync(path.join(siteDir, "index.html"))) {
   process.exit(1);
 }
 
-// Netlify serves the redirects listed in _redirects, so a link to a redirect
-// source works on the live site even though no file exists for it here.
-const normalize = (urlPath) => urlPath.replace(/\/+$/, "") || "/";
-const redirectSources = new Set();
-const redirectsFile = path.join(siteDir, "_redirects");
-
-if (fs.existsSync(redirectsFile)) {
-  for (const line of fs.readFileSync(redirectsFile, "utf8").split("\n")) {
-    const [sources] = line.trim().split(/\s+/);
-    if (!sources) continue;
-    for (const source of sources.split(",")) {
-      if (source.startsWith("/")) redirectSources.add(normalize(source));
-    }
-  }
-}
-
 // Show a link the way it appears on the site, e.g. "/about/"
 const sitePath = (link = "") => {
   const withoutOrigin = link.replace(/^https?:\/\/[^/]+/, "").replace(/\?v=[0-9a-f]+$/, "");
@@ -53,8 +37,7 @@ await checker.check({
   linksToSkip: async (link) => {
     const url = new URL(link);
     const isLocal = url.hostname === "localhost" || url.hostname === "127.0.0.1" || url.hostname === "[::1]";
-    if (!isLocal) return true;
-    return redirectSources.has(normalize(decodeURIComponent(url.pathname)));
+    return !isLocal;
   },
 });
 
