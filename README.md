@@ -38,7 +38,7 @@ GitHub Pages can't redirect on the server. Each old address listed in a page's `
 
 CWP is an [11ty](https://11ty.dev) project hosted on [Netlify](https://www.netlify.com/).
 
-It uses [DecapCMS](http://decapcms.org/) for the admin UI with auth handled via GitHub.
+It uses [Sveltia CMS](https://sveltiacms.app/) for the admin UI at `/admin/`. Sveltia is a drop-in replacement for DecapCMS that reads the same configuration. Editors sign in with a GitHub personal access token, so the admin UI needs no login server.
 
 ### Libraries
 
