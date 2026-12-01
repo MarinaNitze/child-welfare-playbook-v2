@@ -7,8 +7,6 @@ package-lock.json
 .env
 .cache
 
-# Local Netlify folder
-.netlify
 # Test output
 playwright-report/
 test-results/
