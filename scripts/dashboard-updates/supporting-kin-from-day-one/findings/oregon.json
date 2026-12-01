@@ -1,0 +1,80 @@
+{
+  "jurisdiction": "Oregon",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "what": "ODHS Child Welfare rules, Division 203 Relative Certification (the separate relative certification track: Relative Temporary Certificate of Approval, eligibility, requirements, maximum number of children, home environment)",
+      "citation": "OAR 413-203-0000 to 413-203-0145; esp. 413-203-0010, -0020, -0025, -0030, -0065, -0070, -0080",
+      "effective_or_revision_date": "Effective Jan. 1, 2026"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-200-en.pdf",
+      "what": "ODHS Child Welfare rules, Division 200 Resource Home Certification (general, non-relative track; read for comparison, e.g. financial resources requirement and Temporary Certificate of Approval)",
+      "citation": "OAR chapter 413, division 200 (incl. 413-200-0275, 413-200-0308)",
+      "effective_or_revision_date": "Last updated Jan. 1, 2026"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-090-en.pdf",
+      "what": "ODHS Child Welfare rules, Division 90 Substitute Care - Payments (authorized payments to certified families: shelter care, base rate, level of care)",
+      "citation": "OAR 413-090-0005, 413-090-0010",
+      "effective_or_revision_date": "Agency copy marked 'Updated 05/01/2024'; rule sections amended 01/01/2024"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/providers-partners/foster-care/Pages/rates.aspx",
+      "what": "ODHS web page: Foster Care Rates and Payment Types (current dollar amounts)",
+      "citation": "",
+      "effective_or_revision_date": "Read 2026-12-01; no date on page"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/foster-care/pages/relatives.aspx",
+      "what": "ODHS web page for relatives of children in foster care ('Are relative resource parents paid?')",
+      "citation": "",
+      "effective_or_revision_date": "Read 2026-12-01; no date on page"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Oregon does not place children in foster care with uncertified relatives as a standing category; a relative is assessed for a Relative Temporary Certificate of Approval (valid up to 60 days) so the child can be placed. The assessment steps in OAR 413-203-0020 (application, face-to-face contact, home visit and safety assessment, LEDS criminal records check, initiating fingerprints, child abuse history check, driver licence and auto insurance if the relative will drive the child) and the eligibility and requirements rules (413-203-0065, -0070) contain no citizenship, immigration status or Social Security number requirement for the relative or household members. The only mention of immigration status is a duty on the caregiver to respect the child's status. The rules do not affirmatively say that a caregiver's status cannot be a barrier.",
+    "quote": "A relative applicant may not be denied providing care for a relative child in the care or custody of the Department under these rules: (a) For the sole reason that the individual received child welfare services as a child; (b) For the sole reason that the individual is a person with a disability; or (c) On the basis of race, religion, national origin, sex, age, marital status, sexual orientation, gender expression or disability.",
+    "citation": "OAR 413-203-0010(2); assessment steps at OAR 413-203-0020(1)",
+    "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+    "notes": "I did not read the ODHS relative application form or the home safety assessment form (the rules refer only to 'a form approved by the Department'), nor the background check forms under OAR 413-120-0400 to -0475, so I cannot say whether those forms collect an SSN or ask about citizenship. The official Secretary of State rules site (secure.sos.state.or.us) returned only a script challenge to both curl and a headless browser; the ODHS-hosted rule PDFs were used instead, and they carry a notice that the Secretary of State version is the official one."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "No income or financial test applies to relatives: Division 203 has no counterpart to the general Division 200 requirement to 'have adequate financial resources to support the household'. Housing is judged on 'adequate space, including space for safe and appropriate sleeping arrangements' with no bedroom count or square footage. However, a capacity limit applies before even a Relative Temporary Certificate may be issued: four children in total for one relative resource parent, seven for two, two under age three, and six children in ODHS custody, counting every child living in the home. The limit can be exceeded only with management approval from the Program Manager or designee, and placing a child with a relative and keeping siblings together are listed as grounds for that approval.",
+    "quote": "Unless a management approval by the Program Manager or designee is obtained, the Department may not issue a Relative Temporary Certificate of Approval, or Relative Certificate of Approval, if the home would exceed the following maximum capacity: (a) A total of four children to one relative resource parent; (b) A total of seven children, to two relative resource parents;",
+    "citation": "OAR 413-203-0030(1)-(3); OAR 413-203-0080(2); compare OAR 413-200-0308 (general track financial resources)",
+    "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+    "notes": "Classified as a threshold because the whole-household caps (four children for a single caregiver, counting the caregiver's own children) are tighter than the federal six-foster-children limit, even though they are waivable for relative placements. A reader who treats a waivable cap as no condition would code this 'no_condition'; there is no income, bedroom or square-footage threshold. Bedrooms used by the child must have exits, smoke alarms and a carbon monoxide detector nearby (413-203-0080). The quoted list continues: '(c) A total of two children under the age of three; or (d) A total of six children in the care or custody of the Department.'"
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Same schedule as non-relative resource parents. Shelter care payment for the first 20 days of substitute care: $39.38/day (age 0-5), $39.55/day (6-12), $41.49/day (13-20). Base rate from day 21: $958/month (0-5), $963/month (6-12), $1,022/month (13-20). CANS level of care add-ons $240 / $468 / $960 per month.",
+    "what_if_kin_cannot_be_licensed": "Not addressed as a payment question. If the relative does not meet the standards for a Relative Temporary Certificate, Foster Care Program Manager approval is required not to issue one when the child needs placement (OAR 413-203-0020(3)); if certification is denied the placement, and with it payment, would end. I found no state-funded payment for a relative caring for a child in ODHS custody without a certificate.",
+    "detail": "Payment follows certification, and relatives are certified at the point of placement through the Relative Temporary Certificate of Approval. Division 90 pays 'a resource parent and relative resource parent' on the same terms: the shelter care rate for the first 20 days, then the monthly base rate from day 21 counted from the day the child enters the home. A relative holding a temporary certificate is a 'certified relative resource parent' under the Division 203 definition, so there is no lower kin rate and no waiting period.",
+    "quote": "The Department reimburses a resource parent and relative resource parent a base rate payment on behalf of a child or young adult in the Department's physical or legal custody when a child or young adult is placed in the certified family's home.",
+    "citation": "OAR 413-090-0010(1)(b); see also 413-090-0010(1)(a) (shelter care) and OAR 413-203-0000(35) (Relative Temporary Certificate of Approval issued 'to a certified relative resource parent')",
+    "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-090-en.pdf",
+    "notes": "The 'full rate from placement' status depends on Oregon's structure: the child is placed once the temporary certificate is issued, so strictly there is no unlicensed kin foster placement to pay. I did not find text covering a child physically left with a relative for a day or more before the temporary certificate is signed. The Division 90 agency PDF is dated 05/01/2024 but its amounts match the current ODHS rates page."
+  },
+  "recent_or_pending_changes": "A separate relative certification division, OAR chapter 413 division 203 ('Relative Certification'), took effect Jan. 1, 2026, replacing use of the general Division 200 standards for relatives (ODHS calls this the Relative Pathway). It drops the financial resources requirement, sets the relative minimum age at 18 and shortens the temporary certificate to 60 days. The batch's starting addresses (oregon.public.law copies of OAR 413-200-0308 and division 200, and a 2020 APSR attachment on child-specific certification that now returns 404) describe the pre-2026 position in which relatives met the same standards as all applicants.",
+  "confidence": "medium",
+  "open_questions": "Content of the relative application and home safety assessment forms (not found), in particular whether they ask for SSN or citizenship. Whether ODHS procedure allows a child to stay with a relative before the temporary certificate is issued and, if so, whether payment is backdated. Official Secretary of State text could not be loaded, so citations rely on the ODHS-hosted rule compilations.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-01-01; agency GAP total computable $16,937,432, FFP $9,971,308; IV-E GAP caseload 1840.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

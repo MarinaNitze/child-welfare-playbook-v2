@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "North Dakota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00399.pdf",
+      "what": "SFN 399 Unlicensed Caregiver Home Study (form used for every unlicensed kin placement, including foster care case management)",
+      "citation": "SFN 399 (10-2023)",
+      "effective_or_revision_date": "10-2023"
+    },
+    {
+      "url": "https://www.hhs.nd.gov/sites/default/files/documents/CFS/private-partner-resources/cw_policy_and_practice_615_exclusion.pdf",
+      "what": "ND Child Welfare Policy and Practice Manual 615 (consolidated manual that replaced the relative-care sections of 624-05 on 1/1/2026); read Out of Home Present Danger Planning, Placement with a Kinship Caregiver, Placement with Relatives goal, Kinship ND 615-920, TANF Kinship Care 615-925, Custodial Agency Financial Responsibility 615-1205",
+      "citation": "Manual 615, incl. 615-920, 615-925, 615-1205",
+      "effective_or_revision_date": "Sections implemented 1/1/2026, 4/1/2026 and 7/1/2026; manual labelled 'Temporary child welfare policy manual until further notice'"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62305/Content/623_05_15_40.htm",
+      "what": "Foster Care Maintenance Payments manual: Payment Eligibility Requirements",
+      "citation": "HHS Service Chapter 623-05-15-40",
+      "effective_or_revision_date": "Revised 10/1/24 ML #3866"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62305/Content/623_05_20_25.htm",
+      "what": "Foster Care Maintenance Payments manual: Payment Rates",
+      "citation": "HHS Service Chapter 623-05-20-25",
+      "effective_or_revision_date": "Revised 7/1/2025 ML #3924"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62405/Content/624_05_15_50_25.htm",
+      "what": "Permanency Planning manual: TANF Kinship Care Program",
+      "citation": "624-05-15-50-25",
+      "effective_or_revision_date": "Revised 2/1/22 ML #3657"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62405/Content/Archive%20Documents/2026%20ML%203959/624_05_15_50_20%20ML%203959.htm",
+      "what": "Archived Relative Care policy (removed from 624-05 on 1/1/2026 and moved to Manual 615); read for history only",
+      "citation": "624-05-15-50-20 (archived by ML 3959)",
+      "effective_or_revision_date": "Revised 4/3/2023 ML #3716; archived 1/1/2026"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm",
+      "what": "Foster Care Licensing manual: Identified Relative Licensure (relative waivers), plus 622-05-05 Definitions, 622-05-15-02 Applicant Qualifications, 622-05-15-12 Financial Stability, 622-05-10-12 Provisional Status",
+      "citation": "622-05-15-17; 622-05-05; 622-05-15-02; 622-05-15-12; 622-05-10-12",
+      "effective_or_revision_date": "622-05-15-17 revised 4/1/24 ML #3807; others new 1/1/2026 ML 3957"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/40019/400_19_140_05.htm",
+      "what": "TANF manual: TANF Kinship Care overview and eligibility factors (400-19-140-05, 400-19-140-10)",
+      "citation": "400-19-140-05; 400-19-140-10; N.D.A.C. 75-02-01.2-02.2",
+      "effective_or_revision_date": "Revised 10/1/2025 (Release 25.1) and 4/1/2026 (Release 26.1)"
+    },
+    {
+      "url": "https://www.hhs.nd.gov/cfs/kinshipnd",
+      "what": "Kinship-ND program web page (eligibility, types of assistance)",
+      "citation": "",
+      "effective_or_revision_date": "Copyright 2026; read 2026-12-01"
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62305/Content/623_05_15_20.htm",
+      "what": "Foster Care Maintenance Payments manual: Retroactive Payments",
+      "citation": "HHS Service Chapter 623-05-15-20",
+      "effective_or_revision_date": "Revised 10/1/21 ML #3637"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The Unlicensed Caregiver Home Study (SFN 399), which Manual 615 requires for unlicensed kin placements, collects names, dates of birth, relationship, household members, employment, health, criminal/CPS history and a physical-space review. It has no field for citizenship, immigration status or a Social Security number. The Manual 615 kinship placement steps (initial safety check, ND Courts search, law-enforcement records, CPS index check, home study within set days) likewise say nothing about status. Nothing in the text affirmatively states that status cannot be a barrier.",
+    "quote": "Prior to placement with a kinship caregiver the case worker will follow present danger planning requirements and timelines associated with conducting an initial safety check (child abuse and neglect index, background checks, physical space review of the home) and if the placement will be longer than fourteen (14) calendar days, the completion of the SFN 399, Unlicensed Kinship Caregiver Home Study.",
+    "citation": "ND Child Welfare Policy and Practice Manual 615, 'Placement with a Kinship Caregiver' (p. 76); SFN 399 (10-2023)",
+    "source_url": "https://www.hhs.nd.gov/sites/default/files/documents/CFS/private-partner-resources/cw_policy_and_practice_615_exclusion.pdf",
+    "notes": "A fingerprint-based criminal background check is expected for adults in the home (and is required for TANF Kinship Care); I did not read the fingerprint/background check request form itself, so I cannot say whether it collects an SSN. The quoted passage sits in the in-home (no custody change) section, but the same SFN 399 process is cross-applied to foster care cases by the form's own instructions and by the emergency-removal present danger section."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "SFN 399 asks the caregiver to describe employment and work schedule, records the number of bedrooms and beds per room, whether each child has their own bed, sleeping arrangements if more than two children share a room, and has a 'Financial Support Needs' section. No income minimum, bedroom count, square footage or capacity cap is stated; the worker makes a narrative recommendation to approve, approve with recommendations, or deny. Licensing standards (financial stability, bedrooms) apply only if the relative seeks a licence, and several can be waived for identified relatives.",
+    "quote": "Describe in detail if more than two children will reside in one room: Ages, gender, sleeping spaces, behaviors, risks, proximity to adults, etc.",
+    "citation": "SFN 399 (10-2023), 'Physical Space - Home Assessment'; Manual 615 'Placement with a Kinship Caregiver'",
+    "source_url": "https://www.nd.gov/eforms/Doc/sfn00399.pdf",
+    "notes": "Manual 615 says the home study includes 'collection of information from the kinship caregiver regarding their financial needs and medical/physical health'. The safety-determination checklist on SFN 399 includes 'Have a suitable home. Caregiver rents/owns this physical residence.' Identified relative licence waivers (622-05-15-17) list 'Physical characteristics of the home' and 'Bedrooms/sleeping arrangements' as waivable."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Licensed (including identified-relative waiver licence) family foster care maintenance rates effective 7/1/2025: $30/day age 0-4, $34/day age 5-12, $37/day age 13+. Unlicensed kin: $0 foster care maintenance. Alternatives: TANF Kinship Care child-only (blood relatives within 5th degree only; amount not stated in the pages read) and Kinship-ND reimbursement (receipt-based, lifetime maximum, amount not stated). The Kinship-ND monthly Allowance is limited to open case-management cases with no public custody, so it is not for children in foster care.",
+    "what_if_kin_cannot_be_licensed": "They stay unpaid by foster care. A blood relative within the 5th degree can apply for TANF Kinship Care (child-only); non-relative kin (e.g. family friends) are left with Kinship-ND limited reimbursement only. Guardianship subsidy is listed on SFN 399 as a later option.",
+    "detail": "Foster care maintenance is paid only when the child is placed with a fully licensed provider. Manual 615 tells custodial agencies to help unlicensed caregivers find other resources because they are not eligible for maintenance payments, and to educate kin about becoming licensed or applying for TANF Kinship Care. North Dakota created identified-relative licensing with waivers (April 2024) and pays those homes the same rate as other licensed homes, but payment still depends on the licence.",
+    "quote": "Custodial agencies must assist caregivers in securing necessary resources as unlicensed caregivers are not eligible for maintenance payments.",
+    "citation": "ND Child Welfare Policy and Practice Manual 615, Custodial Agency Financial Responsibility 615-1205 (implementation date July 1, 2026); see also 623-05-15-40 ('Is placed with a fully licensed provider')",
+    "source_url": "https://www.hhs.nd.gov/sites/default/files/documents/CFS/private-partner-resources/cw_policy_and_practice_615_exclusion.pdf",
+    "notes": "623-05-20-25: 'Provider reimbursement amounts for a licensed, certified, approved Tribal affidavit, or identified relative waiver licenses are based on the same standards and policy.' Retroactive Payments policy 623-05-15-20 (revised 10/1/21) only allows back payment up to 90 days from the child's initial eligibility determination when eligibility paperwork is late; it does not create payment for the period before the home is licensed, since placement with a fully licensed provider is itself an eligibility requirement."
+  },
+  "recent_or_pending_changes": "1/1/2026: relative care, relative search and placement-with-relatives sections were removed from Permanency Planning manual 624-05 (Manual Letter 3959) and moved to the new Manual 615, which is published only as a PDF and is labelled temporary. The batch's starting address 624_05_15_50_20.htm now returns 404 for that reason. April 2024: separate identified-relative licensing standards with waivers took effect. 1/1/2026: licensing manual 622-05 reissued (ML 3957) with new Applicant Qualifications, Financial Stability and Provisional Status sections.",
+  "confidence": "high",
+  "open_questions": "Dollar amounts for TANF Kinship Care and the Kinship-ND reimbursement lifetime maximum (the Manual 615 supporting documents that hold them were not found). Whether the fingerprint background check form asks for SSN or citizenship. No text found that expressly addresses back payment to the placement date once a kin home is licensed.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2021-01-01; agency GAP total computable $180,590, FFP $92,046; IV-E GAP caseload 17.5.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

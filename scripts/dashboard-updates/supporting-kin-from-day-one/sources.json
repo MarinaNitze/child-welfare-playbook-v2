@@ -1,0 +1,719 @@
+[
+  {
+    "jurisdiction": "Alabama",
+    "findings_file": "findings/alabama.json",
+    "urls": [
+      "https://dhr.alabama.gov/wp-content/uploads/2026/10/OHC-02-Placement-of-Children.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2021/05/Provisional-Approval-of-Foster-Homes-Policy.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2026/04/Foster-Family-Home-Adoptive-Resource-Approval-Policy-.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2026/04/Minimum-Standards-for-Foster-Family-Homes-.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2021/05/Financial-Procedures-Chapter-10-27-21.docx.pdf",
+      "https://alison.legislature.state.al.us/code-of-alabama?section=38-12-2"
+    ]
+  },
+  {
+    "jurisdiction": "Alaska",
+    "findings_file": "findings/alaska.json",
+    "urls": [
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_2_Intake_and_Investigation/6_Placements/2.6.1_Placements.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/assets/docs/Unlicensed%20Relatives%20and%20Prospective%20Foster%20Home%20Safety%20Evaluation%2006-9013.docx",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/5_Background_Checks/3.5.1.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/4_Placement_Options/3.4.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/4_Placement_Options/3.4.2.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_6_Administration/2_Financial/2_Outgoing_Funds/2_Foster_Care_Payment/6.2.2.2_Foster_Care_Payment.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_6_Administration/2_Financial/2_Outgoing_Funds/6.2.2.5.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/ResFamManual/Chapters/RELATIVE_CARE.htm",
+      "https://dfcs.alaska.gov/media/sbiizxjh/relative-guide.pdf",
+      "https://dfcs.alaska.gov/media/m4vdwk4v/relative-foster-care-application.pdf",
+      "https://www.akleg.gov/basis/statutes.asp#47.14.100"
+    ]
+  },
+  {
+    "jurisdiction": "American Samoa",
+    "findings_file": "findings/american-samoa.json",
+    "urls": [
+      "https://www.americansamoa.gov/departments",
+      "https://asbar.org/code-annotated/"
+    ]
+  },
+  {
+    "jurisdiction": "Arizona",
+    "findings_file": "findings/arizona.json",
+    "urls": [
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S10%20Out-of-Home%20Care%20Rates,%20Allowances%20%26%20Payments.htm",
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Practice%20Guides%20%26%20Additional%20Info/Links/Guides/Practice%20Guidelines%20-%20Assessing%20and%20Supporting%20Kinship%20Families.pdf",
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-07%20Kinship%20Waiver%20Policy.pdf",
+      "https://www.azleg.gov/ars/8/00514-03.htm",
+      "https://www.azleg.gov/ars/8/00514-07.htm",
+      "https://www.azjlbc.gov/27AR/dcs.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Arkansas",
+    "findings_file": "findings/arkansas.json",
+    "urls": [
+      "https://humanservices.arkansas.gov/wp-content/uploads/9CARpt.40.pdf",
+      "https://humanservices.arkansas.gov/wp-content/uploads/MLS-for-CWA-Placement-06012022.pdf",
+      "https://humanservices.arkansas.gov/wp-content/uploads/PUB-14-Kinship-Resource-Home-Guide.pdf",
+      "https://humanservices.arkansas.gov/divisions-shared-services/children-family-services/do-you-have-a-relative-in-foster-care/",
+      "https://www.childwelfare.gov/resources/home-study-requirements-prospective-foster-parents-arkansas/"
+    ]
+  },
+  {
+    "jurisdiction": "California",
+    "findings_file": "findings/california.json",
+    "urls": [
+      "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf",
+      "https://www.cdss.ca.gov/lettersnotices/EntRes/getinfo/acl/2014/14-21.pdf",
+      "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2022/22-89.pdf",
+      "https://www.cdss.ca.gov/Portals/9/RFA/24-86.pdf",
+      "https://www.cdss.ca.gov/Portals/9/CCR/RFA/18-75.pdf",
+      "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2026/26-44.pdf",
+      "https://www.cdss.ca.gov/cdssweb/entres/forms/English/RFA01A.pdf",
+      "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=309."
+    ]
+  },
+  {
+    "jurisdiction": "Colorado",
+    "findings_file": "findings/colorado.json",
+    "urls": [
+      "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-19.pdf",
+      "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-26.pdf",
+      "https://leg.colorado.gov/laws/session-laws/HB26-1374/171/download",
+      "https://leg.colorado.gov/bill_files/117428/download",
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+      "https://cdhs.colorado.gov/kinship-caregiver-forms"
+    ]
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "findings_file": "findings/connecticut.json",
+    "urls": [
+      "https://portal.ct.gov/-/media/dcf/policy/chapters/24-1-1-fcd-policy.pdf?rev=ed6a21cbbe874e96a2646ee7a2a69e08&hash=1646020504410E76192198D73E3954AF",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/25-1-kinship-care.pdf?rev=834cab86eab0438890168f4d0fb7018c&hash=BF541137FEA37E6E75F3CBEFBAB31E92",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/24-1-revised-6-2025.pdf?rev=994bde94d9f84a478b1c477e8e9c1f71&hash=F179C53FE6983AD7739CFBB57C98A05F",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/bpguides/24-1-pg-fostercare.pdf?rev=ced2eb8db185428c8213899cb49c9f80&hash=A12B792CBB5B6B9FF818CE052BA9D7CC",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-008-nov-o.pdf?rev=5f0a2b3055064c39b1d1bd6198e0def7&hash=87174827183C792E1C8FBF0EE40691D6",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf-009-foster-care-licensing-waiver-rev-12-2021.pdf?rev=e2efa762c7804ab9b0cd4f67cba9c661&hash=924DF0D5F49303FEA14F4CD9A817B218",
+      "https://portal.ct.gov/dcf/home/knowledge-base/articles/legislation-policy-and-forms/regulations/foster-and-prospective-adoptive-families?language=en_US",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/policy-and-practice-guides/2024/2-2-fiscal.pdf?rev=f85794ed4f4a4a428cda4d04296c0f55&hash=2F6F9F173967B933731E7BF59634968E",
+      "https://portal.ct.gov/-/media/dcf/policy/policy-and-practice-guides/attachment-f-foster-care-maintenance-payment-rates.xlsx?rev=4496599bce4c4fe886500f08d00640c4&hash=DD57A7B79998AC0193234B6ED104854F",
+      "https://wp.cga.ct.gov/apa/wp-content/cgacustom/reports/FullReports/PERFORMANCE_Department%20of%20Children%20and%20Families'%20Kinship%20Practices%20FULL_20241113.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3005-letter-to-relatives-final.pdf?rev=22548937abfa41ffb6cd8259c22f893b&hash=5EE222BAA72282CE64A530AF83E4D20B",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3007.pdf?rev=199141636c4146e9b4fa8906274d7645&hash=A46EB30219A49218902B7AC672C25EAC",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/bpguides/21-13-pg-immigration.pdf?rev=ec7d2e87865841c6b66c36128918f275&hash=19EDDE4BBC8A264FE2C30A72ADEF604C",
+      "https://portal.ct.gov/-/media/dcf/legislative-summaries/dcf-2026-legislative-summary.pdf",
+      "https://portal.ct.gov/-/media/dcf/policy/bulletins/2026/policy-bulletin-2026-08.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/dataconnect/legislative-reports/2025/dcf-2024-foster-care-licensing-practice-report-sfy-2023-2024.pdf?rev=5c23b4820db44930a51c80c5ecd5472d&hash=1D5E93636DE7E96E8EFAFA9562B15DDD"
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "findings_file": "findings/delaware.json",
+    "urls": [
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-form-home-assessment-02262026.docx",
+      "https://kidsfiles.delaware.gov/policies/dfs/fs-policy-manual-m1.pdf",
+      "https://kidsfiles.delaware.gov/policies/dfs/fs-user-manual-m1.pdf",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "https://kids.delaware.gov/policies/dfs-policies/",
+      "https://delcode.delaware.gov/title31/title31.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Washington, D.C.",
+    "findings_file": "findings/washington-dc.json",
+    "urls": [
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Chapter_60.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Temporary%20Licensing%20of%20Foster%20Homes%20for%20Kin%20%28final%29%28H%29_2.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/DC%20Emergency%20Kinship%20Packet%206.2018.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Relationship%20with%20Resource%20Parents%20(final)(H).pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Kinship%20Care%20-%20Maintaining%20Connections.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/page_content/attachments/CFSA%20Policy%20Index%2002022026.pdf",
+      "https://code.dccouncil.gov/us/dc/council/laws/24-118"
+    ]
+  },
+  {
+    "jurisdiction": "Florida",
+    "findings_file": "findings/florida.json",
+    "urls": [
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0039/Sections/0039.5085.html",
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0400-0499/0409/Sections/0409.145.html",
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0039/Sections/0039.521.html",
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0039/Sections/0039.4015.html",
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0039/Sections/0039.0138.html",
+      "https://flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=65C-28&caid=1678408&type=4&file=65C-28.doc"
+    ]
+  },
+  {
+    "jurisdiction": "Georgia",
+    "findings_file": "findings/georgia.json",
+    "urls": [
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-03/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-02/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-08/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-06/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-04/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-00/"
+    ]
+  },
+  {
+    "jurisdiction": "Guam",
+    "findings_file": "findings/guam.json",
+    "urls": [
+      "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "https://col.guamcourts.gov/sites/default/files/10gc002.pdf",
+      "https://col.guamcourts.gov/sites/default/files/19gc013.pdf",
+      "https://guamlegislature.gov/38th_Guam_Legislature/Public_Laws_38th/Public%20Law%2038-56.pdf",
+      "https://www.guamchildcare.com/sites/default/files/relative_-_in-home_child_care_provider_faq.pdf",
+      "https://statecodesfiles.justia.com/guam/2024/title-19/division-1/chapter-4/chapter-4.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Hawaii",
+    "findings_file": "findings/hawaii.json",
+    "urls": [
+      "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+      "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1617-Final-12-9-10.pdf",
+      "https://humanservices.hawaii.gov/admin-rules-2/admin-rules-for-programs/",
+      "https://humanservices.hawaii.gov/ssd/files/2019/08/Becoming-a-Relative-Resource-Caregiver-Brochure.pdf",
+      "https://rcg.hawaii.gov/foster",
+      "https://humanservices.hawaii.gov/ssd/files/2023/06/Resource-Family-Basics-10-17-2022.pdf",
+      "https://law.justia.com/codes/hawaii/title-31/chapter-587a/"
+    ]
+  },
+  {
+    "jurisdiction": "Idaho",
+    "findings_file": "findings/idaho.json",
+    "urls": [
+      "https://adminrules.idaho.gov/rules/current/16/160601.pdf",
+      "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+      "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH12/SECT39-1211A/",
+      "https://legislature.idaho.gov/statutesrules/idstat/Title16/T16CH16/SECT16-1629/",
+      "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care-6",
+      "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care-5",
+      "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care/about",
+      "https://healthandwelfare.idaho.gov/dhw-voice/why-faster-kinship-placements-matter-and-how-idaho-just-took-step-forward"
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "findings_file": "findings/illinois.json",
+    "urls": [
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-301.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-301.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/loving-homes/documents/relative-caregiver-certification-comparison-grayscale.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/loving-homes/foster-care/documents/relative-caregiver-brochure-english.pdf",
+      "https://dcfs.illinois.gov/for-families/relative-caregiver-certification-kind-act.html"
+    ]
+  },
+  {
+    "jurisdiction": "Indiana",
+    "findings_file": "findings/indiana.json",
+    "urls": [
+      "https://www.in.gov/dcs/files/8.48.pdf",
+      "https://www.in.gov/dcs/files/16.02.pdf",
+      "https://www.in.gov/dcs/files/Stipend_for_Unlicensed-_Kinship_Caregivers_FAQ.pdf",
+      "https://forms.in.gov/Download.aspx?id=10773",
+      "https://www.in.gov/dcs/files/13.05.pdf",
+      "https://www.in.gov/dcs/files/13.06.pdf",
+      "https://www.in.gov/dcs/files/13.11.pdf",
+      "https://www.in.gov/dA/4bd1f28883/Full-Policy-Manual.pdf?language_id=1",
+      "https://in.gov/dcs/files/2025-Foster-Parent-Rate-Letter.pdf",
+      "https://iga.in.gov/laws/2023/ic/titles/31"
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "findings_file": "findings/iowa.json",
+    "urls": [
+      "https://hhs.iowa.gov/media/3923/download?inline",
+      "https://hhs.iowa.gov/media/19283/download",
+      "https://www.legis.iowa.gov/docs/iac/chapter/441.156.pdf",
+      "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "https://hhs.iowa.gov/media/6964/download",
+      "https://hhs.iowa.gov/media/16684/download",
+      "https://hhs.iowa.gov/media/16686/download",
+      "https://www.legis.iowa.gov/docs/ico/chapter/232.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "findings_file": "findings/kansas.json",
+    "urls": [
+      "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+      "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Appendices/Appendix_5C.docx",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "https://www.dcf.ks.gov/Agency/Testimony/Documents/2026%20Testimony/3.9%20HCWFC%20DCF%20FC%20Licensing-A.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "findings_file": "findings/kentucky.json",
+    "urls": [
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/130/",
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/565/",
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-1.aspx",
+      "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-3.aspx",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-24.aspx",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-179%20Relative%20and%20Fictive%20Kin%20Caregiver%20Agreement.docx",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-1277%20Safety%20Check%20and%20Review%20Sample.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Service%20Array%20Financial%20Breakdown.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "findings_file": "findings/louisiana.json",
+    "urls": [
+      "https://www.legis.la.gov/legis/Law.aspx?d=100822",
+      "https://www.legis.la.gov/legis/Law.aspx?d=100818",
+      "https://public.powerdms.com/LADCFS/documents/640137",
+      "https://public.powerdms.com/LADCFS/documents/401667",
+      "https://public.powerdms.com/LADCFS/documents/402846",
+      "https://public.powerdms.com/LADCFS/documents/405335",
+      "https://public.powerdms.com/LADCFS/documents/402770",
+      "https://public.powerdms.com/LADCFS/documents/405471",
+      "https://public.powerdms.com/LADCFS/documents/405415",
+      "https://dcfs.louisiana.gov/wp-content/uploads/2026/07/Foster-Care-Board-Rates-FAQs.B.pdf",
+      "https://dcfs.louisiana.gov/grandparent-relative-caregiver/"
+    ]
+  },
+  {
+    "jurisdiction": "Maine",
+    "findings_file": "findings/maine.json",
+    "urls": [
+      "https://legislature.maine.gov/statutes/22/title22sec4005-G.html",
+      "https://legislature.maine.gov/statutes/22/title22sec4005-H.html",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.27%20Relative%20Placement%20and%20Kinship%20Care%20Including%20Fictive%20Kin.pdf",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.4%20Selection%20of%20Substitute%20Care%20Placement.pdf",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.6%20Levels%20of%20Care.pdf",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/5.1%20Resource%20Licensing%20Policy.pdf",
+      "https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/148c014.doc",
+      "https://legislature.maine.gov/doc/11644",
+      "https://legislature.maine.gov/doc/8681"
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "findings_file": "findings/maryland.json",
+    "urls": [
+      "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "https://regs.maryland.gov/us/md/exec/comar/07.02.09.03",
+      "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "https://regs.maryland.gov/us/md/exec/comar/07.02.11.26",
+      "https://dhs.maryland.gov/documents/Foster%20Care/COMAR%2007.02.11%20-%20Out%20of%20Home%20Placement.pdf",
+      "https://dhs.maryland.gov/documents/Local%20Offices/Baltimore%20City/Kinship%20Care/Kinship-Care-Brochure-Updated-2025.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "findings_file": "findings/massachusetts.json",
+    "urls": [
+      "https://www.mass.gov/doc/110-cmr-7-services/download",
+      "https://www.mass.gov/info-details/resources-for-foster-parents",
+      "https://www.mass.gov/info-details/foster-and-adoptive-faqs"
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "findings_file": "findings/michigan.json",
+    "urls": [
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/MDHHS-5770.dotx?rev=50755518751f43c0bd6fd20c7673574c&hash=D079CBB19D9377816ED17ED5D4A7887F",
+      "https://www.michigan.gov/-/media/Project/Websites/mdhhs/Folder3/Folder95/Folder2/Folder195/Folder1/Folder295/DHS-3130-A.dotx?rev=ab77e455147a44f283a2a3cad58eb310",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03E.pdf",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03.pdf",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/903-03.pdf",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/905-3.pdf",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/902.pdf",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-12.pdf",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Adult-and-Childrens-Services/Foster-Care/DHS-Pub-114.pdf?rev=1380212e994946e2b9a0f287f55e8ca5&hash=341E8DD4F3CB9292FFDD2A6361968B4A"
+    ]
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "findings_file": "findings/minnesota.json",
+    "urls": [
+      "https://www.revisor.mn.gov/statutes/cite/142B.06",
+      "https://www.revisor.mn.gov/statutes/cite/142A.604",
+      "https://www.revisor.mn.gov/statutes/cite/142A.609",
+      "https://www.revisor.mn.gov/statutes/cite/245C.05",
+      "https://www.revisor.mn.gov/rules/2960/full",
+      "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-3799E-ENG",
+      "https://www.dhs.state.mn.us/main/groups/publications/documents/pub/mndhs-066305.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Mississippi",
+    "findings_file": "findings/mississippi.json",
+    "urls": [
+      "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy.pdf",
+      "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy%20revised%201.30.2024.pdf",
+      "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1300-1399/HB1387SG.pdf",
+      "https://www.mdcps.ms.gov/sites/default/files/foster-%26-adoptive-parents/Resource%20Board%20Payment%20Schedule_2026.docx",
+      "https://www.mdcps.ms.gov/sites/default/files/about-us/2025%20Legislative%20Updates_For%20Web%20(1).pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Missouri",
+    "findings_file": "findings/missouri.json",
+    "urls": [
+      "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-16-relative-resource-home-subsection-3-agency-arranged-relative-foster-care-due-to-the-childrens-division-legal-custody/",
+      "https://dssmanuals.mo.gov/child-welfare-manual/section-4-chapter-12-financial-considerations-subsection-8-payments-for-children/",
+      "https://dssmanuals.mo.gov/child-welfare-manual/chapter-2-1-common-placement-types/",
+      "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c35-60.pdf",
+      "https://revisor.mo.gov/main/OneSection.aspx?section=210.565"
+    ]
+  },
+  {
+    "jurisdiction": "Montana",
+    "findings_file": "findings/montana.json",
+    "urls": [
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=196a75411b65d950aa774221f54bcbc0",
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/802-4.pdf",
+      "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=020331c51be1d950aa774221f54bcb30",
+      "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=26d2b5851be1d950aa774221f54bcb9d",
+      "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=14b9f1b81be55950aa774221f54bcb25",
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/CFSDPolicyandProcedureLinks.pdf",
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/302-1.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "findings_file": "findings/nebraska.json",
+    "urls": [
+      "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "https://rules.nebraska.gov/rules?agencyId=37&titleId=233",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1902",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "https://dhhs.ne.gov/Documents/CFS-Services-List-And-Rates-7-1-26.pdf",
+      "https://dhhs.ne.gov/Pages/ACF-Approved-Nebraska%E2%80%99s-Relative-and-Kinship-Caregiver-Plan.aspx",
+      "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "findings_file": "findings/nevada.json",
+    "urls": [
+      "https://www.leg.state.nv.us/NAC/NAC-432B.html#NAC432BSec430",
+      "https://www.leg.state.nv.us/NAC/NAC-424.html",
+      "https://dcfs.nv.gov/contentassets/ce48ec26aa98419dbb4c95f37a35b883/1006_out_of_home_placement_process_09272024.pdf",
+      "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/FPO_1006B_DCFSEmergencyPlacementChecklist.doc",
+      "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/FPO_1006C_CSEPresentDangerAssessment.doc",
+      "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "https://dcfs.nv.gov/Programs/CWS/Foster_Care/RelativeFosterCare/",
+      "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Home/features/DCFS_Foster_Care_Rates_Effective_7.1.2023%20v2.pdf",
+      "https://www.dss.nv.gov/siteassets/dwss.nv.gov/content/eligibility/chapter-a-2500-oct-20-ada.pdf",
+      "https://www.dss.nv.gov/siteassets/chapter-d-300-kincare-03.2026.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Hampshire",
+    "findings_file": "findings/new-hampshire.json",
+    "urls": [
+      "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+      "https://gc.nh.gov/rsa/html/XII/170-E/170-E-25.htm",
+      "https://gc.nh.gov/rsa/html/XII/170-E/170-E-26.htm",
+      "https://gc.nh.gov/rsa/html/XII/170-E/170-E-27.htm",
+      "https://gc.nh.gov/rsa/html/XII/170-E/170-E-31.htm",
+      "https://gc.nh.gov/rules/state_agencies/he-c6300.html"
+    ]
+  },
+  {
+    "jurisdiction": "New Jersey",
+    "findings_file": "findings/new-jersey.json",
+    "urls": [
+      "https://www.nj.gov/dcf/documents/providers/licensing/laws/DCF-Kinship-Resource-Manual.pdf",
+      "https://www.nj.gov/dcf/documents/providers/licensing/laws/RFmanual.pdf",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-125.pdf",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-A-11-200.pdf",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-D-1-100.pdf",
+      "https://www.nj.gov/njfosteradopt/kinship",
+      "https://pub.njleg.gov/bills/2000/al01/250_.HTM"
+    ]
+  },
+  {
+    "jurisdiction": "New Mexico",
+    "findings_file": "findings/new-mexico.json",
+    "urls": [
+      "https://www.srca.nm.gov/parts/title08/08.026.0004.html",
+      "https://www.srca.nm.gov/parts/title08/08.026.0002.html",
+      "https://www.srca.nm.gov/parts/title08/08.010.0008.html",
+      "https://www.cyfd.nm.gov/wp-content/uploads/2026/03/CYFD-Foster-Payments-and-Maintenance-Rates.pdf",
+      "https://www.cyfd.nm.gov/wp-content/uploads/2024/06/chapter-32a-children-s-code-2023.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New York",
+    "findings_file": "findings/new-york.json",
+    "urls": [
+      "https://www.nysenate.gov/legislation/laws/FCT/1017",
+      "https://www.nysenate.gov/legislation/laws/SOS/398-A",
+      "https://dos.ny.gov/system/files/documents/2026/05/051326.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "findings_file": "findings/north-carolina.json",
+    "urls": [
+      "https://policies.ncdhhs.gov/wp-content/uploads/Permanency-Planning-Manual-12.5.2025.pdf",
+      "https://policies.ncdhhs.gov/wp-content/uploads/dss-5203-ia.pdf",
+      "https://policies.ncdhhs.gov/wp-content/uploads/dss-5204-ia.pdf",
+      "https://www3.ncleg.gov/Sessions/2023/Bills/Senate/PDF/S20v6.pdf",
+      "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_108A/GS_108A-49.1.html",
+      "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_7b/gs_7b-505.html",
+      "https://policies.ncdhhs.gov/wp-content/uploads/Appendix-2-CPPS-June-2025.pdf",
+      "https://www.ncdhhs.gov/cws722026a1/open",
+      "https://www.ncdhhs.gov/cws082025a1/open",
+      "https://www.ncleg.net/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_131D/Article_1A.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "findings_file": "findings/north-dakota.json",
+    "urls": [
+      "https://www.nd.gov/eforms/Doc/sfn00399.pdf",
+      "https://www.hhs.nd.gov/sites/default/files/documents/CFS/private-partner-resources/cw_policy_and_practice_615_exclusion.pdf",
+      "https://www.nd.gov/dhs/policymanuals/62305/Content/623_05_15_40.htm",
+      "https://www.nd.gov/dhs/policymanuals/62305/Content/623_05_20_25.htm",
+      "https://www.nd.gov/dhs/policymanuals/62405/Content/624_05_15_50_25.htm",
+      "https://www.nd.gov/dhs/policymanuals/62405/Content/Archive%20Documents/2026%20ML%203959/624_05_15_50_20%20ML%203959.htm",
+      "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm",
+      "https://www.nd.gov/dhs/policymanuals/40019/400_19_140_05.htm",
+      "https://www.hhs.nd.gov/cfs/kinshipnd",
+      "https://www.nd.gov/dhs/policymanuals/62305/Content/623_05_15_20.htm"
+    ]
+  },
+  {
+    "jurisdiction": "Ohio",
+    "findings_file": "findings/ohio.json",
+    "urls": [
+      "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+      "https://codes.ohio.gov/ohio-administrative-code/rule-5180:3-13-18.2",
+      "https://codes.ohio.gov/ohio-revised-code/chapter-5180",
+      "https://codes.ohio.gov/ohio-revised-code/section-5103.0329",
+      "https://codes.ohio.gov/ohio-revised-code/section-5153.161",
+      "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/FCL156KSPCostofLivingAdjustment2024.pdf",
+      "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/OFC/ProtectOHIO%20Kinship%20Supports%20Intervention%20Manual%20122921.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "findings_file": "findings/oklahoma.json",
+    "urls": [
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04fc001e.pdf",
+      "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af052e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af010e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af043e.pdf",
+      "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24"
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "findings_file": "findings/oregon.json",
+    "urls": [
+      "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "https://www.oregon.gov/odhs/rules-policy/cwrules/413-200-en.pdf",
+      "https://www.oregon.gov/odhs/rules-policy/cwrules/413-090-en.pdf",
+      "https://www.oregon.gov/odhs/providers-partners/foster-care/Pages/rates.aspx",
+      "https://www.oregon.gov/odhs/foster-care/pages/relatives.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "findings_file": "findings/pennsylvania.json",
+    "urls": [
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/OCYF%203140-04-05%203140-04-01.pdf",
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/67/00.075..HTM",
+      "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/055/chapter3700/s3700.70.html&d=reduce",
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.063..HTM",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/adoptpakids/documents/Act%20160%20Bulletin.pdf",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/ocyf-bulletin-3140-26-01-fy-25-26-act-148-invoicing-and-medicaid-invoicing-procedures.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Puerto Rico",
+    "findings_file": "findings/puerto-rico.json",
+    "urls": [
+      "https://docs.pr.gov/files/Familia/AvisosPublicos/Borrador%20Regla%20Prevenci%C3%B3n%20Maltrato%20Preservaci%C3%B3n%20de%20la%20Familia%20Protecci%C3%B3n%20de%20Menores.pdf",
+      "https://docs.pr.gov/files/Familia/AvisosPublicos/Aviso%20P%C3%BAblico%20-%20Adopci%C3%B3n%20de%20Reglamento%2015NOV%202023%20El%20Vocero.pdf",
+      "https://docs.pr.gov/files/ACUDEN/Leyes/Ley%20para%20el%20Licenciamiento%20de%20Establecimientos%20de%20Cuidado,%20Desarrollo%20y%20Aprendizaje%20de%20los%20Ni%C3%B1os%20y%20Ni%C3%B1as%20(N%C3%BAm.%20173%20de%202016,%20seg%C3%BAn%20enmendada).pdf",
+      "http://app.estado.gobierno.pr/ReglamentosOnLine/Reglamentos/6476.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Rhode Island",
+    "findings_file": "findings/rhode-island.json",
+    "urls": [
+      "https://public.powerdms.com/RIIT/documents/1538611",
+      "https://public.powerdms.com/RIIT/documents/1538807",
+      "https://public.powerdms.com/RIIT/documents/1725487",
+      "https://public.powerdms.com/RIIT/documents/1538590",
+      "https://rules.sos.ri.gov/Regulations/part/214-40-00-3",
+      "https://webserver.rilegislature.gov/Statutes/TITLE14/14-1/14-1-34.htm",
+      "https://dcyf.ri.gov/documents/guidance-document-foster-care-and-adoption-regs.pdf",
+      "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/licensing-child-care/documents/kinship-caregiver-guide-031017.pdf",
+      "https://datadcyf.ri.gov/policyregs/kinship_care.htm"
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "findings_file": "findings/south-carolina.json",
+    "urls": [
+      "https://www.scstatehouse.gov/code/t63c007.php",
+      "https://www.scstatehouse.gov/sess126_2025-2026/bills/415.htm",
+      "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "https://dss.sc.gov/media/xjbf1fb4/kc_booklet_031120.pdf",
+      "https://dss.sc.gov/child-well-being/kinship-care/getting-licensed/",
+      "https://dss.sc.gov/media/wlrfluss/kinshipfostercarebrochure_digital-37145.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "findings_file": "findings/south-dakota.json",
+    "urls": [
+      "https://sdlegislature.gov/Statutes/26-7A-19",
+      "https://rules.sd.gov/Uploads/861_AdoptedRules.pdf",
+      "https://rules.sd.gov/Uploads/884_AdoptedRules.pdf",
+      "https://rules.sd.gov/Uploads/884_FiscalNote.pdf",
+      "https://dss.sd.gov/docs/childprotection/2026.pdf",
+      "https://dss.sd.gov/formsandpubs/docs/ADOPFOSTER/Foster_Care_Handbook.pdf",
+      "https://dss.sd.gov/childprotection/placement.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "findings_file": "findings/tennessee.json",
+    "urls": [
+      "https://public.powerdms.com/TNDCS/documents/2099489",
+      "https://public.powerdms.com/TNDCS/documents/2363397",
+      "https://public.powerdms.com/TNDCS/documents/2072421",
+      "https://public.powerdms.com/TNDCS/documents/2104686",
+      "https://public.powerdms.com/TNDCS/documents/2099504",
+      "https://www.tn.gov/dcs/program-areas/foster-care/resources/board-payments/board-rates.html",
+      "https://public.powerdms.com/TNDCS/documents/2099505",
+      "https://public.powerdms.com/TNDCS/documents/2072325",
+      "https://public.powerdms.com/TNDCS/documents/2104718",
+      "https://public.powerdms.com/TNDCS/documents/2071724",
+      "https://publications.tnsosfiles.com/rules_all/2018/0250-07-14.20230315.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "findings_file": "findings/texas.json",
+    "urls": [
+      "https://www.dfps.texas.gov/handbooks/cps/files/CPS_pg_6600.asp",
+      "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-6587.docx",
+      "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-0399.docx",
+      "https://tcss.legis.texas.gov/resources/FA/pdf/FA.264.pdf",
+      "https://www.dfps.texas.gov/Child_Protection/Kinship_Care/documents/Letter_to_Caregivers.pdf",
+      "https://www.dfps.texas.gov/Child_Protection/Kinship_Care/default.asp",
+      "https://www.dfps.texas.gov/Child_Protection/Kinship_Care/documents/KinshipManual.pdf",
+      "https://www.dfps.texas.gov/handbooks/CPS/Resource_Guides/Services_to_Kinship_Caregivers_Resource_Guide.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Utah",
+    "findings_file": "findings/utah.json",
+    "urls": [
+      "https://public.powerdms.com/UTAHDHHS/documents/275057",
+      "https://dcfs.utah.gov/wp-content/uploads/SOUTHWESTERN-KINSHIP-PM-360.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Vermont",
+    "findings_file": "findings/vermont.json",
+    "urls": [
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy91.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy90.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy268.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy84.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy94.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Foster-Care-Regs.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Relatives-Friends-Brochure.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Kinship-Caregivers-Guide.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Foster-Parent-Guide.pdf",
+      "https://dcf.vermont.gov/fsd/kinship",
+      "https://legislature.vermont.gov/Documents/2022/WorkGroups/House%20Human%20Services/AHS%20FY2023%20Proposed%20Budget/DCF/W~Katarina%20Lisaius~Proposed%20Foster%20Care%20Rates%20with%205%20Percent%20Included%20Follow-Up%20to%20FY2023%20Budget%20~2-4-2022.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Virginia",
+    "findings_file": "findings/virginia.json",
+    "urls": [
+      "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-900.1/",
+      "https://law.lis.virginia.gov/admincodefull/title22/agency40/chapter211/",
+      "https://townhall.virginia.gov/L/GetFile.cfm?File=C:\\TownHall\\docroot\\GuidanceDocs\\765\\GDoc_DSS_8018_v3.pdf",
+      "https://www.dss.virginia.gov/media/vdss/family-services/documents/foster-care-guidance-manuals/section_6_placement_to_achieve_permanency.pdf",
+      "https://www.dss.virginia.gov/media/vdss/family-services/documents/foster-care-guidance-manuals/section_18_funding_maintenance_costs.pdf",
+      "https://townhall.virginia.gov/L/ViewGDoc.cfm?gdid=8018",
+      "https://fosterva.dss.virginia.gov/kinship/"
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "findings_file": "findings/washington.json",
+    "urls": [
+      "https://dcyf.wa.gov/child-welfare-division-policies-and-procedures/4527-placing-and-supporting-unlicensed-relatives-and",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-01-applying-licensed-or-unlicensed-kinship-caregiver",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-20-initial-kinship-and-provisional-expedited-licenses",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-10-completing-kinship-home-studies",
+      "https://dcyf.wa.gov/child-welfare-division-policies-and-procedures/4265-caregiver-support-level-and-foster-care-rate",
+      "https://dcyf.wa.gov/dcyf-policies/3-20-01-applying-foster-parent-or-unlicensed-caregiver",
+      "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.120",
+      "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/becoming-kinship-caregiver/placement-requirements",
+      "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/roles-responsibilities/payments",
+      "https://www.dcyf.wa.gov/sites/default/files/forms/15-280.pdf",
+      "https://www.dcyf.wa.gov/sites/default/files/pubs/CWP_0074.pdf",
+      "https://www.dcyf.wa.gov/sites/default/files/pubs/CWP_0115.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "West Virginia",
+    "findings_file": "findings/west-virginia.json",
+    "urls": [
+      "https://bss.wv.gov/media/21070/download",
+      "https://bss.wv.gov/media/21047/download"
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "findings_file": "findings/wisconsin.json",
+    "urls": [
+      "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2026-01i.pdf",
+      "https://dcf.wisconsin.gov/files/fostercare/pdf/faq-on-dcf-56-licensing.pdf",
+      "https://dcf.wisconsin.gov/kinship",
+      "https://dcf.wisconsin.gov/cwportal/kinship",
+      "https://dcf.wisconsin.gov/files/forms/doc/2023.docx",
+      "https://dcf.wisconsin.gov/files/forms/doc/2479.docx",
+      "https://dcf.wisconsin.gov/files/forms/doc/5370.docx",
+      "https://dcf.wisconsin.gov/files/tribal/pdf/rel-caregiver-types.pdf",
+      "https://dcf.wisconsin.gov/files/familyfirst/impact-of-like-kin-legislation-nov-2024.pdf",
+      "https://dcf.wisconsin.gov/files/mcps/partnership/2026pc/milwaukee-citizen-review-panel-february-2026.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "findings_file": "findings/wyoming.json",
+    "urls": [
+      "https://dfs.wyo.gov/about/policy-manuals/protective-and-juvenile-services-manual-2/",
+      "https://drive.google.com/file/d/1U1TZJ4qcqZtZxK9Zhx9HJuIcvlFqsKbE/view",
+      "https://drive.google.com/file/d/1YDhy06GNfCG62TqunF5YExpyV_4qg2VW/view",
+      "https://drive.google.com/file/d/1vDW_p-F5r1atUm4irwUHacrVJJy4OP-d/view",
+      "https://drive.google.com/file/d/1r6fgdvxPIqIQsk8it4hQ_YY4thFPR7KS/view",
+      "https://drive.google.com/file/d/1lloJGZfBDXxREjrxBeoZ9Cxno795Kf_L/view",
+      "https://drive.google.com/file/d/1wpdJmtDUc-_uFNdtY-kdo0qrf-DC7kFg/view"
+    ]
+  }
+]

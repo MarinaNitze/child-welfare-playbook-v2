@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Pennsylvania",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/OCYF%203140-04-05%203140-04-01.pdf",
+      "what": "OCYF Bulletin: Child Placements with Emergency Caregivers (state policy for placing a child in county custody with a not-yet-approved relative or other person known to the family; minimum requirements, 60-day limit, reimbursement rates, Attachments A and B)",
+      "citation": "Children, Youth and Families Bulletin 3140-04-05 / 3490-04-01",
+      "effective_or_revision_date": "Issued July 1, 2004; effective September 1, 2004 (still posted and still cited in 2026 bulletins)"
+    },
+    {
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/67/00.075..HTM",
+      "what": "Consolidated statute: Family Finding and Kinship Care (definitions of relative and kin; Kinship Care Program; same foster care rate provision)",
+      "citation": "67 Pa.C.S. §§ 7501-7509, esp. § 7502 and § 7507",
+      "effective_or_revision_date": "Current consolidated text as read 2026-12-01"
+    },
+    {
+      "url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/055/chapter3700/s3700.70.html&d=reduce",
+      "what": "Foster family care agency regulations: temporary and provisional approvals (60-day temporary approval), foster parent requirements, capability assessment, residence requirements, definitions",
+      "citation": "55 Pa. Code §§ 3700.4, 3700.62, 3700.64, 3700.66, 3700.70",
+      "effective_or_revision_date": "Pa. Code site current through 56 Pa.B. 6006 (September 5, 2026); § 3700.70 last amended 1987"
+    },
+    {
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.063..HTM",
+      "what": "Child Protective Services Law: resource family definition; § 6344(d) foster parent application information criteria and resource family registry",
+      "citation": "23 Pa.C.S. § 6303; § 6344(d)(8), (d.1), (d.2)",
+      "effective_or_revision_date": "Current consolidated text as read 2026-12-01"
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/adoptpakids/documents/Act%20160%20Bulletin.pdf",
+      "what": "OCYF Bulletin: Implementation of Act 160 of 2004 (resource family application information, incl. financial stability evidence; applies to kin approved as emergency caregivers within 60 days)",
+      "citation": "OCYF Bulletin 3490-05-01",
+      "effective_or_revision_date": "September 2005"
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/ocyf-bulletin-3140-26-01-fy-25-26-act-148-invoicing-and-medicaid-invoicing-procedures.pdf",
+      "what": "OCYF Bulletin: FY 2025-26 Act 148 invoicing procedures (current state reimbursement treatment of emergency caregiver and kinship homes not fully approved within 60 days)",
+      "citation": "OCYF Bulletin 3140-26-01",
+      "effective_or_revision_date": "Issued March 17, 2026; effective July 1, 2025"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The emergency caregiver bulletin lists the requirements that must be met before a child is placed with a not-yet-approved relative or kin: county custody, an on-site visit, a home inspection against 55 Pa. Code § 3700.66, a brief assessment of the caregiver's physical, social and emotional characteristics, ability to meet the child's needs, willingness to work with the agency, a ChildLine telephone clearance and an expedited State Police/FBI criminal history check. None of these, and neither Attachment A nor B, asks about citizenship or immigration status. The foster parent regulations that must be met within 60 days (§§ 3700.62-3700.67) and the statutory application criteria in 23 Pa.C.S. § 6344(d)(8) do not mention status either. Nothing affirmatively says status cannot be a barrier.",
+    "quote": "Emergency caregivers must meet the clearance and home inspection requirements, and must have a satisfactory physical, social and emotional characteristics assessment completed before they can become approved emergency caregivers under the requirements of this bulletin.",
+    "citation": "OCYF Bulletin 3140-04-05/3490-04-01, Discussion (p. 6) and Minimum Requirements for Placement with an Emergency Caregiver (pp. 8-11)",
+    "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/OCYF%203140-04-05%203140-04-01.pdf",
+    "notes": "Social Security numbers: the statewide resource family registry must hold the name and Social Security number of applicants and of all household members (23 Pa.C.S. § 6344(d.2)(1)), and the child abuse clearance form (CY-113) is filed after the telephone clearance; I did not read the CY-113 or the registry form to see whether the SSN is mandatory. That is a registry and clearance requirement during the 60-day approval period, not a status question. Counties and private agencies run placements, so local forms may differ; I read state-level texts only."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "At placement the emergency caregiver's home must meet the same residence regulation that applies to approved foster homes (55 Pa. Code § 3700.66): a flush toilet, wash basin and bath or shower with hot and cold water, working heat and telephone, no child sleeping in a hall, unfinished attic or basement, garage or similar space, no bedroom sharing by foster children of the opposite sex aged 5 or older, and a mattress and bedding for each child. There is no income test at placement; the assessment only asks about the 'number of persons already dependent upon the caregiver'. To keep the child beyond 60 days the kin caregiver must pass the full foster home study, i.e. the same standards as any foster family, which by statute include evidence of financial stability (income verification, employment history, liens, bankruptcies) with no stated threshold. No bedroom count, square footage or numeric child cap appears in the texts I read.",
+    "quote": "The emergency caregiver's home must meet the requirements listed at §3700.66 (relating to foster family residence requirements).",
+    "citation": "OCYF Bulletin 3140-04-05/3490-04-01, Minimum Requirements item 3 (p. 8); 55 Pa. Code §§ 3700.66, 3700.70(a)(4); 23 Pa.C.S. § 6344(d)(8)(viii)",
+    "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/OCYF%203140-04-05%203140-04-01.pdf",
+    "notes": "Same bulletin, p. 12: 'During these 60 calendar days, the county or private agency must complete a full foster home study as required by the Chapter 3700 regulations in order for the child to remain in the home for more than 60 calendar days.' The 2004 revision removed the § 3700.67 safety requirements from the at-placement minimum. OCYF Bulletin 3490-05-01 confirms kin approved as emergency caregivers must meet all approval requirements, including the Act 160 financial stability information, within 60 days."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "No statewide dollar rate: each county or private agency sets its own foster home rate. State policy requires the emergency caregiver rate to be at least that agency's regular foster home rate, and allows a higher rate. State/county cost share is 90/10 for days 1-30 and 80/20 for days 31-60.",
+    "what_if_kin_cannot_be_licensed": "If the home is not approved as a foster family home by day 60 the child 'should not remain' there unless the court orders it, and the state stops sharing the cost even if a court orders the county to keep paying; state reimbursement resumes the first day of the month the home is fully approved. A caregiver may also decline maintenance payments and apply for public benefits for the child through the County Assistance Office.",
+    "detail": "A relative or kin caregiver approved as an emergency caregiver (the approval is done before the child is placed) is offered a daily maintenance payment at no less than the agency's regular foster home rate for the up-to-60-day temporary approval period, and must be told the rate in writing within 10 calendar days. Statute requires that relatives and kin who comply with the foster parent regulations receive the same foster care rate as other foster parents. So an approved emergency kin caregiver is paid the foster rate from approval/placement; the money is county/state funded until the home is fully approved for Title IV-E.",
+    "quote": "The county or private agency must establish uniform reimbursement rates for emergency caregiver homes that are approved and must offer reimbursement to emergency caregivers consistent with the provisions of Children, Youth and Families Bulletin 00-03-03, entitled Kinship Care Policy. These reimbursement rates must be, at a minimum, the same rate as that agency's regular foster home rate.",
+    "citation": "OCYF Bulletin 3140-04-05/3490-04-01, Reimbursement Rates for Emergency Caregivers (p. 14); 67 Pa.C.S. § 7507(d)(1)",
+    "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-ocyf/OCYF%203140-04-05%203140-04-01.pdf",
+    "notes": "67 Pa.C.S. § 7507(d)(1): 'Relatives and kin shall receive the same foster care rate as other foster parents if they comply with the regulations governing foster parents.' The bulletin does not state in so many words that payment runs from the first day of placement; Attachment B gives an 'Approval Date' and a daily reimbursement amount, and approval is required before placement, so I read the start as the placement date. Payment is the caregiver's choice (Attachment A has an option not to receive maintenance payments). OCYF Bulletin 3140-26-01 (2026) lists as non-reimbursable 'emergency caregiver or kinship care homes that are not granted full approval within 60 days'."
+  },
+  "recent_or_pending_changes": "No recent change found in the governing texts: the emergency caregiver bulletin dates from 2004 and § 3700.70 from 1987, and both are still relied on in the March 2026 Act 148 invoicing bulletin. A June 2026 advocacy fact sheet (Pennsylvania Partnerships for Children, not an official source) says Pennsylvania has not adopted kin-specific licensing standards under the 2023 federal rule; I found no official proposal.",
+  "confidence": "medium",
+  "open_questions": "OCYF Kinship Care Policy bulletin 00-03-03 (2003; also cited as 3130-03-03) is the companion policy and I could not find it online, so anything it adds on payment or assessment is not captured. Whether any county starts payment later than the placement date in practice. Whether the CY-113 clearance form or county application forms require an SSN or ask about citizenship. Starting address on palegis.us returned only a page shell; the same statute was read on the legis.state.pa.us address.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-04-01; agency GAP total computable $27,354,273, FFP $14,990,873; IV-E GAP caseload 2384.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

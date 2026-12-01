@@ -1,0 +1,80 @@
+{
+  "jurisdiction": "New Mexico",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.srca.nm.gov/parts/title08/08.026.0004.html",
+      "what": "NMAC 8.26.4 Licensing Requirements for Foster and Adoptive Homes (provisional license for relatives and fictive kin; eligibility; immigration status; non-citizen guidance)",
+      "citation": "8.26.4.8, 8.26.4.9, 8.26.4.11, 8.26.4.14, 8.26.4.21 NMAC",
+      "effective_or_revision_date": "Effective 2/11/2020 (compiled version on State Records Center site as of 2026-12-01)"
+    },
+    {
+      "url": "https://www.srca.nm.gov/parts/title08/08.026.0002.html",
+      "what": "NMAC 8.26.2 Placement Services (resource family definition; foster care maintenance payments)",
+      "citation": "8.26.2.7(JJ), 8.26.2.16 NMAC",
+      "effective_or_revision_date": "9/29/2015; amended 5/25/2021"
+    },
+    {
+      "url": "https://www.srca.nm.gov/parts/title08/08.010.0008.html",
+      "what": "NMAC 8.10.8 Permanency Planning (relative preference; maintenance payments)",
+      "citation": "8.10.8.27 NMAC",
+      "effective_or_revision_date": "9/29/2015; amended 5/4/2021"
+    },
+    {
+      "url": "https://www.cyfd.nm.gov/wp-content/uploads/2026/03/CYFD-Foster-Payments-and-Maintenance-Rates.pdf",
+      "what": "CYFD handout: Foster Care Maintenance Rates and Payments (rate table)",
+      "citation": "",
+      "effective_or_revision_date": "posted March 2026"
+    },
+    {
+      "url": "https://www.cyfd.nm.gov/wp-content/uploads/2024/06/chapter-32a-children-s-code-2023.pdf",
+      "what": "NMSA 1978 Chapter 32A Children's Code (2023 compilation; searched for provisional licensing and payment provisions; none specific to unlicensed kin found)",
+      "citation": "NMSA 1978, ch. 32A",
+      "effective_or_revision_date": "2023 compilation"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "The licensing rule gives placement preference to relatives and fictive kin regardless of citizenship or immigration status and says status shall not prevent licensure. A dedicated section covers kin without legal permanent residency: they may decline fingerprinting and use other ID (foreign passport, consular ID, non-REAL ID state ID) for background checks. The rule does not tell staff to ask for or document status as a condition of placement, but it does require staff to notify the regional Title IV-E specialist immediately on placing a child with such a caregiver and to notify the PSD Immigration Director once such a caregiver is licensed, so the agency records the status when it is known.",
+    "quote": "PSD and child placement agencies (CPAs) shall give placement preference to relatives and fictive kin as foster care providers, regardless of citizenship or immigration status.",
+    "citation": "8.26.4.11(A) NMAC; see also 8.26.4.8(G) and 8.26.4.21 NMAC",
+    "source_url": "https://www.srca.nm.gov/parts/title08/08.026.0004.html",
+    "notes": "8.26.4.8(G): 'Citizenship or immigration status shall not prevent eligibility for licensure.' 8.26.4.21(B)(4): 'PSD workers must notify their region's Title I-VE specialist immediately upon placement of a child with a non-U.S. citizen relative or fictive kin without legal permanent residency.' The initial relative assessment form itself was not found online, so I could not check whether it has a status question."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "A child may be placed with a relative or fictive kin the same day on a provisional license (60 days, one 30-day extension). The listed conditions are criminal, abuse/neglect and sex offender registry checks, a preliminary visual home inspection for safety, a preliminary assessment of ability to meet the child's needs, and a signed assurance agreement. No income, bedroom, square footage or capacity threshold is in that list. Full licensure (due within 60-90 days) does require 'income or resources necessary' to meet household expenses, with no dollar figure, plus the general home, sleeping and capacity standards.",
+    "quote": "Preliminary visual home inspection to assess the safety of the home.",
+    "citation": "8.26.4.11(C)(5) NMAC (provisional licensure conditions (1)-(8))",
+    "source_url": "https://www.srca.nm.gov/parts/title08/08.026.0004.html",
+    "notes": "8.26.4.8(B)(6), an eligibility item for all licence applicants: 'Applicants must have income or resources necessary to make timely payments for shelter, food, utility costs, clothing and other household expenses prior to the addition of a foster child'. It is not among the provisional licence conditions, but if read as applying at application it would make this 'disclosure_only_no_threshold'. Health documentation rules say they 'shall not prevent placement of a relative or fictive kin if efforts are made to obtain documentation or appointments'. The initial relative assessment form was not read."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Level 1 family foster home (relative, non-relative, fictive kin), per CYFD rate sheet posted March 2026: $20.91/day ages 0-5 ($627.30 per 30 days); $22.06/day ages 6-12 ($661.80); $22.95/day ages 13-17 ($688.50). Level 2: $27.09 / $28.21 / $29.08 per day.",
+    "what_if_kin_cannot_be_licensed": "If not fully licensed within the initial 60 days, a staffing decides whether the child is removed; removal 'may be appropriate unless' the court orders direct placement, the applicant gets custody from the court, or the regional manager grants up to 60 more days. The rule does not say what, if anything, is paid to a relative who keeps the child without a licence.",
+    "detail": "New Mexico does not place custody children with wholly unlicensed kin under this rule; it issues a provisional licence at the time of emergency placement. The rules say resource families (persons licensed by CYFD) are reimbursed for a child in PSD custody placed in their home, and the rate sheet has one rate for relative, non-relative and fictive kin homes. No text read creates a lower rate or a waiting period for provisional licence holders. However, no text read says in so many words that payment begins on the provisional licence date.",
+    "quote": "Resource families shall receive reimbursement for the care and support of a child in PSD custody placed in their home.",
+    "citation": "8.26.2.16(A) NMAC; 8.26.4.9(A) NMAC (provisional license is 'a license issued by PSD to a relative or fictive kin ... at the time of an emergency placement')",
+    "source_url": "https://www.srca.nm.gov/parts/title08/08.026.0002.html",
+    "notes": "This status rests on reading three texts together (provisional licence is a licence; licensed resource families are reimbursed; one rate table for relative and non-relative homes), not on an explicit statement. The CYFD rate sheet describes maintenance as reimbursement 'to licensed foster care placements'. CYFD internal procedures (PR 8.26.2 / PR 8.26.4) that would settle the start date were not found online."
+  },
+  "recent_or_pending_changes": "The compiled 8.26.4 NMAC on the State Records Center site is still the 2/11/2020 version; I found no later amendment or separate kin-specific licensing rule there. The CYFD rate handout was reposted March 2026. I did not review 2025-2026 legislation or the Kevin S. settlement materials.",
+  "confidence": "medium",
+  "open_questions": "Explicit confirmation that maintenance is paid from the provisional licence date and at the full rate (CYFD procedures PR 8.26.2/8.26.4 or payment policy). Content of the initial relative/fictive kin assessment form. What is paid if the provisional licence lapses and the child stays by court order.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2016-10-01; agency GAP total computable $3,064,102, FFP $2,196,333; IV-E GAP caseload 394.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

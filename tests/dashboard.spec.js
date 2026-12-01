@@ -5,6 +5,7 @@ const dashboards = [
   "/dashboards/definitions-of-relative-in-kin-licensing/",
   "/dashboards/who-qualifies-for-prevention-services/",
   "/dashboards/background-checks-for-kin-caregivers/",
+  "/dashboards/supporting-kin-from-day-one/",
 ];
 
 for (const url of dashboards) {

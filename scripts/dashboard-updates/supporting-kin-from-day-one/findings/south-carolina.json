@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "South Carolina",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "what": "S.C. Children's Code, Chapter 7 (official legislature copy): kinship foster care program, relative placement, right to be licensed, foster home capacity",
+      "citation": "S.C. Code §§ 63-7-650, 63-7-730, 63-7-735, 63-7-2320, 63-7-2330, 63-7-2400",
+      "effective_or_revision_date": "§ 63-7-2320 and § 63-7-2400 as amended by 2026 Act No. 99 (S.415), eff. 2026-02-27"
+    },
+    {
+      "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/415.htm",
+      "what": "Enacted text of S.415 (2026 Act No. 99), which rewrote § 63-7-2320(D) and (F)",
+      "citation": "2026 Act No. 99, Sections 3-5",
+      "effective_or_revision_date": "2026-02-27"
+    },
+    {
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "what": "S.C. Code of Regulations, Chapter 114 (official legislature copy): kin-specific licensing standards and general foster home licensing rule",
+      "citation": "S.C. Code Regs. 114-551 (added SCSR 49-5 Doc. No. 5296) and 114-550",
+      "effective_or_revision_date": "114-551: 2025-05-23 (see 'Delayed Effect' clause); 114-550: last amended 2023-05-26"
+    },
+    {
+      "url": "https://dss.sc.gov/media/xjbf1fb4/kc_booklet_031120.pdf",
+      "what": "SCDSS Kinship Care booklet (older handbook; starting address)",
+      "citation": "DSS Booklet, 'Should I Become a Licensed Kinship Foster Parent?' and 'Financial Support'",
+      "effective_or_revision_date": "2020-03-11"
+    },
+    {
+      "url": "https://dss.sc.gov/child-well-being/kinship-care/getting-licensed/",
+      "what": "SCDSS kinship care web pages: Getting Licensed, Getting Help, FAQs",
+      "citation": "SCDSS Kinship Care web pages",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://dss.sc.gov/media/wlrfluss/kinshipfostercarebrochure_digital-37145.pdf",
+      "what": "SCDSS brochure 'Becoming a licensed Kinship Foster Parent for your kin'",
+      "citation": "DSS Brochure 37145",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The kin-specific rule lists everything required for a provisional license and emergency placement (age 18+, child in DSS custody, written attestation of no criminal or abuse history and consent to record checks, visual home inspection, preliminary assessment) and for full kin licensure. None of it asks about citizenship or immigration status. The only identity requirement is proof of identity, which can be met with documents that do not show status (school ID, health benefits card, wage stub, birth certificate). The emergency attestation form itself was not located.",
+    "quote": "Kinship foster parents and kinship adoptive parents must present verification of identity by an acceptable method, including, but not limited to, a driver’s license, United States passport, state-issued identification card, school issued identification card, health benefits identification card, voter registration card, wage stub, or birth certificate.",
+    "citation": "S.C. Code Regs. 114-551(H)(2)(b); see also 114-551(F)(1)",
+    "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+    "notes": "No mention of citizenship, immigration or lawful presence in 114-550 or 114-551 (the only 'Citizenship and Alienage' rule in Chapter 114 is for TANF-type assistance, 114-1130 area, not foster placement). The statute bars denial based on national origin (§ 63-7-2320(D)(3)(c)). Fingerprint checks are required of adult household members; no text read says a Social Security number is required. SCDSS's current internal policy manual chapters and the DSS forms used at emergency placement were not found online, so this rests on the regulation and statute."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "Emergency placement with a provisional kin license requires only a safety-focused visual inspection and a preliminary assessment that the kin can meet the child's needs; there is no income, bedroom or square-footage test. For full kin licensure the rule requires 'adequate resources to maintain the household' with no dollar threshold and counts benefits and non-monetary help; DSS's brochure says applicants must report household income and expenses. Sleeping-space rules are deliberately loose (non-bedrooms, sofas, air mattresses allowed). Any non-safety standard can be waived for kin. The statutory capacity cap (5 foster children / 8 children total) matches or is looser than the federal model and has sibling and court exceptions.",
+    "quote": "Kinship foster parents and adoptive parents must have adequate resources to maintain the household, for example, earned or unearned income, non-monetary assistance, or benefits.",
+    "citation": "S.C. Code Regs. 114-551(H)(2)(c); see also 114-551(F)(1)(e)-(f), (I)(2)(c) and (g), (D)(4); S.C. Code § 63-7-2400(A)",
+    "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+    "notes": "114-551(I)(2)(g): 'It is permissible to utilize rooms, other than bedrooms, as sleeping spaces; however, any room occupied by a child must have a window that is large enough for egress, permanently affixed walls, and flooring that is acceptable as living space'. By contrast the general (non-kin) rule 114-550 requires 'verifiable income or resources to make timely payments for shelter...' and, on its face (114-550(V)(1)), says kin must be licensed under the same requirements as nonrelatives subject to waiver; 114-551 (2025) and the 2026 statute now let DSS apply different standards to kin. Caveat: 114-551(K) says the kin rule 'takes effect upon receipt of kinship foster program funding'; I found no official statement of whether that condition has been met."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Statute: 'the full foster care rate'. Current dollar board rates were not found in the documents read.",
+    "what_if_kin_cannot_be_licensed": "Kin who do not start licensing, or who cannot be licensed, can still have the child placed with them if it is in the child's best interest (§ 63-7-2320(F)(1), § 63-7-735) but the statutes warn they 'may be ineligible' for financial assistance; SCDSS materials point them to child-only TANF, SNAP and child support, or to legal custody/adoption. No state-funded payment for kin who remain unlicensed was found. A provisional license lasts no more than 90 days unless the State Director extends it for good cause.",
+    "detail": "This is not 'every kin caregiver, licensed or not': the full rate from placement applies to kin who are placed under a provisional kin license or who have begun the kin licensing process. Since 2026 Act No. 99 the statute gives kin with whom a child has been placed and who have begun licensure the same legal status and access to payments as a licensed kinship foster parent. The 2025 kin regulation says a provisionally licensed kinship foster parent (the status given at emergency placement) receives the same benefits, including financial support, as a licensed one. Kin who decline or never begin licensure get no foster care payment.",
+    "quote": "During the licensure process, a relative or fictive kin with whom a child has been placed pursuant to item (1) and who has begun the kinship licensure process shall have the same legal status and access to services as a licensed kinship foster care provider including, but not limited to, the availability of payments and other services.",
+    "citation": "S.C. Code § 63-7-2320(F)(2) (as amended by 2026 Act No. 99, § 3, eff. Feb. 27, 2026); S.C. Code Regs. 114-551(F)(2) and (C)(13)",
+    "source_url": "https://www.scstatehouse.gov/code/t63c007.php",
+    "notes": "114-551(F)(2): 'During the period of provisional licensure, a provisionally licensed kinship foster parent shall receive the same benefits and services received by a licensed kinship foster parent, including financial support and other supportive services.' Older general rule 114-550(E)(4) says only that 'SCDSS shall provide a monthly stipend to kin during the period of provisional licensure' without saying it equals the board rate. SCDSS's public web pages and 2020 booklet have not been updated and still say board payments go to licensed kinship caregivers. Neither statute nor rule says in so many words that payment runs from the placement date; the provisional license is issued at emergency placement, which is why this is read as 'from placement'. Whether DSS in practice pays from day one, and whether the provisional/in-process payment equals the full board rate in DSS's payment system, could not be confirmed from agency policy. If a reader treats provisionally licensed kin as 'licensed', South Carolina would instead be 'no_foster_payment_until_licensed' for kin outside the licensing track."
+  },
+  "recent_or_pending_changes": "2026 Act No. 99 (S.415), signed and effective Feb. 27, 2026: lets DSS license relatives and fictive kin under standards different from unrelated applicants, rewrites § 63-7-2320(F) so that kin who have begun licensure have the same status and access to payments as licensed kinship foster parents, and exempts kinship placements from the therapeutic-placement cap in § 63-7-2400. Regulation 114-551 (kin-specific foster home standards, Doc. No. 5296) was added effective May 23, 2025 but states it 'takes effect upon receipt of kinship foster program funding'.",
+  "confidence": "medium",
+  "open_questions": "1) Has the funding condition in Reg. 114-551(K) been met, i.e. is the kin-specific rule actually operating? 2) Current SCDSS policy manual text and payment procedure for provisionally licensed / in-process kin (start date, rate, any stipend that differs from the board rate) were not found; SCDSS public pages still describe payment as for licensed kin only. 3) Current board rate table not located. 4) The DSS attestation/assessment forms used at emergency kin placement were not located, so 'not asked' on immigration status rests on the regulation, not the forms.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: full plan approval (footnote 4), effective 4/1/20 & 8/1/24; total KNP claims $124,388 total computable, $62,194 FFP.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2023-07-01; agency GAP total computable $287,889, FFP $200,552; IV-E GAP caseload 15.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

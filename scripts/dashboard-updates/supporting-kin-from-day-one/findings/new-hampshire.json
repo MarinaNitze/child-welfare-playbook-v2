@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "New Hampshire",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+      "what": "NH Code of Administrative Rules, Chapter He-C 6400: Part He-C 6423 Foster Family Home Rate-Setting; Part He-C 6446 Foster Family Care Licensing Requirements; Part He-C 6447 Kinship Care Home Licensing Standards (ONLY through He-C 6447.04(b)(6); the rest of Part 6447 could not be read)",
+      "citation": "He-C 6423 (#12470, eff 1-30-18); He-C 6446 (#13056, eff 6-16-20); He-C 6447 (#14390, eff 9-24-25, expires 9-24-35)",
+      "effective_or_revision_date": "He-C 6447 eff. 2025-09-24"
+    },
+    {
+      "url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-25.htm",
+      "what": "RSA 170-E:25 definitions (kinship care home, kin, related)",
+      "citation": "RSA 170-E:25, II(g), VIII, XII",
+      "effective_or_revision_date": "last amended 2023, 209:4, eff. Oct. 3, 2023"
+    },
+    {
+      "url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-26.htm",
+      "what": "RSA 170-E:26 exemptions from licensing",
+      "citation": "RSA 170-E:26",
+      "effective_or_revision_date": "1990, 257:8, eff. Jan. 1, 1991"
+    },
+    {
+      "url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-27.htm",
+      "what": "RSA 170-E:27 license required",
+      "citation": "RSA 170-E:27",
+      "effective_or_revision_date": "amended 2026, 326:5, eff. Sept. 13, 2026"
+    },
+    {
+      "url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-31.htm",
+      "what": "RSA 170-E:31 issuance of licenses and permits",
+      "citation": "RSA 170-E:31",
+      "effective_or_revision_date": "amended 2024, 41:4, 5, eff. July 1, 2024"
+    },
+    {
+      "url": "https://gc.nh.gov/rules/state_agencies/he-c6300.html",
+      "what": "Chapter He-C 6300 (only Part He-C 6339 was visible; nothing on kin payments)",
+      "citation": "He-C 6339",
+      "effective_or_revision_date": "eff 3-18-17"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "unknown",
+    "detail": "The DCYF policy manual and placement forms (dhhs.nh.gov) could not be read. In the part of the kinship care home rule that was readable, the applicant eligibility list requires state residency and does not mention citizenship or immigration status, and allows application regardless of national origin; the rest of the rule (application contents, required documents) could not be read.",
+    "quote": "",
+    "citation": "He-C 6447.04(a), (b)(1) (partial read)",
+    "source_url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+    "notes": "Readable text of He-C 6447.04(b)(1): 'Be a legal resident of the state of New Hampshire;'. It is not clear whether 'legal resident' is read as state domicile only or as implying lawful presence. He-C 6447.04(a) lets 'Any person, regardless of race, sex, religion, ethnicity, marital status, sexual orientation, national origin, or physical or mental disability' apply. These apply to a kinship care home permit or license, not necessarily to the moment of placement."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "unknown",
+    "detail": "Could not read the DCYF relative placement policy (SOP 1600.3 / policy 1515 on dhhs.nh.gov refused the request). The kinship care home rule adopted September 2025 requires an applicant for a kinship permit or license to have the means to pay household expenses before a child is added, with no dollar threshold in the text read. Statute caps a kinship care home at 6 children (with a sibling exception), which matches the federal limit. Whether these apply before a same-day placement, and what physical-space standards Part 6447 sets, could not be read.",
+    "quote": "",
+    "citation": "He-C 6447.04(b)(5); RSA 170-E:25, II(g) (partial read)",
+    "source_url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+    "notes": "Readable text of He-C 6447.04(b)(5): 'Have the means and supports to make timely payments for shelter, food, utility costs, clothing, and other household expenses prior to the addition of a child in care;'. He-C 6447.03(w) defines a permit as 'a temporary authorization to operate a kinship care home for a period not to exceed 6 months when temporarily unable to conform to the qualification for a license'. For comparison the general foster rule He-C 6446.04(b)(3) has a similar sufficient-income clause and He-C 6446.09 has bedroom rules (separate bedroom from adults for children over one year; separate from opposite gender over age 5). If the permit/license requirement is confirmed to apply at placement, this would be 'disclosure_only_no_threshold' or stricter."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "unknown",
+    "amounts_or_rates": "Published foster family home daily rates in rule (He-C 6423.04, eff. 1-30-18, likely superseded by the DCYF rate table that could not be read): general care $16.59 (0-5), $18.00 (6-11), $21.41 (12-21); clothing $1.11 per child per day.",
+    "what_if_kin_cannot_be_licensed": "Not determined.",
+    "detail": "The only payment text readable was the rate-setting rule, which applies to foster family homes licensed under He-C 6446 and certified under He-C 6347 and says nothing about relatives, kinship care homes, or unlicensed caregivers. DCYF payment policies (e.g. policy 2672) are on dhhs.nh.gov and could not be read.",
+    "quote": "",
+    "citation": "He-C 6423.02 (applicability)",
+    "source_url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+    "notes": "He-C 6423.02 applies the rates to homes 'licensed pursuant to He-C 6446 and certified pursuant to He-C 6347 in which children are placed by DHHS'. That rule predates the 2025 kinship care home rule (He-C 6447), so it does not show whether kinship permit holders or unlicensed relatives are paid."
+  },
+  "recent_or_pending_changes": "Kinship care homes were added to RSA 170-E in 2022 (ch. 272) and amended 2023 (ch. 209) and 2024 (ch. 41, child-specific kinship licences listed in RSA 170-E:33). A new rule, Part He-C 6447 Kinship Care Home Licensing Standards, took effect 9-24-25 and creates a child-specific kinship care home permit (up to 6 months) and license. A web search result (not verified on an official page) lists 2026 SB 608, 'relative to family caregiver support in certain programs and child care support for kinship caregivers', as signed (Chapter 109).",
+  "confidence": "low",
+  "open_questions": "Everything that sits in DCYF policy: what is required before a same-day placement with a relative; whether unlicensed relatives or kinship permit holders receive board and care payments and from what date; what forms ask. Access notes: dhhs.nh.gov returned HTTP 403 to the request and was not pursued further. gc.nh.gov (statutes and rules) returned an empty reply to curl and a 'Web Page Blocked' 403 to a headless browser from this machine, so I stopped using those; the text above was read only through the WebFetch tool, which returned the rules page truncated at He-C 6447.04(b)(6) and returns short excerpts, so the excerpts in notes should be re-verified against the official page and are deliberately not placed in the quote fields. Needed: full He-C 6447 (especially permit issuance and physical environment sections), He-C 6347, DCYF SOP 1600.3, policy 1515, policy 2672 and the current rate table.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

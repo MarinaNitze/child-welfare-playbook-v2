@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "South Dakota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://sdlegislature.gov/Statutes/26-7A-19",
+      "what": "Relative / kin placement preference statute (read through the legislature site's own data feed, https://sdlegislature.gov/api/Statutes/Statute/26-7A-19, because the page needs JavaScript)",
+      "citation": "SDCL 26-7A-19, 26-7A-19.1",
+      "effective_or_revision_date": "last amended SL 2018, ch 165"
+    },
+    {
+      "url": "https://rules.sd.gov/Uploads/861_AdoptedRules.pdf",
+      "what": "Adopted rules creating a separate kinship foster home license (new chapter ARSD 67:42:18) and kinship adoption rules",
+      "citation": "ARSD ch. 67:42:18 (67:42:18:01 to 67:42:18:35)",
+      "effective_or_revision_date": "rules.sd.gov lists 'Rule Effective 06/01/2025' (DSS's APSR says June 2, 2025)"
+    },
+    {
+      "url": "https://rules.sd.gov/Uploads/884_AdoptedRules.pdf",
+      "what": "Adopted TANF budgeting rules repealing the 'agency placed' payment standard (which had paid the basic family foster care rate through TANF) and cutting TANF standards 10%",
+      "citation": "ARSD 67:10:05:04 (repealed), 67:10:05:05, 67:10:05:06 (repealed)",
+      "effective_or_revision_date": "2025-08-04"
+    },
+    {
+      "url": "https://rules.sd.gov/Uploads/884_FiscalNote.pdf",
+      "what": "DSS rule change summary / fiscal note for the TANF change",
+      "citation": "DSS Rule Change Summary, ARSD Art. 67:10",
+      "effective_or_revision_date": "2025"
+    },
+    {
+      "url": "https://dss.sd.gov/docs/childprotection/2026.pdf",
+      "what": "DSS Division of Child Protection Services, Annual Progress and Services Report 2026 (describes kinship licensing, TANF for relative caregivers, unlicensed kinship placements)",
+      "citation": "SD APSR 2026, 'Relative Engagement and Support' and 'Coordination of CFSP Services with Other Federal Programs'",
+      "effective_or_revision_date": "State Fiscal Year 2026 (submitted 2025)"
+    },
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/ADOPFOSTER/Foster_Care_Handbook.pdf",
+      "what": "DSS Foster Parent Handbook (searched for kinship / relative / TANF / payment terms)",
+      "citation": "SD Foster Parent Handbook, 'Relative/Kinship'",
+      "effective_or_revision_date": "updated 09/2025"
+    },
+    {
+      "url": "https://dss.sd.gov/childprotection/placement.aspx",
+      "what": "DSS web page 'Kinship Placement'",
+      "citation": "DSS Child Protection, Placement Resources page",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "unknown",
+    "detail": "The statute only says the relative must be 'determined by the department to be qualified'. The standards DSS uses to qualify an unlicensed relative (the CPS procedures manual and the contracted kinship home study format) are not published, so I could not read what they ask. The published kinship licensing rule (ARSD ch. 67:42:18), which applies only if the kin chooses to be licensed, contains no citizenship or immigration requirement.",
+    "quote": "",
+    "citation": "SDCL 26-7A-19; ARSD ch. 67:42:18",
+    "source_url": "https://rules.sd.gov/Uploads/861_AdoptedRules.pdf",
+    "notes": "Tried: SD Legislature statutes (26-7A, 26-6), rules.sd.gov adopted rules, DSS kinship/placement web page, Foster Parent Handbook, APSR 2026, web searches for the CPS policy manual and kinship home study forms. The kinship license rule requires that the applicant 'resides in a stand-alone dwelling or a unit in a multiple-unit dwelling ... in this state' (67:42:18:09(1)) - state residence, not immigration status. No term such as citizen, immigration or Social Security number appears in the adopted kinship rules."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "unknown",
+    "detail": "The governing placement standard for unlicensed kin (CPS policy and kinship home study) is not public. What is public is the optional kinship license rule: it has a general resources requirement with no dollar threshold, no square-footage or bedroom-count rule (the agency approves a 'sleep space plan'), and no fixed capacity number (DSS says the number of children 'will be assessed individually').",
+    "quote": "",
+    "citation": "ARSD 67:42:18:09(2), 67:42:18:21, 67:42:18:27 (licensing only)",
+    "source_url": "https://rules.sd.gov/Uploads/861_AdoptedRules.pdf",
+    "notes": "Licensing rule text (applies to kin seeking a license, not shown to apply to unlicensed placement): 'The applicant has the resources necessary to meet the needs of the family and to support, care for, and educate a kinship child' (67:42:18:09(2)); 'A kinship foster home must have sufficient sleeping space to comfortably accommodate a kinship child in care as well as the kinship foster parent's family' (67:42:18:27). The APSR confirms children in DSS custody are placed in 'unlicensed kinship care' placements, so licensure is not a condition of placement."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Unlicensed relative: TANF child-only standard under ARSD 67:10:05:05 as amended Aug. 4, 2025 - $389/month for 1 child, $456 for 2, $523 for 3, $589 for 4 (reduced 10% from $432/$507/$581/$654). Licensed kinship home: same foster care maintenance payment rate as a licensed non-relative foster home (dollar rates not found in documents read).",
+    "what_if_kin_cannot_be_licensed": "Kin who do not or cannot get the kinship license receive no foster care maintenance payment; a relative within the TANF degree of relationship can apply for child-only TANF, now at the ordinary non-parent standard. Fictive kin who are not within the TANF relationship degrees have no payment source identified in the documents read.",
+    "detail": "Foster care maintenance payments go only to licensed kinship homes (a separate, lighter kinship license has existed since June 2025). Until August 2025 a relative caring for a child placed by DSS under court order ('agency placed') was paid through TANF at the department's basic family foster care rate for the first child; that rule was repealed effective Aug. 4, 2025, so unlicensed kin now get only the ordinary child-only TANF standard.",
+    "quote": "Children who are ‘agency placed’ may still receive TANF if they choose not to be licensed for kinship foster care pursuant to ARSD chapter 67:42:18. If these rules are adopted, the ‘agency placed’ children will now have the same TANF payment standard as other children who are not with parents but are not agency placed.",
+    "citation": "DSS Rule Change Summary for ARSD 67:10:05:04 (repeal), rules.sd.gov rule set 884, effective 08/04/2025; see also SD APSR 2026",
+    "source_url": "https://rules.sd.gov/Uploads/884_FiscalNote.pdf",
+    "notes": "APSR 2026: 'South Dakota’s State Title IV-E plan was amended to ensure licensed kinship families are reimbursed at the same Foster Care Maintenance Payment (FCMP) rate as a licensed non-relative foster home would receive for the same placement.' and the new standards 'provide kinship caregivers with the same level of financial support as non-relative foster families once licensed.' Repealed text of 67:10:05:04 read: 'The payment standard for an assistance unit which contains a child or children placed by the department ... under a court order ... is the department's basic family foster care rate. The department shall pay this rate for the first child in care ... the department shall pay $53 for each additional child in care.' No text found on whether a kinship license payment is back-dated to the placement date."
+  },
+  "recent_or_pending_changes": "Two 2025 changes: (1) New ARSD chapter 67:42:18 created a kin-specific foster home license (effective June 1-2, 2025): minimum age 19, no physical exam, no 30-hour pre-service training, individually assessed capacity and sleeping arrangements; licensed kin are paid the same foster care rate as non-relative homes. (2) ARSD 67:10:05:04 and :06 repealed effective Aug. 4, 2025, ending the higher 'agency placed' TANF payment (basic foster care rate) for unlicensed relatives, and TANF standards were cut 10%.",
+  "confidence": "medium",
+  "open_questions": "1) DSS's CPS procedures manual and the kinship home study / emergency placement forms are not public, so what is asked of an unlicensed relative at placement (status, income, space) is unknown. 2) Whether kinship foster payments start at placement, at application, or only on the license date is not stated. 3) Current foster care maintenance rate table not located. 4) The official compiled text of ARSD 67:42:18 on sdlegislature.gov needs JavaScript; I relied on the adopted-rules PDF on rules.sd.gov (marked-up adoption copy).",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-01-01; agency GAP total computable $166,508, FFP $88,365; IV-E GAP caseload 22.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

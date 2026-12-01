@@ -1,0 +1,116 @@
+{
+  "jurisdiction": "Tennessee",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "what": "DCS policy on placing children in custody with relatives/kin and approving the home (current official copy; DCS policies have moved from files.dcs.tn.gov to PowerDMS)",
+      "citation": "DCS Administrative Policies and Procedures 16.20, Custodial Relative/Kinship Foster Home Approval",
+      "effective_or_revision_date": "2026-02-09 (supersedes 03/07/2024)"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2363397",
+      "what": "Protocol supplementing policy 16.20: placement assessment, background checks, home approval, what the worker tells kin about payment",
+      "citation": "DCS Protocol for Statewide Custodial Relative/Kinship Placement",
+      "effective_or_revision_date": "2026-02-09"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2072421",
+      "what": "Home study form used for relative/kin placements",
+      "citation": "DCS form CS-4254, Relative/Kinship Home Study",
+      "effective_or_revision_date": "rev. 7/25"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2104686",
+      "what": "Manual for completing the relative/kinship home study",
+      "citation": "DCS, Documentation of the Relative/Kinship Home Study",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099504",
+      "what": "DCS board rate policy, including the 'expedited' rate",
+      "citation": "DCS Policy 16.29, Foster Home Board Rates, § B.2-3",
+      "effective_or_revision_date": "2024-05-13"
+    },
+    {
+      "url": "https://www.tn.gov/dcs/program-areas/foster-care/resources/board-payments/board-rates.html",
+      "what": "DCS web page with current board rates, including the kinship rate before approval",
+      "citation": "DCS Foster Care Board Rates (Effective 7/1/2026)",
+      "effective_or_revision_date": "2026-07-01 (page updated 2026-08-12)"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099505",
+      "what": "DCS policy for traditional (non-related) foster home approval, read for comparison",
+      "citation": "DCS Policy 16.4, Foster Home Selection and Approval, § A.1",
+      "effective_or_revision_date": "2024-04-11"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2072325",
+      "what": "Form signed when a kin home cannot be approved as a kinship foster home",
+      "citation": "DCS form CS-4224, Exception to be Approved as a Kinship Foster Home",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2104718",
+      "what": "Older protocol listing documents needed before an expedited placement (references form CS-0682)",
+      "citation": "DCS Protocol for Documentation of Expedited Placements",
+      "effective_or_revision_date": "2021-01-28"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2071724",
+      "what": "Older expedited placement assessment form (asks household income, 'Income Must Be Verified')",
+      "citation": "DCS form CS-0682, Expedited Placement Assessment Summary",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://publications.tnsosfiles.com/rules_all/2018/0250-07-14.20230315.pdf",
+      "what": "Relative Caregiver Program rules (starting address). Off-topic: this program is for children NOT in DCS custody",
+      "citation": "Tenn. Comp. R. & Regs. 0250-07-14",
+      "effective_or_revision_date": "2023-03-15"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The kin placement policy, its protocol and the Relative/Kinship Home Study form (CS-4254) do not ask for the caregiver's or household members' citizenship or immigration status. The citizenship / lawful permanent resident requirement appears only in the separate policy for traditional non-related foster parents (16.4), which states that it applies to traditional applicants and to kin who want to foster children they have no relationship with. No text was found that expressly exempts kin, so this is recorded as 'not asked' rather than 'exempt'.",
+    "quote": "This policy is applicable to traditional non-related applicants desiring to become a potential placement resource for children. Approved relative/kinship foster parents desiring to serve children with whom they do not already have a significant relationship must meet all requirements of this policy.",
+    "citation": "DCS Policy 16.4, Policy Statement (the citizenship rule is 16.4 § A.1.c); DCS Policy 16.20; Protocol for Statewide Custodial Relative/Kinship Placement § A; form CS-4254",
+    "source_url": "https://public.powerdms.com/TNDCS/documents/2099505",
+    "notes": "Social Security number: form CS-4254 has an 'SSN' field for the primary and secondary caregiver, each child in the home and each other adult; the kin home study checklist (CS-4305) says the TN Abuse Registry and database searches are run with the social security number. Nothing read says what happens if a kin caregiver has no SSN. The form also asks 'States resided last five years' (for registry checks) and the caregiver completes an IRS W-9 to be set up as a payee, which also needs a taxpayer ID number. Policy 16.4 § A.1.c for traditional applicants: 'A United States citizen or have been approved by the United States Citizen and Immigration Service as a Legal Permanent Resident'."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "The kin home study form asks each caregiver's employer and monthly income, but neither the form, the policy nor the protocol sets an income threshold. The home safety section says answers 'should not be used to automatically disqualify'. There is no square-footage or bedroom-count rule; the form tells workers to be flexible about bed or room sharing and about using rooms other than bedrooms. Kin in public housing must supply written confirmation from the Housing Authority before the home can be approved. The income documentation rule in policy 16.4 is written for traditional applicants.",
+    "quote": "Common space: Consider flexibility for those who have limited living space. Rooms other than bedrooms can be sleeping spaces. If using a common space for sleep, ensure the child has space for privacy.",
+    "citation": "DCS form CS-4254, Relative/Kinship Home Study (rev. 7/25), Caregiver Information and § B Home Safety Assessment; Documentation of the Relative/Kinship Home Study § A",
+    "source_url": "https://public.powerdms.com/TNDCS/documents/2072421",
+    "notes": "Form header for § B: 'The answers provided should not be used to automatically disqualify, but rather provide an opportunity to partner with the caregiver to resolve safety issues that may be a barrier to placement.' Home study manual: 'If residing in government housing, written confirmation from the Housing Authority must be provided to complete the home approval process to ensure the applicant’s eligibility for housing is not affected if allowed to foster.' An older form still posted (CS-0682, Expedited Placement Assessment Summary, tied to a 2021 protocol) asks household income with 'Income Must Be Verified' and 'Is the present household income adequate to meet the child(ren)’s needs?'; the 2026 protocol lists CS-4254, not CS-0682, so CS-0682 appears superseded for custodial kin placements. A separate guideline exists for foster homes exceeding five total children (not read in detail). Non-safety requirements can be waived for kin on form CS-0921-3."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Effective 7/1/2026: kinship foster care rate 'Prior to Approved Foster Home Status' $15.37/day; after approval the regular rate by age, $33.38/day (ages 0-11) and $38.27/day (ages 12+). Policy 16.29 (2024 text) still lists the expedited rate as $14.12/day.",
+    "what_if_kin_cannot_be_licensed": "The lower pre-approval rate continues 'until they are fully approved'; no time limit or back pay is stated. If the home cannot be approved because of a household member's background, form CS-4224 says the child will be moved if in foster care, or may stay only on a non-custodial basis, in which case the caregiver is 'solely responsible for the financial care' and 'will not be entitled to DCS foster care board payments' (referred to DHS benefits, child support or the Relative Caregiver Program).",
+    "detail": "Kin get a payment from the day of placement, but at a lower 'expedited' / pre-approval rate (less than half the regular rate) until the home is fully approved; then the regular rate, which is the same as for non-relative homes. Nothing read says the difference is paid retroactively.",
+    "quote": "Expedited State Board Rates: An expedited home receives a board payment reimbursement from DCS at the rate of $14.12 per day/per child until the expedited foster home is fully approved.",
+    "citation": "DCS Policy 16.29, Foster Home Board Rates § B.2.a; DCS Foster Care Board Rates web page (Effective 7/1/2026), 'Kinship Foster Care Board Rate'; Protocol for Statewide Custodial Relative/Kinship Placement § C.4, § D.1.a",
+    "source_url": "https://public.powerdms.com/TNDCS/documents/2099504",
+    "notes": "Rates web page: 'Kinship Foster Care Board Rate (Families receive this rate until they are fully approved.) Prior to Approved Foster Home Status $15.37/day; After Approved Foster Home Status: Based on the age referenced above.' 2026 protocol § D.1.a: 'The relative/kinship caregiver receives a board rate reimbursement as outlined in DCS policy 16.29, Foster Home Board Rates once approved. Relative/kinship caregivers who require out of state background checks will receive the expedited rate until all approval requirements met.' and § C.4: 'Homes should be entered as “expedited” until all criminal checks are completed ... and approval requirements are met.' Read together, the 2026 kin approval process is short (home study plus background checks; fingerprints within 15 days), so the lower-rate period may now be brief for most kin, but the lower rate still applies from placement until full approval. Policy 16.29 § B.3 requires rates for approved relative/kinship homes to be 'equivalent to what would be provided to a non-relative approved foster home for the same child'."
+  },
+  "recent_or_pending_changes": "Policy 16.20 and its protocol were reissued effective 02/09/2026 (superseding 03/07/2024); the 2024 version adopted kin-specific approval standards after Tennessee's amended title IV-E plan under the 2023 federal kin licensing rule. The pre-approval kinship rate rose from $14.12 to $15.37/day and regular rates to $33.38/$38.27 effective 7/1/2026; policy 16.29 has not been updated to show the new figures. DCS policies moved from files.dcs.tn.gov (now returning 'not found') to public.powerdms.com/TNDCS.",
+  "confidence": "high",
+  "open_questions": "1) What DCS does when a kin caregiver or household member has no Social Security number (form has SSN fields; W-9 needed for payment). 2) Whether any back payment of the rate difference is made once the home is fully approved (no text found). 3) How long kin typically stay at the pre-approval rate under the 2026 protocol.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-04-01; agency GAP total computable $17,001,269, FFP $11,018,460; IV-E GAP caseload 1550.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

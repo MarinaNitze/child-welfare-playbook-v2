@@ -1,0 +1,128 @@
+{
+  "jurisdiction": "Washington",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dcyf.wa.gov/child-welfare-division-policies-and-procedures/4527-placing-and-supporting-unlicensed-relatives-and",
+      "what": "DCYF Policy 4527, Placing with and Supporting Unlicensed Relatives and Suitable Persons",
+      "citation": "DCYF CW Policy 4527",
+      "effective_or_revision_date": "July 1, 2024"
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-01-applying-licensed-or-unlicensed-kinship-caregiver",
+      "what": "Licensing Division Policy 3.15.01, Applying as a Licensed or Unlicensed Kinship Caregiver",
+      "citation": "DCYF LD Policy 3.15.01",
+      "effective_or_revision_date": "July 1, 2025"
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-20-initial-kinship-and-provisional-expedited-licenses",
+      "what": "LD Policy 3.15.20, Initial, Kinship, and Provisional Expedited Licenses",
+      "citation": "DCYF LD Policy 3.15.20",
+      "effective_or_revision_date": "July 1, 2025"
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-10-completing-kinship-home-studies",
+      "what": "LD Policy 3.15.10, Completing Kinship Home Studies",
+      "citation": "DCYF LD Policy 3.15.10",
+      "effective_or_revision_date": "July 1, 2025"
+    },
+    {
+      "url": "https://dcyf.wa.gov/child-welfare-division-policies-and-procedures/4265-caregiver-support-level-and-foster-care-rate",
+      "what": "Policy 4265, Caregiver Support Level and Foster Care Rate Assessment Determination",
+      "citation": "DCYF CW Policy 4265",
+      "effective_or_revision_date": "July 1, 2024"
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-20-01-applying-foster-parent-or-unlicensed-caregiver",
+      "what": "LD Policy 3.20.01, Applying as a Foster Parent (starting address; now covers non-kin foster applicants only)",
+      "citation": "DCYF LD Policy 3.20.01",
+      "effective_or_revision_date": "July 1, 2025"
+    },
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "what": "Chapter 110-149 WAC, kinship licensing rules (incl. initial licenses, sleeping arrangements, financial support)",
+      "citation": "WAC 110-149-0070, -0160, -0320, -0330",
+      "effective_or_revision_date": "WSR 25-12-071, effective 6/30/2025"
+    },
+    {
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.120",
+      "what": "RCW initial licenses; also read RCW 74.15.125 (child-specific licenses), 74.15.127, 26.44.240 (emergency placement background check)",
+      "citation": "RCW 74.15.120; 74.15.125; 26.44.240",
+      "effective_or_revision_date": "current on leg.wa.gov 12/1/2026"
+    },
+    {
+      "url": "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/becoming-kinship-caregiver/placement-requirements",
+      "what": "DCYF web page 'Requirements to Care for a Child or Youth' (placement requirements; initial license)",
+      "citation": "",
+      "effective_or_revision_date": "accessed 12/1/2026"
+    },
+    {
+      "url": "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/roles-responsibilities/payments",
+      "what": "DCYF kinship payments pages (unlicensed caregivers: TANF; licensed: foster care payments) and 'Caregiver Payment Levels' page",
+      "citation": "",
+      "effective_or_revision_date": "accessed 12/1/2026; levels updated January 2024"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/forms/15-280.pdf",
+      "what": "Unlicensed Caregiver Placement Checklist DCYF 15-280; also Placement Agreement 15-281 and Home Inspection Checklist (Kinship) 10-453",
+      "citation": "DCYF 15-280 (06/2023)",
+      "effective_or_revision_date": "06/2023"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/pubs/CWP_0074.pdf",
+      "what": "Kinship Care: Relatives and Suitable Others (caregiver guide)",
+      "citation": "DCYF Publication CWP_0074 (01-2025)",
+      "effective_or_revision_date": "01-2025 (file modified Nov 2026)"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/pubs/CWP_0115.pdf",
+      "what": "Initial License Q & A",
+      "citation": "DCYF Publication CWP_0115",
+      "effective_or_revision_date": "not dated in text read"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Placement with an unlicensed relative or suitable person requires name/date-of-birth background checks (then fingerprints) for household members 16+, a child abuse history review, and a walkthrough using the kinship Home Inspection Checklist. The Unlicensed Caregiver Placement Checklist, Placement Agreement, kinship inspection checklist, Policy 4527 and chapter 110-149 WAC do not ask for or mention the caregiver's citizenship or immigration status.",
+    "quote": "Call Background Check Unit (BCU) for required background checks per policy 6800 Background Checks on all persons 16 or older living in the home. (All placements)",
+    "citation": "Unlicensed Caregiver Placement Checklist, DCYF 15-280 (06/2023), 'Prior to Placement'",
+    "source_url": "https://www.dcyf.wa.gov/sites/default/files/forms/15-280.pdf",
+    "notes": "DCYF 15-280 collects each household member's Social Security number, date of birth, race and gender for the background check unit; that is not a status question. DCYF's kinship publications carry the agency nondiscrimination statement: 'DCYF does not discriminate and provides equal access to its programs and services for all persons without regard to race, color, gender, religion, creed, marital status, national origin, citizenship or immigration status...' (CWP_0074). That is general boilerplate, not a kin-placement rule, so I did not code it as an express exemption. The internal procedures behind Policy 4527 sit on the DCYF intranet and were not readable."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Nothing conditions placement on income, bedroom count, square footage or a capacity cap. The pre-placement step is a walkthrough for major safety hazards, and the caseworker is told to identify and address immediate needs 'that could be barriers to placement'. Even the kinship license (WAC 110-149, effective 6/30/2025) has no income test and only requires that children over 12 months have 'their own safe sleeping space with bedding' unless the caseworker approves otherwise.",
+    "quote": "Get a walkthrough of your home. DCYF will check your home for major safety hazards.",
+    "citation": "DCYF 'Requirements to Care for a Child or Youth' web page; DCYF 15-280; WAC 110-149-0160",
+    "source_url": "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/becoming-kinship-caregiver/placement-requirements",
+    "notes": "All kin, licensed or not, must still complete a kinship home study after placement; a denied unlicensed home study carries no hearing right (Policy 3.15.10). I did not read the home study application questions inside the WA CAP portal."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Level 1 (basic) monthly: $722 (age 0-5), $846 (6-11), $860 (12+). Initial license pays the basic rate; a fully licensed kinship home gets Level 2 ($1,202.50 for a youth 12+ with no identified needs) and Levels 3-7 up to $2,951 (levels set January 2024).",
+    "what_if_kin_cannot_be_licensed": "Licensing is optional and the child is not moved for lack of a license. A caregiver who stays unlicensed (or fails licensing) gets no foster care maintenance payment and is pointed to the Non-Needy Relative (child-only) TANF grant through DSHS, plus mileage/transportation and limited property-damage reimbursement.",
+    "detail": "An unlicensed kin caregiver receives no foster care maintenance payment. Kin may accept an optional 90-day 'initial license', offered roughly two weeks after placement once household background checks are conditionally approved; it pays basic (Level 1) foster care maintenance while the home study is done. DCYF says the first check takes about 45 days (45-90 in the guide) and tells caregivers to use TANF in the meantime. If the full kinship license is not issued by day 90, payments stop and resume when it is issued. None of the texts say the initial-license payment reaches back to the placement date.",
+    "quote": "(i) To caregivers prior to their completed home study to receive basic foster care maintenance payments to assist in the care of specific children or youth; and (ii) For a maximum of 90 calendar days. If the kinship license is not approved by the 90th day, the caregiver's foster care maintenance payments will be discontinued and resume when the three-year kinship license is approved;",
+    "citation": "WAC 110-149-0320(1)(a); DCYF LD Policy 3.15.01; RCW 74.15.120",
+    "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0320",
+    "notes": "Policy 3.15.01 tells licensors to inform kin they may apply 'For an unlicensed home study which does not provide foster care maintenance payments.' Policy 3.20.01: 'Foster parents receiving foster care maintenance payments are licensed.'"
+  },
+  "recent_or_pending_changes": "A separate kinship licensing chapter, WAC 110-149, and a new set of Licensing Division kinship policies (3.15.01-3.15.120) took effect June 30 / July 1, 2025, replacing the older child-specific license approach. Policy 4527's older address now returns 404; the policy is now titled 'Placing with and Supporting Unlicensed Relatives and Suitable Persons' (rev. July 1, 2024). The WAC 110-16-0005 starting address is a child care subsidy rule and is not relevant.",
+  "confidence": "high",
+  "open_questions": "Whether initial-license payments are computed from the placement date or from the date the initial license is approved (texts say only that caregivers 'can claim foster care payments' once it is issued).",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: listed only with the temporary 4/1/2020 plan (expired 9/30/2021) and $0 FY 2025 claims, so the approval postdates or was not yet claimed against in FY 2025.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $12,056,861, FFP $6,026,668; IV-E GAP caseload 999.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

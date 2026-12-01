@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Virginia",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-900.1/",
+      "what": "Code of Virginia, kinship foster care",
+      "citation": "Va. Code § 63.2-900.1",
+      "effective_or_revision_date": "As amended 2024 cc. 629, 662; page current to 11/30/2026"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/admincodefull/title22/agency40/chapter211/",
+      "what": "Foster and Adoptive Home Approval Standards for Local Departments of Social Services",
+      "citation": "22VAC40-211 (esp. -70, -90)",
+      "effective_or_revision_date": "current on LIS 12/1/2026"
+    },
+    {
+      "url": "https://townhall.virginia.gov/L/GetFile.cfm?File=C:\\TownHall\\docroot\\GuidanceDocs\\765\\GDoc_DSS_8018_v3.pdf",
+      "what": "VDSS Child & Family Services Manual, Chapter D, Resource Families (Section 2 Kinship Resource Family Approval; Section 4), from Virginia Regulatory Town Hall guidance document 8018",
+      "citation": "CFS Manual Ch. D §§ 1.3, 2.3.8.4, 2.4, 2.4.1, 2.4.2.3, 2.5.1.1.5, 2.5.4.1.4.7",
+      "effective_or_revision_date": "Header 'April 2026'; Town Hall effective date 9/10/2026 (v3 posted 10/13/2026)"
+    },
+    {
+      "url": "https://www.dss.virginia.gov/media/vdss/family-services/documents/foster-care-guidance-manuals/section_6_placement_to_achieve_permanency.pdf",
+      "what": "CFS Manual Chapter E Foster Care, Section 6 Placement to Achieve Permanency",
+      "citation": "Ch. E §§ 6.3, 6.9, 6.13",
+      "effective_or_revision_date": "September 2024"
+    },
+    {
+      "url": "https://www.dss.virginia.gov/media/vdss/family-services/documents/foster-care-guidance-manuals/section_18_funding_maintenance_costs.pdf",
+      "what": "CFS Manual Chapter E, Section 18 Funding Maintenance Costs (rates, emergency maintenance, VEMAT)",
+      "citation": "Ch. E §§ 18.1.3, 18.2",
+      "effective_or_revision_date": "September 2024 (rate table 'Effective July 2022')"
+    },
+    {
+      "url": "https://townhall.virginia.gov/L/ViewGDoc.cfm?gdid=8018",
+      "what": "Town Hall record and comment-forum summaries for Chapter D updates (forums 2920 and 3010)",
+      "citation": "",
+      "effective_or_revision_date": "Forum 3010 open 11/16/2026-12/16/2026"
+    },
+    {
+      "url": "https://fosterva.dss.virginia.gov/kinship/",
+      "what": "VDSS Foster Virginia kinship care page",
+      "citation": "",
+      "effective_or_revision_date": "accessed 12/1/2026"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "To place immediately with kin ('Kinship Pre-approval'), Chapter D requires only a home visit with the Physical Home Environment Checklist and a State Police name search and CPS Central Registry search of all adult household members. Neither Chapter D (all sections), 22VAC40-211, nor § 63.2-900.1 contains any reference to the caregiver's citizenship or immigration status.",
+    "quote": "All adult household members must submit to a Virginia State Police Name search and a search of the CPS Central Registry through Child Welfare Information System prior to placement of the child.",
+    "citation": "CFS Manual Ch. D § 2.4",
+    "source_url": "https://townhall.virginia.gov/L/GetFile.cfm?File=C:\\TownHall\\docroot\\GuidanceDocs\\765\\GDoc_DSS_8018_v3.pdf",
+    "notes": "I did not locate the kinship application or Physical Home Environment Checklist forms themselves (they are on the staff FUSION site); the finding rests on the manual and regulation text."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "Placement day itself is conditioned only on the home visit/checklist and name-based checks. But the kinship home must then be approved as a foster home: the local department 'must verify' income sufficient for the household's basic needs (no dollar figure; employment not required; public assistance is not a bar), bedrooms must have 'adequate square footage', and no more than six children in foster care may be in the home (with the federal exceptions). The mutual family assessment, training, TB screen and physical can be waived for six months, and 'non-safety waivers' can cover checklist items; the agency is told to buy bedding if the kin lack bed space. If all standards are not met within six months the approval is suspended.",
+    "quote": "The LDSS FSS must verify the kinship resource parent has income sufficient to meet the basic needs of the household.",
+    "citation": "CFS Manual Ch. D § 2.5.4.1.4.7.1; also §§ 2.3.8.4, 2.4.1, 2.4.2.3; 22VAC40-211-70, -90",
+    "source_url": "https://townhall.virginia.gov/L/GetFile.cfm?File=C:\\TownHall\\docroot\\GuidanceDocs\\765\\GDoc_DSS_8018_v3.pdf",
+    "notes": "The income standard is qualitative and is assessed after placement as part of approval, not at the door. Coded as a standards requirement because every kin placement of a child in foster care must proceed to foster home approval under the same regulation as non-kin, subject to waivers."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Basic monthly maintenance (table marked 'Effective July 2022' in the Sept 2024 manual; may have been raised since): $521 (age 0-4), $609 (5-12), $772 (13+). On a first placement the local department also pays the 'emergency maintenance rate' (emergency enhanced maintenance) from the first day until a VEMAT assessment within 60 days.",
+    "what_if_kin_cannot_be_licensed": "If approval standards are not met within the six-month kinship waiver, 'the home approval will be suspended until all approval requirements are met'; the Foster Care manual says neither IV-E nor CSA (state pool) funds can pay an unapproved placement. Manual points kin outside foster care to TANF child-only and the Relative Maintenance Support Payment.",
+    "detail": "Statute makes kinship foster parents eligible for 'the full foster care rate'. Under Chapter D the kin home is placed on pre-approval, a kinship waiver is filed within 72 hours, state CSA funds 'should be utilized immediately to cover placement costs', and the Financial Agreement is signed and dated 'for the date that the child was placed in the home'. Title IV-E is claimed only from the date the Certificate of Approval issues (after criminal record results); the state/local CSA pool carries the earlier days.",
+    "quote": "The kinship foster parent shall be eligible to receive payment at the full foster care rate for the care of the child.",
+    "citation": "Va. Code § 63.2-900.1(E); CFS Manual Ch. D §§ 2.4.2.3, 2.5.1.1.5; Ch. E § 18.2",
+    "source_url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-900.1/",
+    "notes": "Chapter D § 2.4.2.3: 'The waiver allows for children to be placed immediately with kinship resource parents. CSA funds should be utilized immediately to cover placement costs.' § 2.5.1.1.5: 'the LDSS must pay the emergency maintenance rate to the kinship resource parents and schedule a VEMAT within 60 days.'"
+  },
+  "recent_or_pending_changes": "Chapter D was reorganized into five sections with a separate kinship approval section (Town Hall doc 7992 effective 6/4/2026; doc 8018 effective 9/10/2026). The 9/2026 update stopped back-dating IV-E to the first of the month: IV-E maintenance is claimable only for days after criminal record results are received. A further Chapter D revision is out for comment 11/16-12/16/2026 to reflect laws effective July 1, 2026: a new fictive kin definition (HB 1327) and a barrier-crime waiver process (HB 632 / SB 305). The Chapter E sections on the VDSS site are still dated September 2024 and cite the older 'Section 1.5' location for the kinship process.",
+  "confidence": "high",
+  "open_questions": "Current basic maintenance rates (the posted table is dated July 2022). Whether every local department in practice starts CSA-funded maintenance on the placement date is a local practice question the texts cannot answer.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). No row in the FY 2025 KNP claims file (no claims reported through FY 2025).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2019-07-01; agency GAP total computable $1,808,036, FFP $921,918; IV-E GAP caseload 96.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

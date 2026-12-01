@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "Massachusetts",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.mass.gov/doc/110-cmr-7-services/download",
+      "what": "DCF regulations, Services (official mass.gov PDF; curl was refused with 403, read through a browser download)",
+      "citation": "110 CMR 7.100, 7.104, 7.105, 7.105A, 7.108, 7.109, 7.130",
+      "effective_or_revision_date": "Mass. Register #1570, 03/27/2026"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/resources-for-foster-parents",
+      "what": "DCF 'Resources for foster parents' page with daily rates",
+      "citation": "mass.gov, 'What can I expect to be paid?'",
+      "effective_or_revision_date": "rates effective 7/1/2026"
+    },
+    {
+      "url": "https://www.mass.gov/info-details/foster-and-adoptive-faqs",
+      "what": "DCF Foster and Adoptive FAQs",
+      "citation": "mass.gov, 'What will I be paid?'",
+      "effective_or_revision_date": "Fiscal Year 2027 rates"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "Citizenship or an indefinite legal immigration status is an eligibility and licensing criterion for all foster parents, kin included (110 CMR 7.100(4)(i), 7.104(6)). For kinship or child-specific applicants only, it can be waived if placement is in the child's best interest; the decision is made by a Regional Clinical Review Team, or by the Regional Director in an emergency placement. So status has to be known at placement, and a kin caregiver without it needs a waiver.",
+    "quote": "The requirement set forth in 110 CMR 7.104(6) may be waived for an applicant for a child specific or kinship home as set forth in 110 CMR 7.108, provided the applicant otherwise meets the eligibility criteria set forth for child specific and kinship applicants and a determination is made that it would be in the child's best interest to be placed in the applicant's home.",
+    "citation": "110 CMR 7.105A; 7.104(6); 7.100(4)(i)",
+    "source_url": "https://www.mass.gov/doc/110-cmr-7-services/download",
+    "notes": "7.104(6): applicant 'must be a citizen of the United State or been granted legal permanent resident status, asylum, refugee or other indefinite legal status by U.S. Immigration officials, unless a waiver is granted under 110 CMR 7.105A.' The emergency screening list in 7.108(1) does not itself name citizenship, but requires the Family Resource Application and full compliance within 40 working days. 'There shall be no appeal from a decision not to waive the requirement for an emergency placement.' The requirement covers the applicant, not other household members. The Family Resource Application form and DCF's Family Resource Policy were not read."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "threshold_or_licensed_home_standards",
+    "detail": "An emergency kinship placement requires, before the child is placed, 'a determination that the home meets the physical standards set forth at 110 CMR 7.105', the same physical standards as licensed homes. Those include at least 50 square feet of bedroom space per child, which the Department may reduce to 35 for kinship homes, and no more than four children per bedroom. Initial eligibility also asks for a stable source of income sufficient for the current household (7.100(4)(c)); the licensing standard is sufficient income to maintain stability without the foster payment (7.104(4)).",
+    "quote": "The home must have bedrooms which provide at least 50 square feet per child, except the Department may waive this requirement for kinship homes if the bedrooms provide at least 35 square feet per child, and shall accommodate no more than four children per bedroom.",
+    "citation": "110 CMR 7.105(7); 7.108(1)(c); 7.100(4)(c); 7.104(4)",
+    "source_url": "https://www.mass.gov/doc/110-cmr-7-services/download",
+    "notes": "If the comprehensive assessment within 40 working days finds the standards are not met, 'the child(ren) for whom an emergency placement had been made shall be removed forthwith.' No dollar income threshold is stated. Other waivers in 7.105 were not reviewed."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "DCF daily rates effective 7/1/2026 (FY2027): age 0-5 $35.11; age 6-12 $39.79; age 13+ $41.57; quarterly clothing allowance $348.69 / $359.65 / $432.67; $100 birthday and $200 holiday allowances.",
+    "what_if_kin_cannot_be_licensed": "There is no ongoing unlicensed status: if the home is not licensed after the 40-working-day assessment the child must be removed, so payment ends with the placement. A caregiver receiving TAFDC grantee-relative payments must choose between those and foster care payments (110 CMR 7.109).",
+    "detail": "Kinship and child-specific parents are paid the regular foster care rate for children placed under 110 CMR 7.108, which covers emergency placements made on an initial screening before the home is licensed.",
+    "quote": "Kinship or child-specific parent(s) shall be paid at the Department’s regular foster care rates for the care of the children placed pursuant to 110 CMR 7.108.",
+    "citation": "110 CMR 7.108(3)(a); 7.130(1)",
+    "source_url": "https://www.mass.gov/doc/110-cmr-7-services/download",
+    "notes": "The regulation does not state the payment start date in so many words; 'from placement' is read from 7.108(3)(a) applying to all children 'placed pursuant to 110 CMR 7.108', including emergency placements under 7.108(1). DCF's payment-processing practice (W-9 required; the DCF page says first payment usually takes 2-4 weeks) was not checked for back-dating."
+  },
+  "recent_or_pending_changes": "The 110 CMR 7 text read carries Mass. Register #1570, dated 03/27/2026. No pending change was identified; none was searched for beyond the regulation.",
+  "confidence": "medium",
+  "open_questions": "DCF Family Resource Policy and the Family Resource Application were not read (how status is documented, how often the kin citizenship waiver is used, whether payment is back-dated to the placement day); the Cornell copy of 110 CMR 7.105 given as a starting address was not used because the official text was available.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-07-01; agency GAP total computable $14,898,749, FFP $7,449,871; IV-E GAP caseload 1234.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

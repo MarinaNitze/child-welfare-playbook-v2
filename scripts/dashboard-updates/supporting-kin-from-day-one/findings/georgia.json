@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Georgia",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-03/",
+      "what": "DFCS Child Welfare Policy Manual 22.3 Kinship Assessment (full and abbreviated assessment for foster care kinship placement)",
+      "citation": "DFCS CWS Policy 22.3",
+      "effective_or_revision_date": "November 2024 (Manual Transmittal 2024-08)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-02/",
+      "what": "Policy 22.2 Use of Kinship Caregivers in Foster Care",
+      "citation": "DFCS CWS Policy 22.2",
+      "effective_or_revision_date": "September 2020 (MT 2020-06)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-08/",
+      "what": "Policy 22.8 Financial and Non-Financial Supports for Children in Foster Care or Who Have Achieved Permanency (Enhanced Relative Rate, per diem, TANF)",
+      "citation": "DFCS CWS Policy 22.8",
+      "effective_or_revision_date": "page shows Effective Date August 2026 (Manual Transmittal field shows 2022-02)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-06/",
+      "what": "Policy 22.6 Waiver of Non-Safety Approval Standards for Kinship Foster Homes",
+      "citation": "DFCS CWS Policy 22.6",
+      "effective_or_revision_date": "November 2024 (MT 2024-09)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-04/",
+      "what": "Policy 22.4 Kinship Foster Home Evaluation (downloaded; not analysed in detail - licensing stage)",
+      "citation": "DFCS CWS Policy 22.4",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-00/",
+      "what": "Policy 22.0 Introduction to Kinship",
+      "citation": "DFCS CWS Policy 22.0",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "must_be_disclosed_or_documented",
+    "detail": "The Kinship Assessment procedure tells the case manager to gather, for each kinship caregiver and each other household member, name, DOB, SSN and 'verification of citizenship/identity'. The policy does not say that lack of citizenship or lawful status bars placement, nor that it cannot. Separately, the Enhanced Relative Rate (the payment for not-yet-approved relatives) has a status condition: the child must be a citizen or legal permanent resident, and if the child is undocumented the caregiver must be a citizen or LPR.",
+    "quote": "Kinship Caregiver(s): Name, DOB, SSN, gender, marital status, all previous addresses (within the last five years), contact information and verification of citizenship/identity.",
+    "citation": "DFCS CWS Policy 22.3 Kinship Assessment, Procedures - Social Services Case Manager (Nov. 2024); Policy 22.8, ERR eligibility criteria",
+    "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/22-03/",
+    "notes": "The same line is repeated for 'Other Kinship Caregiver Household Member(s)'. SSN is collected for all household members as demographic information (not only for background checks). The abbreviated Kinship Assessment used for an immediate (within 72 hours) placement lists fingerprint checks, a home visit and signed agreements, and does not itself mention citizenship; the full assessment must follow within 30 days. Policy 22.8: 'If the child is undocumented, the caregiver must be a citizen or legal permanent resident of the U.S.' The phrase 'citizenship/identity' is ambiguous as to whether proof of identity alone suffices."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "For a foster care kinship placement the assessment requires a walk-through of every room, identification of sleeping arrangements 'for all household members (indicate the number of bedrooms)', and a discussion of employment and finances to judge whether income is sufficient. No income figure, bedroom ratio, square footage or child-count cap is stated in the Kinship Assessment policy. Numeric/standard requirements arise at the kinship foster home approval stage (policy 14.1 Safety and Quality Standards), and income and sleeping arrangements are named as commonly waived non-safety standards for kin.",
+    "quote": "Discuss employment and finances to determine whether the kinship caregiver(s) has sufficient income to meet their own needs and to provide temporary care for the child(ren).",
+    "citation": "DFCS CWS Policy 22.3 Kinship Assessment, Procedures; Policy 22.6 Waiver of Non-Safety Approval Standards for Kinship Foster Homes",
+    "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/22-03/",
+    "notes": "'Sufficient income' is a qualitative judgement the County Director must sign off on, so a caregiver could in practice be denied on finances; no threshold is written. Policy 22.6: 'Commonly waived non-safety standards include, but are not limited to income, sleeping arrangements and completion of pre-service training'. Policy 14.1 (approval standards) was not read."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Enhanced Relative Rate (ERR): 'follow a rate/age schedule' and 'are less than the basic foster care per diem for the child's age' - dollar amounts are in the COSTAR Manual, not retrieved. Foster care per diem only after full foster home approval.",
+    "what_if_kin_cannot_be_licensed": "ERR may be terminated if foster home approval is not completed within 120 days of placement and the delay was caused by the caregiver; staff must first try to address barriers, other kin are explored, and the Regional Director/Designee decides whether placement and ERR continue. Otherwise the caregiver is pointed to TANF. Fictive kin outside the TANF degree of relationship get no payment unless approved as a foster home.",
+    "detail": "A relative who meets the TANF specified degree of relationship and has an approved (abbreviated) Kinship Assessment and signed ERR application receives the Enhanced Relative Rate - lower than the foster per diem - effective from the first day of the child's placement, while completing foster home approval (expected within 120 days). The full foster care per diem starts only after all approval requirements are met; the policy does not provide back-pay of the difference. Kin who do not meet the TANF degree of relationship (e.g. fictive kin) 'must become a foster parent to receive financial assistance'. ERR also requires that the child be a citizen/LPR, or if the child is undocumented that the caregiver be a citizen/LPR.",
+    "quote": "For ERR: Initiate the subsidy payments upon the approval of the Kinship Assessment/abbreviated Kinship Assessment and the Enhanced Relative Rate Application and Agreement. Payments are effective from the first day of the child’s placement in the caregiver’s home.",
+    "citation": "DFCS CWS Policy 22.8, Requirements (effective and initiation dates) and Practice Guidance 'Subsidy Programs: ERR, SG, NRSG, RCS'",
+    "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/22-08/",
+    "notes": "Other verbatim text from 22.8: 'The monthly subsidy payments are less than the basic foster care per diem for the child’s age.' 'A caregiver may receive the foster care per diem after completing all the requirements for becoming an approved foster family home'. 'Caregivers who does not meet the TANF degree of relationship must become a foster parent to receive financial assistance to care for the child while him/her is in foster care.'"
+  },
+  "recent_or_pending_changes": "Policies 22.3 and 22.6 were revised November 2024 (kinship assessment; waiver of non-safety standards for kinship foster homes). The 22.8 page displays an effective date of August 2026, suggesting a recent revision, but its transmittal number field reads 2022-02, so the exact revision history is unclear. No pending changes identified.",
+  "confidence": "high",
+  "open_questions": "ERR dollar schedule versus per diem (COSTAR Manual not retrieved). What 'verification of citizenship/identity' requires in practice for a non-citizen caregiver, and whether undocumented kin are approved. Whether kin-specific approval standards have been adopted in policy 14.1 / 22.4 (not analysed). Effective date/transmittal mismatch on policy 22.8.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

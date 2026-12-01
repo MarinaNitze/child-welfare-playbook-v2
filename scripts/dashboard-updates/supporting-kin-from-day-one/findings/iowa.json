@@ -1,0 +1,98 @@
+{
+  "jurisdiction": "Iowa",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://hhs.iowa.gov/media/3923/download?inline",
+      "what": "Iowa HHS Employees' Manual, Title 18, Chapter C(4), Kinship Support (kinship caregiver payment, kinship foster care approval, payments)",
+      "citation": "Employees' Manual 18-C(4)",
+      "effective_or_revision_date": "Revised August 14, 2026"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/19283/download",
+      "what": "General Letter No. 18-C4-5 transmitting the August 14, 2026 revision of 18-C(4)",
+      "citation": "General Letter 18-C4-5",
+      "effective_or_revision_date": "August 14, 2026"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.156.pdf",
+      "what": "441 Iowa Administrative Code ch. 156, Payments for Foster Care (basic rate; kinship caregiver payment)",
+      "citation": "441 IAC 156.3(1), 156.4",
+      "effective_or_revision_date": "ARC 0074D, effective 4/1/26 (IAC 2/18/26)"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "what": "441 Iowa Administrative Code ch. 125, Kinship Foster Care Approval Standards",
+      "citation": "441 IAC ch. 125",
+      "effective_or_revision_date": "IAC 6/10/26"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/6964/download",
+      "what": "Form RC-0148, Kin and Fictive Kin Caregiver Evaluation Guide (used to decide whether an unlicensed kin placement may occur)",
+      "citation": "RC-0148 (05/26)",
+      "effective_or_revision_date": "05/26"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/16684/download",
+      "what": "Kinship Foster Care Approval Application (form 470-0179)",
+      "citation": "Form 470-0179",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/16686/download",
+      "what": "Kinship Foster Care Home Study form",
+      "citation": "",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/ico/chapter/232.pdf",
+      "what": "Iowa Code ch. 232 (starting address); downloaded, cited only through the rule's reference to section 232.102",
+      "citation": "Iowa Code § 232.102",
+      "effective_or_revision_date": "current"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "At the placement stage the caregiver evaluation guide (RC-0148) covers criminal and abuse history, CPS involvement, residency/housing and similar safety areas and does not ask for citizenship or immigration status; neither do the Kinship Foster Care Approval Application or the home study form. BUT the next step is different: the Employees' Manual says a kin caregiver without lawful immigration status cannot receive Kinship Foster Care Approval (Iowa's expedited kin approval that unlocks ongoing foster payments), and legal status is verified for that purpose (lawful permanent residents eligible; visa holders case by case). So status is not asked to place the child, but it bars the caregiver from the approval that replaces the four-month kinship payment.",
+    "quote": "Individuals who do not have lawful immigration status are not eligible for consideration for Kinship Foster Care Approval.",
+    "citation": "Employees' Manual 18-C(4), Approval Decision / Staffing Approval Concerns (rev. August 14, 2026); RC-0148 (05/26)",
+    "source_url": "https://hhs.iowa.gov/media/3923/download?inline",
+    "notes": "The quoted sentence is about approval, not placement; it is quoted because it is the only caregiver-status text found. Manual: 'Immigration status considerations for eligibility may be considered for Kinship Foster Care Approval through the following verification of legal status'. The application says a Social Security number is to be given for the background check 'If you have' one. Separately, if the CHILD is a non-U.S. citizen the kinship caregiver payment is made from state funds."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "No income threshold, bedroom count, square footage or child cap applies to unlicensed kin. The placement evaluation guide treats stable housing with adequate living space as safe, temporary doubling-up 'without adequate living space' as needing further assessment, and having no fixed, adequate residence (shelter, eviction, charity-paid motel) as a situation where unlicensed placement shall not occur. For the later kinship approval, the home study records occupation/income, the number of bedrooms and sleeping arrangements, and the manual says the physical assessment 'does not include all the same requirements' as licensing of non-kin foster homes.",
+    "quote": "No identified housing; lacks a fixed, regular, and adequate nighttime residence",
+    "citation": "RC-0148 (05/26), Residency row; 441 IAC 125 (home study content); Employees' Manual 18-C(4), Physical Safety Assessment of the Home",
+    "source_url": "https://hhs.iowa.gov/media/6964/download",
+    "notes": "'Individual and couple stability – housing, relationship, financial' is listed as a topic to be staffed before an approval recommendation, not as a numeric standard. The department's foster licensing chapter for non-kin homes was not reviewed."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "Kinship caregiver payment equals the basic foster family daily rate: $18.50 (age 0-5), $19.24 (6-11), $21.06 (12-15), $21.34 (16 and over) per day, 441 IAC 156.3(1), effective 4/1/26. Paid monthly for up to four months.",
+    "what_if_kin_cannot_be_licensed": "After the four months, a caregiver who does not obtain Kinship Foster Care Approval (or a foster license) gets no further foster-type payment and is directed to apply for FIP (TANF). Caregivers with mandatory criminal/abuse prohibitions, and those without lawful immigration status, cannot be approved.",
+    "detail": "Unlicensed kin with a court-ordered placement get the full basic foster rate, but not from day one and not indefinitely: eligibility starts after 14 days of placement (waived if the child came straight from a paid placement of at least 30 days), the payment is authorized on the first day of the month following the eligibility date, and it lasts up to four months. Nothing read makes it retroactive to the placement date. Ongoing foster maintenance payments require Kinship Foster Care Approval, which caregivers are encouraged to complete within 60 days.",
+    "quote": "The payment will begin after 14 days of the child’s placement in the kinship caregiver’s home. The 14-day requirement is waived if the child enters the kinship caregiver’s home immediately following a paid placement for at least 30 days.",
+    "citation": "441 IAC 156.4(2)(b), (c); Employees' Manual 18-C(4), Kinship Caregiver Payment",
+    "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.156.pdf",
+    "notes": "Manual: 'The monthly payment will be the basic foster care maintenance payment amount for each eligible child residing in the kinship caregiver home.' and 'If the four months of kinship payment is exhausted, direct the kinship caregiver to apply for FIP if they choose not to proceed with the Kinship Foster Care Approval process.' Rule 156.4(2)(a) refers to 'the basic rate schedule in subrule 156.6(1)', but the foster family basic rate table is in 156.3(1); this looks like a cross-reference slip. Add-ons (sibling $1/day, behavioral levels) attach to licensed/approved homes."
+  },
+  "recent_or_pending_changes": "441 IAC ch. 156 was rewritten effective April 1, 2026 (ARC 0074D). Kinship Foster Care Approval standards are in 441 IAC ch. 125. Employees' Manual 18-C(4) was revised August 14, 2026 (fingerprinting of all adults for kinship approval; when the contractor must elevate approval concerns to HHS), replacing the August 1, 2025 version. RC-0148 was revised 05/26. A regulatory analysis dated 10-14-2026 appeared in a search listing for the Iowa administrative bulletin but was not read.",
+  "confidence": "medium",
+  "open_questions": "1) Is the kinship caregiver payment itself available to a caregiver without lawful immigration status (the manual restricts only approval)? 2) When did the immigration-status language enter 18-C(4), and does it rest on a rule or statute (none is cited)? 3) Does the first monthly payment cover days 15 onward or only from the first of the following month?",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: listed only with the temporary 4/1/2020 plan (expired 9/30/2021) and $0 FY 2025 claims, so the approval postdates or was not yet claimed against in FY 2025.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2019-07-01; agency GAP total computable $541,953, FFP $342,785; IV-E GAP caseload 53.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

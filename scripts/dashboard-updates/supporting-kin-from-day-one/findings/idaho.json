@@ -1,0 +1,98 @@
+{
+  "jurisdiction": "Idaho",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://adminrules.idaho.gov/rules/current/16/160601.pdf",
+      "what": "IDAPA 16.06.01 Child and Family Services (placement priority, Title IV-E, reimbursement of alternate care providers)",
+      "citation": "IDAPA 16.06.01.401, .428, .480-.484",
+      "effective_or_revision_date": "Current code; cited subsections dated 7-1-25"
+    },
+    {
+      "url": "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+      "what": "IDAPA 16.06.02 Foster Care Licensing (kin-specific license, limited license, emergency placement background checks, income, capacity)",
+      "citation": "IDAPA 16.06.02.102, .201, .202.04, .242",
+      "effective_or_revision_date": "Current code; kin-specific license subsection dated 7-1-26"
+    },
+    {
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH12/SECT39-1211A/",
+      "what": "Idaho Code § 39-1211A, Kinship foster care - limited variance or waiver",
+      "citation": "Idaho Code § 39-1211A",
+      "effective_or_revision_date": "am. 2025, ch. 142; am. 2026, ch. 198"
+    },
+    {
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title16/T16CH16/SECT16-1629/",
+      "what": "Idaho Code § 16-1629 powers and duties of the department (placement priority: fit and willing relative first)",
+      "citation": "Idaho Code § 16-1629(11)",
+      "effective_or_revision_date": "current"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care-6",
+      "what": "DHW 'Frequently Asked Questions' page for foster/kinship parents (reimbursement rates)",
+      "citation": "",
+      "effective_or_revision_date": "Page last updated 6-8-2026"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care-5",
+      "what": "DHW 'Resources for Foster and Kinship Families' page (how reimbursement works, W-9)",
+      "citation": "",
+      "effective_or_revision_date": "Page last updated 7-23-2026"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care/about",
+      "what": "DHW 'About Kinship Caregiving' page (immediate or expedited placement; TAFI relative caretaker grant)",
+      "citation": "",
+      "effective_or_revision_date": "Page last updated 6-8-2026"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/dhw-voice/why-faster-kinship-placements-matter-and-how-idaho-just-took-step-forward",
+      "what": "DHW Voice post by the DHW deputy director on the separate kinship licensing path (House Bill 245, 2025)",
+      "citation": "",
+      "effective_or_revision_date": "July 11, 2025"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "silent",
+    "detail": "Neither rule chapter (16.06.01 placement/payment; 16.06.02 licensing, including the kin-specific license and the emergency kin placement background-check rule) nor Idaho Code § 39-1211A mentions citizenship or immigration status of the caregiver or household members. The only identity-related step at an emergency kin placement is a name-based criminal check followed by fingerprints within 10 days. I could not read the kin caregiver assessment form or the online application (not posted as documents), so this is 'silent' rather than 'not asked'.",
+    "quote": "",
+    "citation": "IDAPA 16.06.02.102.03, .202.04; Idaho Code § 39-1211A",
+    "source_url": "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+    "notes": "The DHW resources page says resource parents must complete a Form W-9 'verifying the payee's social security number' to be paid; that is a payment step, not a placement condition."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "silent",
+    "detail": "The text governing the moment of placement with kin says nothing on income, bedrooms or space. Emergency placement with relatives or kin is conditioned only on background checks (IDAPA 16.06.02.202.04). By statute kin 'must be licensed', but the department may expedite placement with a relative and waive or vary standards, and since 7-1-26 a kin-specific license requires only (a) the relationship, (b) background check clearance and (c) an abbreviated kin caregiver assessment. The general licensing rule does have an income standard (201.03) and a six-child cap that can be extended for a child with an established relationship (242.02, 242.04); the rule does not say whether 201.03 applies to the kin-specific license.",
+    "quote": "",
+    "citation": "IDAPA 16.06.02.102.03, .201.03, .202.04, .242; Idaho Code § 39-1211A(2)",
+    "source_url": "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+    "notes": "Kin-specific license text (102.03.c): 'Complete an abbreviated kin caregiver assessment focused solely on determining kin family's ability to meet the child(ren)'s needs and how the Department can support the needs of kin and the child(ren).' General licence income text (201.03): 'Have a defined and sufficient source of income and be capable of managing that income to meet the needs of the foster family without relying on the payment made for the care of a foster child.' Statute: 'the department may expedite placement with a relative, issue a foster care license, or grant a limited variance or waiver of a licensing standard or requirement for a relative.'"
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Licensed (incl. kinship) monthly room and board, per DHW FAQ page updated 6-8-2026: ages 0-5 $664; 6-12 $737; 13-17 $797; 18-22 $920. Specialized add-ons $90 / $150 / $240. TAFI relative caretaker grant: up to $309 per month per household (DHW kinship page).",
+    "what_if_kin_cannot_be_licensed": "The rules provide no state-funded payment for an unlicensed relative. The rule names TAFI (TANF) or the relative's own resources as the alternatives; a 'limited license' for a specific child already in the home is possible where the home 'may not meet the requirements for a license'.",
+    "detail": "Foster care reimbursement is tied to licensure: all homes providing alternate care must be licensed, and the relative-reimbursement rule covers only 'Relatives licensed as a foster family'. No rule or web page I could read provides a payment to kin for the period between an emergency placement and the kin-specific (or regular) license, or says payment is back-dated to placement.",
+    "quote": "Relatives licensed as a foster family must be afforded the opportunity to receive foster care reimbursement for any child(ren) placed in their home through the Department. A relative foster family may choose not to accept a foster care reimbursement and apply for a TAFI grant or provide for the child's care using their own financial resources.",
+    "citation": "IDAPA 16.06.01.483 (see also .480, .482)",
+    "source_url": "https://adminrules.idaho.gov/rules/current/16/160601.pdf",
+    "notes": "DHW FAQ: 'Kinship and Foster parents are reimbursed for the cost of caring for each child based on the foster care room and board rate according to that child's age.' The FAQ does not distinguish licensed from unlicensed kin; read with rule .483 it describes licensed kinship homes. DHW's internal practice standards (not posted where I could reach them) may address timing."
+  },
+  "recent_or_pending_changes": "2025 House Bill 245 (ch. 142) amended § 39-1211A to let the department set separate licensing standards for kin; DHW rules creating a separate, expedited kinship licensing path took effect July 1, 2025 (DHW Voice, July 11, 2025). The current IDAPA 16.06.02.102.03 'Kin-specific License' text carries a 7-1-26 date, and § 39-1211A was amended again in 2026 (ch. 198).",
+  "confidence": "medium",
+  "open_questions": "1) Is any payment made to kin between an emergency placement and issuance of the kin-specific license, and is the first payment back-dated to the placement date? 2) Does the income standard in 16.06.02.201.03 apply to kin-specific licences? 3) What does the abbreviated kin caregiver assessment form ask (the form and DHW practice standards were not available to read)?",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-10-01; agency GAP total computable $208,610, FFP $140,999; IV-E GAP caseload 26.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

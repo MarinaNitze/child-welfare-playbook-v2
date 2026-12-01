@@ -1,0 +1,98 @@
+{
+  "jurisdiction": "California",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf",
+      "what": "CDSS Resource Family Approval (RFA) Written Directives, the county approval standards with the force of regulation; read sections on emergency placement before approval, nondiscrimination, financial situation, capacity, bedrooms",
+      "citation": "RFA Written Directives Version 8, sec. 4-08, 4-09, 5-01, 5-03(d), 6-05(c)(10), 10-04, 11-01(c)",
+      "effective_or_revision_date": "Version 8, effective November 1, 2022 (latest version posted on the CDSS RFA page on 2026-12-01)"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/lettersnotices/EntRes/getinfo/acl/2014/14-21.pdf",
+      "what": "All County Letter on SB 1064: immigration status and relative placement, foreign consular ID for relative background checks",
+      "citation": "CDSS ACL 14-21",
+      "effective_or_revision_date": "March 19, 2014"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2022/22-89.pdf",
+      "what": "All County Letter on Emergency Caregiver (EC) Funding for FY 2022-23 and each year after",
+      "citation": "CDSS ACL 22-89",
+      "effective_or_revision_date": "October 31, 2022"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/RFA/24-86.pdf",
+      "what": "All County Letter on EC Funding when RFA is denied, and fallback to Approved Relative Caregiver funding",
+      "citation": "CDSS ACL 24-86",
+      "effective_or_revision_date": "December 20, 2024"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/CCR/RFA/18-75.pdf",
+      "what": "All County Letter establishing ongoing funding for emergency caregivers",
+      "citation": "CDSS ACL 18-75",
+      "effective_or_revision_date": "2018"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2026/26-44.pdf",
+      "what": "All County Letter with foster care rates table effective July 1, 2026",
+      "citation": "CDSS ACL 26-44",
+      "effective_or_revision_date": "June 26, 2026; rates effective 07/01/26"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/cdssweb/entres/forms/English/RFA01A.pdf",
+      "what": "Form RFA 01A, Resource Family Application (fields asked of emergency caregivers within five business days of placement)",
+      "citation": "RFA 01A (11/16)",
+      "effective_or_revision_date": "11/16 version as served"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=309.",
+      "what": "NOT READ: the legislature's site returned a security-verification page (HTTP 403) to both curl and a plain browser, so Welfare and Institutions Code 309, 361.4, 361.45 and 11461.36 were read only as described in CDSS letters",
+      "citation": "Welf. & Inst. Code 309(d), 361.4, 361.45, 11461.36, 16519.5",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "State law (SB 1064, as described by CDSS) says a child may be released to or placed with a relative regardless of the relative's immigration status, and a foreign consular ID or foreign passport is valid identification for the relative's criminal records check. The RFA directives let any adult apply regardless of citizenship or immigration status and bar denial on that basis. The RFA application asks for a driver's license number but has no citizenship or immigration question.",
+    "quote": "Under SB 1064, immigration status alone cannot be used to disqualify relatives and guardians when making placement decisions and in assessing relatives for home approval",
+    "citation": "CDSS ACL 14-21 (citing Welf. & Inst. Code 309(a), 361.2(e), 361.3(a), 309(d)(1), 361.4(b)); RFA Written Directives V8 sec. 5-01(a), 5-03(d)(3)",
+    "source_url": "https://www.cdss.ca.gov/lettersnotices/EntRes/getinfo/acl/2014/14-21.pdf",
+    "notes": "ACL 14-21: 'For purposes of the approval of relative and NREFM caregivers only, an identification card from a foreign consulate or a foreign passport is now considered a valid form of identification for persons required to have a criminal records check under W&IC sections 309(d)(1) and 361.4(b).' Written Directives 5-01(a): 'Any adult shall be permitted to apply for Resource Family Approval regardless of age, sex, race, ... citizenship, primary language, immigration status, or ancestry.' The wording is 'immigration status alone'. Statute text itself was not read on the official site (blocked). I did not read the criminal record statement (RFA 01B) or the home checklist (RFA 03)."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "An emergency placement with a relative or nonrelative extended family member happens before approval, after the county's assessment under Welf. & Inst. Code 361.4 (statute not read). Within five business days the caregiver must file the Resource Family Application, which asks for annual income, and the county starts a home health and safety assessment; the full assessment is due within 90 days. There is no minimum income, and the financial-stability showing can be waived for kin. Approval standards do carry space and capacity rules (no more than four children per bedroom; capacity normally up to six), with documented alternative plans allowed for non-safety home requirements.",
+    "quote": "There are no minimum income requirements for Resource Family Approval.",
+    "citation": "RFA Written Directives V8 sec. 6-05(c)(10)(A); sec. 4-08(a)-(b); sec. 5-03(d)(1); sec. 10-04; sec. 11-01(c); form RFA 01A",
+    "source_url": "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf",
+    "notes": "Kin waiver: 'In the case of a relative, nonrelative extended family member, or extended family member in the case of an Indian child, the requirement to demonstrate financial stability may be waived on a case-by-case basis.' A county may not deny an application for 'An applicant's reliance on the funding described in Welfare and Institutions Code section 16519.5(l) to meet additional household expenses'. Bedroom rule at approval: 'No more than four children or nonminor dependents, or one child and one nonminor dependent, may share a bedroom.' Because the emergency caregiver must go on to win approval under these standards to keep funding and approval status, a reader could class this as threshold_or_licensed_home_standards for the post-placement period; at the moment of placement the texts read set no income, bedroom or square-footage threshold. What the 361.4 in-home inspection itself requires was not verified against the statute."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Emergency Caregiver (EC) Funding equal to the basic level foster care rate: $1,348 per month effective July 1, 2026 (resource family home rates: Basic $1,348; LOC 2 $1,499; LOC 3 $1,653; LOC 4 $1,804). EC Funding is at the basic level only.",
+    "what_if_kin_cannot_be_licensed": "EC Funding runs up to 120 days, or up to 365 days for good cause (including delays from the applicant's appeal), and ends on approval, denial or removal of the child. If approval is denied, EC Funding stops at the end of the appeal period or the appeal decision; a relative may then be assessed for the Approved Relative Caregiver (ARC) Program, which CDSS says may be available despite the RFA denial.",
+    "detail": "A kin caregiver with an emergency or compelling-reason placement is not eligible for AFDC-FC until approved as a resource family, but the county must pay EC Funding equal to the basic level foster care rate starting on the date of placement, provided an RFA application is submitted and the home was assessed.",
+    "quote": "EC Funding requires each county to provide a payment, equal to the basic level foster care rate, on behalf of a child placed in the home, to a caregiver who is pending approval as an RF or TAH. The beginning date of aid for the EC payment is the date of placement into the home.",
+    "citation": "CDSS ACL 22-89; ACL 24-86; RFA Written Directives V8 sec. 4-08(c); Welf. & Inst. Code 11461.36 (as described by CDSS); ACL 26-44 rates table",
+    "source_url": "https://www.cdss.ca.gov/Portals/9/Additional-Resources/Letters-and-Notices/ACLs/2022/22-89.pdf",
+    "notes": "Written Directives 4-08(c): kin are 'not eligible to receive an Aid to Families with Dependent Children- Foster Care payment ... until the applicant receives Resource Family Approval' but 'shall receive emergency caregiver funding effective the date of placement'. ACL 24-86: 'if EC Funding is no longer available for a relative caregiver, the relative may be eligible for funding under the Approved Relative Caregiver (ARC) Program despite denial of the RFA application'. Caveats to 'full rate': payment is the basic level only (higher level-of-care rates come after approval), it is conditioned on filing the RFA application, and it is time-limited to 120/365 days."
+  },
+  "recent_or_pending_changes": "Rates rose 3.59 percent on July 1, 2026 (ACL 26-44). ACL 24-86 (December 2024) clarified that EC Funding continues through the appeal period after an RFA denial. CDSS's rates pages reference a foster care rate reform; I did not read those materials, so the effect on emergency caregiver payments and its start date are not confirmed here. The Written Directives posted are still Version 8 (November 2022); ACL 25-48 (updated RFA implementation plan requirements) was downloaded but showed no kin-specific approval standard on a keyword scan.",
+  "confidence": "medium",
+  "open_questions": "The statutes (Welf. & Inst. Code 309(d), 361.4, 361.45, 11461.36) could not be read on leginfo.legislature.ca.gov because the site blocks automated readers; all statutory points rest on CDSS letters and directives. Whether California has adopted a separate kin-specific approval standard under the 2023 federal rule, and how the rate reform treats pre-approval kin, were not determined. Forms RFA 01B and RFA 03 not read. The RFA 01A copy served is dated 11/16 and may not be the current revision.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2011-01-01; agency GAP total computable $194,355,030, FFP $97,177,515; IV-E GAP caseload 10725.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

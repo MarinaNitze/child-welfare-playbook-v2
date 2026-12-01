@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "Nebraska",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "what": "Foster Care Licensure and Approval, Placement, and Home Studies (approval of unlicensed relative and kinship homes; licensing standards; relative waivers). Text read from the Secretary of State rules site data feed https://rules.nebraska.gov/api/chapter/GetByTitleId/181",
+      "citation": "395 NAC 3, §§ 003.08, 003.13, 004, 005",
+      "effective_or_revision_date": "2022-06-29"
+    },
+    {
+      "url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=233",
+      "what": "Child Welfare Payments: Maintenance Payments and Guardianship Accounts. Text read from https://rules.nebraska.gov/api/chapter/GetByTitleId/233",
+      "citation": "479 NAC 1, § 004",
+      "effective_or_revision_date": "2026-09-23"
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1902",
+      "what": "Foster care licensing statute: kinship and relative homes exempt from licensure; approval before placement in nonlicensed relative or kinship home",
+      "citation": "Neb. Rev. Stat. § 71-1902(3)-(4)",
+      "effective_or_revision_date": "Last amended Laws 2023, LB50"
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "what": "Definitions: foster family home includes licensed and unlicensed relative and kinship homes",
+      "citation": "Neb. Rev. Stat. § 71-1901(6)-(7)",
+      "effective_or_revision_date": "Last amended Laws 2013, LB265"
+    },
+    {
+      "url": "https://dhhs.ne.gov/Documents/CFS-Services-List-And-Rates-7-1-26.pdf",
+      "what": "Nebraska DHHS CFS Service Rates (out-of-home maintenance daily rates)",
+      "citation": "DHHS CFS Service Rates, updated 7/1/26",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/ACF-Approved-Nebraska%E2%80%99s-Relative-and-Kinship-Caregiver-Plan.aspx",
+      "what": "DHHS news release: equal financial assistance for relative/kinship caregivers; ACF approval of separate relative and kinship approval process",
+      "citation": "DHHS news release, 'ACF Approved Nebraska's Relative and Kinship Caregiver Plan'",
+      "effective_or_revision_date": "2024 (ACF approval 2024-04-17)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "what": "Third-party excerpt of 395 NAC 3 (starting address; used only as a pointer, matches the official text)",
+      "citation": "n/a",
+      "effective_or_revision_date": "n/a"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The rule on approval of unlicensed relative and kinship homes lists the requirements for emergency and non-emergency approval: home visit, caregivers of majority age, adequate housing, ability to meet the child's needs, ability to communicate with the child and the Department, and registry/law-enforcement background checks, followed by a fingerprint check and home study within 60 days (45 days for non-emergency). Citizenship or immigration status is not among them, and the words do not appear anywhere in 395 NAC 3, including the licensing standards.",
+    "quote": "The following must be met prior to a Relative or Kinship Home being approved for emergency placement: (1) The Department will visit the home of the potential Caregiver, including a face-to-face meeting with at least one of the prospective adult Caregivers; (2) All Caregivers are the age of majority; (3) The Department determines that there is adequate housing and will not compromise the child’s safety;",
+    "citation": "395 NAC 3-004.03(A) (eff. 6-29-2022)",
+    "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+    "notes": "No statement that status cannot be a barrier. I did not read the Department's placement agreement, home study template or background check consent forms, which may collect a Social Security number for checks."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Approval turns on qualitative findings - 'adequate housing' that 'will not compromise the child's safety' and a caregiver 'able to adequately meet the needs of the child' - with no income figure, bedroom count, square footage or child cap. Kinship and relative homes are exempt from licensure by statute, so licensed-home standards (a bed for each child, two grade-level exits, capacity limits) do not have to be met; even for a relative license, the capacity and two-exit requirements can be waived. A home study is due within 45 days (60 days after emergency approval).",
+    "quote": "Kinship homes and relative homes are exempt from licensure, however, such homes should make efforts to be licensed if such license will facilitate the permanency plan of the child.",
+    "citation": "Neb. Rev. Stat. § 71-1902(3); 395 NAC 3-004.03(A)(3)-(4), 3-004.02(C), 3-003.13",
+    "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1902",
+    "notes": "Statute § 71-1902(4): 'Requirements for initial approval shall include, but not be limited to, the initial assessment ..., a home visit to assure adequate and safe housing, and a criminal background check of all adult residents.' The home study content (whether income is disclosed) was not read; if it is, the right code would be disclosure_only_no_threshold."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Out of Home Maintenance daily rates (7/1/26-6/30/27, unchanged since 7/1/24): Essential $26.10 (age 0-5), $30.01 (6-11), $32.61 (12-18); Enhanced $35.86 / $39.78 / $42.39; Intensive $45.65 / $49.58 / $52.18; Intensive Plus $72.36 / $77.60 / $80.42; Specialized $100.12 / $106.30 / $108.77. Level is set by the Department's rate determination tool.",
+    "what_if_kin_cannot_be_licensed": "Licensure is not required: approved unlicensed relative and kinship homes are 'foster family homes' by statute and keep receiving the same maintenance payment. Payment is not made to a parent or stepparent. If approval is denied or revoked the placement itself ends.",
+    "detail": "The payment rule pays every 'foster family home as defined in Neb. Rev. Stat. § 71-1901' the amount set by the Department's rate tool, starting on the day of placement; § 71-1901(6) defines foster family homes to include 'both licensed and unlicensed relative and kinship homes'. DHHS states publicly that relative and kinship caregivers get the same financial assistance as other foster caregivers.",
+    "quote": "For the first month of placement, payment begins from the day of placement so long as the child is a Department ward.",
+    "citation": "479 NAC 1-004.01 and 1-004.01(A)(i) (eff. 9-23-2026); Neb. Rev. Stat. § 71-1901(6)",
+    "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=233",
+    "notes": "479 NAC 1-004.01: 'When a child in the custody of the Department is placed in foster care in a foster family home as defined in Neb. Rev. Stat. § 71-1901, the foster care maintenance payment issued on behalf of the child will be in the amount set by the Department’s established rate determination tool.' The rule text does not itself use the word 'unlicensed'; the equal treatment follows from the statutory definition and the DHHS release ('For decades, Nebraska has provided kinship foster care providers the same benefits as non-relative/kinship providers.'). The separate 'Agency Supported Foster Care' rate lines are payments tied to child-placing agencies, not a lower kin rate."
+  },
+  "recent_or_pending_changes": "479 NAC 1 was reissued effective 9-23-2026. ACF approved Nebraska's separate relative and kinship approval process on 4-17-2024 (so approved kin homes can be claimed under title IV-E); 395 NAC 3 on the official rules site is still the 6-29-2022 version. Neb. Rev. Stat. § 43-4215 (foster care reimbursement rates) was amended by Laws 2026, LB905, operative 7-1-2026; its effect on rate amounts was not analysed (the rate sheet shows no change through 6/30/27).",
+  "confidence": "high",
+  "open_questions": "Content of the DHHS placement agreement, home study template and any DHHS policy memo implementing the 2024 kin approval standards was not read (could add identity, SSN or income disclosure items).",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: listed only with the temporary 4/1/2020 plan (expired 9/30/2021) and $0 FY 2025 claims, so the approval postdates or was not yet claimed against in FY 2025.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $423,094, FFP $243,151; IV-E GAP caseload 44.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

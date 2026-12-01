@@ -1,0 +1,110 @@
+{
+  "jurisdiction": "Kentucky",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/130/",
+      "what": "Kinship Care Program regulation (starting address; a closed TANF-funded program, not the governing text for children in cabinet custody)",
+      "citation": "922 KAR 1:130",
+      "effective_or_revision_date": "current LRC version"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/565/",
+      "what": "Service array for a relative or fictive kin caregiver",
+      "citation": "922 KAR 1:565",
+      "effective_or_revision_date": "eff. 6-19-2024"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "what": "Requirements for public child welfare agency foster parents, adoptive parents and respite care providers",
+      "citation": "922 KAR 1:350",
+      "effective_or_revision_date": "eff. 11-18-2024"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-1.aspx",
+      "what": "DCBS Standards of Practice C8.1 Relative and Fictive Kin Placement Consideration",
+      "citation": "SOP C8.1",
+      "effective_or_revision_date": "effective 10/9/2025"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-3.aspx",
+      "what": "SOP C8.3 Relative and Fictive Kin Placement Foster Care Payments (applies to placements before April 1, 2019)",
+      "citation": "SOP C8.3",
+      "effective_or_revision_date": "effective 5/14/2020"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-24.aspx",
+      "what": "SOP C9.24 Per Diem Rates",
+      "citation": "SOP C9.24",
+      "effective_or_revision_date": "effective 7/01/2024"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "what": "SOP C9.9 Approval and Denial of Relative and Fictive Kin Foster and Adoptive Homes (keyword-searched only)",
+      "citation": "SOP C9.9",
+      "effective_or_revision_date": "effective 3/24/2025"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-179%20Relative%20and%20Fictive%20Kin%20Caregiver%20Agreement.docx",
+      "what": "DPP-179 Relative/Fictive Kin Caregiver Agreement",
+      "citation": "DPP-179",
+      "effective_or_revision_date": "Rev 6/26"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-1277%20Safety%20Check%20and%20Review%20Sample.pdf",
+      "what": "DPP-1277 Safety Check and Review (completed sample)",
+      "citation": "DPP-1277",
+      "effective_or_revision_date": "undated sample"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Service%20Array%20Financial%20Breakdown.pdf",
+      "what": "Service Array Financial Breakdown handout",
+      "citation": "DCBS handout linked from SOP C8.1",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Placement is made on the DPP-1277 Safety Check and Review. The form lists name, gender, date of birth, SSN and relationship for the relative and all household members, then home safety, records checks and (Section II, within 30 working days) finances. Neither the form nor SOP C8.1 nor 922 KAR 1:565 Section 3 asks for citizenship or immigration status at placement.",
+    "quote": "A DPP-1277 Safety Check and Review is needed anytime a child is removed from their home of origin, a relative or fictive kin requests their home to be evaluated for placement, and any placement move that occurs during an investigation or ongoing case.",
+    "citation": "SOP C8.1; DPP-1277; 922 KAR 1:565 Section 3(1)",
+    "source_url": "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-1.aspx",
+    "notes": "Status does matter for the next step. To be approved as a relative or fictive kin foster home (the only route to the full per diem) 922 KAR 1:350 Section 3(3) says: 'A foster or adoptive parent applicant shall provide proof of the applicant's United States citizenship or legal immigrant status, as described in 8 U.S.C. 1151, 8 U.S.C. 1181, and 42 C.F.R. 435.407.' That is a licensing requirement, not a placement requirement. SSN is collected on the DPP-1277 for all household members; the form does not say it is limited to background checks."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "disclosure_only_no_threshold",
+    "detail": "The DPP-1277 asks whether the family can provide for the child's basic needs and, in Section II, records monthly net income and expenses and a financial summary. SOP C8.1 tells the worker to discuss feasibility if there is a deficit; no income figure, bedroom count or square footage is set. Sleeping arrangements are described, not measured.",
+    "quote": "If there is an income deficit, the SSW discusses the feasibility of the placement and the relative or fictive kin's ability to meet the child's needs, both in the short and long term.",
+    "citation": "SOP C8.1 (Procedure); DPP-1277 Sections I and II item 11",
+    "source_url": "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-1.aspx",
+    "notes": "Foster home approval standards (922 KAR 1:350: a source of income, no more than four children per bedroom, etc.) apply only if the caregiver seeks approval; the regulation allows the department to waive requirements for a relative or fictive kin child-specific home where safety is not jeopardized."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "$12 per day while the caregiver is actively pursuing foster home approval and the child is in cabinet custody (payments start from the date the DPP-179 is signed). After approval, the regular DCBS per diem: basic $27.00/day birth to 11, $29.34/day age 12+ (SOP C9.24). One-time Relative or Fictive Kin Placement Support Benefit: $350 for one child up to $2,100 for six or more (922 KAR 1:565 Section 4). If the relative instead takes temporary custody: KTAP child-only, $242/month for one child (handout).",
+    "what_if_kin_cannot_be_licensed": "The $12 per diem stops if approval requirements are not met within four months of the child entering out-of-home care, or if approval is denied; SOP C8.1 says the worker petitions the court for an exit to temporary custody or guardianship for a caregiver who does not complete certification within four months (exceptions case by case). The caregiver is then referred to the service array (KTAP for relatives, child care, Medicaid).",
+    "detail": "Unapproved kin of a child in cabinet custody get $12/day only if they sign the DPP-179 and pursue approval; the full per diem begins on approval. SOP C8.1 says approved-home per diem 'will not be made retroactively' (stated in the paragraph on fictive kin). SOP C8.1 also says 'financial assistance, outside of public benefits, is not available unless the caregiver is pursuing approval as a foster parent.' Full-rate payments without approval under D.O. v. Glisson (SOP C8.3) apply only to placements made before April 1, 2019.",
+    "quote": "Receive funding in the amount of twelve dollars ($12) per day upon the child entering DCBS custody, AND the caregiver(s) actively seeking approval as a DCBS foster home;",
+    "citation": "DPP-179 (Rev 6/26); SOP C8.1; SOP C9.24; 922 KAR 1:565 Sections 4 and 6",
+    "source_url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-179%20Relative%20and%20Fictive%20Kin%20Caregiver%20Agreement.docx",
+    "notes": "SOP C9.24 states that since January 1, 2024 child-specific rates equal the basic rate, so approved kin homes are paid the same as other approved homes."
+  },
+  "recent_or_pending_changes": "2024 Senate Bill 151 (2024 Ky. Acts ch. 85) lets relatives who took temporary custody later seek foster approval and payments within 120 days. News reports found in search (not official text, not verified) say the cabinet began implementing it in mid-2026 under language in the 2026 budget bill, House Bill 500. SOP C8.1 (effective 10/9/2025) still says a caregiver who takes temporary custody cannot later seek foster approval; a newer SOP may exist.",
+  "confidence": "medium",
+  "open_questions": "Whether SOP C8.1/C7.7.3 have been revised for Senate Bill 151 since October 2025 (SOP C7.7.3 was cited by the manual but could not be located in the C7 index); whether the $12 rate changed after the DPP-179 revision of 6/26; the blank DPP-1277 was read only as a completed sample.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2025-01-01; agency GAP total computable $300,237, FFP $214,610; IV-E GAP caseload 11.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

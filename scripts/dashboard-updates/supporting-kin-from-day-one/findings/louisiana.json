@@ -1,0 +1,116 @@
+{
+  "jurisdiction": "Louisiana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=100822",
+      "what": "Kinship Foster Care Program statute",
+      "citation": "La. R.S. 46:286.1",
+      "effective_or_revision_date": "Acts 1997, No. 1374; Acts 2000, 1st Ex. Sess., No. 22"
+    },
+    {
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=100818",
+      "what": "Foster care statute (starting address; text returned concerned the reasonable and prudent parent standard, not kin placement or payment)",
+      "citation": "La. R.S. 46 (section shown at d=100818)",
+      "effective_or_revision_date": "as last amended 2015"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/640137",
+      "what": "DCFS Child Welfare policy 6-400 Placement of the Child with Relative/Kin Caregivers",
+      "citation": "DCFS CW Policy 6-400",
+      "effective_or_revision_date": "revised October 2, 2026"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/401667",
+      "what": "DCFS policy 6-430 Home Study for Noncertified Caregivers",
+      "citation": "DCFS CW Policy 6-430",
+      "effective_or_revision_date": "effective August 1, 2022"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/402846",
+      "what": "DCFS policy 6-300 Guidelines for Selecting a Care Setting/Replacement Resource",
+      "citation": "DCFS CW Policy 6-300",
+      "effective_or_revision_date": "effective June 1, 2025"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405335",
+      "what": "DCFS policy 9-537 Relative/Kin Certification",
+      "citation": "DCFS CW Policy 9-537",
+      "effective_or_revision_date": "revised November 1, 2026"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/402770",
+      "what": "DCFS policy 6-1605 Board Payments for Foster Children",
+      "citation": "DCFS CW Policy 6-1605",
+      "effective_or_revision_date": "revised October 1, 2026"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "what": "DCFS policy 9-400 Qualifications of the Foster and Adoptive Caregivers",
+      "citation": "DCFS CW Policy 9-400",
+      "effective_or_revision_date": "current PowerDMS version"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405415",
+      "what": "DCFS policy 9-410 Variances and Waivers of Minimum Requirements for Foster and Adoptive Homes (skimmed)",
+      "citation": "DCFS CW Policy 9-410",
+      "effective_or_revision_date": "current PowerDMS version"
+    },
+    {
+      "url": "https://dcfs.louisiana.gov/wp-content/uploads/2026/07/Foster-Care-Board-Rates-FAQs.B.pdf",
+      "what": "DCFS Foster Care Board Rates FAQ",
+      "citation": "DCFS FAQ",
+      "effective_or_revision_date": "rates effective July 1, 2026"
+    },
+    {
+      "url": "https://dcfs.louisiana.gov/grandparent-relative-caregiver/",
+      "what": "DCFS Family & Kin Caregivers web page",
+      "citation": "DCFS web page",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "silent",
+    "detail": "The placement policies for noncertified relative/kin caregivers (6-300, 6-400, 6-430) require fingerprint and agency background clearances, a home assessment (CW Form 417 for emergencies) and a home study using the CW Home Study Outline; none mentions the caregiver's citizenship or immigration status. The two forms themselves are not in the public policy library and could not be read.",
+    "quote": "",
+    "citation": "DCFS CW Policies 6-300, 6-400, 6-430",
+    "source_url": "https://public.powerdms.com/LADCFS/documents/401667",
+    "notes": "Certification, which DCFS says it requires of kin and which is the condition for board payments, does require status: policy 9-400 item 1 reads 'Provide proof of Louisiana residency, which may include a valid Louisiana driver’s license, voter registration card, or vehicle registration, and United States citizenship or legal alien status.' Policy 6-400 tells workers to assess 'capacity for certification' before placing, so status may in practice be raised at placement; the text does not say so."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "silent",
+    "detail": "Policies 6-300, 6-400 and 6-430 set no income, bedroom, square-footage or capacity condition for placing a child with a noncertified relative; they require clearances and an assessment of ability to provide safety and adequate care. Policy 6-300 allows placement with a relative 'who cannot be certified' if it is in the child's best interest.",
+    "quote": "",
+    "citation": "DCFS CW Policies 6-300 section C, 6-400, 6-430",
+    "source_url": "https://public.powerdms.com/LADCFS/documents/402846",
+    "notes": "Not fully verified: CW Form 417 (Checklist for Emergency Child Specific Placements) and the CW Home Study Outline were not available to read and may collect income or housing details. Certification standards do include income (9-400 item 6: 'Demonstrate stable and sufficient income to support the family') and home safety standards (9-405), with waivers of non-safety requirements available to relatives (9-410). Policy 6-400 warns that if the caregiver cannot be certified 'the child may be placed with another certifiable relative/kin'."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Certified homes, daily board rate by age (policy 6-1605, revised October 1, 2026): birth to 2 $29.60; 2-5 $29.19; 6-12 $30.84; 13+ $31.73. Noncertified caregivers: no board payment; reimbursement only of training mileage and babysitting (6-430).",
+    "what_if_kin_cannot_be_licensed": "No board payment. Policy 9-537 says denied applicants 'may be considered for care setting as non-certified homes if appropriate'; policy 6-400 says the child may instead be moved to another certifiable relative. The DCFS kin caregiver page points relatives to the income-tested Kinship Care Subsidy Program (KCSP), FITAP and SNAP.",
+    "detail": "Board payments go only to certified homes. Relative/kin certification is to be finalized within 30 days of referral, with limited extensions. The policy does not provide back pay to the placement date. Under R.S. 46:286.1 a relative 'approved by the office to provide foster care services' gets the full foster care rate.",
+    "quote": "Foster care board payments are not provided until certification is approved, though financial assistance for medical exams and other needs may be available.",
+    "citation": "DCFS CW Policy 9-537; Policy 6-1605; La. R.S. 46:286.1(C)(1)",
+    "source_url": "https://public.powerdms.com/LADCFS/documents/405335",
+    "notes": "KCSP amount and eligibility rules (Family Support manual section M) were located but not read."
+  },
+  "recent_or_pending_changes": "New, higher board rates took effect July 1, 2026 and several separate reimbursements were folded into the rate; the DCFS FAQ said official policy was still being finalized, and policies 6-1605, 6-400 and 9-537 were revised in October-November 2026.",
+  "confidence": "medium",
+  "open_questions": "Content of CW Form 417 and the CW Home Study Outline (immigration, income, housing questions); whether certification is ever made retroactive to placement; the Relative/Kin Foster Caregiver brochure and Foster Caregiver Handbook links returned 404.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-10-01; agency GAP total computable $2,937,282, FFP $1,999,114; IV-E GAP caseload 462.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

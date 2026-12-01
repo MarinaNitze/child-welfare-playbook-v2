@@ -1,0 +1,98 @@
+{
+  "jurisdiction": "Montana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "what": "CFSD Policy Manual: Placement in Unlicensed Kinship Care, incl. DPHHS-CFS-055 Kinship Care Agreement form (still listed in the CFSD manual index as 'policies in place prior to March 2022')",
+      "citation": "CFSD Policy Manual § 402-4",
+      "effective_or_revision_date": "Rev. 02/15"
+    },
+    {
+      "url": "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=196a75411b65d950aa774221f54bcbc0",
+      "what": "DPHHS Procedure: Placement (PRO) - current procedure for placement with a 'non-licensed resource parent' (kinship)",
+      "citation": "DPHHS CFSD Placement Procedure, KB0017735",
+      "effective_or_revision_date": "Effective and last revised 2024-07-31"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/802-4.pdf",
+      "what": "CFSD Licensing Policy Manual: Kinship Foster Care Licensing Procedure",
+      "citation": "CFSD Licensing Policy Manual § 802-4",
+      "effective_or_revision_date": "Rev. 01/12"
+    },
+    {
+      "url": "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=020331c51be1d950aa774221f54bcb30",
+      "what": "DPHHS Procedure: Licensing of Resource Families (applies only if kin apply for a license)",
+      "citation": "DPHHS CFSD Licensing of Resource Families Procedure",
+      "effective_or_revision_date": "Effective 2022-05-09; last revised 2026-09-15"
+    },
+    {
+      "url": "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=26d2b5851be1d950aa774221f54bcb9d",
+      "what": "DPHHS Procedure: Licensing Exceptions (kinship exceptions to non-safety requirements)",
+      "citation": "DPHHS CFSD Licensing Exceptions Procedure",
+      "effective_or_revision_date": "Last revised 2026-09-15"
+    },
+    {
+      "url": "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=14b9f1b81be55950aa774221f54bcb25",
+      "what": "DPHHS CFSD Fiscal Policy (no kinship payment provision found)",
+      "citation": "DPHHS CFSD Fiscal Policy (POL)",
+      "effective_or_revision_date": "Last revised 2024-09-23"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/CFSDPolicyandProcedureLinks.pdf",
+      "what": "Index of current CFSD policies and procedures (used to locate the above)",
+      "citation": "CFSD ServiceNow Links to Policies",
+      "effective_or_revision_date": "Updated 2026-09-15"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/302-1.pdf",
+      "what": "CFSD Policy Manual: Immediate Protection and Emergency Protective Services (refers to 'unpaid kinship care')",
+      "citation": "CFSD Policy Manual § 302-1",
+      "effective_or_revision_date": "not captured"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "Approval of an unlicensed ('non-licensed') kinship placement consists of a best-interest assessment, a CPS history check, offender registry checks, a Purpose Code X name-based check for emergencies, fingerprint checks, a home visit within 48 hours and a signed Kinship Care Agreement. Neither the 2015 policy, the Kinship Care Agreement form, nor the 2024 Placement Procedure asks for citizenship or immigration status or a Social Security number. Only the separate licensing procedure (which kin are not required to pursue) lists 'Request for Verification of Citizenship (I94), if necessary' among application documents.",
+    "quote": "Conduct an assessment of the relative by: Conducting a Child Protective Services check; Checking the Montana Correctional Offenders Network and Violent and Sexual Offender Registry; A Purpose Code X required for emergency non-licensed resource parent placement when approved by a CPSS; and, Fingerprint background check.",
+    "citation": "DPHHS CFSD Placement Procedure (eff. 07-31-2024), Procedure § C; CFSD Policy Manual § 402-4 (Rev. 02/15) and form DPHHS-CFS-055",
+    "source_url": "https://montana.servicenowservices.com/mt?id=kb_article_view&sys_kb_id=196a75411b65d950aa774221f54bcbc0",
+    "notes": "No text says status cannot be a barrier. The release form DPHHS-CFS/LIC-018 and the DOJ name-based check request form (which may collect SSN/identifiers for background checks) were not read."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Placement with unlicensed kin is not conditioned on income, bedrooms, square footage or a child cap. The worker assesses 'the safety of the home and their ability to provide a nurturing environment', the caregiver's relationship with the child, support system and background checks, and visits the home before or within 48 hours of placement. Policy states approval as an unlicensed kinship provider does not mean the home meets licensing requirements. Licensing is optional for kin.",
+    "quote": "Approval as an unlicensed kinship provider does not mean that the provider/home meets the licensing requirements or that the home will be licensed.",
+    "citation": "DPHHS-CFS-055 Kinship Care Agreement, in CFSD Policy Manual § 402-4 (Rev. 02/15); see also Placement Procedure (07-31-2024) § C.1; Licensing Policy Manual § 802-4 ('A kinship family is not required to become licensed.')",
+    "source_url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+    "notes": "If kin choose licensure, they 'must meet the same requirements as any other applicant', with exceptions for non-safety requirements (e.g., sleeping arrangements under ARM 37.51.816) approved by the Regional Administrator. I did not read ARM Title 37, chapter 51 itself."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "Unlicensed kin: $0 foster care payment; referred to TANF child-only grant and child care assistance (amounts not in the texts read). Licensed kinship foster home rate not looked up.",
+    "what_if_kin_cannot_be_licensed": "Left without foster care payment; the child may stay in the approved unlicensed kinship home (licensure is not required), and the caregiver may apply to the Office of Public Assistance for a TANF child-only grant and Medicaid for the child.",
+    "detail": "A child placed in an unlicensed kinship home is not eligible for foster care payments or foster-care-related Medicaid. The 2024 Placement Procedure does not restate this but directs the worker to give the non-licensed resource parent 'Information regarding the TANF Child Only grant and day care coverage' and to connect them with a Resource Family Specialist (licensing). Nothing found on back-payment to the placement date after licensure.",
+    "quote": "A child placed in an unlicensed kinship home is not eligible for foster care payments or foster care related Medicaid. The child may be eligible for a TANF child-only grant or Medicaid through OPA.",
+    "citation": "CFSD Policy Manual § 402-4, Definition (Rev. 02/15); Kinship Care Agreement DPHHS-CFS-055; Placement Procedure (07-31-2024) § C.5.f",
+    "source_url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+    "notes": "Kinship Care Agreement form: 'Unlicensed kinship providers are not eligible for foster care payments. Providers may apply to the Office of Public Assistance (OPA) for financial assistance in meeting the needs of the child(ren).'"
+  },
+  "recent_or_pending_changes": "CFSD restructured its policies in 2022 onto a ServiceNow knowledge base; the Placement Procedure (07-31-2024) now governs kin placement, while the older § 402-4 (02/2015) remains posted. Licensing procedures were revised 09-15-2026. A web search surfaced a 2025 CFSD recruitment plan saying CFSD would assess changes to kinship licensing rules, but that document could not be downloaded (server error), and no adopted kinship-specific licensing rule or unlicensed-kin payment was found.",
+  "confidence": "medium",
+  "open_questions": "Whether § 402-4 (2015) is still fully in force alongside the 2024 Placement Procedure (the newer text is silent on payment eligibility, so the 'not eligible' statement rests on the 2015 policy and its agreement form). Whether any DPHHS rule change on kinship licensing or kin payments was adopted in 2025-2026 (Administrative Register not searched). The DPHHS kinship web page returned a server error.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $5,908,123, FFP $3,686,259; IV-E GAP caseload 883.75.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

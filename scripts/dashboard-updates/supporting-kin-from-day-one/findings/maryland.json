@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Maryland",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "what": "Kinship care program statute, official General Assembly text (the starting address was a 2005 third-party copy)",
+      "citation": "Md. Code, Family Law §5-534",
+      "effective_or_revision_date": "current text on General Assembly site"
+    },
+    {
+      "url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.03",
+      "what": "Kinship Care Program regulations: .01 Purpose, .02 Definitions, .03 Requirements for Kinship Resource Home Licensing, .05 Denial of License, .07 Local Department Responsibility, .08 Rights of a Kinship Caregiver",
+      "citation": "COMAR 07.02.09.01-.03, .05, .07, .08",
+      "effective_or_revision_date": "adopted effective December 12, 2024 (51:24 Md. R. 1081)"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "what": "DHS Social Services Administration policy directive, Kinship Care Licensing Standards",
+      "citation": "SSA-CW #24-06",
+      "effective_or_revision_date": "effective December 16, 2024"
+    },
+    {
+      "url": "https://regs.maryland.gov/us/md/exec/comar/07.02.11.26",
+      "what": "Out-of-Home Placement Program: .26 Placement of Child with a Relative, .31 State Standard Rates, .39 Schedules",
+      "citation": "COMAR 07.02.11.26, .31, .39",
+      "effective_or_revision_date": "current Library of Maryland Regulations version"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/Foster%20Care/COMAR%2007.02.11%20-%20Out%20of%20Home%20Placement.pdf",
+      "what": "Older scanned copy of COMAR 07.02.11 on the DHS site (starting address; superseded where it differs from the current COMAR)",
+      "citation": "COMAR 07.02.11",
+      "effective_or_revision_date": "undated scan"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/Local%20Offices/Baltimore%20City/Kinship%20Care/Kinship-Care-Brochure-Updated-2025.pdf",
+      "what": "DHS kinship care brochure (skimmed)",
+      "citation": "DHS brochure",
+      "effective_or_revision_date": "2025"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "State policy says kinship caregivers need not be citizens or lawful permanent residents to be licensed. Status affects payment only indirectly: a caregiver not lawfully admitted for permanent residence must have or obtain an ITIN to receive the monthly care stipend; without one they can be licensed but are not paid.",
+    "quote": "Kinship caregivers are not required to be United States citizens, permanent residents, or persons lawfully admitted for permanent residence.",
+    "citation": "SSA-CW #24-06, section 1.5 (Citizenship Status)",
+    "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+    "notes": "The policy does not say status must be disclosed, but the ITIN rule means a caregiver without a Social Security number must produce a taxpayer number to be paid. The Kinship Caregiver and Home Assessment form itself was not found online. COMAR 07.02.09 is silent on status."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "The kin licensing policy asks financial questions only to identify extra support needs and forbids requiring financial documents; it sets no square-footage rule, allows rooms other than bedrooms as sleeping space, and sets no limit on the number of children in the home. COMAR 07.02.09.03C requires only a 'safe sleeping arrangement' and a health and safety assessment at or before placement.",
+    "quote": "Flexibility for families with limited living space. Rooms other than bedrooms can be sleeping spaces. There are no square footage requirements for kinship caregivers.",
+    "citation": "SSA-CW #24-06, sections 2.3.3, 2.3.6, 2.3.7; COMAR 07.02.09.03C",
+    "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+    "notes": "Section 2.3.3: 'The LDSS must not require the kinship caregiver to provide financial documentation.' Section 2.3.7: 'There is no limit on the number of children that can reside in a kinship home.' Financial questions are still asked, so some disclosure occurs, without documentation or threshold."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "full_foster_rate_from_placement",
+    "amounts_or_rates": "Same as non-kin resource homes. COMAR 07.02.11.39 Schedule A as shown in the current online COMAR: regular care $775/month board plus clothing allowance of $60 (infant to 11) or $75 (12+), totals $835 and $850; intermediate care $890/month board, totals $950 and $965. Emergency care rate for up to 60 days or until adjudication.",
+    "what_if_kin_cannot_be_licensed": "The stipend runs from placement whether or not licensing is complete. A caregiver without an ITIN (if not a lawful permanent resident) can be licensed but not paid. A caregiver may decline the stipend ('Non-Paid kinship'). If a licence is denied (COMAR 07.02.09.05) there is a secondary review and appeal; the texts read do not say whether payment continues during or after denial.",
+    "detail": "Regulation and policy both require the monthly care stipend to start on the placement date and to equal the non-kin resource home rate.",
+    "quote": "The monthly care stipend begins on the date the child is placed in the kinship home, whether or not the licensing process is completed. a. The monthly care stipend is paid at the same rate as that paid for a child living in a non-kin resource home.",
+    "citation": "SSA-CW #24-06, section 2.3.8; COMAR 07.02.09.03F, .07I, .08C",
+    "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+    "notes": "COMAR 07.02.09.03F: 'the worker shall take all steps necessary to ensure that the kinship caregiver receives a monthly care stipend starting on the date of placement and for the duration of the placement.' The older COMAR 07.02.11.31D still reads that a relative 'may be eligible to receive foster care rates ... if the relative's home meets the approval requirements for a foster home', and 07.02.11.26E still lists Temporary Cash Assistance among supports; these predate the December 2024 kinship chapter. The Schedule A amounts may have been raised by budget action since the regulation text was last amended; not checked."
+  },
+  "recent_or_pending_changes": "New COMAR 07.02.09 (kin-specific licensing, stipend from placement) took effect December 12, 2024, and SSA-CW #24-06 on December 16, 2024, replacing SSA-CW #21-11 Kinship Placement. The policy said secondary-review procedures for licence denials would be issued later.",
+  "confidence": "high",
+  "open_questions": "Current board-rate amounts for FY2027; content of the Kinship Caregiver and Home Assessment form; treatment of payment after a licence denial.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). Appears in the FY 2025 KNP claims file only because of a temporary pandemic-era plan (effective 4/1/2020, expired 9/30/2021; footnotes 2-3); $0 FY 2025 claims.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2009-10-01; agency GAP total computable $4,177,846, FFP $2,095,078; IV-E GAP caseload 330.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

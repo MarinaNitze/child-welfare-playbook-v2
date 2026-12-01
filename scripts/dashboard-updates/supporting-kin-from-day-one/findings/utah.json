@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Utah",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+      "what": "Utah DCFS Practice Guidelines, Section 500 Kinship (70 pages): preferences for placement, preliminary placement with kin, background screening, limited home inspection, financial and medical support, evaluation for ongoing care, licensing or temporary guardianship",
+      "citation": "DCFS Practice Guidelines §§ 501.4, 501.5, 502.3-502.7, 502.12, 503.1, 504.2-504.3",
+      "effective_or_revision_date": "footer 'Updated July 2025'; individual sections carry revision dates (e.g. § 502.4 'Revision Date: September 2024')"
+    },
+    {
+      "url": "https://dcfs.utah.gov/wp-content/uploads/SOUTHWESTERN-KINSHIP-PM-360.pdf",
+      "what": "DCFS Southwestern Region brochure 'Things to Know About Kinship Care' (starting address; general information and resource list)",
+      "citation": "DCFS kinship brochure, Southwestern Region",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "kin_exempt_or_status_cannot_be_barrier",
+    "detail": "The practice guidelines say a potential kinship caregiver is not automatically excluded from preliminary placement of a child in DCFS custody because of something that would block licensure, giving undocumented citizenship status as the example. Nothing requires status to be disclosed or documented for preliminary placement. Status does matter later: without documentation of U.S. citizenship or residential status the caregiver may not be able to become a licensed foster parent (and so cannot get foster care payments or adoption assistance).",
+    "quote": "A potential kinship caregiver will not automatically be excluded from consideration for Preliminary Placement of a child in DCFS custody due to factors that may prevent them from becoming licensed through the Office of Licensing, such as a citizenship status that is undocumented.",
+    "citation": "DCFS Practice Guidelines § 501.4(J); see also § 501.5(C)(2)",
+    "source_url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+    "notes": "§ 501.5(C)(2): 'If a kinship caregiver/friend is not able to provide documentation to show U.S. citizenship or residential status, ongoing care as a licensed foster parent and adoption assistance may not be an option; potential arrest or deportation may also be a concern.' Identity documents for the background check: the expedited screening form takes a 'Social Security number, if a number has been issued' (§ 504.2(A)(2)); the caseworker views photo ID and 'Driver privilege cards and school IDs are not acceptable identification' (§ 504.2(B)); for fingerprinting, 'If no United States identification is available, current photo identification issued by the government of another country may be used' and the Social Security card is submitted 'if available' (§ 504.3). So a Social Security number is collected for background screening only if one exists, but Utah's driving privilege card (the card issued to residents without lawful presence) is expressly not accepted as ID."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "For a relative, preliminary placement requires background screening, a limited home inspection (no observable safety, health or fire hazards; adequate sleeping arrangements for each child; firearms, chemicals and medications secured), a safety assessment, a reference check and a signed Preliminary Placement Agreement. There is no income test, bedroom-count or square-footage rule, or cap on children. Income is looked at later: the home study for ongoing care (started within 30 days) includes a 'Kinship/Specific Income Statement Form' and an assessment of financial capacity, with no stated threshold. Exception: for a non-relative friend, staff are told to weigh whether the friend can financially support the child, because no payment is available to friends until licensed.",
+    "quote": "The home is free from observable safety, health and fire hazards. [See: Environmental Neglect in Practice Guidelines Section 204.5.] 2. There are adequate sleeping arrangements to meet the specific needs of each child; and 3. Any firearms, ammunition, hazardous chemicals, and/or medications are secured and not accessible to children.",
+    "citation": "DCFS Practice Guidelines § 502.4(B) (Revision Date: September 2024); § 502.7; § 502.12; § 503.1(F)(m)",
+    "source_url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+    "notes": "§ 503.1 home study content for ongoing care: 'The kinship caregiver/friend’s financial capacity, including occupational information and length of time on the job ... earnings, and ability to meet their own financial needs and needs of the child without being dependent on foster care payments'. § 502.12 on friends: 'Staff will give careful consideration to whether the friend has the financial capability to support the child’s needs during the period before completion of foster care licensure.' An unlicensed relative may continue caring for the child without a license (options are licensure or temporary guardianship); an unlicensed friend must become licensed within six months of placement (§ 503.1(K)). The limited home inspection form (KBS16) itself was not located."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "no_foster_payment_until_licensed",
+    "amounts_or_rates": "No foster care payment amount applies before licensure. Relatives are referred to the Department of Workforce Services 'specified relative' grant (amount not stated in the guidelines; eligibility based on the child's income and assets). If the child has Social Security/SSI in a DCFS trust account, the caregiver can be paid a Kinship Caregiver Maintenance Reimbursement from it, up to 75% of the child's monthly benefit, based on the basic daily foster care rate.",
+    "what_if_kin_cannot_be_licensed": "Left without a foster care payment. An unlicensed relative keeps the child with only the specified relative grant, child support, Medicaid/CHIP through DWS, any reimbursement from the child's own federal benefits, and case-by-case special needs payments; the long-term route offered is temporary guardianship. Non-relative friends get no financial support at all until licensed (other than from the child's trust account or child support) and must be licensed within six months.",
+    "detail": "The unlicensed kinship caregiver 'is responsible to meet the basic needs of the child'. A foster care payment starts only 'after completion of the foster care licensing process'. Before that the caseworker helps relatives apply to DWS for the specified relative grant and Medicaid within 10 business days of placement. Nothing says the foster care payment is back-dated to the placement date.",
+    "quote": "Foster Care Payment: After completion of the foster care licensing process, a friend or relative who is selected for ongoing placement of the child will receive a foster care payment appropriate for the child’s level of need and the provider’s level of training.",
+    "citation": "DCFS Practice Guidelines § 502.12(A)(4); see also § 502.12 introduction, (A)(2)-(3), (A)(5)",
+    "source_url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+    "notes": "§ 502.12: 'At this time, with the exception of cases where the child has a trust account and/or a parent with the ability to pay child support, there are no financial supports available for friends as caregivers for the child until the friend becomes a licensed foster parent.' § 502.12(A)(2)(b): 'A relative may apply for specified relative financial assistance and Medicaid to care for a related child through DWS.' § 502.12(A)(3): reimbursement from the child's trust account 'up to 75% of the monthly benefit, as specified in Utah Code §80-2-504, based on the basic daily rate for foster care' for a child placed with an 'unlicensed relative, or friend not eligible for a foster care payment'. § 502.12(A)(5): special needs payments may be made for children in a preliminary placement 'if other resources are not available'. § 503.1(L): the Office of Licensing issues a provisional child-specific license once documentation is received, expiring after five months; the guidelines do not say whether the foster care payment begins with the provisional license or only with the full license."
+  },
+  "recent_or_pending_changes": "The Section 500 Kinship guidelines are marked 'Updated July 2025' (with section-level revisions in September 2024). No kin-specific licensing standard or payment to unlicensed kin is described in the guidelines read; no pending legislation was reviewed.",
+  "confidence": "high",
+  "open_questions": "1) Does the foster care payment start when the provisional child-specific license is issued or only at full licensure? 2) Current dollar amounts for the specified relative grant and foster care rates were not looked up. 3) The Office of Licensing rule on citizenship/lawful presence for foster parent licensure (R501-12) was not read directly; the practice guidelines describe it as a barrier to licensure. 4) Forms KBS16 (limited home inspection) and the Preliminary Placement Agreement were not located online.",
+  "kin_specific_licensing_map_status": {
+    "status": "not_approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026). FY 2025 KNP claims file: full plan approval (footnote 4), effective 4/1/20 & 1/1/24; total KNP claims $1,420,891 total computable, $710,446 FFP.",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies with approved GAP plan amendments (as of September 2025) and has no row in the FY 2025 GAP claims file (which lists only agencies with approved GA plans).",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}

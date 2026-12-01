@@ -1,0 +1,98 @@
+{
+  "jurisdiction": "Texas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.dfps.texas.gov/handbooks/cps/files/CPS_pg_6600.asp",
+      "what": "DFPS Child Protective Services Handbook, kinship care sections: assessing a kinship caregiver, placement, financial assistance, verification as foster parent",
+      "citation": "CPS Handbook §§ 6600-6661 (esp. 6620, 6623, 6630, 6652.3, 6652.31, 6660)",
+      "effective_or_revision_date": "CPS September 2026"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-6587.docx",
+      "what": "Form used before an immediate kin placement",
+      "citation": "DFPS Form 6587, Preliminary Kinship Caregiver Home Assessment",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-0399.docx",
+      "what": "Background-check release signed by every kin caregiver and adult household member (the starting address K-908-0399.pdf returns 'Form not found'; the form is at K-906-0399.docx)",
+      "citation": "DFPS Form 0399, Kinship Release of Information and Acknowledgment",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://tcss.legis.texas.gov/resources/FA/pdf/FA.264.pdf",
+      "what": "Texas Family Code ch. 264, subchapter I (Relative and Other Designated Caregiver Placement Program), official legislature PDF",
+      "citation": "Tex. Fam. Code § 264.755",
+      "effective_or_revision_date": "current as posted 2026-12-01"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Child_Protection/Kinship_Care/documents/Letter_to_Caregivers.pdf",
+      "what": "DFPS Commissioner letter to kinship caregivers announcing the reimbursement rate",
+      "citation": "DFPS letter to Kinship Caregivers, Aug. 15, 2024",
+      "effective_or_revision_date": "rate effective 2025-01-01"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Child_Protection/Kinship_Care/default.asp",
+      "what": "DFPS Kinship Care web page (financial assistance summary)",
+      "citation": "DFPS Kinship Care page, 'Financial Assistance for Kinship Caregivers'",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Child_Protection/Kinship_Care/documents/KinshipManual.pdf",
+      "what": "DFPS Kinship Manual (caregiver handbook)",
+      "citation": "DFPS Kinship Manual, Stock# K-908-1000, 'Assistance and Resources'",
+      "effective_or_revision_date": "June 2025"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/handbooks/CPS/Resource_Guides/Services_to_Kinship_Caregivers_Resource_Guide.pdf",
+      "what": "DFPS Services to Kinship Caregivers Resource Guide (older staff guide)",
+      "citation": "Services to Kinship Caregivers Resource Guide",
+      "effective_or_revision_date": "January 2018"
+    }
+  ],
+  "immigration_status_at_placement": {
+    "status": "not_asked",
+    "detail": "The handbook's pre-placement requirements are DFPS history checks, DPS criminal history checks and an approved preliminary or full home assessment. The Preliminary Kinship Caregiver Home Assessment (Form 6587) and the Kinship Release form (Form 0399) do not ask citizenship or immigration status and have no Social Security number field. Form 0399 asks for a Texas driver license or state ID number, other names used, years lived in Texas and other states lived in. The full Kinship Caregiver Home Assessment (Form 6588) is not on the public forms site, so its questions were not checked.",
+    "quote": "Before the DFPS or SSCC caseworker can place a child with a kinship caregiver, DFPS history checks, Department of Public Safety (DPS) criminal history checks, and a preliminary or full home assessment must be completed and approved.",
+    "citation": "CPS Handbook § 6620 (September 2026); DFPS Form 6587; DFPS Form 0399",
+    "source_url": "https://www.dfps.texas.gov/handbooks/cps/files/CPS_pg_6600.asp",
+    "notes": "Social Security number: not on Forms 6587 or 0399. The 2018 staff resource guide says of the caregiver's record in the case system: 'Enter the caregiver's Social Security number in the Person Identifiers section, if the number is available. (Although not required, entering a Social Security number enables you to conduct person-relate actions...)'. The Kinship Manual lists a Social Security number and proof of income only among documents for applying for TANF/other benefits. No handbook text was found that expressly says immigration status cannot be a barrier to kin placement. Day care assistance requires the caregiver to 'be a resident of Texas' (§ 6652.1) - state residence, not status."
+  },
+  "income_or_housing_condition_for_placement": {
+    "status": "no_condition",
+    "detail": "Placement is conditioned on background checks, a risk assessment and an approved home assessment focused on safety. The preliminary assessment form asks only what the family needs (beds, cribs, clothing, food) and whether any physical concerns affect child safety; it has no income question, bedroom or square-footage standard, or child-count cap. Income matters only for the monthly payment (300% of poverty), not for placement. Foster home minimum standards apply only if the kin chooses to become a verified foster home, and kin-specific reduced standards exist for that.",
+    "quote": "Identify any needs or supports for the family (beds, cribs, clothing, food, and others):",
+    "citation": "DFPS Form 6587, Preliminary Kinship Caregiver Home Assessment, 'Home Environment'; CPS Handbook §§ 6620, 6623, 6660",
+    "source_url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-6587.docx",
+    "notes": "Form 6587 also asks: 'Describe any physical concerns with the interior or exterior of the home that affect child safety'. Caveat: the full home assessment (Form 6588), which must follow 'as soon as possible after placement', was not available to read; the 2018 resource guide shows staff record the caregiver's annual income in the case system (used for payment eligibility). If Form 6588 collects income, the accurate label for the full assessment would be disclosure only; nothing read sets a threshold for placement."
+  },
+  "payment_to_unlicensed_kin": {
+    "status": "lower_rate_or_delayed",
+    "amounts_or_rates": "$23.45 per day per child since January 1, 2025 ($703.50 for a 30-day month); previously $12.67/day from September 2022. By statute the payment may not exceed 50 percent of the daily basic foster care rate. Paid as a monthly reimbursement for the prior month.",
+    "what_if_kin_cannot_be_licensed": "Kin who never become verified foster parents keep the half-rate payment only for up to 12 months (plus up to 6 more for good cause) and only if family income is at or below 300% of the federal poverty level; after that it ends. Kin over the income limit get no monthly payment. After the caregiver takes permanent managing conservatorship, up to $500 per child per year for three years; permanency care assistance generally requires having been a verified foster home. Related kin may apply for TANF, including a one-time $1,000 grant.",
+    "detail": "Unverified (unlicensed) kin caring for a child in DFPS conservatorship do not get the foster care rate. They can get the Kinship Reimbursement Payment (also called the RODC payment): up to half the basic foster care daily rate, income-tested at 300% of poverty, time-limited to 12 months (18 with a good-cause extension), and conditional on an approved home assessment, a signed Kinship Caregiver Agreement and having begun kinship training. Kin get the full foster care maintenance payment only after being verified as a foster home.",
+    "quote": "The Kinship Reimbursement Payment is a monthly payment per child of up to half of the daily basic foster care reimbursement rate paid to a foster family home. The monthly payments are time-limited for the child and may be paid for up to twelve months.",
+    "citation": "CPS Handbook § 6652.3 and § 6652.31 (September 2026); Tex. Fam. Code § 264.755(b), (b-1); 40 TAC §§ 700.1003, 700.1007 (cited in handbook, not read directly)",
+    "source_url": "https://www.dfps.texas.gov/handbooks/cps/files/CPS_pg_6600.asp",
+    "notes": "Statute: 'Monetary assistance provided to a caregiver under this section may not exceed 50 percent of the department’s daily basic foster care rate for the child. A caregiver who has a family income greater than 300 percent of the federal poverty level is not eligible for monetary assistance under this section.' (§ 264.755(b)); payments may not continue 'after the first anniversary of the date the caregiver receives the first monetary assistance payment', extendable six months for good cause (§ 264.755(b-1)). Handbook § 6652.31 eligibility includes: 'The caregiver’s family net income does not exceed 300 percent of the current federal poverty limit.' The texts do not say whether the first payment covers days back to the placement date. One-time Kinship Placement Assistance (need-based) and a Kinship Verification Reimbursement are also listed on the DFPS kinship page."
+  },
+  "recent_or_pending_changes": "Kinship reimbursement rate raised from $12.67 to $23.45 per day effective January 1, 2025 (DFPS letter of Aug. 15, 2024). The CPS Handbook kinship sections were revised September 2026 and refer to kinship-specific minimum standards for foster home verification adopted by HHSC Residential Child Care Regulation ('reduced requirements for kinship caregivers who choose to become verified'). No pending bill text was reviewed.",
+  "confidence": "medium",
+  "open_questions": "1) Form 6588 (full Kinship Caregiver Home Assessment) and Form 0695 (Kinship Caregiver Agreement) content on citizenship, income or housing questions - 6588 is not on the public forms site; 0695 was downloaded but not reviewed in detail. 2) Whether the first reimbursement reaches back to the placement date or only to the date eligibility conditions (approved assessment, agreement, training begun) are met. 3) 40 TAC ch. 700 subch. J was relied on through handbook citations, not read on the Secretary of State site. 4) Is $23.45/day still the amount after the September 2025 foster care rate changes? The DFPS page shows the rate text only in a commented-out block; the 2024 letter is the latest official figure found.",
+  "kin_specific_licensing_map_status": {
+    "status": "approved",
+    "source_url": "https://www.grandfamilies.org/Portals/0/Kin%20licensing%20progress%20map.pdf",
+    "map_last_updated": "November 2026"
+  },
+  "kinship_navigator_iv_e": {
+    "status": "no",
+    "evidence": "Not named in the Children's Bureau list of agencies approved to operate an evidence-based title IV-E kinship navigator program (as of January 2026).",
+    "source_url": "https://acf.gov/cb/grant-funding/kinship-navigator-program"
+  },
+  "gap_iv_e": {
+    "status": "yes",
+    "evidence": "Named in the Children's Bureau list of agencies with final approval of GAP plan amendments (as of September 2025). FY 2025 GAP claims file: plan effective 2010-10-01; agency GAP total computable $20,262,187, FFP $12,157,331; IV-E GAP caseload 4116.25.",
+    "source_url": "https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance"
+  }
+}
