@@ -7,7 +7,7 @@ Arizona,Not implemented,Partially implemented,Fully implemented,Fully implemente
 Arkansas,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 California,Fully implemented,Not implemented,Fully implemented,Not implemented,Fully implemented
 Colorado,Not implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
-Connecticut,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Connecticut,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Delaware,Not implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
 "Washington, D.C.",Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Florida,Not implemented,Partially implemented,Fully implemented,Fully implemented,Fully implemented
@@ -18,11 +18,11 @@ Idaho,Not implemented,Not implemented,Fully implemented,Not implemented,Not impl
 Illinois,Not implemented,Partially implemented,Fully implemented,Fully implemented,Fully implemented
 Indiana,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Iowa,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Kansas,Partially implemented,Fully implemented,Fully implemented,Partially implemented,Fully implemented
+Kansas,Not implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
 Kentucky,Fully implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
 Louisiana,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Maine,Not implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
-Maryland,Not implemented,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Maryland,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Massachusetts,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Michigan,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Minnesota,Not implemented,Not implemented,Fully implemented,Not implemented,Not implemented
@@ -42,7 +42,7 @@ Oklahoma,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Oregon,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
 Pennsylvania,Not implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
 Puerto Rico,Not implemented,Partially implemented,Partially implemented,Fully implemented,Not implemented
-Rhode Island,Fully implemented,Fully implemented,Partially implemented,Not implemented,Fully implemented
+Rhode Island,Not implemented,Fully implemented,Partially implemented,Not implemented,Fully implemented
 South Carolina,Not implemented,Fully implemented,Fully implemented,Not implemented,Fully implemented
 South Dakota,Not implemented,Partially implemented,Fully implemented,Fully implemented,Not implemented
 Tennessee,Not implemented,Partially implemented,Fully implemented,Fully implemented,Fully implemented
