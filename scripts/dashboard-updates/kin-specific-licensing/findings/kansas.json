@@ -1,0 +1,147 @@
+{
+  "jurisdiction": "Kansas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "DCF 'Kansas Laws and Regulations for Relative and Non-related Kinship Licensing Abridged' - the family foster home regulations K.A.R. 30-47-800 to 30-47-825 with the waived provisions removed. Read 30-47-800 to -808, -811, -818, -821; keyword-searched the remainder (-809 to -825).",
+      "citation": "K.A.R. 30-47-312, 30-47-800 through 30-47-825 (abridged)",
+      "effective_or_revision_date": "June 2024 (regulations effective June 7, 2024); still the version posted on dcf.ks.gov on 2026-12-01",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "what": "FCL 660 Relative and Non-Related Kinship Family Foster Home Waiver and Expedited Application (lists every regulation subsection waived for kin)",
+      "citation": "FCL 660",
+      "effective_or_revision_date": "09/25 (state site); grandfamilies copy is 06/24",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660.1%20Family%20Foster%20Home%20and%20Non-Related%20Kinship-Relative%20Comparison%20Acc.pdf",
+      "what": "FCL 660.1 Family Foster Home and Non-Related Kinship/Relative Comparison (plain-language summary of each waived regulation)",
+      "citation": "FCL 660.1",
+      "effective_or_revision_date": "09/25 (state site); grandfamilies copy is 06/24",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20661%20%20Relative%20and%20Non-Related%20Kinship%20Application%209.26.pdf",
+      "what": "FCL 661 Relative and Non-Related Kinship Family Foster Home Application for Licensure, with cover sheet",
+      "citation": "FCL 661",
+      "effective_or_revision_date": "09/26 (state site); grandfamilies copy is 07/24",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20662%20Relative%20and%20Non-related%20Kinship%20Renewal%20Application%209.26.pdf",
+      "what": "FCL 662 Relative and Non-Related Kinship Foster Home Renewal Application (cover sheet read; body keyword-searched)",
+      "citation": "FCL 662",
+      "effective_or_revision_date": "Rev. 09/26",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Family%20Foster%20Home%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "Full (unabridged) Family Foster Home Laws and Regulations, read at 30-47-802, -804, -806, -808, -816, -821 to see exactly what the kin waiver removes",
+      "citation": "K.A.R. 30-47-800 through 30-47-825",
+      "effective_or_revision_date": "June 2024",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "Kansas may waive non-safety licensing standards in order to eliminate barriers to placing children safely with relatives and non-related kin in a family foster home. This form shall be completed and signed by the authorized sponsoring child placement agency. Kansas has identified the below regulations that are waived for a relative and non-related kinship applicant.",
+    "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+    "detail": "Kin are licensed as family foster homes under the general regulations (K.A.R. 30-47-800 et seq.), minus a fixed list of subsections waived for every relative/non-related kin applicant through form FCL 660. Everything not on the waiver list still applies (e.g. background checks, first aid and medication-administration training, medication storage, annual renewal, 8 hours of annual in-service training). The 'abridged' regulation book is the general text with the waived parts deleted."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "Before the license: instructor-led first aid course and medication-administration training (hours not specified). The family foster home preparatory program is deferred - forms say it must be completed before the first annual renewal. CPR and universal-precautions training are waived for kin.",
+      "quote": "Before a license is issued, each applicant shall successfully complete the following: (1) An instructor-led family foster home preparatory program approved by the department; (2) an instructor-led first aid training course that includes a post-test; (5) training in medication administration.",
+      "citation": "K.A.R. 30-47-806(a) as abridged for kin; FCL 660; FCL 660.1",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "Internal inconsistency: the abridged regulation still lists the preparatory program as pre-licensure, but FCL 660 says 'The Sponsoring Child Placing Agency shall arrange for a preparatory class for each relative/Non-related kinship which shall be completed prior to the first annual renewal' and FCL 660.1 says 'Preparatory class is completed during 1st licensing year.' The 09/26 FCL 661 cover sheet asks only for 'Training Certificates for each licensee: First Aid, Medication Administration'."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "K.A.R. 30-47-800 to -825 (abridged); FCL 660, 660.1, 661, 662",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "No reference requirement in the regulations (abridged or full) or the kin forms. The sponsoring child-placement agency's own family assessment format was not read (child-placing agency regulations not reviewed)."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "All medication locked and inaccessible, except that a child authorised to self-administer must have access, and children with asthma, allergies or other life-threatening conditions must have immediate access to their own medication. Not waived for kin.",
+      "quote": "Each child in foster care who is authorized to self-administer medication shall have access to the child’s medication for self-administration purposes. Each child shall have immediate access to medication prescribed for a condition for which timely treatment is a life-preserving requirement.",
+      "citation": "K.A.R. 30-47-818(e)(4); storage rule at 30-47-818(a)",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "30-47-818(a): medication stored 'except as specified in paragraph (e)(4), in a locked designated area inaccessible to children.' Self-administration needs written permission from the treating practitioner (818(e)(1))."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "For kin, the provisions requiring a separate bed or crib for each child (30-47-821(d)), listing spaces that may not be used for sleeping (821(a)), bedroom square footage and room-sharing limits are all waived. What remains: any bedroom used must have two means of escape and privacy; infants under 12 months must sleep in a crib.",
+      "quote": "Removes requirements of what may not be used as a sleeping space.",
+      "citation": "FCL 660.1 (09/25), row for 30-47-821; FCL 660 waives 30-47-821(a), (b)(1)-(5) in part, (d), (e), (h)-(o) in part",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660.1%20Family%20Foster%20Home%20and%20Non-Related%20Kinship-Relative%20Comparison%20Acc.pdf",
+      "notes": "FCL 660.1 continues: 'Requirements of beds and bunkbeds, requirements of a crib'. Retained text: 'Each child in foster care less than 12 months of age shall sleep in a crib.' The remaining text never affirmatively says 'a safe sleeping space'; alternatives are allowed by removal of the bed/bedroom rules. The waiver list as printed on FCL 660 and the abridged book do not match exactly on 821(b)(5) (kept in the abridged book)."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual. Renewal application (FCL 662), background check requests and a family assessment for each renewal; 8 clock-hours of in-service training each licensing year.",
+      "quote": "“Renewal date” means 12 months after a license has been issued.",
+      "citation": "K.A.R. 30-47-800(aa); 30-47-804(c); 30-47-802(e)",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "804(c): 'Before each renewal date, the licensee shall complete and submit an application for renewal on forms provided by the department'."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "The general minimum age of 21 (30-47-802(b)) is waived for every relative/non-related kin applicant, leaving no stated minimum age in the kin standard.",
+      "quote": "(b) be at least 21 years of age;",
+      "citation": "K.A.R. 30-47-802(b) (general rule), waived for kin by FCL 660 ('30-47-802(b)(c)(d)'); FCL 660.1: 'Removes requirements of Age requirement'",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Family%20Foster%20Home%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "The quote is the general rule that is waived. The waiver is standard (pre-identified on the form), not case by case, so I graded this as no age rule rather than 'above 18, waivable'. A reader who treats the FCL 660 waiver as a waiver would grade it 'above_18_waivable_or_conditional'. No replacement minimum (e.g. 18) is stated."
+    },
+    "income": {
+      "status": "none",
+      "detail": "The general requirement of adequate financial resources independent of foster care payments, with income and expense information (30-47-802(d)), is waived for kin.",
+      "quote": "Removes requirements of Age requirement Functional literacy Income and resources",
+      "citation": "FCL 660.1 (09/25), row for 30-47-802; FCL 660 waives 30-47-802(b)(c)(d)",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660.1%20Family%20Foster%20Home%20and%20Non-Related%20Kinship-Relative%20Comparison%20Acc.pdf",
+      "notes": "Quote is the table cell text run together as extracted. General rule waived: 'have adequate financial resources to provide for the needs and financial obligations of the household, independent of foster care reimbursement payments'."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "K.A.R. 30-47-800 to -825 (abridged); FCL 660, 661, 662",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "Nothing in the regulations or kin forms. The background check request form FCL 002 was not read."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "K.A.R. 30-47-800 to -825 (abridged); FCL forms",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "notes": "The general rule 30-47-802(c) ('have functional literacy and be able to communicate with the department, child-placing agent, ... child in foster care, health care providers') names no language and is waived for kin anyway. DCF publishes the abridged kin regulations and FCL 661/662 in Spanish."
+    },
+    "literacy_or_diploma": {
+      "status": "none",
+      "detail": "Functional literacy (30-47-802(c) and the definition at 30-47-800(o)) is expressly removed for kin.",
+      "quote": "Removes the requirement for Functional literacy and Living space",
+      "citation": "FCL 660.1 (09/25), row for 30-47-800; FCL 660 waives 30-47-800(o) and 30-47-802(c)",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660.1%20Family%20Foster%20Home%20and%20Non-Related%20Kinship-Relative%20Comparison%20Acc.pdf",
+      "notes": ""
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "The whole transportation regulation (driver's licence for anyone transporting, vehicle accident and liability insurance) and the record-keeping duties for insurance documentation and a copy of the driver's licence are waived for kin; ordinary state traffic law still applies.",
+      "quote": "Removes all transportation requirements: State statutes are applicable",
+      "citation": "FCL 660.1 (09/25), row for 30-47-816; FCL 660 waives 30-47-816(a)-(f) and 30-47-808(a)(3), (b)(3)",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660.1%20Family%20Foster%20Home%20and%20Non-Related%20Kinship-Relative%20Comparison%20Acc.pdf",
+      "notes": "No homeowner/renter insurance requirement in either the general or kin text."
+    }
+  },
+  "recent_or_pending_changes": "The family foster home regulations were re-adopted under DCF as K.A.R. 30-47-800 et seq. effective June 7, 2024, adding the 'relative waiver' (30-47-800(z), 30-47-804(f)). DCF revised FCL 660 and 660.1 in 09/25 and FCL 661/662 in 09/26 (the grandfamilies copies are the older 06/24 and 07/24 versions; substance unchanged except the 661 cover sheet now asks for first aid and medication-administration certificates). No regulation amendments after June 2024 were seen on the DCF site.",
+  "confidence": "medium",
+  "open_questions": "The regulation's 'relative waiver' is defined for a 'relative' and is to be requested for 'a specific nonsafety regulation'; the forms extend a fixed waiver package to non-related kin as well - the legal basis for non-related kin was not found in the regulation text. Timing of the preparatory class conflicts between the abridged regulation (pre-licensure) and the forms (before first renewal). Sponsoring child-placement agency requirements (K.A.R. 30-47-900 series) and agency family-assessment templates were not read and could add references or income questions. Kansas statutes were not separately checked for a license term."
+}

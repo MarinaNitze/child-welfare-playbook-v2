@@ -1,0 +1,161 @@
+{
+  "jurisdiction": "Maryland",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Maryland-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org Maryland page (index of links)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09",
+      "what": "Regulation chapter: Kinship Care Program, Regulations .01-.13 (official Library of Maryland Regulations). Read .01-.09 and .12 in full; .10, .11, .13 (behavior management, abuse investigations, appeals) downloaded and keyword-searched",
+      "citation": "COMAR 07.02.09.01-.13",
+      "effective_or_revision_date": "New Regulations .01-.13 adopted effective December 12, 2024 (51:24 Md. R. 1081)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "what": "DHS Social Services Administration policy directive: Kinship Care Licensing Standards",
+      "citation": "SSA-CW #24-06",
+      "effective_or_revision_date": "Effective December 16, 2024; Revision Date(s): N/A",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-and-Home-Assessment.pdf",
+      "what": "Form: Kinship Caregiver and Home Assessment (the assessment instrument named in COMAR 07.02.09.03C)",
+      "citation": "DHS/SSA/3053",
+      "effective_or_revision_date": "April 2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kinship-Home-Health-and-Fire-Safety-Assessment.pdf",
+      "what": "Form: Kinship Home Health and Fire Safety Assessment",
+      "citation": "DHS/SSA/3096",
+      "effective_or_revision_date": "April 2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-Home-Study.pdf",
+      "what": "Form: Kinship Caregiver Home Study (narrative template)",
+      "citation": "DHS/SSA/3062",
+      "effective_or_revision_date": "April 2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Resource-Parent-and-Kinship-Caregiver-Agreement.pdf",
+      "what": "Form: Resource Parent and Kinship Caregiver Agreement",
+      "citation": "DHS/SSA/3054",
+      "effective_or_revision_date": "April 2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-Annual-Review.pdf",
+      "what": "Form: Kinship Caregiver Annual Review",
+      "citation": "DHS/SSA/3058",
+      "effective_or_revision_date": "April 2026",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "When a local department has determined that the kinship caregiver, any adult household member, and the kinship resource home have met the requirements of this chapter, the kinship caregiver shall be deemed fully licensed to provide care for any child in care who is identified as kin and may be an adoptive resource, or eligible for custody and guardianship of the child in care, without the need for additional licensing;",
+    "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.03",
+    "notes": "COMAR 07.02.09 is a self-contained kin licensing chapter; it does not incorporate the general resource home chapter (COMAR 07.02.25). SSA-CW #24-06: 'All kinship caregivers for children in out-of-home care must be licensed based on the requirements in COMAR 07.02.09. and the requirements outlined in this policy'."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "No pre-service or continuing training, including CPR/first aid, is required for kin licensing; training is available and may be recommended.",
+      "quote": "Pre-service and continuing training to include CPR and first aid training are not required for the kinship licensing process. Training is available to kinship caregivers and can be recommended based on the child and kinship caregiver’s needs.",
+      "citation": "SSA-CW #24-06 §2.3.3(b); COMAR 07.02.09.03 (no training requirement)",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "notes": ""
+    },
+    "references": {
+      "status": "silent",
+      "detail": "No reference checks appear in COMAR 07.02.09, SSA-CW #24-06 or the assessment, home study, agreement or annual review forms. Licensing rests on background clearances and the Kinship Caregiver and Home Assessment.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: COMAR 07.02.09.01-.13; SSA-CW #24-06; forms DHS/SSA/3053, 3096, 3062, 3054, 3058 (keyword search for 'reference' returned nothing). SSA-CW #24-06 §1.2 lists 'four main responsibilities when licensing a kinship caregiver' and references are not among them."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "The regulation only asks the department to assess storage of 'items potentially dangerous to children'. The assessment form asks whether medications are inaccessible to children and expressly provides for a 'No' answer where an older youth needs age-appropriate access such as self-administered medication. The caregiver agreement, however, states without qualification that medication is to be inaccessible to children.",
+      "quote": "If \"No\" to the above due to an older youth needing age-appropriate access (e.g., self-administered medication, using cleaning supplies for chores), please describe under other.",
+      "citation": "Kinship Caregiver and Home Assessment (DHS/SSA/3053, April 2026), Home Health and Fire Safety section; Kinship Home Health and Fire Safety Assessment (DHS/SSA/3096); COMAR 07.02.09.03C(3)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-and-Home-Assessment.pdf",
+      "notes": "The form question: 'Are items that are potentially dangerous to children, including but not limited to prescription and over the counter medications, vitamins, herbal remedies, pet medications alcohol, tobacco, marijuana products, etc. inaccessible to children?' Resource Parent and Kinship Caregiver Agreement (DHS/SSA/3054): caregivers are responsible for 'ensuring that medication, cleaning chemicals, and other hazardous items are inaccessible to children.' No lock is required (lock box is one listed option). SSA-CW #24-06 itself does not address medication storage."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "A 'safe sleeping arrangement' / 'safe sleeping space with bedding for each child'. Options include crib, pack and play, bed, bunk bed, trundle bed, sleeper sofa or futon; air mattress, cot or couch temporarily. Rooms other than bedrooms can be sleeping spaces, no square footage requirement, and a child may share a room with the caregiver.",
+      "quote": "Ensure the kinship caregiver provides a safe sleeping arrangement for the child in care, which may include a bunk bed, trundle bed, or another arrangement the local department deems appropriate, taking into account the age and abilities of the child",
+      "citation": "COMAR 07.02.09.03C(4); SSA-CW #24-06 §2.3.6",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.03",
+      "notes": "SSA-CW #24-06 §2.3.6: 'Sleeping space requirements in kinship homes are intended to be flexible, while prioritizing safety. ... Rooms other than bedrooms can be sleeping spaces. There are no square footage requirements for kinship caregivers.'"
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual review of each kinship caregiver and home: at least one home visit, updated CPS/criminal/sex-offender/Judiciary Case Search checks, renewal of the caregiver agreement, repeat of the home health and fire safety section, and written notice of license status within 30 days. The regulation does not state an expiration date for the license itself.",
+      "quote": "A local department shall review each kinship caregiver and home: (1) Annually; or (2) If there are significant changes in the lives of the kinship caregiver or household, discuss the significant change and determine if a review is necessary.",
+      "citation": "COMAR 07.02.09.06A-D; SSA-CW #24-06 §2.3.19",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.06",
+      "notes": "07.02.09.06D: 'A worker shall notify the kinship caregiver in writing within 30 days of completing the review of the kinship caregiver’s license status.' The home may be closed if the child no longer lives there and is not expected to return within 6 months (07.02.09.12A(1))."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "An individual shall be at least 18 years old to be licensed as a kinship caregiver;",
+      "citation": "COMAR 07.02.09.03G(2); 07.02.09.02B(16)",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.03",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "No income threshold and the local department is forbidden to require financial documentation. The assessment asks open questions about work hours and household budget to identify support needs.",
+      "quote": "These questions are related to the kinship caregiver’s ability to meet their current financial obligations. The LDSS must not require the kinship caregiver to provide financial documentation. These questions are a guide to determine if the kinship caregiver would benefit from support in addition to the monthly care stipend.",
+      "citation": "SSA-CW #24-06 §2.3.3(a)",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "notes": "The April 2026 caregiver agreement adds an expectation, not a test: 'Caregivers are expected to maintain baseline financial stability for their household independently. The monthly care stipend is strictly intended to help offset the daily costs of caring for the child'."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "none_or_kin_exempt",
+      "detail": "Expressly not required. A caregiver not lawfully admitted for permanent residence needs an ITIN only to receive the monthly stipend, and can be licensed without one.",
+      "quote": "Citizenship Status: Kinship caregivers are not required to be United States citizens, permanent residents, or persons lawfully admitted for permanent residence. If a kinship caregiver has not been lawfully admitted to the United States for permanent residence they must have or obtain an Individual Taxpayer Identification Number (ITIN) to receive the monthly care stipend.",
+      "citation": "SSA-CW #24-06 §1.5",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "notes": "The assessment and home study forms still record 'Citizenship Status: U.S. Citizen / Non-Citizen' for each caregiver. §1.5 continues: 'If the kinship caregiver does not have an ITIN and does not obtain one they can be licensed as a kinship caregiver but will not be eligible to receive the monthly care stipend.'"
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No English requirement in the regulation or policy. The assessment form asks which language the caregiver prefers for communicating with the department.",
+      "quote": "What language do you prefer to use to communicate with the local Department?",
+      "citation": "Kinship Caregiver and Home Assessment (DHS/SSA/3053, April 2026)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-and-Home-Assessment.pdf",
+      "notes": "COMAR 07.02.09 and SSA-CW #24-06 are otherwise silent on language; 07.02.09.07A requires 'auxiliary aids or services to ensure an equal opportunity to be licensed'."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "No literacy or education requirement in COMAR 07.02.09, SSA-CW #24-06 or the forms.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: COMAR 07.02.09.01-.13; SSA-CW #24-06; forms DHS/SSA/3053, 3096, 3062, 3054, 3058."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "No driver's license, auto insurance or homeowner's/renter's insurance requirement. The caregiver must 'provide or arrange' transportation. The State provides liability insurance for kinship caregivers.",
+      "quote": "Provide or arrange transportation to appointments, extracurricular activities, employment, social, and cultural events;",
+      "citation": "COMAR 07.02.09.09A(11); SSA-CW #24-06 §2.3.21; Resource Parent and Kinship Caregiver Agreement (DHS/SSA/3054)",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.09",
+      "notes": "Agreement: 'Caregivers are responsible for ensuring safe, legal, and reliable transportation for the child and must abide by Maryland child passenger safety laws.' No document (license or insurance card) is requested in the assessment forms. SSA-CW #24-06 §2.3.21: 'The Administration provides liability insurance for kinship caregivers who care for children under certain conditions.'"
+    }
+  },
+  "recent_or_pending_changes": "COMAR 07.02.09 (new kin licensing chapter) took effect December 12, 2024 and SSA-CW #24-06 on December 16, 2024 (implementing 2024 Senate Bill 708 and the September 2023 federal rule). The kin forms on grandfamilies.org carry an April 2026 revision date. The SSA-CW #24-06 PDF on the DHS site still shows 'Revision Date(s): N/A' as of the check date. I did not search the Maryland Register for proposed amendments.",
+  "confidence": "high",
+  "open_questions": "1) The caregiver agreement's unqualified 'medication ... inaccessible to children' sits beside the assessment form's express allowance for an older youth's self-administered medication. 2) The April 2026 forms were read from grandfamilies.org; I did not locate them on dhs.maryland.gov to confirm they are the latest. 3) Family Law §5-534 text would not load from the General Assembly site and was not read; the regulation and policy were."
+}

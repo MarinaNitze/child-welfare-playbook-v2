@@ -1,0 +1,140 @@
+{
+  "jurisdiction": "Delaware",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "what": "DSCYF Division of Family Services Policy 1309 - Approval of Kinship Care Providers (3 pages; copy hosted on grandfamilies.org)",
+      "citation": "DFS Policy 1309",
+      "effective_or_revision_date": "effective 3/14/2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://kids.delaware.gov/policies/dfs-policies/",
+      "what": "DFS policies index page. Policy 1309 and its twelve kinship forms are NOT posted there as of 2026-12-01 (page lists 1302, 1307 etc. but no 1309).",
+      "citation": "",
+      "effective_or_revision_date": "viewed 2026-12-01",
+      "read_in_full": true
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "what": "DFS Policy 1302 - Approval of Foster Family Homes (general, non-kin standard; read for comparison)",
+      "citation": "DFS Policy 1302",
+      "effective_or_revision_date": "revised 3/20/24",
+      "read_in_full": true
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "what": "DFS Policy 308 - Relative/Non-Relative Home Assessment (placement approval, not licensing); keyword-searched",
+      "citation": "DFS Policy 308",
+      "effective_or_revision_date": "revised 2/26/2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/pdfs/Resource-Guide-for-Kinship-Caregivers-5-15-26.pdf",
+      "what": "DSCYF Kinship Caregiver's Guide 2026 (general guide; keyword-searched, says nothing specific on kinship foster licensing standards)",
+      "citation": "",
+      "effective_or_revision_date": "5/15/2026",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "the Division has adopted a separate standard for licensing kinship caregivers as Foster Parents. This allows the Division to provide agency and financial support to kinship caregivers that considers each caregiver’s unique needs and reduces barriers for approval.",
+    "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+    "detail": "Policy 1309 sets out its own 'Kinship Foster Care Licensing Standards' and does not incorporate Policy 1302 (general foster homes: age 21, functional literacy, income independent of board payments, four references, driver's licence and insurance, home liability insurance, 30-hour training)."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "Minimum 6 hours of kin-specific pre-service training (plus 5 hours annually), and a Division orientation. Approval can be back-dated to the placement date if requirements are finished within 3 months.",
+      "quote": "Receive a minimum of 6 hours of kin specific pre-service training and 5 additional hours annually.",
+      "citation": "DFS Policy 1309, B. Caregiver Applicant(s) Qualifications 1.i",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "Also: 'Kinship caregivers shall attend orientation provided by the Division that includes a preliminary background screening'. No waiver provision in the policy."
+    },
+    "references": {
+      "status": "required",
+      "detail": "Two references; the Division checks them by phone or in person.",
+      "quote": "Provide two (2) references that support positive parenting skills.",
+      "citation": "DFS Policy 1309, B.1.e",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "Approval process step 6: 'The Division will conduct reference checks via phone or face to face interviews and document results.'"
+    },
+    "medication_storage": {
+      "status": "all_locked_no_exception",
+      "detail": "All medications must be securely stored and inaccessible to children; no carve-out for self-administered or emergency medication.",
+      "quote": "All drugs, medications and alcohol are securely stored and inaccessible to children",
+      "citation": "DFS Policy 1309, B. Safety Qualifications 3.a",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "Wording is 'securely stored and inaccessible', not 'locked'. The Kinship Caregiver Physical Environmental Checklist was not available to read."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Only a 'safe sleeping space' with two exits; no bed or bedroom requirement in the policy.",
+      "quote": "Provide a safe sleeping space and ensure there are two or more exits from all areas used for sleeping or play, including basement.",
+      "citation": "DFS Policy 1309, B. Environmental Qualifications 2.e",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "The kinship Physical Environmental Checklist (form 8) was not available; it could be more specific."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual: licensed for 1 year, with an annual review to continue.",
+      "quote": "The Division and Caregiver will complete and sign the Foster Home Agreement initiating the licensing of the provider for a duration of 1 year. An annual review will be conducted to continue their licensing each calendar year.",
+      "citation": "DFS Policy 1309, Kinship Foster Care Approval Process, step 7",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": ""
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "Must be at least 18 years of age.",
+      "citation": "DFS Policy 1309, B.1.a",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "General foster standard (Policy 1302) is 21."
+    },
+    "income": {
+      "status": "documents_required_no_threshold",
+      "detail": "Must 'provide evidence' of financial stability; the application includes a 'Financial Document'. No dollar threshold and public assistance is expressly acceptable; unlike the general standard there is no requirement that income be independent of foster care payments.",
+      "quote": "Must provide evidence of being financially stable and able to meet the basic needs of their family and the child. Additional financial assistance including other state assistance is acceptable and will not be a barrier to approval.",
+      "citation": "DFS Policy 1309, B.1.c",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "Borderline between 'documents_required_no_threshold' and 'threshold_or_sufficiency_test': 'financially stable and able to meet the basic needs' is a soft sufficiency standard. The 'Kinship Application, including Financial Document' form was not available to read, so what evidence is asked for is unverified."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "DFS Policy 1309",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "Policy 1309 says nothing. Application form not available to read."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "DFS Policy 1309",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": ""
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "DFS Policy 1309",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": "The general standard (Policy 1302) requires 'At least one applicant must have functional literacy'; Policy 1309 has no such line."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only 'access to transportation' and compliance with child restraint laws. No driver's licence, auto insurance or home liability insurance requirement (all of which the general Policy 1302 requires).",
+      "quote": "Access to transportation and comply with the State Laws regarding child safety restraints and the use of seat belts.",
+      "citation": "DFS Policy 1309, B. Environmental Qualifications 2.d",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "notes": ""
+    }
+  },
+  "recent_or_pending_changes": "Policy 1309 took effect 3/14/2024. No newer version found; the policy is not posted on the state's DFS policy page at all as of 2026-12-01, so its current status could not be confirmed on the state's own site.",
+  "confidence": "medium",
+  "open_questions": "Policy 1309 lists twelve forms (Kinship Application including Financial Document, Kinship Caregiver Physical Environmental Checklist, Kinship Caregiver Agreement, etc.) said to be on kids.delaware.gov/policies/dfs-policies, but none are posted there; they were not read. They could add detail on financial evidence, sleeping arrangements, medication storage and ID. Whether 1309 has been revised since 3/14/2024 is unconfirmed."
+}

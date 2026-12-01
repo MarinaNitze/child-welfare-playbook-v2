@@ -1,0 +1,289 @@
+[
+  {
+    "jurisdiction": "Colorado",
+    "findings_file": "findings/colorado.json",
+    "urls": [
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "https://www.grandfamilies.org/Portals/0/OM-CW-2025-0019%20Kinship%20Foster%20Care%20Certification.pdf",
+      "https://www.grandfamilies.org/Portals/0/CO-Kin-Certification-OM.pdf",
+      "https://www.grandfamilies.org/Portals/0/CO-Kin-Certification-Training-IM.pdf",
+      "https://olls.info/crs/crs2026-title-26.pdf",
+      "https://www.grandfamilies.org/Portals/0/C_R_S__%2026-6-910.Pdf",
+      "https://www.grandfamilies.org/Portals/0/C_R_S__26-6-904_5.Pdf",
+      "https://www.grandfamilies.org/Portals/0/CO-Kin-Licensing-Regs.pdf",
+      "https://www.grandfamilies.org/Portals/0/CO-SB-24-008.pdf",
+      "https://www.grandfamilies.org/Portals/0/C_R_S__19-3-406.Pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "findings_file": "findings/delaware.json",
+    "urls": [
+      "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf",
+      "https://kids.delaware.gov/policies/dfs-policies/",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "https://kidsfiles.delaware.gov/pdfs/Resource-Guide-for-Kinship-Caregivers-5-15-26.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "findings_file": "findings/illinois.json",
+    "urls": [
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-415.pdf",
+      "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "https://www.grandfamilies.org/Portals/0/Documents/Wikihow/Illinois%20KIND%20Act%20Summary%202025.pdf",
+      "https://ilga.gov/agencies/JCAR/EntirePart?titlepart=08900415"
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "findings_file": "findings/iowa.json",
+    "urls": [
+      "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "https://hhs.iowa.gov/media/3923/download?inline",
+      "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "https://hhs.iowa.gov/media/16686/download?inline",
+      "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
+      "https://www.grandfamilies.org/Portals/0/Iowa%20Kinship%20Caregiver%20Home%20Assessment%20tool.docx",
+      "https://www.grandfamilies.org/Portals/0/IA%20Kinship%20Caregiver%20Payment%20Program%207_1_25.pdf",
+      "https://hhs.iowa.gov/media/17474/download?inline"
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "findings_file": "findings/kansas.json",
+    "urls": [
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660.1%20Family%20Foster%20Home%20and%20Non-Related%20Kinship-Relative%20Comparison%20Acc.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20661%20%20Relative%20and%20Non-Related%20Kinship%20Application%209.26.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20662%20Relative%20and%20Non-related%20Kinship%20Renewal%20Application%209.26.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Family%20Foster%20Home%20Laws%20and%20Regulations%20June%202024-A.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "findings_file": "findings/kentucky.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Kentucky-Kin-Specific-Licensing-Standards",
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/495/",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-3.aspx",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-14.aspx",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-17.aspx",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-6.aspx",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Relative-Fictive%20Foster-Adopt%20Homestudy%20Checklist.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Annual%20Relative%20Fictive%20Foster%20Parent%20Approval%20Letter.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Relative%20and%20Fictive%20Re-evaluation%20Coversheet.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Relative-Fictive%20Kin%20Initial%20Approval%20Letter.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "findings_file": "findings/louisiana.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Louisiana-Kin-Specific-Licensing-Standards",
+      "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "https://legis.la.gov/legis/Law.aspx?d=100822",
+      "https://public.powerdms.com/LADCFS/documents/405335",
+      "https://public.powerdms.com/LADCFS/documents/405471",
+      "https://public.powerdms.com/LADCFS/documents/405431",
+      "https://public.powerdms.com/LADCFS/documents/405415",
+      "https://public.powerdms.com/LADCFS/documents/405037",
+      "https://public.powerdms.com/LADCFS/documents/405344",
+      "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "https://www.grandfamilies.org/Portals/0/9-210-Parent-Qualifications.doc",
+      "https://www.grandfamilies.org/Portals/0/9-215-Home-Safety.docx",
+      "https://www.grandfamilies.org/Portals/0/Kin-Caregiver-Application.doc",
+      "https://www.grandfamilies.org/Portals/0/Kin-Home-Evaluation.doc",
+      "https://www.grandfamilies.org/Portals/0/DCFS-Kin-Foster-Caregiver-Agreement_1.doc",
+      "https://www.grandfamilies.org/Portals/0/Kin-Orientation-Guide.docx",
+      "https://www.grandfamilies.org/Portals/0/Kin-Home-Study-Outline.docx"
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "findings_file": "findings/maryland.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Maryland-Kin-Specific-Licensing-Documents",
+      "https://regs.maryland.gov/us/md/exec/comar/07.02.09",
+      "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-and-Home-Assessment.pdf",
+      "https://www.grandfamilies.org/Portals/0/Kinship-Home-Health-and-Fire-Safety-Assessment.pdf",
+      "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-Home-Study.pdf",
+      "https://www.grandfamilies.org/Portals/0/Resource-Parent-and-Kinship-Caregiver-Agreement.pdf",
+      "https://www.grandfamilies.org/Portals/0/Kinship-Caregiver-Annual-Review.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "findings_file": "findings/michigan.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Michigan-Kin-Specific-Licensing-Standards",
+      "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder90/Folder2/Folder190/Folder1/Folder290/MDHHS-5770.dotx",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder95/Folder2/Folder195/Folder1/Folder295/DHS-3130-A.dotx",
+      "https://www.grandfamilies.org/Portals/0/MI-903-03.pdf",
+      "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20400.9101%20to%20R%20400.9506.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "findings_file": "findings/nebraska.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Nebraska-Kin-Specific-Licensing-Links",
+      "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1902",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1904",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=43-2101",
+      "https://dhhs.ne.gov/Pages/ACF-Approved-Nebraska%E2%80%99s-Relative-and-Kinship-Caregiver-Plan.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "findings_file": "findings/nevada.json",
+    "urls": [
+      "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/MTL_And_Policy_1305.pdf",
+      "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "https://www.leg.state.nv.us/nrs/NRS-424.html",
+      "https://dcfs.nv.gov/Programs/CWS/Foster_Care/RelativeFosterCare/",
+      "https://www.dcfs.nv.gov/policies/cw/1300/"
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "findings_file": "findings/north-dakota.json",
+    "urls": [
+      "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "https://www.nd.gov/dhs/policymanuals/62205/62205.htm",
+      "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn00844.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn00889.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn00893.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn01037.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn00851.pdf",
+      "https://www.grandfamilies.org/Portals/0/ND%20Levels%20of%20Family%20Licensure%20-%20April%202024%20%281%29.pdf",
+      "https://www.grandfamilies.org/Portals/0/One%20Pager%20-%20%20Relative%20Caregivers%20vs_%20Licensed%20Providers.pdf",
+      "https://www.grandfamilies.org/Portals/0/ND%20HHS%20Levels%20of%20licensure%20training%20presentation.pdf",
+      "https://ndlegis.gov/cencode/t50c11.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "findings_file": "findings/oklahoma.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Oklahoma-Kin-Specific-Licensing-Documents",
+      "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "https://rules.ok.gov/code?titleNum=340&chapterNum=75",
+      "https://oklahoma.gov/okdhs/library/policy/current.html",
+      "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af042e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af002e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af003e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af010e.pdf",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af048e.pdf",
+      "https://oklahoma.gov/okdhs/services/foster/require.html"
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "findings_file": "findings/oregon.json",
+    "urls": [
+      "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "https://www.grandfamilies.org/Portals/0/OR-Implementation-Toolkit.pdf",
+      "https://www.grandfamilies.org/Portals/0/OR-IV-E-Plan-Amendment-Request.pdf",
+      "https://www.grandfamilies.org/Portals/0/OR-IV-E-Plan-Amendment-Approval.pdf",
+      "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=8907"
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "findings_file": "findings/south-carolina.json",
+    "urls": [
+      "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "https://www.scstatehouse.gov/code/t63c007.php",
+      "https://www.grandfamilies.org/Portals/0/SC-SB-415.pdf",
+      "https://www.grandfamilies.org/Portals/0/SC%20Kinship%20Foster%20Family%20Home%20Standards%20Policy.pdf",
+      "https://www.grandfamilies.org/Portals/0/Form%2030212_Caregiver%20Suitability%20Assessment_Kinship%20Site%20Visit.pdf",
+      "https://www.grandfamilies.org/Portals/0/Form%201219%20Licensed%20Kinship%20Home%20Waiver%20Request.pdf",
+      "https://www.grandfamilies.org/Portals/0/Form%201001%20Prospective%20Kinship%20Placement%20Acknowledgement.pdf",
+      "https://www.grandfamilies.org/Portals/0/Kinship%20Licensure%20vs_%20Unrelated%20Caregiver%20Licensure.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "findings_file": "findings/south-dakota.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/South-Dakota-Kin-Specific-Licensing-Documents",
+      "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "https://sdlegislature.gov/Rules/Administrative/67:42:01"
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "findings_file": "findings/tennessee.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Tennessee-Kin-Specific-Licensing-Standards",
+      "https://public.powerdms.com/TNDCS/documents/2099489",
+      "https://public.powerdms.com/TNDCS/documents/2363397",
+      "https://public.powerdms.com/TNDCS/documents/2072421",
+      "https://public.powerdms.com/TNDCS/documents/2104686",
+      "https://public.powerdms.com/TNDCS/documents/2632614",
+      "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf",
+      "https://public.powerdms.com/TNDCS/documents/2099505",
+      "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf",
+      "https://public.powerdms.com/TNDCS/documents/2099509",
+      "https://public.powerdms.com/TNDCS/documents/2425633"
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "findings_file": "findings/texas.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Texas-Kin-Specific-Licensing-Documents",
+      "https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC&title=26&part=1&chapter=749&subchapter=W",
+      "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=189563&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "https://www.hhs.texas.gov/sites/default/files/documents/chapter-749-rule-changes-nov-2025.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "findings_file": "findings/washington.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/washington-Kin-Specific-Licensing-Documents",
+      "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-01-applying-licensed-or-unlicensed-kinship-caregiver",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-10-completing-kinship-home-studies",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-20-initial-kinship-and-provisional-expedited-licenses",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-40-use-administrative-approvals-and-waivers-kinship-licenses",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-80-review-licensing-requirements-kinship-homes",
+      "https://dcyf.wa.gov/dcyf-policies/3-15-100-kinship-caregiver-training",
+      "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/roles-responsibilities"
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "findings_file": "findings/wisconsin.json",
+    "urls": [
+      "https://www.grandfamilies.org/Resources/Wisconsin-Kin-Specific-Licensing-Documents",
+      "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "https://www.grandfamilies.org/Portals/0/WI%20DCF%2056_25%20-%20Excerpted%20Relative%20and%20Like-Kin%20Provisions_1.pdf",
+      "https://www.grandfamilies.org/Portals/0/WI%202025-23.pdf",
+      "https://www.grandfamilies.org/Portals/0/WI%20licensing%20memo%202025.pdf",
+      "https://www.grandfamilies.org/Portals/0/WI%20DCF%20relative%20and%20like-kin%20foster%20care%20application%20form.docx",
+      "https://www.grandfamilies.org/Portals/0/WI%20DCF%20relative%20and%20like-%20kin%20licensing%20assessment.docx",
+      "https://dcf.wisconsin.gov/files/forms/doc/5887.docx"
+    ]
+  }
+]

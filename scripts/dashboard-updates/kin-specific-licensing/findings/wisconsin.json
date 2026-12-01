@@ -1,0 +1,160 @@
+{
+  "jurisdiction": "Wisconsin",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "what": "Wis. Admin. Code ch. DCF 56, Foster Home Care for Children (official Register PDF copy hosted on grandfamilies.org). Read s. DCF 56.25 (relative or like-kin foster homes) in full, and the general sections it modifies or leaves in place: 56.04, 56.05, 56.07, 56.078, 56.13, 56.14; keyword-searched the rest.",
+      "citation": "Wis. Admin. Code ch. DCF 56; s. DCF 56.25",
+      "effective_or_revision_date": "Register November 2025 No. 839, CR 25-043, effective 12-1-25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20DCF%2056_25%20-%20Excerpted%20Relative%20and%20Like-Kin%20Provisions_1.pdf",
+      "what": "DCF-P-5928, Excerpted Relative and Like-Kin Provisions of DCF Chapter 56 (the department's consolidated version of the chapter as it applies to kin); same file also at https://dcf.wisconsin.gov/files/publications/pdf/5928.pdf. Keyword-searched and cross-checked against the rule; not read line by line.",
+      "citation": "DCF-P-5928 (N. 11/2025)",
+      "effective_or_revision_date": "November 2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%202025-23.pdf",
+      "what": "DSP Numbered Memo 2025-23, Wis. Admin. Code DCF 56 Foster Home Care for Children Revisions",
+      "citation": "DSP Numbered Memo Series 2025-23",
+      "effective_or_revision_date": "November 21, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20licensing%20memo%202025.pdf",
+      "what": "DSP Numbered Memo 2025-25, Uniform Assessment System for Issuing Foster Home Licenses (first two pages read; remaining table skimmed)",
+      "citation": "DSP Numbered Memo Series 2025-25",
+      "effective_or_revision_date": "November 21, 2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20DCF%20relative%20and%20like-kin%20foster%20care%20application%20form.docx",
+      "what": "DCF-F-5863-E, Relative and Like-Kin Foster Care Application",
+      "citation": "DCF-F-5863-E",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/WI%20DCF%20relative%20and%20like-%20kin%20licensing%20assessment.docx",
+      "what": "DCF-F-5864-E, Relative and Like-Kin Licensing Assessment (the kin home study tool)",
+      "citation": "DCF-F-5864-E",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/forms/doc/5887.docx",
+      "what": "DCF-F-5887, Relative and Like-Kin Foster Home Licensing Checklist (attestation form); keyword-searched",
+      "citation": "DCF-F-5887",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Wisconsin-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org Wisconsin page",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "Notwithstanding s. DCF 56.04 (2) (i) and (3) (f), an applicant who is a relative of, or like-kin to, the foster child shall submit an attestation on a form prescribed by the department that as a foster parent they will comply with all of the requirements in this chapter.",
+    "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "Nothing must be completed before the license issues. Kin are certified at Level 2; one foster parent (not each) must complete the 6-hour preplacement training before or after placement but no later than 6 months after initial licensure. The 30 hours of initial-licensing training and 10 hours/year ongoing training for Level 2 do not apply to kin (s. DCF 56.25 (9) (d), (10) (b)). Kin who choose Level 3-5 certification take that level's training (one parent only for Levels 3-4).",
+      "quote": "Notwithstanding s. DCF 56.13 (4) (a) 1., with respect to a relative of, or like-kin to, a foster child, the preplacement training shall be completed before or after the placement of a child but no later than 6 months after the date of initial licensure.",
+      "citation": "Wis. Admin. Code s. DCF 56.25 (9) (a), (9) (d), (10); s. DCF 56.13 (4) (a)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Memo 2025-23: \"For a Level 2 certification, only one foster parent is required to complete 6 hours of pre-placement training within 6 months of licensure. Relatives and like-kin foster parents are not required to complete initial licensing or ongoing training at Level 2 certification\". So 6 hours are mandatory, but after licensure."
+    },
+    "references": {
+      "status": "not_required",
+      "detail": "The reference requirements (s. DCF 56.04 (2) (b) and 56.13 (4) (b), (5) (c), (6) (c)) are disapplied for kin, and the kin version of 56.05 (6) (a) drops 'communication with references'.",
+      "quote": "Section DCF 56.04 (2) (b), (e), (f), (g), (h), (j), (k), (L), and (m), (3) (d), (e), (em), (g), and (h), (i), and (j), (5) (b) and (c), and (14) do not apply to a relative of, or like-kin to, a foster child.",
+      "citation": "Wis. Admin. Code s. DCF 56.25 (3) (f), (4) (b), (9) (d)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Memo 2025-25: \"The Relative and Like-Kin Licensing Assessment does not require relatives and like-kin to provide references or household financial information, complete a health examination, or have their household members provide a statement regarding their physical and mental health.\""
+    },
+    "medication_storage": {
+      "status": "no_blanket_lockup_rule",
+      "detail": "The general rule (which applies to kin; it is not among the provisions disapplied by 56.25 (6) (d)) requires preventing access to medications 'as appropriate for' the child's age and developmental, emotional and behavioural needs. No lock requirement and no blanket prohibition; no express self-administration clause.",
+      "quote": "A foster parent shall prevent a foster child’s access to medications, poisonous materials, cleaning supplies, alcoholic beverages, and other dangerous materials and objects as appropriate for a foster child’s age and developmental, emotional, and behavioral needs.",
+      "citation": "Wis. Admin. Code s. DCF 56.07 (7)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Same wording appears as an attestation on the kin checklist DCF-F-5887."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "For kin the 'bed, mattress, and linens' rule is replaced by a 'safe sleeping space with sleeping supplies'; the bedroom rules in 56.07 (4) (c) to (L) (sharing rooms, no sleeping in communal space, window, door, basement) do not apply. Infant safe-sleep rules (56.07 (4) (b)) and the separate-building rule (56.07 (4) (m)) still apply.",
+      "quote": "A foster parent shall provide a safe sleeping space with sleeping supplies, such as a mattress and linens, for each foster child, as appropriate for the foster child’s needs and age and similar to other household members.",
+      "citation": "Wis. Admin. Code s. DCF 56.25 (6) (c), (6) (d)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": ""
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "2 years (general s. DCF 56.04 (12) applies), with renewal application at least 60 days before expiry; a kin license also terminates 6 months after the child achieves permanency if that is sooner.",
+      "quote": "A foster home license shall be effective for a period not to exceed 2 years and may be renewed upon successful completion of the relicensing requirements.",
+      "citation": "Wis. Admin. Code s. DCF 56.04 (12), (3); s. DCF 56.25 (3) (e)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "56.25 (3) (e): \"the license of a relative of, or like-kin to, a foster child shall terminate 6 months after the foster child achieves permanency if that occurs prior to the end of the 2-year licensing period.\""
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18 for all foster parents (lowered in the December 2025 revision).",
+      "quote": "A foster parent shall be 18 years of age or older.",
+      "citation": "Wis. Admin. Code s. DCF 56.05 (2)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "The financial-stability rule (s. DCF 56.05 (4): income sufficient 'without relying on the basic maintenance payments') does not apply to kin, and the kin assessment form asks for no financial information.",
+      "quote": "Section DCF 56.05 (3), (4), (6) (a) 4. and 5., (7) (a) 3., 4., and (8), do not apply to a relative of, or like-kin to, a foster child.",
+      "citation": "Wis. Admin. Code s. DCF 56.25 (4) (c)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Memo 2025-25 confirms the kin assessment 'does not require relatives and like-kin to provide ... household financial information'. Income evidence arises only if a kin applicant relies on the general documented hardship waiver for insurance; the kin route is a simple attestation."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "Neither ch. DCF 56 nor the kin application, assessment or checklist mentions citizenship, immigration status or lawful presence.",
+      "quote": "",
+      "citation": "Wis. Admin. Code ch. DCF 56; DCF-F-5863, 5864, 5887",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Searched the full chapter and forms for citizen/immigra/lawful/resident. The kin application asks for a Social Security number but states \"Provision of your social security number (SSN) is voluntary\". Background-check rule s. DCF 56.055 and ch. DCF 12 not read in full."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No English requirement in ch. DCF 56 or the kin forms. The kin application tells applicants to ask if they 'need this form translated in a different language'.",
+      "quote": "",
+      "citation": "Wis. Admin. Code ch. DCF 56; DCF-F-5863",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Searched full chapter and forms for English/language."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "No literacy or education requirement for a (Level 2) kin license. A high school diploma appears only as one of several optional experience qualifiers for elective Level 3 or 4 certification.",
+      "quote": "",
+      "citation": "Wis. Admin. Code ch. DCF 56; s. DCF 56.13 (5) (a) 4., (6) (a) 4.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "Searched full chapter and forms for literate/read/write/diploma/education."
+    },
+    "drivers_license_or_insurance": {
+      "status": "required",
+      "detail": "Homeowner's or renter's liability insurance is required of every foster parent including kin (state statute s. 48.627 (2) (a)); kin may obtain a waiver simply by attesting on the application that their policy was cancelled or the premium would cause undue financial hardship. Driver's license and vehicle liability insurance requirements (s. DCF 56.078 (1), 56.05 (8), 56.04 (2) (e)) do NOT apply to kin.",
+      "quote": "Notwithstanding s. DCF 56.05 (9) (c), an applicant who is a relative of, or like-kin to a foster child may request a waiver of homeowner’s or renter’s liability insurance by attesting on the application under sub. (3) (a) that the insurance policy that they had was canceled or payment of the premium for the required insurance would cause undue financial hardship.",
+      "citation": "Wis. Admin. Code s. DCF 56.05 (9) (b); s. DCF 56.25 (4) (d), (7)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf",
+      "notes": "56.25 (7): \"Section DCF 56.078 (1) and (5) do not apply to a foster parent who is a relative of, or like-kin to, the foster child.\" Graded 'required' under the brief's definition because the insurance is required unless a waiver is requested; the waiver is a checkbox attestation on form DCF-F-5863."
+    }
+  },
+  "recent_or_pending_changes": "Chapter DCF 56 was repealed and recreated in large part by CR 25-043, effective December 1, 2025, which created s. DCF 56.25 (separate relative/like-kin pathway), lowered the minimum age to 18, and removed many physical-environment measurements. Kin forms DCF-F-5863, 5864, 5887 and publication DCF-P-5928 were issued November 2025. I could not reach docs.legis.wisconsin.gov (connection reset) to check for amendments after Register No. 839.",
+  "confidence": "high",
+  "open_questions": "docs.legis.wisconsin.gov refused the connection, so the rule text is from the Register November 2025 No. 839 PDF hosted on grandfamilies.org and DCF's own DCF-P-5928; any amendment during 2026 would not be reflected. DCF-P-5928 (the department's kin excerpt) still prints the general s. DCF 56.05 (6) (a) wording that mentions 'communication with references', although s. DCF 56.25 (4) (b) replaces that wording for kin and 56.25 (3) (f) and (9) (d) remove every reference requirement; I followed the rule. Level 2 is the default kin certification; kin who elect Level 3-5 take on that level's training and experience requirements."
+}

@@ -1,0 +1,139 @@
+{
+  "jurisdiction": "Oregon",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "what": "OAR chapter 413, division 203, Relative Certification (ODHS rule compilation). Read 413-203-0001 through 0035, 0060-0080, 0115 and the medication, driver and expiry passages; keyword-searched the whole division; definitions and 0040-0050, 0085-0110, 0120-0145 not read line by line.",
+      "citation": "OAR 413-203-0000 to 413-203-0145",
+      "effective_or_revision_date": "Effective Jan. 1, 2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/OR-Implementation-Toolkit.pdf",
+      "what": "ODHS Relative Licensing Pathway Implementation Toolkit (rule highlights, certification information guide, checklists, relative home study training guide, CF 0979 safety acknowledgement). Keyword-searched; relevant passages read.",
+      "citation": "ODHS toolkit",
+      "effective_or_revision_date": "Version 6, June 2-3, 2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/OR-IV-E-Plan-Amendment-Request.pdf",
+      "what": "Oregon title IV-E plan amendment request (first pages read)",
+      "citation": "",
+      "effective_or_revision_date": "2024-2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/OR-IV-E-Plan-Amendment-Approval.pdf",
+      "what": "Children's Bureau approval letter (downloaded, not relied on)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=8907",
+      "what": "Secretary of State OARD copy of division 203 - NOT READ (site served a bot-check script to curl); ODHS compilation used instead",
+      "citation": "OAR 413-203",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "The Department must conduct an assessment to determine if a relative applicant and the home of the relative applicant meets the standards outlined in 413-203-0000 to 413-203-0145.",
+    "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "Relative Orientation including Mandatory Reporter Training (and Safe Sleep Training if a child 12 months or younger is placed). No hours are specified. It is due within 30 days after a Relative Temporary Certificate, or before the full Relative Certificate of Approval - so it is a condition of the full certificate but not of the temporary certificate that allows placement and payment. No pre-service curriculum.",
+      "quote": "A relative applicant or relative resource parent must complete the following no later than 30 days after a relative temporary certificate of approval, or prior to a relative certificate of approval: (a) Relative Orientation, including Mandatory Reporter Training: and (b) Safe Sleep Training if a child in the care or custody of the Department 12 months or younger is placed in the home.",
+      "citation": "OAR 413-203-0115(1); 413-203-0025(2)(c)-(d)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": "Ongoing training is collaborative 'skill enhancement', no hour requirement (413-203-0115(2))."
+    },
+    "references": {
+      "status": "required",
+      "detail": "Two personal references, gathered by the certifier before the full Relative Certificate of Approval (not needed for the temporary certificate). The toolkit says references may be of any relation to the applicant.",
+      "quote": "Gather information from a minimum of two personal references for the applicant; and",
+      "citation": "OAR 413-203-0025(2)(e)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": "Toolkit: 'Two references required for full certification (not required prior to issuance of TCA).'"
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "No lock-up rule. Safe storage 'taking into consideration the age, development level, and needs of the child', with an express provision for a child to have access to their own medication under a plan.",
+      "quote": "When a child in the care or custody of the Department place in the home is learning their own medication management, a specific plan may be created for that child to have access to their own medication.",
+      "citation": "OAR 413-203-0105(8)-(9); 413-203-0080(15)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": ""
+    },
+    "sleeping_space": {
+      "status": "bed_or_bedroom_required",
+      "detail": "Each child must have access to their own bed and may not share a bed with an unrelated person; no separate-bedroom requirement, but any bedroom a child uses must have two exits and a smoke alarm. The home must have 'safe and appropriate sleeping arrangements'.",
+      "quote": "Each child in the care or custody of the child must have access to their own bed and may not share a bed with an unrelated person.",
+      "citation": "OAR 413-203-0080(2)(b)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": "Quote reproduces the rule's own wording ('custody of the child'). The rule does not define 'bed' or list alternatives such as a sofa or air mattress."
+    },
+    "renewal": {
+      "status": "no_renewal",
+      "detail": "The Relative Certificate of Approval does not expire and there is no renewal process; certifiers visit every 90 days instead. (The Relative Temporary Certificate lasts 60 days, extendable.) The rule text sets no term or renewal for the full certificate; the statement that it does not expire is in ODHS's toolkit.",
+      "quote": "Full Relative Certificate of Approval does not expire; therefore, no renewal processes are required.",
+      "citation": "ODHS Relative Licensing Pathway Implementation Toolkit (June 2025), 'Relative Certification Rules - Highlights'; OAR 413-203-0035(1)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/OR-Implementation-Toolkit.pdf",
+      "notes": "Toolkit also: 'Approved Relative Certificates of Approval do not expire, per Relative Certification OARs. Renewal home study assessment activities are not required.' OAR 413-203-0040(11) still refers to 'the stated expiration date on the certificate' (relevant to temporary certificates)."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "The relative applicant be a minimum age of 18 years of age.",
+      "citation": "OAR 413-203-0065(1)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "Division 203 contains no income or financial requirement (no occurrence of 'income' or 'financial' in the rule). ODHS's toolkit says the financial form is not required for relatives and that needing financial help is not disqualifying.",
+      "quote": "Needing financial or other assistance is not a reason to disqualify a potential relative resource parent.",
+      "citation": "ODHS Relative Licensing Pathway Implementation Toolkit (June 2025), Relative Home Study Training Guide; 'Financial form not required.' in Rules Highlights",
+      "source_url": "https://www.grandfamilies.org/Portals/0/OR-Implementation-Toolkit.pdf",
+      "notes": ""
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "Nothing in division 203 or the toolkit requires citizenship, lawful presence or an immigration document of the applicant. The only mentions of immigration status are duties to respect the child's immigration status (413-203-0070(3)(j), 413-203-0100).",
+      "quote": "",
+      "citation": "OAR 413-203",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": "Read/keyword-searched: all of OAR 413-203 (eff. Jan. 1, 2026) and the June 2025 toolkit. Applicants may not be denied on the basis of national origin (413-203-0010(2)(c)). Application form itself not read."
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No English requirement in the rule. The toolkit's home study guide tells staff to ask which language the applicant wants to use with the department and to use interpretation services.",
+      "quote": "Use language interpretation services when needed.",
+      "citation": "ODHS Relative Licensing Pathway Implementation Toolkit (June 2025), Relative Home Study Training Guide, 'Language preferences'",
+      "source_url": "https://www.grandfamilies.org/Portals/0/OR-Implementation-Toolkit.pdf",
+      "notes": ""
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "Division 203 and the toolkit say nothing about literacy or education level of the applicant.",
+      "quote": "",
+      "citation": "OAR 413-203",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": "Read/keyword-searched: all of OAR 413-203 and the June 2025 toolkit ('diploma' appears only for the child's schooling)."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "A valid driver licence and auto insurance are required only of a relative (or anyone in the home) who will drive the child; otherwise the applicant needs 'a safe and reliable method of transportation'. No homeowner's/renter's insurance requirement.",
+      "quote": "Ensure the relative applicant possesses a valid driver license and auto insurance if the relative applicant will operate a motor vehicle with any child in the care or custody of the Department inside the vehicle.",
+      "citation": "OAR 413-203-0020(1)(f); 413-203-0080(22)-(23)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "notes": "Toolkit: 'Not having a driver's license or car insurance is not a reason to disqualify an applicant as long as there is a plan to transport the children.'"
+    }
+  },
+  "recent_or_pending_changes": "Division 203 is a stand-alone relative certification division; the ODHS compilation is marked effective Jan. 1, 2026; the toolkit (Version 6) is dated June 2025. 413-203-0001(3) converts existing general certificates held by relatives to Relative Certificates of Approval, and the toolkit describes phasing out 'renewed' certificates for relatives.",
+  "confidence": "high",
+  "open_questions": "The Secretary of State's OARD site could not be read, so I could not check for a temporary or later amendment after Jan. 1, 2026. The ODHS relative application and Relative Home Study forms themselves were not read (only the toolkit's training guide to them), so the citizenship and literacy 'silent' findings cover the rule and toolkit, not every form field. 'Own bed' is not defined."
+}

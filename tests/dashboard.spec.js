@@ -6,6 +6,8 @@ const dashboards = [
   "/dashboards/who-qualifies-for-prevention-services/",
   "/dashboards/background-checks-for-kin-caregivers/",
   "/dashboards/supporting-kin-from-day-one/",
+  "/dashboards/extra-steps-in-kin-specific-licensing/",
+  "/dashboards/who-can-be-licensed-as-a-kin-caregiver/",
 ];
 
 for (const url of dashboards) {

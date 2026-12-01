@@ -1,0 +1,168 @@
+{
+  "jurisdiction": "Nebraska",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Nebraska-Kin-Specific-Licensing-Links",
+      "what": "Grandfamilies.org Nebraska page (links one document)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "what": "'Nebraska kin-specific licensing standards': excerpt of 395 NAC 3 sections 002 (definitions), 003.13 (relative license waivers), 004 (approval of unlicensed kinship and relative homes), 005 (requirements for all placements)",
+      "citation": "395 NAC 3-002, 003.13, 004, 005",
+      "effective_or_revision_date": "undated excerpt; matches the 6/29/2022 official text",
+      "read_in_full": true
+    },
+    {
+      "url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "what": "Official Nebraska Administrative Code (Secretary of State), Title 395 Chapter 3: Foster Care Licensure and Approval, Placement, and Home Studies. Sections 001-005 read in full; 006-009 keyword-searched",
+      "citation": "395 NAC 3",
+      "effective_or_revision_date": "Effective 6/29/2022",
+      "read_in_full": true
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "what": "Statute: definitions (foster family home, kinship home, relative home)",
+      "citation": "Neb. Rev. Stat. § 71-1901",
+      "effective_or_revision_date": "last amended Laws 2013, LB265",
+      "read_in_full": true
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1902",
+      "what": "Statute: foster care license required; kinship and relative homes exempt from licensure; approval of nonlicensed homes; two-year license term",
+      "citation": "Neb. Rev. Stat. § 71-1902",
+      "effective_or_revision_date": "last amended Laws 2023, LB50",
+      "read_in_full": true
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1904",
+      "what": "Statute: rules; waiver of non-safety licensing standards for a relative home pursuing licensure",
+      "citation": "Neb. Rev. Stat. § 71-1904",
+      "effective_or_revision_date": "last amended Laws 2025, LB217",
+      "read_in_full": true
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "what": "Statute: investigation and national criminal history check before placement",
+      "citation": "Neb. Rev. Stat. § 71-1903",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-2101",
+      "what": "Statute: age of majority (19)",
+      "citation": "Neb. Rev. Stat. § 43-2101",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://dhhs.ne.gov/Pages/ACF-Approved-Nebraska%E2%80%99s-Relative-and-Kinship-Caregiver-Plan.aspx",
+      "what": "DHHS news release confirming the federally approved kin standard is the separate relative and kinship APPROVAL process",
+      "citation": "",
+      "effective_or_revision_date": "5/8/2024",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "Kinship homes and relative homes are exempt from licensure, however, such homes should make efforts to be licensed if such license will facilitate the permanency plan of the child.",
+    "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1902",
+    "notes": "Two tracks. (1) APPROVAL of an unlicensed relative or kinship home under 395 NAC 3-004: only the approval requirements in 004 and the 'requirements for all placements' in 005 apply; the licensing requirements in 003 (21 hours of training, three references, health form, bed, functional literacy, compliance checklist) do not. DHHS states that on April 17, 2024 ACF approved 'Nebraska's plan to utilize a separate relative and kinship approval process', so this track is graded below. (2) A relative who seeks a Relative Foster Care License must meet all general licensing rules in 003, except that the Department 'in its discretion, may waive' four items (two non-relative references, capacity, two grade-level exits, training) under 003.13; that waiver is limited to applicants related by blood, marriage or adoption."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "silent",
+      "detail": "The approval requirements for relative and kinship homes (395 NAC 3-004) and the requirements for all placements (005) contain no training requirement. Training appears only as a licensing requirement (21 hours pre-service) that may be waived for a Relative License.",
+      "quote": "",
+      "citation": "395 NAC 3-004, 005 (silent); compare 003.08(A)(vi)(2) and 003.13(4)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "Documents read: 395 NAC 3 (eff. 6/29/2022) sections 001-005; Neb. Rev. Stat. §§ 71-1901 to 71-1904. Statute § 71-1902(4) lists 'kinship-specific and relative-specific foster care training' among supports the department may offer approved homes, not as a condition. Licensed track: 'For an initial license, the applicant must complete 21 hours of the Department-approved pre-service training', waivable for relatives under 003.13(4), plus 12 hours a year for renewal."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "No reference requirement in the approval rule (004) or in 005. A home study must be received within 45 days of placement; the rule does not say what the home study for an approved home must contain and the Department's home study format was not available to read.",
+      "quote": "",
+      "citation": "395 NAC 3-004.02(C) (home study, contents unspecified); compare 003.08(A)(iii) and 003.13(1)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "Licensed track: three references, at least one from a relative and at least two from non-relatives; for a Relative License the Department may waive 'The requirement that at least two references must be from a non-relative' (the three-reference requirement itself is not waived)."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "Applies to every foster parent, licensed or approved. Drugs must be inaccessible to youth OR used by youth under a caregiver's supervision. No lock requirement for drugs. The carve-out is for supervised use only; nothing addresses a child carrying an inhaler or EpiPen on their own.",
+      "quote": "Drugs, cleaning agents, poisons, and other potentially hazardous items, materials, or equipment are inaccessible to youth or are used by youth under supervision of a Caregiver;",
+      "citation": "395 NAC 3-005.08(1)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "A strict reader could classify this as all_locked_no_exception for unsupervised access, since the only exception is supervised use."
+    },
+    "sleeping_space": {
+      "status": "silent",
+      "detail": "The approval track has no bed or bedroom rule: it requires a home visit and a determination that 'there is adequate housing and will not compromise the child's safety'. The bed requirement ('Each child is provided with a bed, bedding, and a place to store his or her belongings') is a licensing requirement in 003 and is not one of the four items waivable for a Relative License.",
+      "quote": "",
+      "citation": "395 NAC 3-004.03(A)(3); Neb. Rev. Stat. § 71-1902(4); compare 003.08(A)(vi)(1)(a)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "Statute § 71-1902(4): initial approval requires 'a home visit to assure adequate and safe housing'. If 'adequate housing' is read as the sleeping-space standard, the status would be alternatives_allowed."
+    },
+    "renewal": {
+      "status": "silent",
+      "detail": "The approval of an unlicensed relative or kinship home has no stated term, expiration or scheduled redetermination in 395 NAC 3-004/005 or § 71-1902; approval may be denied or revoked if the home stops meeting approval requirements, and background checks may be re-run when household members change.",
+      "quote": "",
+      "citation": "395 NAC 3-004.04; Neb. Rev. Stat. § 71-1902(3)-(5)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "The general licensing statute has a fixed term, but approved kin homes are exempt from licensure so it does not reach them: § 71-1902(5) 'All nonprovisional and nonprobationary licenses ... shall expire two years from the date of issuance'. A Relative Foster Care License, if the relative gets one, is a license and renews every two years (395 NAC 3-003.01, 003.11)."
+    },
+    "minimum_age": {
+      "status": "above_18_no_kin_exception",
+      "detail": "Caregivers must be 'the age of majority', which is 19 in Nebraska (a married person under 19 is no longer a minor). Stated for emergency approval of relative and kinship homes and for licensure; no kin exception or waiver.",
+      "quote": "(2) All Caregivers are the age of majority;",
+      "citation": "395 NAC 3-004.03(A)(2); 395 NAC 3-003.03; Neb. Rev. Stat. § 43-2101",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "§ 43-2101(1): 'All persons under nineteen years of age are declared to be minors, but in case any person marries under the age of nineteen years, his or her minority ends.' The non-emergency approval subsection (004.02) does not restate an age; background checks there apply to household members '18 years of age and older'. Age is not among the items waivable for a Relative License."
+    },
+    "income": {
+      "status": "silent",
+      "detail": "No income requirement, threshold or documentation in 395 NAC 3 (approval or licensing sections) or in §§ 71-1901 to 71-1904. Emergency approval asks only that 'the adult Caregiver is able to adequately meet the needs of the child'.",
+      "quote": "",
+      "citation": "395 NAC 3-004.03(A)(4)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "The Department's home study format and placement agreement were not available to read."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "No citizenship, residency or immigration requirement in 395 NAC 3 or §§ 71-1901 to 71-1904.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: 395 NAC 3 sections 001-005 (full), 006-009 (searched); Neb. Rev. Stat. §§ 71-1901, 71-1902, 71-1903, 71-1904. The application form, home study format and placement agreement were not available to read."
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No English requirement. At least one caregiver must be able to communicate with the child in the child's own language and with the Department and service providers; no language is specified.",
+      "quote": "(5) At least one of the relative or kinship caregivers in the home must be able to communicate with the child in the child’s own language; (6) At least one of the relative or kinship caregivers in the home must be able to communicate with the Department, the Licensing Agent, health care providers and other service providers;",
+      "citation": "395 NAC 3-004.03(A)(5)-(6)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "Stated as an emergency approval requirement. The rule does not mention interpreters."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "The approval track (004, 005) has no literacy or education requirement. Functional literacy is a licensing requirement ('At least one applicant must have Functional Literacy', 003.04) and is not waivable for a Relative License, so a relative who pursues a license must meet it.",
+      "quote": "",
+      "citation": "395 NAC 3-004, 005 (silent); compare 003.04 and 002.01",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "002.01: 'Functional Literacy means the ability to read and write at the level necessary to participate effectively in society.'"
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only access to reliable transportation that is legal and safe, which may be public transportation. No driver's license or insurance document is required; insurance for foster parents is provided by the State.",
+      "quote": "Each foster parent must have access to Reliable Transportation that is both legal and safe for the child.",
+      "citation": "395 NAC 3-005.10; 002.08; 008",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "002.08: 'Reliable transportation means a properly maintained vehicle or access to reliable public transportation.' 008: 'Insurance for foster parents is provided in accordance with Neb. Rev. Stat. § 43-1320.'"
+    }
+  },
+  "recent_or_pending_changes": "395 NAC 3 was last amended effective 6/29/2022 (confirmed on both the DHHS Title 395 page and the Secretary of State site). DHHS announced on 5/8/2024 that ACF approved, on April 17, 2024, Nebraska's plan to use a separate relative and kinship approval process. Neb. Rev. Stat. § 71-1904 was amended by Laws 2025, LB217 (I did not identify what changed). A web search found no 2025-2026 proposed amendment to 395 NAC 3; I did not check the Secretary of State's proposed-rules docket directly.",
+  "confidence": "medium",
+  "open_questions": "1) Graded on the unlicensed approval track (395 NAC 3-004/005), which DHHS says is the federally approved kin standard. If instead the Relative Foster Care License is treated as the kin standard, the answers change: training required_unless_waived (21 hours), references required (three; the two-non-relative rule waivable), a bed required, two-year renewal, functional literacy required. 2) The Department's home study format, approval checklist and placement agreement for approved kin homes were not found online and were not read; they could ask for references, income or other items. 3) The age-of-majority requirement is written into emergency approval and licensure but not restated in the non-emergency approval subsection. 4) The kinship (non-relative) home cannot use the 003.13 waivers, which are limited to applicants related by blood, marriage or adoption."
+}

@@ -1,0 +1,168 @@
+{
+  "jurisdiction": "Iowa",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "what": "Iowa Administrative Code 441-Chapter 125, Kinship Foster Care Approval Standards (7 pages)",
+      "citation": "441 IAC 125.1-125.12",
+      "effective_or_revision_date": "ARC 0110D, effective 5/1/26; IAC print 6/10/26",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "what": "Iowa Code chapter 237, Child Foster Care Facilities; read 237.1 definitions, 237.3, 237.5, 237.5A, 237.5B, 237.6; keyword-searched the rest",
+      "citation": "Iowa Code 2026, ch. 237",
+      "effective_or_revision_date": "2026 Code (includes 2025 Acts ch. 135)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/3923/download?inline",
+      "what": "Iowa HHS Employees' Manual Title 18, Chapter C(4), Kinship Support - CURRENT version from hhs.iowa.gov. Read the Kinship Foster Care Approval, Application, Assessing the Home, Approval Decision, Effective Period and Monitoring sections; keyword-searched the whole chapter.",
+      "citation": "Employees' Manual 18-C(4)",
+      "effective_or_revision_date": "Revised August 14, 2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "what": "Older copy of the same manual chapter hosted on grandfamilies.org (superseded; used for comparison)",
+      "citation": "Employees' Manual 18-C(4)",
+      "effective_or_revision_date": "Revised August 1, 2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/16686/download?inline",
+      "what": "Kinship Foster Care Home Study form (7 pages)",
+      "citation": "Form 470-0181",
+      "effective_or_revision_date": "10/25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
+      "what": "Kinship Foster Care Approval Application (copy on grandfamilies.org; current state-hosted copy not located)",
+      "citation": "Form 470-0179",
+      "effective_or_revision_date": "07/25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Iowa%20Kinship%20Caregiver%20Home%20Assessment%20tool.docx",
+      "what": "Kinship Caregiver Home Assessment Tool, Part 1 (placement-stage tool completed by the placement worker; not an approval standard)",
+      "citation": "Form 470-0111",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/IA%20Kinship%20Caregiver%20Payment%20Program%207_1_25.pdf",
+      "what": "Kinship Caregiver Payment Program flyer (payment for unapproved kin; not a licensing standard)",
+      "citation": "Comm. 604",
+      "effective_or_revision_date": "07/25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/17474/download?inline",
+      "what": "Benefits of Kinship Foster Care Approval flyer",
+      "citation": "",
+      "effective_or_revision_date": "11/2025",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "The term Kinship Foster Care “approval” has been chosen in place of a “license” or “licensure” to distinguish from the standards required of foster care licensure to provide general foster care services.",
+    "source_url": "https://hhs.iowa.gov/media/3923/download?inline",
+    "detail": "Kinship foster care approval has its own statute section (Iowa Code 237.5B) and its own rule chapter (441 IAC 125), separate from foster family home licensing. The manual adds: 'The physical assessment of the home does not include all the same requirements included in the physical home standards required for licensing of non-kinship foster homes.' The 30-hour training statute (237.5A) applies to an 'individual licensee', not an approved kinship caregiver."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "No training or orientation appears among the approval requirements in the rule, the manual's 'List of Requirements' or the forms. The only training mentioned for kinship foster caregivers is optional, child-specific specialised training that may be reimbursed.",
+      "quote": "Some kinship foster caregivers may require specialized training to meet needs of a particular child who is placed in their home. When funds are available, the Service Area Manager may authorize reimbursement for the kinship foster caregiver to attend specialized classes",
+      "citation": "Employees' Manual 18-C(4), Training Enhancement; 441 IAC 125.4 (approval procedure lists application, record checks, home study only)",
+      "source_url": "https://hhs.iowa.gov/media/3923/download?inline",
+      "notes": "The texts never say in terms that 'no training is required'; this status rests on the complete requirement lists containing none. Iowa Code 237.5A's 30-hour requirement is limited to 'each individual licensee'. The manual gives 'hardship in completing CPR/FA training' as a reason a licensed relative might switch to kinship approval."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "441 IAC 125; Employees' Manual 18-C(4); forms 470-0179, 470-0181",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": "No reference requirement in the rule, manual requirement list, application or home study form. The manual mentions 'contacts with references (which may include law enforcement)' only when evaluating arrests without convictions."
+    },
+    "medication_storage": {
+      "status": "no_blanket_lockup_rule",
+      "detail": "The home study evaluates the child's access to medications and whether hazardous items are made inaccessible 'in an age-appropriate way' or used with supervision. No lock requirement; the manual says a lock box should be supplied where a toddler is placed and that this should not disqualify the caregiver.",
+      "quote": "Accessibility of hazardous materials or items in the home or on the property and the means to make them inaccessible to the child in an age-appropriate way or used with appropriate supervision.",
+      "citation": "441 IAC 125.4(3)\"c\"(5) and (6)",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": "Rule 125.4(3)c(6): 'Evaluation of a child’s access to the following: 1. Firearms and projectile weapons. 2. Medications.' No express self-administration clause, but the standard is age-appropriate rather than blanket."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Sleeping arrangements are evaluated (sharing, privacy to change, safe sleep for infants, whether support is needed to provide beds). No requirement of a separate bed or bedroom.",
+      "quote": "Evaluation of the sleeping arrangements for children placed in the home, including: 1. Planned sharing of sleeping spaces. 2. Where children will have privacy to change clothes. 3. If supports are needed to provide beds, bedding, or establish opportunities for privacy.",
+      "citation": "441 IAC 125.4(3)\"c\"(7)",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": "Home study form 470-0181 asks: 'Describe where the child(ren) will sleep and any planned sharing of sleeping spaces.'"
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "2 years; reapproval application, record checks (no new fingerprints) and a home study addendum. A new notice of approval is also needed after a move.",
+      "quote": "Approved kinship foster caregiver applicants will be approved for a term of two years. a. Thereafter, the caregiver shall apply for reapproval every two years based on the requirements of subrule 125.2(7).",
+      "citation": "441 IAC 125.2(9)",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": ""
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "All applicants must be at least 18 years of age.",
+      "citation": "441 IAC 125.2(1)",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "No income threshold or proof of income. The home study form has an 'Occupation/Income' field for each caregiver, and the manual lists 'Individual and couple stability – housing, relationship, financial' among topics to escalate for staffing.",
+      "quote": "The applicant’s ability to provide for the child’s physical, medical, and emotional needs; to respect the child’s ethnic and religious identity; and to support the child’s overall well-being.",
+      "citation": "441 IAC 125.4(3)\"b\"(1); Form 470-0181 household information",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": "Financial stability can be raised as a 'staffing concern' before a recommendation (Manual, Staffing Approval Concerns), so finances are considered, but no documents or test are prescribed."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "required",
+      "detail": "The current Employees' Manual makes lawful immigration status an eligibility condition: lawful permanent residents may be approved; visa holders case by case; people without lawful status are not eligible. This is in agency policy only - the rule chapter 441 IAC 125 and the statute say nothing about it.",
+      "quote": "Individuals who do not have lawful immigration status are not eligible for consideration for Kinship Foster Care Approval.",
+      "citation": "Employees' Manual 18-C(4), Approval Decision - Staffing Approval Concerns (note on immigration status), revised August 14, 2026",
+      "source_url": "https://hhs.iowa.gov/media/3923/download?inline",
+      "notes": "The August 1, 2025 version read: 'A lawful permanent resident of the United States may be approved for Kinship Foster Care. If a married couple or a cohabitating couple, both must be legally in the United States to obtain approval. If legal status is in question, ask to see immigration documents.' The 2026 text adds visa holders 'on a case-by-case basis'. SSN: the application says 'If you have a social security number or a tax ID number (ITIN), we recommend sharing it to get the fastest background checks results' (optional)."
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No English requirement found; the application offers the forms in other languages.",
+      "quote": "Talk with your caseworker if you need these forms in a different language, accommodations for a disability, or do not understand something for any reason.",
+      "citation": "Form 470-0179 (07/25), introduction",
+      "source_url": "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
+      "notes": "Rule and manual are otherwise silent on language."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "441 IAC 125; Employees' Manual 18-C(4); forms 470-0179, 470-0181",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": ""
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only safe seat restraints in vehicles used to transport the child, and an assessment of access to transportation (including public transportation). No driver's licence or insurance requirement.",
+      "quote": "Age-appropriate safe seat restraints (car seat, seatbelt, etc.) in personal vehicles used to transport the child.",
+      "citation": "441 IAC 125.4(3)\"c\"(10)",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": "Home study form: 'Access to transportation; Knowledge of public transportation'. The manual notes generally that 'State law requires that all persons who drive a vehicle in Iowa must be able to show proof of vehicle insurance' (in the foster home insurance fund section), not as an approval condition. A driver's licence or passport is needed only as ID for fingerprinting."
+    }
+  },
+  "recent_or_pending_changes": "Kinship foster care approval was created by 2025 Acts ch. 135 (Iowa Code 237.5B). Rule chapter 441 IAC 125 was adopted by ARC 0110D, effective 5/1/26. The Employees' Manual chapter 18-C(4) was revised August 14, 2026; compared with the August 2025 version on grandfamilies.org, the immigration-status language was rewritten (visa holders added, case by case) and all adults 18+ in the home must now be fingerprinted (previously applicants only).",
+  "confidence": "high",
+  "open_questions": "The immigration-status condition exists only in the Employees' Manual, not in rule or statute; how strictly it is applied is unknown. The current state-hosted version of application form 470-0179 was not located (07/25 copy read). Chapter 125 carries a scheduled rescission date of 5/1/31 under Iowa Code 17A.7."
+}
