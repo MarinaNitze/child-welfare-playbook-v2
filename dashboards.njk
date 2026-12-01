@@ -1,0 +1,37 @@
+---
+layout: "layouts/default.njk"
+permalink: "/dashboards/"
+title: Dashboards
+description: Track which jurisdictions have implemented promising practices from the Child Welfare Playbook.
+type: dashboard
+banner:
+  image: /images/banners/dashboard.jpg
+pagefind:
+  type: Page
+tags:
+  - noTopic
+---
+
+{%- from '_macros/page-banner.njk' import pageBanner with context -%}
+
+{{ pageBanner({
+  type: type,
+  header: title,
+  image: banner.image
+  })
+}}
+
+<div class="l-wrapper">
+  <div class="l-section">
+    <ul class="l-stack-basic strategy-list dashboard-index">
+    {%- for dashboard in collections.dashboard | sort(false, false, "data.title") -%}
+      <li class="strategy-card">
+        <a href="{{ dashboard.url }}">
+          <span class="strategy-card-name">{{ dashboard.data.title }}</span>
+          {% icon 'arrow-right' %}
+        </a>
+      </li>
+    {%- endfor -%}
+    </ul>
+  </div>
+</div>

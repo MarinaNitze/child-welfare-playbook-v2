@@ -37,3 +37,28 @@ test("the abuse and neglect checks dashboard summarizes how many states use each
     await expect(item).toHaveText(/^\d+ states \S+/);
   }
 });
+
+test("the dashboards index page links to every dashboard", async ({ page }) => {
+  await page.goto("/dashboards/");
+
+  const links = page.locator(".dashboard-index a");
+  await expect(links).toHaveCount(dashboards.length);
+
+  for (const url of dashboards) {
+    await expect(page.locator(`.dashboard-index a[href="${url}"]`)).toHaveCount(1);
+  }
+
+  await links.first().click();
+  await expect(page.locator(".dashboard-card").first()).toBeVisible();
+});
+
+test("the header shows Dashboards between About and Search", async ({ page }) => {
+  await page.goto("/");
+
+  const texts = await page.locator("#mobile-menu a").allInnerTexts();
+  const labels = texts.map((text) => text.trim().toLowerCase());
+  const position = labels.indexOf("dashboards");
+
+  expect(labels[position - 1]).toBe("about");
+  expect(labels[position + 1]).toBe("search");
+});

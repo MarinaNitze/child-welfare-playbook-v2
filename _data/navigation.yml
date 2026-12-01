@@ -4,5 +4,7 @@ items:
   url: "/#browse-topics"
 - text: About
   url: "/about/"
+- text: Dashboards
+  url: "/dashboards/"
 - text: Search
   url: "/search/"
