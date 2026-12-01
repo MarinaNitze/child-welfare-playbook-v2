@@ -147,12 +147,15 @@ Column by column:
      signed release must be attached or uploaded.
 
 2. **Accept electronic requests**
-   - Fully: the whole request can be made electronically, through an online
-     portal or web form, or by emailing the form.
-   - Partially: an electronic route exists but part of the request must still
-     be on paper: a notarized or original ink-signed document, a mailed check,
-     or results returned only by post.
-   - Not: postal mail or fax only.
+   - Fully: the request can be submitted electronically (online portal, web
+     form, or emailing the form) AND the results come back electronically
+     (email, secure email, or portal).
+   - Partially: the request can be submitted electronically but the results
+     come back by postal mail.
+   - Not: postal mail or fax is the only way to submit.
+   - If electronic submission is confirmed but the sources do not say how
+     results come back, a cell marked "Not" moves to "Partially"; a cell
+     already marked "Partially" or "Fully" gets no grade from this run.
 
 3. **General inbox for receiving requests**
    - Fully: requests go to a unit mailbox, portal, or office address.
@@ -207,13 +210,16 @@ Never add or remove jurisdictions or columns, and never edit the
    All must pass.
 4. Commit to a new branch named `claude/abuse-neglect-checks-YYYY-MM` and push
    it. Do not push to `main`.
-5. Report to the owner, briefly and in plain language:
+5. Open a pull request from that branch into `main`
+   (`gh api repos/MarinaNitze/child-welfare-playbook-v2/pulls`). Do not merge
+   it; the owner merges. Put the report below in the pull request description.
+6. Report to the owner, briefly and in plain language:
    - cells changed, each with the jurisdiction, old value, new value, the
      quote, and the source address;
    - changes coming soon that the sources announce (new portals, form
      cut-off dates);
    - jurisdictions that could not be verified this run and why;
    - standing disagreements;
-   - the link to open a pull request for the branch.
-   If nothing changed, say so in one line and still push the refreshed
-   findings.
+   - the link to the pull request.
+   If nothing changed on the dashboard, say so in one line, and still open the
+   pull request with the refreshed findings.
