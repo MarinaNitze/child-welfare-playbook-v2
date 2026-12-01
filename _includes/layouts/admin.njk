@@ -1,4 +1,4 @@
-{# DecapCMS homepage #}
+{# CMS homepage. Sveltia CMS reads the same config and preview templates as DecapCMS #}
 {# Written in Nunjucks so we can programmatically
    include 11ty data in the partials and previews #}
 
@@ -11,7 +11,7 @@
     <title>CMS - Child Welfare Playbook</title>
   </head>
   <body>
-    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+    <script src="https://unpkg.com/@sveltia/cms@5.1.0/dist/sveltia-cms.js"></script>
     <script type="module">
       // Use htm so we don't have to build templates with h()
       import htm from "https://unpkg.com/htm?module";
