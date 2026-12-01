@@ -1,0 +1,210 @@
+{
+  "jurisdiction": "Iowa",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Iowa-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page; states Iowa's amended IV-E plan was approved in 2025; links Employees' Manual 18-C(4), form 470-0179, payment program sheet, home assessment tool",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "what": "Iowa Administrative Code, Human Services[441] chapter 125, Kinship Foster Care Approval Standards (the kin-specific standards as adopted rules)",
+      "citation": "441 IAC 125.1(237), 125.2(1)",
+      "effective_or_revision_date": "ARC 0110D, IAB 3/4/26, effective 5/1/26; IAC print date 6/10/26 (editorial change to another rule)"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "what": "Iowa Code 2026, chapter 237 (Child Foster Care Facilities)",
+      "citation": "Iowa Code 237.1(3), (4), (6), (10), (14), (19); 237.5B",
+      "effective_or_revision_date": "Iowa Code 2026; kinship approval provisions added by 2025 Acts, ch 135 (SF 641)"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/code/232.2.pdf",
+      "what": "Iowa Code 2026, section 232.2 (juvenile justice definitions)",
+      "citation": "Iowa Code 232.2(24), (60)",
+      "effective_or_revision_date": "Iowa Code 2026"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "what": "Iowa HHS Employees' Manual Title 18, Chapter C(4), Kinship Support (copy on grandfamilies.org)",
+      "citation": "Employees' Manual 18-C(4), Overview and Definitions",
+      "effective_or_revision_date": "Pages revised August 1, 2025 (cover dated May 2, 2025)"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/19283/download",
+      "what": "Iowa HHS General Letter No. 18-C4-5 with revised pages of Employees' Manual 18-C(4)",
+      "citation": "General Letter 18-C4-5",
+      "effective_or_revision_date": "August 14, 2026 (revises contents pages and body pages 4-26, 28, 30-89; adds 90-96; body pages 1-3 not replaced)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
+      "what": "Form 470-0179 Kinship Foster Care Approval Application (copy on grandfamilies.org)",
+      "citation": "Form 470-0179",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.113.pdf",
+      "what": "441 IAC chapter 113 (licensing of foster family homes; general track, has matching definitions)",
+      "citation": "441 IAC 113.1",
+      "effective_or_revision_date": "IAC 2/5/25 version read"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Fictive kin (kin-specific rule)",
+      "text": "\"Fictive kin\" means an adult person who is not a relative of a child but who has an emotionally significant and positive relationship with a child or the child's family.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Relative (kin-specific rule)",
+      "text": "\"Relative\" means an individual related to the child within the fourth degree of consanguinity or affinity, by marriage, or through adoption. This includes the parent of a sibling of the child if the sibling's parent's parental rights were not previously terminated in relation to the child.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Kinship care (kin-specific rule)",
+      "text": "\"Kinship care\" means the care of a child by a relative or fictive kin providing full-time nurturing and protection.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Kinship foster caregiver (kin-specific rule)",
+      "text": "\"Kinship foster caregiver\" means a relative or fictive kin providing care for a child who is approved for kinship foster care.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Kinship foster care (kin-specific rule)",
+      "text": "\"Kinship foster care\" means an expedited process to approve a kinship caregiver for foster care through providing the necessary information, resources, and maximum financial support to the caregiver to meet the needs of the child court ordered to placement in the caregiver's care.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Approved kinship caregiver (kin-specific rule)",
+      "text": "\"Approved kinship caregiver\" means a kinship caregiver granted approval for kinship foster care.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Consanguinity (kin-specific rule)",
+      "text": "\"Consanguinity\" means relatives who share a common biological ancestor with the child.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.1(237)"
+    },
+    {
+      "term": "Right to apply (kin-specific rule)",
+      "text": "Right to apply. A relative or fictive kin of a child who has been court-ordered to placement in the relative or fictive kin's care can apply for kinship foster care approval. All applicants must be at least 18 years of age.",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "citation": "441 IAC 125.2(1)"
+    },
+    {
+      "term": "Kinship caregiver (statute)",
+      "text": "\"Kinship caregiver\" means a relative or fictive kin of a child.",
+      "source_url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "citation": "Iowa Code 237.1(14)"
+    },
+    {
+      "term": "Fictive kin (statute, licensing chapter)",
+      "text": "\"Fictive kin\" means the same as defined in section 232.2.",
+      "source_url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "citation": "Iowa Code 237.1(10)"
+    },
+    {
+      "term": "Fictive kin (statute, juvenile code)",
+      "text": "\"Fictive kin\" means an adult person who is not a relative of a child but who has an emotionally positive significant relationship with the child or the child's family.",
+      "source_url": "https://www.legis.iowa.gov/docs/code/232.2.pdf",
+      "citation": "Iowa Code 232.2(24)"
+    },
+    {
+      "term": "Relative (statute, licensing chapter)",
+      "text": "\"Relative\" means an individual related to a child within the fourth degree of consanguinity or affinity by marriage or through adoption.",
+      "source_url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "citation": "Iowa Code 237.1(19)"
+    },
+    {
+      "term": "Relative (statute, juvenile code)",
+      "text": "\"Relative\" means an individual related to a child within the fourth degree of consanguinity or affinity, by marriage, or through adoption. For purposes of subchapters III and IV, \"relative\" includes the parent of a sibling of the child if the sibling's parent's parental rights were not previously terminated in relation to the child.",
+      "source_url": "https://www.legis.iowa.gov/docs/code/232.2.pdf",
+      "citation": "Iowa Code 232.2(60)"
+    },
+    {
+      "term": "Approved kinship caregiver (statute)",
+      "text": "\"Approved kinship caregiver\" means a kinship caregiver granted approval under this chapter.",
+      "source_url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "citation": "Iowa Code 237.1(4)"
+    },
+    {
+      "term": "Approval (statute)",
+      "text": "\"Approval\" means the authorization granted to a kinship caregiver by the department through an expedited process under this chapter to provide child foster care, and allows the kinship caregiver to receive maximum financial support and to obtain the information and resources necessary to meet the needs of a child under a court-ordered placement with the kinship caregiver.",
+      "source_url": "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf",
+      "citation": "Iowa Code 237.1(3)"
+    },
+    {
+      "term": "Fictive Kin (Employees' Manual)",
+      "text": "\"Fictive Kin\" means an individual who is unrelated by either birth or marriage but who has an emotionally significant relationship with another individual who would take on the characteristics of a family relationship.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "citation": "Employees' Manual 18-C(4), Definitions"
+    },
+    {
+      "term": "Kin (Employees' Manual)",
+      "text": "\"Kin\" means one's family and relations.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "citation": "Employees' Manual 18-C(4), Definitions"
+    },
+    {
+      "term": "Kinship care (Employees' Manual)",
+      "text": "\"Kinship care\" means the care of a child by kin or fictive kin. Kin are the preferred resource for a child who must be removed from their birth parents because it maintains the child's connection with their families.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "citation": "Employees' Manual 18-C(4), Definitions"
+    },
+    {
+      "term": "Kinship caregiver (Employees' Manual)",
+      "text": "\"Kinship caregiver\" means kin (e.g., grandparent, sibling, etc.) and fictive kin (e.g., godparents, close family friends, etc.) providing care for a child.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "citation": "Employees' Manual 18-C(4), Definitions"
+    },
+    {
+      "term": "Kinship Foster Care Approval (Employees' Manual)",
+      "text": "\"Kinship Foster Care Approval\" means an expedited process to approve kinship caregivers for foster care through providing the necessary information, resources, and maximum financial support to the caregiver to meet the needs of the child(ren) court ordered to placement in their care.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf",
+      "citation": "Employees' Manual 18-C(4), Definitions"
+    },
+    {
+      "term": "Kin (application form 470-0179, introductory text)",
+      "text": "We consider any adult with a meaningful relationship to the child a family member (or \"kin\"), even if you are not related by blood or marriage.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
+      "citation": "Form 470-0179, page 1"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "within the fourth degree of consanguinity or affinity, by marriage, or through adoption",
+    "notes": "Fourth-degree cap in 441 IAC 125.1, Iowa Code 237.1(19) and 232.2(60). The rule also includes 'the parent of a sibling of the child if the sibling's parent's parental rights were not previously terminated in relation to the child'. More distant relatives could still qualify as fictive kin if they have the required relationship."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "No reference to tribal custom, culture or ICWA extended family in the relative/fictive kin definitions of chapter 125, Iowa Code 237.1 or 232.2. (The Employees' Manual mentions ICWA only in its definition of 'parent'.)"
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "an adult person who is not a relative of a child but who has an emotionally significant and positive relationship with a child or the child's family",
+    "restriction": "Must be an adult; applicant must be at least 18 and the child must already be court-ordered into that person's care."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "an emotionally significant and positive relationship with a child or the child's family",
+    "restriction": "Parents are not named; 'the child's family'."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "an emotionally significant and positive relationship with a child or the child's family",
+    "restriction": ""
+  },
+  "recent_or_pending_changes": "2025 Acts ch 135 (SF 641) created the 'approved kinship caregiver' track in Iowa Code ch. 237 (new 237.5B and definitions). New 441 IAC chapter 125, Kinship Foster Care Approval Standards, was adopted by ARC 0110D (Notice ARC 9846C, IAB 12/24/25), published IAB 3/4/26, effective 5/1/26. Employees' Manual 18-C(4) was revised August 14, 2026 (General Letter 18-C4-5: fingerprinting, consent for medical care, terminology) without replacing the definitions pages dated August 1, 2025; the grandfamilies.org copy is the August 1, 2025 version. Slight wording differences exist between the statute ('emotionally positive significant relationship with the child') and the rule ('emotionally significant and positive relationship with a child'), and the manual's older fictive kin wording ('unrelated by either birth or marriage ... relationship with another individual') has not been conformed. Statute text read is Iowa Code 2026; any 2026 session amendments would appear in Iowa Code 2027, not checked.",
+  "confidence": "high",
+  "open_questions": "Whether the 2026 legislative session amended Iowa Code 237.1 or 232.2 (Code 2027 not yet available at the address read). A complete current copy of manual 18-C(4) pages 1-3 was not located on hhs.iowa.gov; the definitions quoted from the manual are from the August 1, 2025 pages."
+}

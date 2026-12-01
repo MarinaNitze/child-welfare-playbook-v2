@@ -1,0 +1,126 @@
+{
+  "jurisdiction": "Nebraska",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Nebraska-Kin-Specific-Licensing-Links",
+      "what": "grandfamilies.org page linking Nebraska's kin-specific licensing standards",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "what": "'Nebraska kin-specific licensing standards' - excerpts of 395 NAC Chapter 3 (definitions, foster care licenses, approval of placement in unlicensed homes, requirements for all placements), hosted on grandfamilies.org",
+      "citation": "395 NAC 3-002, 3-003.13, 3-004, 3-005",
+      "effective_or_revision_date": "Excerpt undated; DHHS Title 395 index (https://dhhs.ne.gov/Pages/Title-395.aspx) lists Chapter 3 as 'Amended 6/29/2022'"
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "what": "Statutory definitions of kinship home and relative home, incorporated by 395 NAC 3-002",
+      "citation": "Neb. Rev. Stat. § 71-1901(6), (7), (9)",
+      "effective_or_revision_date": "Last amended Laws 2013, LB265, § 40"
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1503",
+      "what": "Nebraska Indian Child Welfare Act definition of extended family member, incorporated by § 71-1901(9)",
+      "citation": "Neb. Rev. Stat. § 43-1503(5)",
+      "effective_or_revision_date": "Source note lists Laws 2026, LB1032, § 18 as latest amendment"
+    },
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1311.02",
+      "what": "Sibling placement statute referenced in § 71-1901(7) and (9); subsection (8) defines sibling for IV-B/IV-E purposes",
+      "citation": "Neb. Rev. Stat. § 43-1311.02",
+      "effective_or_revision_date": "Last amended Laws 2018, LB1078, § 3"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative home",
+      "text": "Relative home means a home where a child or children receive foster care and at least one of the primary caretakers is related to the child or children, or to a sibling of such child or children pursuant to section 43-1311.02, in his or her care by blood, marriage, or adoption or, in the case of an Indian child, at least one of the primary caretakers is an extended family member as defined in section 43-1503;",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "citation": "Neb. Rev. Stat. § 71-1901(9)"
+    },
+    {
+      "term": "Kinship home",
+      "text": "Kinship home means a home where a child or children receive foster care and at least one of the primary caretakers has previously lived with or is a trusted adult that has a preexisting, significant relationship with the child or children or a sibling of such child or children pursuant to section 43-1311.02;",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "citation": "Neb. Rev. Stat. § 71-1901(7)"
+    },
+    {
+      "term": "Foster family home",
+      "text": "Foster family home means a home which provides foster care to a child or children pursuant to a foster care placement as defined in section 43-1301. Foster family homes include licensed homes where the primary caretaker has no significant prior relationship with the child or children in his or her care and both licensed and unlicensed relative and kinship homes;",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901",
+      "citation": "Neb. Rev. Stat. § 71-1901(6)"
+    },
+    {
+      "term": "Extended family member (Indian child)",
+      "text": "Extended family member shall be as defined by the law or custom of the Indian child's primary tribe or, in the absence of such laws or customs of the primary tribe, the law or custom of the Indian child's other tribes or, in the absence of such law or custom, shall mean a person who has reached the age of eighteen and who is the Indian child's parent, grandparent, aunt or uncle, clan member, band member, sibling, brother-in-law or sister-in-law, niece or nephew, cousin, or stepparent;",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1503",
+      "citation": "Neb. Rev. Stat. § 43-1503(5)"
+    },
+    {
+      "term": "Kinship Home (regulation)",
+      "text": "002.02 KINSHIP HOME. Kinship Home means Kinship Home as defined in Neb. Rev. Stat. § 71-1901.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "citation": "395 NAC 3-002.02"
+    },
+    {
+      "term": "Relative Home (regulation)",
+      "text": "002.07 RELATIVE HOME. Relative Home means Relative Home has defined in Neb. Rev. Stat. § 71-1901.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "citation": "395 NAC 3-002.07"
+    },
+    {
+      "term": "Relative Foster Care License",
+      "text": "002.06 RELATIVE FOSTER CARE LICENSE. Relative Foster Care License means a type of foster care license that authorizes the licensee to provide foster care for a child who is relative of the licensee.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "citation": "395 NAC 3-002.06"
+    },
+    {
+      "term": "Waiver of licensing requirements for a relative license",
+      "text": "003.13 WAIVER OF LICENSING REQUIREMENTS FOR A RELATIVE LICENSE. The Department, in its discretion, may waive one or more of the following licensing requirements for an applicant who is related by blood, marriage, or adoption to the child requiring placement: (1) The requirement that at least two references must be from a non-relative; (2) The maximum number of persons for whom care can be provided; (3) The requirement that a home have at least two exits on grade level; or (4) Training.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "citation": "395 NAC 3-003.13"
+    },
+    {
+      "term": "Approval of unlicensed kinship and relative homes",
+      "text": "004.01 KINSHIP AND RELATIVE HOMES. A child who is in the custody of the Department will not be placed in an unlicensed home, without Department approval. The only foster homes that may be approved are Kinship Homes and Relative Homes. All relative and kinship foster parents must sign the Department's placement agreement and abide by all terms of the agreement.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "citation": "395 NAC 3-004.01"
+    },
+    {
+      "term": "Sibling (IV-B/IV-E purposes)",
+      "text": "For purposes relative to the administration of the federal foster care program and the state plans pursuant to Title IV-B and Title IV-E of the federal Social Security Act, as such act existed on January 1, 2015, the term sibling means an individual considered to be a sibling under Nebraska law or an individual who would have been considered a sibling but for a termination of parental rights or other disruption of parental rights such as death of a parent.",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1311.02",
+      "citation": "Neb. Rev. Stat. § 43-1311.02(8)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "'related to the child or children, or to a sibling of such child or children ... by blood, marriage, or adoption' - no degree cap or list. Relatives of the child's sibling also count."
+  },
+  "tribal_custom": {
+    "status": "indian_child_reference",
+    "language": "or, in the case of an Indian child, at least one of the primary caretakers is an extended family member as defined in section 43-1503",
+    "notes": "§ 43-1503(5) in turn says 'as defined by the law or custom of the Indian child's primary tribe' and its default list includes 'clan member, band member'. Applies only to an Indian child."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "at least one of the primary caretakers has previously lived with or is a trusted adult that has a preexisting, significant relationship with the child or children",
+    "restriction": "Relationship must be 'preexisting'. Such a person is a 'kinship home', which 395 NAC 3-004 lets the Department approve as an unlicensed home; the 'Relative Foster Care License' and the 3-003.13 licensing waivers are worded for applicants 'related by blood, marriage, or adoption' only."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "The kinship home definition refers only to a relationship with the child or a sibling of the child; parents and 'family' are not mentioned."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "restricted",
+    "language": "a preexisting, significant relationship with the child or children or a sibling of such child or children pursuant to section 43-1311.02",
+    "restriction": "Siblings only."
+  },
+  "recent_or_pending_changes": "§ 71-1901 last amended 2013 (LB265). § 43-1503 shows an amendment by Laws 2026, LB1032, § 18; I did not read LB1032 to see what it changed or its operative date - the extended family member text quoted is what the Legislature's site displayed on 2026-12-01. 395 NAC 3 listed by DHHS as amended 6/29/2022.",
+  "confidence": "medium",
+  "open_questions": "The grandfamilies.org document is an undated excerpt of 395 NAC 3; I could not read the official full chapter (rules.nebraska.gov is a JavaScript application) to confirm the excerpt matches the current rule or whether there are other kin-specific provisions. On the text read, the kin-specific license ('Relative Foster Care License') and waiver in 3-003.13 are limited to blood/marriage/adoption relatives, while kinship (non-related) homes get approval as unlicensed homes; whether Nebraska's approved IV-E plan treats 'approved' kinship homes as meeting kin-specific licensing standards is not stated in these texts.",
+  "checked_on": "2026-12-01"
+}

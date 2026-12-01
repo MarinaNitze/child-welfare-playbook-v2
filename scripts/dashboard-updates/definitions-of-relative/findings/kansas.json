@@ -1,0 +1,132 @@
+{
+  "jurisdiction": "Kansas",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Kansas-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing Kansas kin-specific documents (abridged regulations June 2024, FCL 660, 660.1, 661, 662)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "Kansas Laws and Regulations for Relative and Non-related Kinship Licensing Abridged (DCF Foster Care Licensing Division); same document as the grandfamilies.org copy; still the version linked from the official DCF Regulations page",
+      "citation": "K.A.R. 30-47-800(y), (z); 30-47-804(f)",
+      "effective_or_revision_date": "June 2024; regulations effective June 7, 2024"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "what": "Form FCL 660, Relative and Non-Related Kinship Family Foster Home Waiver and Expedited Application (current version on DCF Forms page)",
+      "citation": "FCL 660, 'Definitions'",
+      "effective_or_revision_date": "Form dated 09/25 (grandfamilies.org copy dated 06/24 has identical definitions)"
+    },
+    {
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_022_0002.html",
+      "what": "K.S.A. 38-2202, definitions, Revised Kansas Code for Care of Children (Kansas Office of Revisor of Statutes)",
+      "citation": "K.S.A. 38-2202(v), (w), (ii)",
+      "effective_or_revision_date": "History through L. 2026, ch. 88, sec. 7; July 1"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Child%20Placing%20Agency%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "Kansas Child Placing Agency Laws and Regulations (DCF)",
+      "citation": "K.A.R. 30-47-900(aa), (hh)",
+      "effective_or_revision_date": "June 2024; regulations effective June 7, 2024"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Family%20Foster%20Home%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "Full (unabridged) Family Foster Home Laws and Regulations (DCF), checked to confirm K.A.R. 30-47-800 has no kin/non-related kin definition",
+      "citation": "K.A.R. 30-47-800",
+      "effective_or_revision_date": "June 2024; effective June 7, 2024"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative (family foster home regulation)",
+      "text": "\"Relative\" means an individual who is related to the child in foster care by blood, marriage, or adoption.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "citation": "K.A.R. 30-47-800(y)"
+    },
+    {
+      "term": "Relative waiver (family foster home regulation)",
+      "text": "\"Relative waiver\" means the exemption of compliance with a specific family foster home regulation or any portion of a specific family foster home regulation for the relative of a child without an alternative provision to meet the regulation that is granted by the secretary to an applicant or a licensee.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "citation": "K.A.R. 30-47-800(z)"
+    },
+    {
+      "term": "Relative (waiver form)",
+      "text": "Relative means an individual(s) who is related to the child in foster care by blood, marriage, or adoption.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "citation": "Form FCL 660, Definitions"
+    },
+    {
+      "term": "Non-Related Kinship (waiver form)",
+      "text": "Non-Related Kinship means an individual(s) with whom the child(ren) or the child(ren)'s parent already has close emotional ties.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "citation": "Form FCL 660, Definitions"
+    },
+    {
+      "term": "Purpose statement (waiver form)",
+      "text": "Kansas may waive non-safety licensing standards in order to eliminate barriers to placing children safely with relatives and non-related kin in a family foster home.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf",
+      "citation": "Form FCL 660, Directions"
+    },
+    {
+      "term": "Kinship care placement (statute)",
+      "text": "\"Kinship care placement\" means the placement of a child in the home of an adult with whom the child or the child's parent already has close emotional ties.",
+      "source_url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_022_0002.html",
+      "citation": "K.S.A. 38-2202(v)"
+    },
+    {
+      "term": "Kinship caregiver (statute)",
+      "text": "\"Kinship caregiver\" means an adult who the secretary has selected for placement for a child in need of care with whom the child or the child's parent already has close emotional ties.",
+      "source_url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_022_0002.html",
+      "citation": "K.S.A. 38-2202(w)"
+    },
+    {
+      "term": "Relative (statute)",
+      "text": "\"Relative\" means a person related by blood, marriage or adoption.",
+      "source_url": "https://www.ksrevisor.gov/statutes/chapters/ch38/038_022_0002.html",
+      "citation": "K.S.A. 38-2202(ii)"
+    },
+    {
+      "term": "Nonrelated kin (child-placement agency regulation)",
+      "text": "\"Nonrelated kin\" means an adult who is not related to a child or to a child's family by blood, marriage, or legal adoption, but is identified by the child or the child's family as an adult with whom the child or the child's parent already has close emotional ties and is a resource for an out-of-home placement for the child.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Child%20Placing%20Agency%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "citation": "K.A.R. 30-47-900(aa)"
+    },
+    {
+      "term": "Relative (child-placement agency regulation)",
+      "text": "\"Relative\" means a person related by blood, marriage, or adoption.",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Child%20Placing%20Agency%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "citation": "K.A.R. 30-47-900(hh)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "'related to the child in foster care by blood, marriage, or adoption' with no degree cap or list."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "No reference to tribal custom, culture or Indian child extended family in the definitions read."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "an individual(s) with whom the child(ren) or the child(ren)'s parent already has close emotional ties",
+    "restriction": "Ties must 'already' exist. The child-placement agency regulation adds that the adult is 'identified by the child or the child's family' and 'is a resource for an out-of-home placement for the child'. The sponsoring child placing agency must verify on FCL 660 that 'the applicant meets the definition of a relative or Non-Related Kin'."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_explicitly",
+    "language": "an individual(s) with whom the child(ren) or the child(ren)'s parent already has close emotional ties",
+    "restriction": "Same as above (pre-existing ties; identification by the child or the child's family under K.A.R. 30-47-900(aa))."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "Only ties with the child or the child's parent count. Other family members appear only as people who may identify the adult ('identified by the child or the child's family') in K.A.R. 30-47-900(aa)."
+  },
+  "recent_or_pending_changes": "The family foster home regulations (K.A.R. 30-47-800 et seq.) were adopted effective June 7, 2024, and the June 2024 abridged relative/non-related kinship booklet is still the version posted on the DCF Regulations page as of 2026-12-01. Forms were updated: FCL 660 now dated 09/25; FCL 661 and 662 file names carry '9.26'; the definitions on FCL 660 are unchanged. K.S.A. 38-2202 was amended by L. 2026, ch. 88, sec. 7; the kinship and relative definitions quoted are from the current revisor text. No pending rule change was identified, but the Kansas Register was not searched.",
+  "confidence": "medium",
+  "open_questions": "The kin-specific licensing regulation itself (K.A.R. 30-47-800) defines only 'relative' and 'relative waiver'; it has no definition of kin or non-related kin, and the waiver provision (30-47-804(f)) speaks only of a 'relative applicant'. The non-related kinship definition that governs the 'Non-Related Kinship License' appears only on form FCL 660 (matching K.S.A. 38-2202(v)-(w)) and in the child-placement agency regulation K.A.R. 30-47-900(aa). It is unclear which of these DCF treats as controlling. The official Kansas Secretary of State K.A.R. site could not be read (404/403), so regulation text comes from DCF's published booklets."
+}

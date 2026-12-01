@@ -1,0 +1,96 @@
+{
+  "jurisdiction": "Michigan",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Michigan-Kin-Specific-Licensing-Standards",
+      "what": "grandfamilies.org page listing Michigan's kin-specific documents (MDHHS-5770, FOM 722-03B, FOM 903-03)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "what": "MDHHS Children's Foster Care Manual, Relative Engagement and Placement (the copy on the MDHHS site is byte-identical to https://www.grandfamilies.org/Portals/0/MI-722-03B.pdf)",
+      "citation": "FOM 722-03B, 'Definition of Relative', pp. 1-2",
+      "effective_or_revision_date": "FOB 2024-003, 3-1-2024"
+    },
+    {
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-712A-13a",
+      "what": "Juvenile code definition of relative, cited by FOM 722-03B",
+      "citation": "MCL 712A.13a(1)(j)",
+      "effective_or_revision_date": "Last amended 2022 PA 200, Imd. Eff. Oct. 7, 2022"
+    },
+    {
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-722-111",
+      "what": "Child care organizations (licensing) act definition of 'related'",
+      "citation": "MCL 722.111(1)(ii)",
+      "effective_or_revision_date": "Current text on legislature.mi.gov; last amending act not recorded"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/MDHHS%205770_1.pdf",
+      "what": "MDHHS-5770 Relative Approval & Placement Safety Screen form (no definition of relative)",
+      "citation": "MDHHS-5770",
+      "effective_or_revision_date": "Revised 2-24"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative (policy)",
+      "text": "\"Relative\" means an individual who is at least 18 years of age and is any of the following: 1. Related to the child within the fifth degree by blood, marriage, or adoption, as grandparent, great-grandparent, great-great-grandparent, aunt or uncle, great-aunt or great-uncle, great-great-aunt or great-great-uncle, sibling, stepsibling, nephew or niece, first cousin or first cousin once removed, and the spouse of any of the above, even after the marriage has ended by death or divorce. Note: Step relationships for the relationship types listed above are included as relatives for placement purposes. 2. A stepparent, ex-stepparent, or the parent who shares custody of a half-sibling is considered a relative for the purpose of placement. 3. The parent of a man whom the court has found probable cause to believe is the putative father if there is no man with legally established rights to the child. A placement with the parent of a putative father is not to be construed as a finding of paternity or to confer legal standing on the putative father. MCL 712A.13a(1)(j). 4. Not related to a child within the fifth degree by blood, marriage, or adoption but who has a strong positive emotional tie or role in the child's life or the child's parents' life if the child is an infant, as determined by the department or, if the child is an Indian child, as determined solely by the Indian child's tribe. As used in this section, \"Indian child\" and \"Indian child's tribe\" mean those terms as defined in section 3 of chapter XIIB; see NAA 215, Placement/Replacement Priorities for Indian Child(ren).",
+      "source_url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "citation": "FOM 722-03B, Definition of Relative"
+    },
+    {
+      "term": "Relative (policy, Indian child note)",
+      "text": "Note: For an Indian child, extended family members, as defined by the law or custom of the Indian child's tribe, may be included as relatives for placement purposes; see NAA 215, Placement/Replacement Priorities for Indian Child(ren).",
+      "source_url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "citation": "FOM 722-03B, Overview"
+    },
+    {
+      "term": "Relative (statute)",
+      "text": "(j) \"Relative\" means an individual who is at least 18 years of age and is either of the following: (i) Related to the child within the fifth degree by blood, marriage, or adoption, including the spouse of an individual related to the child within the fifth degree, even after the marriage has ended by death or divorce, the parent who shares custody of a half-sibling, and the parent of a man whom the court has found probable cause to believe is the putative father if there is no man with legally established rights to the child. (ii) Not related to a child within the fifth degree by blood, marriage, or adoption but who has a strong positive emotional tie or role in the child's life or the child's parent's life if the child is an infant, as determined by the department or, if the child is an Indian child, as determined solely by the Indian child's tribe. As used in this section, \"Indian child\" and \"Indian child's tribe\" mean those terms as defined in section 3 of chapter XIIB.",
+      "source_url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-712A-13a",
+      "citation": "MCL 712A.13a(1)(j)"
+    },
+    {
+      "term": "Related (licensing act)",
+      "text": "(ii) \"Related\" means 1 of the following: (i) Except as provided in subparagraph (ii), a relative as defined in section 13a of chapter XIIA of the probate code of 1939, 1939 PA 288, MCL 712A.13a. (ii) For licensing by the department related to a child care center, children's camp, children's campsite, family child care home, foster family home, foster family group home, or group child care home, in the relationship by blood, marriage, or adoption, as parent, grandparent, great-grandparent, great-great-grandparent, aunt or uncle, great-aunt or great-uncle, great-great-aunt or great-great-uncle, sibling, stepsibling, nephew or niece, first cousin or first cousin once removed, and the spouse of any of the individuals described in this definition, even after the marriage has ended by death or divorce.",
+      "source_url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-722-111",
+      "citation": "MCL 722.111(1)(ii)"
+    },
+    {
+      "term": "Putative/presumed father (policy exclusion)",
+      "text": "A putative or presumed father is not considered a relative and would be considered an Unrelated Caregiver; see FOM 722-03 Placement Selection and Standards. The identification of a putative or presumed father goes beyond a strong positive emotional tie. Due diligence is required to establish an individual as the legal father.",
+      "source_url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "citation": "FOM 722-03B, Definition of Relative"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "Related to the child within the fifth degree by blood, marriage, or adoption, as grandparent, great-grandparent, great-great-grandparent, aunt or uncle, great-aunt or great-uncle, great-great-aunt or great-great-uncle, sibling, stepsibling, nephew or niece, first cousin or first cousin once removed, and the spouse of any of the above, even after the marriage has ended by death or divorce.",
+    "notes": "Both a degree cap (fifth degree) and, in the policy, a named list. Adds stepparent, ex-stepparent, parent sharing custody of a half-sibling, and parent of a putative father. The cap matters less in practice because item 4 admits unrelated persons with a strong positive emotional tie."
+  },
+  "tribal_custom": {
+    "status": "indian_child_reference",
+    "language": "Note: For an Indian child, extended family members, as defined by the law or custom of the Indian child's tribe, may be included as relatives for placement purposes",
+    "notes": "The policy note names tribal 'law or custom' but only for an Indian child, so classified as indian_child_reference rather than explicit. The statute and policy item 4 also say the emotional-tie determination is made 'if the child is an Indian child, as determined solely by the Indian child's tribe'."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "Not related to a child within the fifth degree by blood, marriage, or adoption but who has a strong positive emotional tie or role in the child's life",
+    "restriction": "'as determined by the department or, if the child is an Indian child, as determined solely by the Indian child's tribe'. No age limit for the tie with the child."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "restricted",
+    "language": "or the child's parent's life if the child is an infant",
+    "restriction": "Only if the child is an infant ('infant' is not defined in the text quoted). Statute says \"the child's parent's life\"; FOM 722-03B says \"the child's parents' life\"."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "No general provision for ties to other family members. Closest items are specific listed relatives: 'the parent who shares custody of a half-sibling' and the parent of a putative father."
+  },
+  "recent_or_pending_changes": "MCL 712A.13a relative definition was broadened by 2022 PA 200 (Imd. Eff. Oct. 7, 2022). FOM 722-03B is dated 3-1-2024 and the copy on the MDHHS policy site on 2026-12-01 is identical to the grandfamilies.org copy. I did not search for pending bills.",
+  "confidence": "high",
+  "open_questions": "MCL 722.111's 'related' definition has a narrower blood/marriage/adoption list 'For licensing by the department related to a ... foster family home'; Michigan's kin-specific route in FOM 722-03B is framed as relative approval/placement using the MCL 712A.13a definition, and I did not determine how MDHHS applies the 722.111 list when a relative seeks a full foster home license.",
+  "checked_on": "2026-12-01"
+}

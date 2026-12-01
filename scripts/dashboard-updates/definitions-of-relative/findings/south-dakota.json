@@ -1,0 +1,96 @@
+{
+  "jurisdiction": "South Dakota",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://sdlegislature.gov/Rules/Administrative/67:42:18:01",
+      "what": "Administrative rule chapter 67:42:18 (Licensed Kinship Foster Home), definitions section. Read through the legislature's own data feed behind the page (https://sdlegislature.gov/api/Rules/67:42:18:01) because the page itself is rendered by JavaScript.",
+      "citation": "ARSD 67:42:18:01",
+      "effective_or_revision_date": "Source: 51 SDR 127, effective June 1, 2025"
+    },
+    {
+      "url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "what": "Whole chapter 67:42:18, read to check for any other definition of relative or custodian (none) and for the cross-reference to SDCL 26-7A-19 in 67:42:18:03",
+      "citation": "ARSD ch. 67:42:18",
+      "effective_or_revision_date": "51 SDR 127, effective June 1, 2025"
+    },
+    {
+      "url": "https://sdlegislature.gov/Statutes/26-7A-19",
+      "what": "Statute on temporary custody placement preference; defines 'relative' and 'custodian' for that section. The rule uses the same three categories (relative, custodian, emotionally significant relationship) but does not itself define relative or custodian.",
+      "citation": "SDCL 26-7A-19",
+      "effective_or_revision_date": "Source: SL 1991, ch 217, § 22A; SL 2005, ch 140, § 1; SL 2018, ch 165, § 1"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/South-Dakota-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing South Dakota's kin-specific licensing documents (links to ARSD 67:42:18 and 67:14:32)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Kinship foster parent",
+      "text": "\"Kinship foster parent,\" an individual who is a relative or custodian of a kinship child, or another individual not related by birth, adoption, or marriage to the kinship child who has an emotionally significant relationship with the kinship child and provides any of the services described in this article to the kinship child",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18:01",
+      "citation": "ARSD 67:42:18:01(4)"
+    },
+    {
+      "term": "Kinship child",
+      "text": "\"Kinship child,\" an abused or neglected child, as defined by SDCL 26-8A-2, who is considered for placement or has been placed with a kinship foster parent",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18:01",
+      "citation": "ARSD 67:42:18:01(2)"
+    },
+    {
+      "term": "Kinship foster home",
+      "text": "\"Kinship foster home,\" the permanent or part-time home of the applicant or licensed kinship foster parent",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18:01",
+      "citation": "ARSD 67:42:18:01(3)"
+    },
+    {
+      "term": "relative (statute, 'as used in this section')",
+      "text": "As used in this section, the term, relative, means an adult who is related to the child by blood, adoption, or marriage, and who is the child's grandparent, aunt, uncle, sibling, brother-in-law, sister-in-law, niece, nephew, great grandparent, great uncle, great aunt, first cousin, second cousin, stepparent, or stepsibling.",
+      "source_url": "https://sdlegislature.gov/Statutes/26-7A-19",
+      "citation": "SDCL 26-7A-19"
+    },
+    {
+      "term": "custodian (statute, 'as used in this section')",
+      "text": "As used in this section, the term, custodian, means an adult who is the biological parent, adoptive parent, or guardian of the child's sibling or half-sibling.",
+      "source_url": "https://sdlegislature.gov/Statutes/26-7A-19",
+      "citation": "SDCL 26-7A-19"
+    },
+    {
+      "term": "placement preference (statute)",
+      "text": "The court and the Department of Social Services shall give placement preference to a relative, custodian, or an individual, not related by birth, adoption, or marriage to the child but who has an emotionally significant relationship with the child, who is available and who has been determined by the department to be qualified, provided that placement with that relative, custodian, or individual is in the best interest of the child.",
+      "source_url": "https://sdlegislature.gov/Statutes/26-7A-19",
+      "citation": "SDCL 26-7A-19(2)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "the term, relative, means an adult who is related to the child by blood, adoption, or marriage, and who is the child's grandparent, aunt, uncle, sibling, brother-in-law, sister-in-law, niece, nephew, great grandparent, great uncle, great aunt, first cousin, second cousin, stepparent, or stepsibling",
+    "notes": "The kinship licensing rule says 'relative or custodian' but defines neither word; nor does the general foster care definitions rule (ARSD 67:42:01:01). The only definition found is the closed list in SDCL 26-7A-19, which by its own words applies 'as used in this section'. The rule borrows that statute's three categories word for word and refers to placements 'pursuant to SDCL 26-7A-19' (67:42:18:03), so the statutory list is the most likely reading, but the rule does not expressly adopt it. If the list applies, a more distant relative (for example a third cousin) is outside 'relative' and also outside the third category, which covers only people 'not related by birth, adoption, or marriage'."
+  },
+  "tribal_custom": {
+    "status": "none",
+    "language": "",
+    "notes": "Neither ARSD 67:42:18:01 nor SDCL 26-7A-19 mentions tribal law or custom, the child's tribe, or ICWA extended family in defining who qualifies. A search of the whole chapter 67:42:18 for 'tribe' and 'Indian' found nothing in the definitions."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "another individual not related by birth, adoption, or marriage to the kinship child who has an emotionally significant relationship with the kinship child",
+    "restriction": "The relationship must be with the child. No age limit or other condition in the definition."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "The text names only a relationship 'with the kinship child'. The nearest thing is 'custodian', which is a legal tie rather than a relationship with the parents: 'an adult who is the biological parent, adoptive parent, or guardian of the child's sibling or half-sibling'."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "No significant-relationship route through family members. A 'custodian' (parent, adoptive parent or guardian of the child's sibling or half-sibling) qualifies, but by legal status, not by relationship."
+  },
+  "recent_or_pending_changes": "Chapter 67:42:18 is new: every section's source note reads 51 SDR 127, effective June 1, 2025. The legislature's rule record shows no archived or superseding version of 67:42:18:01. SDCL 26-7A-19 was last amended by SL 2018, ch 165. I did not search the South Dakota Register for proposed amendments after June 2025.",
+  "confidence": "medium",
+  "open_questions": "Does the Department of Social Services read 'relative' and 'custodian' in ARSD 67:42:18:01(4) by the SDCL 26-7A-19 definitions? The rule does not say, and no department policy manual was found among the listed kin-specific documents."
+}

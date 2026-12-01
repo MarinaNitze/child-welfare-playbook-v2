@@ -1,0 +1,78 @@
+{
+  "jurisdiction": "Oregon",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "what": "Oregon Department of Human Services, Child Welfare rules: OAR chapter 413, division 203, Relative Certification (ODHS's own published copy of the rule division)",
+      "citation": "OAR 413-203-0000(30), (31), (32), (34)",
+      "effective_or_revision_date": "Header: 'Effective Jan. 1, 2026'"
+    },
+    {
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=8907",
+      "what": "Oregon Secretary of State OARD page for division 203 (the address given). Could NOT be read: it returns a JavaScript bot challenge to curl and an empty page to Playwright",
+      "citation": "OAR 413-203",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Oregon-Kin-Specific-Licensing-Standards",
+      "what": "grandfamilies.org state page (links the IV-E plan amendment request and approval letter, division 203 and an implementation toolkit)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Relative",
+      "text": "(30) \"Relative\" means any of the following: (a) An individual with one of the following relationships to the child or young adult through the parent of the child or young adult unless the relationship has been dissolved by adoption of the child, young adult, or parent: (A) Any genetic relative of preceding generations denoted by the prefixes of grand, great, or great-great. (B) An aunt, uncle, nephew, niece, first cousin, and first cousin once removed. (C) A spouse of anyone listed in paragraphs (A) to (C) of this subsection, even if a petition for annulment, dissolution, or separation has been filed or the marriage is terminated by divorce or death. To be considered a \"relative\" under this paragraph, the child or young adult must have had a relationship with the spouse prior to the most recent episode of Department custody. (b) An individual with one of the following relationships to the child or young adult: (A) A sibling, also to include an individual with a sibling relationship to the child or young adult through an alleged genetic parent. (B) An individual defined as a relative by the law or custom of the Tribe of the child or young adult if the child or young adult is an Indian child under the Indian Child Welfare Act or in the legal custody of a Tribe. (C) An individual defined as a relative of a refugee child or young adult under OAR 413-070-0300 to 413-070-0380. (D) A stepparent or former stepparent if the child or young adult had a relationship with the former stepparent prior to the most recent episode of Department custody; a stepsibling. (E) A registered domestic partner of the parent of the child or young adult or a former registered domestic partner of the parent of the child or young adult if the child or young adult had a relationship with the former domestic partner prior to the most recent episode of Department custody. (F) The adoptive parent or an individual who has been designated as the adoptive resource of a sibling of the child or young adult. (G) An unrelated parent of a half-sibling of the child or young adult when the half-sibling of the child or young adult is living with the unrelated parent. (c) An individual identified by the child or young adult or the family of the child or young adult, or an individual who self-identifies, as being related to the child or young adult through the parent of the child or young adult genetically or by adoption or marriage to a degree other than an individual specified as a \"relative\" in paragraphs (A) to (C) of subsection (a) of this section unless the relationship has been dissolved by adoption of the child, young adult, or parent. (d) An individual meeting the requirements of at least one of the following: (A) An individual not related to the child, young adult, or parent genetically or by adoption or marriage: (i) Who is identified as a member of the family by the child or young adult or by the family of the child or young adult; and (ii) Who had an emotionally significant relationship with the child or young adult or the family of the child or young adult prior to the most recent episode of Department custody. (B) An individual who has a genetic relationship to the child or young adult as described in paragraphs (A) to (C) of subsection (a) of this section through the genetic parent of the child or young adult, but the prior legal relationship has been dissolved by adoption of the child, young adult, or genetic parent, and who is identified as a member of the family by the child or young adult or who self-identifies as a member of the family. (e) For eligibility for the guardianship assistance program: (A) A stepparent is considered a parent and is not a \"relative\" for the purpose of eligibility for guardianship assistance unless a petition for annulment, dissolution, or separation has been filed, or the marriage to the parent of the child has been terminated by divorce or death. (B) A resource parent may only be considered a \"relative\" for the purpose of eligibility for guardianship assistance when: (i) There is a compelling reason why adoption is not an achievable permanency plan; (ii) The resource parent is currently caring for a child, in the care or custody of the Department or a participating tribe, who has a permanency plan or concurrent permanent plan of guardianship; (iii) The resource parent has cared for the child for at least 12 of the past 24 months; and (iv) The Department or Tribe has approved the resource parent for consideration as a guardian.",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "citation": "OAR 413-203-0000(30)"
+    },
+    {
+      "term": "Relative Applicant",
+      "text": "\"Relative Applicant\" means any individual who is defined as a \"relative\" under OAR 413-203-0000 who applies: (a) To become a Relative Resource Parent; or (b) For approval through the Department as a potential relative adoptive resource.",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "citation": "OAR 413-203-0000(31)"
+    },
+    {
+      "term": "Relative Certificate of Approval",
+      "text": "“Relative Certificate of Approval” means a document the Department issues to a relative resource parent to approve the operation of a home to provide care for a relative child and for whom the Department determines a placement is needed.",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "citation": "OAR 413-203-0000(32)"
+    },
+    {
+      "term": "Relative Resource Parent",
+      "text": "\"Relative Resource Parent\" means a person defined as a \"relative\" under OAR 413-203-0000 who operates a home that has been approved by the Department to provide care for a related child in the care or custody of the Department. A “relative resource parent” is a “relative caregiver” as that term is used in ORS chapter 418.",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf",
+      "citation": "OAR 413-203-0000(34)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "Subsection (a) is a named list ('Any genetic relative of preceding generations denoted by the prefixes of grand, great, or great-great. (B) An aunt, uncle, nephew, niece, first cousin, and first cousin once removed.' plus their spouses), but subsection (c) then extends 'relative' to anyone related at any other degree: 'An individual identified by the child or young adult or the family of the child or young adult, or an individual who self-identifies, as being related to the child or young adult through the parent of the child or young adult genetically or by adoption or marriage to a degree other than an individual specified as a \"relative\" in paragraphs (A) to (C) of subsection (a) of this section unless the relationship has been dissolved by adoption of the child, young adult, or parent.' So there is no degree cap; the only condition for more distant relatives is that the child, the family or the person themself identifies the relationship. Relationships dissolved by adoption are excluded from (a) and (c) but can come back in under (d)(B) if the person is identified, or self-identifies, as a member of the family. Spouses and former spouses under (a)(C), former stepparents and former domestic partners must have had a relationship with the child before the most recent episode of Department custody."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "An individual defined as a relative by the law or custom of the Tribe of the child or young adult if the child or young adult is an Indian child under the Indian Child Welfare Act or in the legal custody of a Tribe.",
+    "notes": "OAR 413-203-0000(30)(b)(B). Applies when the child is an Indian child under ICWA or is in the legal custody of a Tribe."
+  },
+  "significant_relationship_with_child": {
+    "status": "restricted",
+    "language": "(A) An individual not related to the child, young adult, or parent genetically or by adoption or marriage: (i) Who is identified as a member of the family by the child or young adult or by the family of the child or young adult; and (ii) Who had an emotionally significant relationship with the child or young adult or the family of the child or young adult prior to the most recent episode of Department custody.",
+    "restriction": "Two cumulative conditions: (i) the person must be 'identified as a member of the family by the child or young adult or by the family of the child or young adult', and (ii) the emotionally significant relationship must have existed 'prior to the most recent episode of Department custody'. No age limit."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "Who had an emotionally significant relationship with the child or young adult or the family of the child or young adult prior to the most recent episode of Department custody.",
+    "restriction": "The text says 'the family of the child or young adult', not 'parents'. Same two conditions: identified as a member of the family by the child or by the child's family, and the relationship pre-dates the most recent episode of Department custody."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "Who had an emotionally significant relationship with the child or young adult or the family of the child or young adult prior to the most recent episode of Department custody.",
+    "restriction": "Covered by 'the family of the child or young adult' (not limited to particular family members), subject to the same two conditions (identified as a member of the family; relationship pre-dates the most recent custody episode). Also specifically listed as relatives: 'The adoptive parent or an individual who has been designated as the adoptive resource of a sibling of the child or young adult' and 'An unrelated parent of a half-sibling of the child or young adult when the half-sibling of the child or young adult is living with the unrelated parent.'"
+  },
+  "recent_or_pending_changes": "Division 203 is new: it was first adopted as temporary rules (CWP 3-2025, effective 2/17/2025 through 8/15/2025, per the notes on third-party republications) and the ODHS copy read here is headed 'Effective Jan. 1, 2026'. I could not open the Secretary of State's OARD page to read the rule history or check for amendments filed after 1 January 2026.",
+  "confidence": "high",
+  "open_questions": "Rule history and any 2026 amendments could not be checked on the Secretary of State site (bot challenge); the ODHS PDF is the agency's own copy and is dated Jan. 1, 2026. The PDF contains an apparent drafting slip in (30)(a)(C) ('A spouse of anyone listed in paragraphs (A) to (C) of this subsection'), reproduced as published. 'Family' is not defined in division 203."
+}

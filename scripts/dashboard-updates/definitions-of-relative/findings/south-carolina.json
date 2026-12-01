@@ -1,0 +1,108 @@
+{
+  "jurisdiction": "South Carolina",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "what": "S.C. Code of Regulations ch. 114 (Department of Social Services), official copy on scstatehouse.gov, containing Reg. 114-551, Kinship Foster Family Home and Kinship Adoptive Home Standards. Same definition text as the State Register Document No. 5296 copy on grandfamilies.org (https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf)",
+      "citation": "S.C. Code Regs. 114-551(C)(6)-(10), (K)",
+      "effective_or_revision_date": "Added by SCSR 49-5 Doc. No. 5296, eff May 23, 2025; subsection K: 'takes effect upon receipt of kinship foster program funding'; grandfamilies.org states the policies went into effect October 1, 2025"
+    },
+    {
+      "url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "what": "S.C. Code of Laws Title 63 ch. 7, Kinship Foster Care Program statute (statutory authority for Reg. 114-551)",
+      "citation": "S.C. Code Ann. § 63-7-2320(A)(3), (D)(1)",
+      "effective_or_revision_date": "As amended by 2026 Act No. 99 (S.415), § 3, eff February 27, 2026"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/SC%20Kinship%20Foster%20Family%20Home%20Standards%20Policy.pdf",
+      "what": "SCDSS Child Welfare Services policy 'Kinship Foster Family Home Standards' (copy on grandfamilies.org, marked 'ATTACHMENT 2'), Glossary",
+      "citation": "SCDSS Policies and Procedures: Child Welfare Services, Kinship Foster Family Home Standards, Glossary",
+      "effective_or_revision_date": "'Effective Date' field is blank in the copy read"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/SC-SB-415.pdf",
+      "what": "Senate Bill 415 (2025-26), enacted as 2026 Act No. 99",
+      "citation": "2026 S.C. Act No. 99 (S.415)",
+      "effective_or_revision_date": "Enacted/effective February 27, 2026"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/South-Carolina-Kin-Specific-Licensing-Documents",
+      "what": "grandfamilies.org state page",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Kin",
+      "text": "‘‘Kin’’ means an individual who is related by blood, marriage, tribal custom, and/or adoption. The term also includes fictive kin, meaning other individuals who have an emotionally significant relationship with the child, child’s parents, or extended family members.",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "citation": "S.C. Code Regs. 114-551(C)(6)"
+    },
+    {
+      "term": "Kinship foster care",
+      "text": "‘‘Kinship foster care’’ means 24-hour substitute care for a child who is in the legal custody of the department in the home of kin away from the child’s parents or guardians.",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "citation": "S.C. Code Regs. 114-551(C)(7)"
+    },
+    {
+      "term": "Kinship adoptive parent",
+      "text": "‘‘Kinship adoptive parent’’ means kin who is seeking or who has adoptive placement of a child in foster care.",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "citation": "S.C. Code Regs. 114-551(C)(8)"
+    },
+    {
+      "term": "Kinship foster parent",
+      "text": "‘‘Kinship foster parent’’ means kin who is seeking licensure to provide or who is licensed to provide placement, care, and supervision for a child in foster care.",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "citation": "S.C. Code Regs. 114-551(C)(10)"
+    },
+    {
+      "term": "Fictive kin (statute)",
+      "text": "\"Fictive kin\" means an individual who is not related by birth, adoption, or marriage to a child but who has an emotionally significant relationship with the child or the child's family.",
+      "source_url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "citation": "S.C. Code Ann. § 63-7-2320(A)(3)"
+    },
+    {
+      "term": "Eligibility for licensure as a kinship foster parent (statute)",
+      "text": "(D) The department shall establish, in accordance with this section and the rules and regulations promulgated hereunder, eligibility standards for becoming a kinship foster parent and no other rules, regulations, or standards shall apply. (1) A person may be eligible for licensure as a kinship foster parent if he is: (a) a relative within the first, second, or third degree to the parent or stepparent of a child who may be related through blood, marriage, or adoption; or (b) a person who has been identified by the department as fictive kin.",
+      "source_url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "citation": "S.C. Code Ann. § 63-7-2320(D)(1)"
+    },
+    {
+      "term": "Kinship Caregiver (DSS policy glossary)",
+      "text": "Kinship Caregiver: A relative within the first, second, or third degree to the parent or stepparent of a child who may be related through blood, marriage, or adoption. The term also includes fictive kin, i.e., a person who is not related to the child through blood, mar- riage, or adoption, but who has an emotionally significant relationship with the child or the child’s family.",
+      "source_url": "https://www.grandfamilies.org/Portals/0/SC%20Kinship%20Foster%20Family%20Home%20Standards%20Policy.pdf",
+      "citation": "SCDSS Kinship Foster Family Home Standards policy, Glossary"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "a relative within the first, second, or third degree to the parent or stepparent of a child who may be related through blood, marriage, or adoption; or",
+    "notes": "The sources conflict. The regulation's definition has no cap: '‘‘Kin’’ means an individual who is related by blood, marriage, tribal custom, and/or adoption.' But the authorising statute (§ 63-7-2320(D)(1), as re-enacted Feb. 27, 2026) and the DSS policy glossary limit relatives to the first, second or third degree to the child's parent or stepparent. Coded 'limited' because the statute controls and was re-enacted after the regulation; in practice a more distant relative could still qualify as fictive kin if they have an emotionally significant relationship with the child or the child's family."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "‘‘Kin’’ means an individual who is related by blood, marriage, tribal custom, and/or adoption.",
+    "notes": "In the regulation only. The statute (§ 63-7-2320) and the DSS policy glossary say 'blood, marriage, or adoption' and do not mention tribal custom."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "The term also includes fictive kin, meaning other individuals who have an emotionally significant relationship with the child, child’s parents, or extended family members.",
+    "restriction": "None in the regulation. The statute phrases eligibility as 'a person who has been identified by the department as fictive kin', with fictive kin defined as 'an individual who is not related by birth, adoption, or marriage to a child but who has an emotionally significant relationship with the child or the child's family.'"
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_explicitly",
+    "language": "The term also includes fictive kin, meaning other individuals who have an emotionally significant relationship with the child, child’s parents, or extended family members.",
+    "restriction": "None. The regulation names the 'child’s parents'; the statute and DSS policy say 'the child's family'."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "The term also includes fictive kin, meaning other individuals who have an emotionally significant relationship with the child, child’s parents, or extended family members.",
+    "restriction": "None. Regulation: 'extended family members'; statute: 'the child's family'."
+  },
+  "recent_or_pending_changes": "Reg. 114-551 is new (State Register Doc. No. 5296, eff May 23, 2025, operative on receipt of kinship foster program funding; grandfamilies.org reports the kin policies took effect October 1, 2025). 2026 Act No. 99 (S.415), eff February 27, 2026, rewrote § 63-7-2320(D) and (F): it lowered the minimum age of a kinship foster parent to eighteen, authorised DSS to license relatives and fictive kin using standards that differ from those for unrelated applicants, and added a definition of 'Licensed' to § 63-7-20. It kept the third-degree wording for relatives. No later change found.",
+  "confidence": "medium",
+  "open_questions": "Regulation and statute do not match on two points: (1) the regulation's 'Kin' has no degree limit and includes 'tribal custom', while § 63-7-2320(D)(1) and the DSS policy glossary limit relatives to the third degree to a parent or stepparent and omit tribal custom; (2) the regulation names 'child’s parents, or extended family members' while the statute says 'the child's family'. Which DSS applies in licensing decisions is not stated. The DSS policy copy read is undated; I did not check the live SCDSS policy manual for a newer version. Other chapter 114 regulations (the general foster family and group care rules) carry their own, differently worded 'Kin', 'Fictive kin' and 'Relative' definitions, which do not govern Reg. 114-551."
+}

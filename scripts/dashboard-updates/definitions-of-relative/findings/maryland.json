@@ -1,0 +1,138 @@
+{
+  "jurisdiction": "Maryland",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Maryland-Kin-Specific-Licensing-Documents",
+      "what": "grandfamilies.org page listing Maryland's kin-specific licensing documents",
+      "citation": "",
+      "effective_or_revision_date": "Page states the policies 'went into effect on January 1, 2026'"
+    },
+    {
+      "url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "what": "COMAR Kinship Care Program chapter, definitions (official Division of State Documents site)",
+      "citation": "COMAR 07.02.09.02B(7), (11), (14), (16), (17), (18)",
+      "effective_or_revision_date": "Regulation .02 adopted 51:24 Md. R. 1081, eff. 12/12/2024 (history note as shown on law.cornell.edu copy; official page shows no history line)"
+    },
+    {
+      "url": "https://www.law.cornell.edu/regulations/maryland/COMAR-07-02-09-03",
+      "what": "COMAR 07.02.09.03 Requirements for Kinship Resource Home Licensing (link given on grandfamilies.org)",
+      "citation": "COMAR 07.02.09.03G",
+      "effective_or_revision_date": "Adopted 51:24 Md. R. 1081, eff. 12/12/2024"
+    },
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "what": "Statute establishing kinship care program and defining kinship caregiver",
+      "citation": "Md. Code, Family Law § 5-534",
+      "effective_or_revision_date": "As amended by Senate Bill 708 (2024), effective October 1, 2024 (per SSA-CW #24-06); current text on General Assembly site"
+    },
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gcj&section=3-801&enactments=false",
+      "what": "CINA statute definition of relative",
+      "citation": "Md. Code, Courts and Judicial Proceedings § 3-801(y)",
+      "effective_or_revision_date": "As amended effective October 1, 2024"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "what": "DHS/SSA policy directive: Kinship Care Licensing Standards",
+      "citation": "SSA-CW #24-06, Definitions",
+      "effective_or_revision_date": "Effective December 16, 2024; Revision Date(s): N/A"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Kin",
+      "text": "“Kin” means an individual who is related to the child through blood or marriage, adoption, tribal law or custom, or cultural custom or practice; or an individual who is unrelated to the child, but has a strong familial or significant bond with the child, or is a person identified by the child’s parent.",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "citation": "COMAR 07.02.09.02B(14)"
+    },
+    {
+      "term": "Kinship caregiver (regulation)",
+      "text": "“Kinship caregiver” means an individual who is at least 18 years old and with whom a child in care may be placed for temporary or long–term care; and (a) Is related to a child in care through blood or marriage, adoption, tribal law or custom, or cultural custom or practice; and (b) If not related as in (a) of this subsection, has a strong familial or other significant bond to such child, or is a person identified by the child’s parent.",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "citation": "COMAR 07.02.09.02B(16)"
+    },
+    {
+      "term": "Kinship caregiver (statute)",
+      "text": "(a) (1) In this section, “kinship caregiver” means an individual: (i) with whom a child who is in the care, custody, or guardianship of the local department may be placed for temporary or long–term care other than adoption; and (ii) who is approved by the local department under subsection (e) of this section. (2) “Kinship caregiver” includes: (i) a kinship parent; (ii) an individual who is related to the child through blood or marriage, adoption, tribal law or custom, or cultural custom or practice; and (iii) an individual who is unrelated to the child but has a strong familial or other significant bond with the child, or is a person identified by the child’s parent.",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "citation": "Md. Code, Family Law § 5-534(a)"
+    },
+    {
+      "term": "Approval as kinship caregiver (statute)",
+      "text": "(e) (1) The local department shall approve an individual as a kinship caregiver if: (i) the individual is related to the child through blood or marriage, adoption, tribal law or custom, or cultural custom or practice; (ii) the individual has a strong familial or other significant bond to the child or the child’s family or is a person identified by the child’s parent; and (iii) placement with the individual is in the child’s best interest.",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "citation": "Md. Code, Family Law § 5-534(e)(1)"
+    },
+    {
+      "term": "Relative",
+      "text": "“Relative” means an individual who is a kinship caregiver, as defined in § 5–534 of the Family Law Article.",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gcj&section=3-801&enactments=false",
+      "citation": "Md. Code, Courts and Judicial Proceedings § 3-801(y)"
+    },
+    {
+      "term": "Family by choice (policy)",
+      "text": "Family by choice - An individual who is unrelated to the child but has a strong familial or other significant bond with the child; or a person identified by the child’s parent. This may include but is NOT limited to, friends, godparents, teachers, coaches, and other community members who have a relationship with the child or their family.",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "citation": "SSA-CW #24-06, Definitions"
+    },
+    {
+      "term": "Kin (policy)",
+      "text": "Kin - An individual who is related to the child through blood or marriage, adoption, tribal law or custom, or cultural custom or practice; or an individual who is unrelated to the child, but has a strong familial or significant bond with the child, or is a person identified by the child’s parent.",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "citation": "SSA-CW #24-06, Definitions"
+    },
+    {
+      "term": "Kinship Caregiver (policy)",
+      "text": "Kinship Caregiver - An individual who is at least 18 years old and with whom a child-in-care may be placed for temporary or long–term care; and a. Is related to a child-in-care through blood or marriage, adoption, tribal law or custom, or cultural custom or practice; and b. If not related to a child-in-care as in (a) of this subsection, has a strong familial or other significant bond to such child, or is a person identified by the child’s parent.",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "citation": "SSA-CW #24-06, Definitions"
+    },
+    {
+      "term": "Child in care’s family",
+      "text": "“Child in care’s family” means the child in care’s birth family, adoptive family, or legal guardians.",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "citation": "COMAR 07.02.09.02B(7)"
+    },
+    {
+      "term": "Family",
+      "text": "“Family” means the basic family unit consisting of one or more adults and children related by blood, marriage, adoption, legal guardianship, or domestic partnership as that term is defined in Health General Article, §6-101, Annotated Code of Maryland.",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "citation": "COMAR 07.02.09.02B(11)"
+    },
+    {
+      "term": "Licensed",
+      "text": "“Licensed” means approved by a local department as a kinship caregiver and a resource for custody and guardianship or adoption of a child in care.",
+      "source_url": "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02",
+      "citation": "COMAR 07.02.09.02B(18)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "no_limit",
+    "limiting_language": "",
+    "notes": "'related to the child through blood or marriage, adoption, tribal law or custom, or cultural custom or practice' - no degree cap or list."
+  },
+  "tribal_custom": {
+    "status": "explicit",
+    "language": "related to the child through blood or marriage, adoption, tribal law or custom, or cultural custom or practice",
+    "notes": "Also names 'cultural custom or practice'."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "an individual who is unrelated to the child, but has a strong familial or significant bond with the child, or is a person identified by the child’s parent",
+    "restriction": ""
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "included_via_family",
+    "language": "the individual has a strong familial or other significant bond to the child or the child’s family or is a person identified by the child’s parent",
+    "restriction": "The 'child’s family' wording appears only in the statutory approval criteria, Family Law § 5-534(e)(1)(ii). The COMAR and policy definitions of kin/kinship caregiver speak only of a bond 'with the child' or 'to such child'. Separately, in all three texts a person qualifies if 'identified by the child’s parent', with no bond required."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "included",
+    "language": "the individual has a strong familial or other significant bond to the child or the child’s family or is a person identified by the child’s parent",
+    "restriction": "Only in Family Law § 5-534(e)(1)(ii); not repeated in COMAR 07.02.09.02B(14)/(16), which mention only a bond with the child. The policy's 'family by choice' definition adds: 'community members who have a relationship with the child or their family'."
+  },
+  "recent_or_pending_changes": "Family Law § 5-534 and CJP § 3-801(y) were amended by SB 708 (2024), effective October 1, 2024. COMAR 07.02.09 (kinship licensing) adopted eff. 12/12/2024; SSA-CW #24-06 effective December 16, 2024. grandfamilies.org says Maryland's policies 'went into effect on January 1, 2026', which does not match these dates; I found no explanation in the state texts.",
+  "confidence": "high",
+  "open_questions": "Drafting oddities: § 5-534(e)(1) joins (i) related, (ii) bond, and (iii) best interest with 'and', and the COMAR/policy kinship caregiver definition joins (a) and (b) with 'and' though (b) begins 'If not related as in (a)'; read literally these conflict with the 'includes' list in § 5-534(a)(2), which treats related and unrelated persons as alternatives. The statute also includes 'a kinship parent', a term I did not find defined in § 5-534 or § 5-501. Whether the January 1, 2026 date on grandfamilies.org reflects a later revision of COMAR or the SSA policy was not established (official COMAR text read 2026-12-01 matches the 2024 wording).",
+  "checked_on": "2026-12-01"
+}

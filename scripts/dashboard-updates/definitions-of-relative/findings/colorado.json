@@ -1,0 +1,132 @@
+{
+  "jurisdiction": "Colorado",
+  "checked_on": "2026-12-01",
+  "sources": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Colorado-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org page listing Colorado's kin-specific documents (12 CCR 2509-8 copy from 2024, SB 24-008, operation/information memos, C.R.S. 26-6-904.5, 19-3-406, 26-6-910)",
+      "citation": "",
+      "effective_or_revision_date": "page copyright 2026; hosted rule copy is current only through 6/1/2024"
+    },
+    {
+      "url": "https://olls.info/crs/crs2026-title-26.pdf",
+      "what": "Colorado Revised Statutes 2026, Title 26 (official Office of Legislative Legal Services download, linked from content.leg.colorado.gov '2026 CRS Titles for Download')",
+      "citation": "C.R.S. 26-6-903(15), (16), (21.5), (28)",
+      "effective_or_revision_date": "C.R.S. 2026 edition; source note: (16) amended and (21.5) added by SB 24-008 eff. 9/1/2024; section further amended 2025 (HB 25-1172) and 2026 (HB 26-1425, HB 26-1298) in other subsections"
+    },
+    {
+      "url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "what": "Colorado Revised Statutes 2026, Title 19 (Children's Code) definitions",
+      "citation": "C.R.S. 19-1-103(91), (102)",
+      "effective_or_revision_date": "C.R.S. 2026 edition"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12253&fileName=12%20CCR%202509-1",
+      "what": "Code of Colorado Regulations, child welfare overview/definitions rule (official Secretary of State PDF, current version)",
+      "citation": "12 CCR 2509-1, section 7.000.2",
+      "effective_or_revision_date": "current version effective 12/01/2025"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "what": "Code of Colorado Regulations, child care facility licensing rule incl. new 7.707 Kinship Foster Care Home Certification (official Secretary of State PDF, current version)",
+      "citation": "12 CCR 2509-8, sections 7.701.2 (definitions), 7.707, 7.708",
+      "effective_or_revision_date": "current version effective 10/01/2026 (Rule 7.707 eff. 10/01/2026)"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/CO-SB-24-008.pdf",
+      "what": "Senate Bill 24-008 (Kinship Foster Care Homes), enrolled act",
+      "citation": "SB 24-008, sections 7-8",
+      "effective_or_revision_date": "signed 5/30/2024; eff. 9/1/2024"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Kin (licensing statute)",
+      "text": "\"Kin\" means a relative of the child, a person ascribed by the family as having a family-like relationship with the child, or a person that has a prior significant relationship with the child. These relationships take into account cultural values and continuity of significant relationships with the child.",
+      "source_url": "https://olls.info/crs/crs2026-title-26.pdf",
+      "citation": "C.R.S. 26-6-903(15)"
+    },
+    {
+      "term": "Kinship foster care home (licensing statute)",
+      "text": "\"Kinship foster care home\" means a kinship foster care home that has been certified pursuant to section 26-6-910 to care for a relative or kin only. A kinship foster care home provides twenty-four-hour foster care for a child or youth who is a relative or kin, who is less than twenty-one years of age, and who is eligible for the same foster care reimbursement, assistance, and other supports as foster care homes pursuant to section 26-6-904.5. \"Kinship foster care home\" does not include non-certified kinship care as that term is defined in subsection (21.5) of this section.",
+      "source_url": "https://olls.info/crs/crs2026-title-26.pdf",
+      "citation": "C.R.S. 26-6-903(16)"
+    },
+    {
+      "term": "Non-certified kinship care (licensing statute)",
+      "text": "\"Non-certified kinship care\" means kinship care that is provided to a child or youth who is less than twenty-one years of age by a relative or kin who has a significant relationship with the child or youth and who has either chosen not to pursue the certification process or who has not met the certification requirements for a kinship foster care home as set forth in this part 9.",
+      "source_url": "https://olls.info/crs/crs2026-title-26.pdf",
+      "citation": "C.R.S. 26-6-903(21.5)"
+    },
+    {
+      "term": "Relative (licensing statute)",
+      "text": "\"Relative\" means any of the following relationships by blood, marriage, or adoption: Parent, grandparent, son, daughter, grandson, granddaughter, brother, sister, stepparent, stepbrother, stepsister, stepson, stepdaughter, uncle, aunt, niece, nephew, or cousin.",
+      "source_url": "https://olls.info/crs/crs2026-title-26.pdf",
+      "citation": "C.R.S. 26-6-903(28)"
+    },
+    {
+      "term": "Kin (Children's Code)",
+      "text": "\"Kin\" may be a relative of the child, a person ascribed by the family as having a family-like relationship with the child, or a person who has a prior significant relationship with the child. These relationships take into account cultural values and continuity of significant relationships with the child.",
+      "source_url": "https://olls.info/crs/crs2026-title-19.pdf",
+      "citation": "C.R.S. 19-1-103(91)"
+    },
+    {
+      "term": "Kin (child welfare rules)",
+      "text": "\"Kin\" for purposes of a kinship foster care home or non-certified kinship care home, means a relative of the child and/or youth, a person ascribed by the family as having a family-like relationship with the child and/or youth, or a person that has a prior significant relationship with the child and/or youth. These relationships take into account cultural values and continuity of significant relationships with the child and/or youth.",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12253&fileName=12%20CCR%202509-1",
+      "citation": "12 CCR 2509-1, 7.000.2"
+    },
+    {
+      "term": "Kinship foster care homes (licensing rules)",
+      "text": "\"Kinship foster care homes\" as defined at Section 26-6-903(16), C.R.S., means a kinship foster care home that has been certified pursuant to Section 26-6-910, C.R.S. to care for a relative or kin only. A kinship foster care home provides twenty-four (24)-hour foster care for a child or youth who is a relative or kin, who is less than twenty-one (21) years of age, and who is eligible for the same foster care reimbursement, assistance, and other supports as foster care homes pursuant to Section 26-6-904.5, C.R.S. \"Kinship foster care home\" does not include non-certified kinship care as that term is defined in Subsection (21.5) of this Section (26-16-21.5, C.R.S.).",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "citation": "12 CCR 2509-8, 7.701.2"
+    },
+    {
+      "term": "Relative (licensing rules, general definitions)",
+      "text": "\"Relative\" as defined at Section 26-6-903(28), C.R.S. means any of the following relationships by blood, marriage, or adoption: parent, grandparent, son, daughter, grandson, granddaughter, brother, sister, stepparent, stepbrother, stepsister, stepson, stepdaughter, uncle, aunt, niece, nephew, or cousin.",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "citation": "12 CCR 2509-8, 7.701.2"
+    },
+    {
+      "term": "Relative (licensing rules, child placement agency/foster care section)",
+      "text": "\"Relative\", except as used in the definition of foster care home, means any of the following relationships by blood, marriage, civil union or adoption: parent, grandparent, son, daughter, grandson, granddaughter, brother, sister, stepparent, stepbrother, stepsister, stepson, stepdaughter, uncle, aunt, niece, nephew, or cousin.",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "citation": "12 CCR 2509-8 (child placement agency definitions)"
+    },
+    {
+      "term": "Who may be placed in a kinship foster care home (new certification rule)",
+      "text": "A kinship foster care home (as defined in Section 26-6-903 (16) C.R.S.) may provide care to children from birth to eighteen (18) years of age and to those persons to twenty-one (21) years of age who are placed by court order prior to their eighteenth birthday. Children/youth placed in kinship foster care must be related to or kin of the kinship foster parent(s).",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "citation": "12 CCR 2509-8, 7.707 (subsection printed as '7.701.1 KINSHIP FOSTER CARE HOMES', paragraph A)"
+    }
+  ],
+  "relatives_by_blood_marriage_adoption": {
+    "limited_by_degree_or_list": "limited",
+    "limiting_language": "any of the following relationships by blood, marriage, or adoption: Parent, grandparent, son, daughter, grandson, granddaughter, brother, sister, stepparent, stepbrother, stepsister, stepson, stepdaughter, uncle, aunt, niece, nephew, or cousin",
+    "notes": "\"Relative\" is a closed list (no great-grandparents, great-aunts/uncles etc. named; 'cousin' is not limited by degree). The practical effect of the list is small because \"kin\" also covers anyone the family ascribes a family-like relationship with the child or who has a prior significant relationship with the child, so unlisted relatives can qualify as kin."
+  },
+  "tribal_custom": {
+    "status": "cultural_only",
+    "language": "These relationships take into account cultural values and continuity of significant relationships with the child.",
+    "notes": "No mention of tribal law or custom in the kin/relative definitions. The only tribal reference nearby is in the definition of 'foster care home' (C.R.S. 26-6-903(10)), which may be certified by 'a federally recognized tribe pursuant to applicable federal law' (who certifies, not who is kin)."
+  },
+  "significant_relationship_with_child": {
+    "status": "included",
+    "language": "a person ascribed by the family as having a family-like relationship with the child, or a person that has a prior significant relationship with the child",
+    "restriction": "None stated for the 'prior significant relationship' prong (the relationship must be prior). The 'family-like relationship' prong requires that the person be 'ascribed by the family'."
+  },
+  "significant_relationship_with_childs_parents": {
+    "status": "not_included",
+    "language": "a person ascribed by the family as having a family-like relationship with the child",
+    "restriction": "The text does not count a relationship with the parents or family as such: the family identifies the person, but the family-like or significant relationship must be with the child."
+  },
+  "significant_relationship_with_childs_other_family_members": {
+    "status": "not_included",
+    "language": "",
+    "restriction": "Both non-relative prongs require the relationship to be 'with the child'."
+  },
+  "recent_or_pending_changes": "SB 24-008 (eff. 9/1/2024) created the separate kinship foster care home certification track and amended C.R.S. 26-6-903(16); it did not change the definition of 'kin' in (15). Implementing rules: a new section 7.707 'Kinship Foster Care Home Certification' in 12 CCR 2509-8 took effect 10/01/2026 (adopted 8/7/2026, eDocket 2026-00227), replacing the earlier waiver-based approach in 7.708.7; a further 12 CCR 2509-8 version took effect 9/1/2026. The copy of 12 CCR 2509-8 on grandfamilies.org is out of date (rule history ends 6/1/2024). 12 CCR 2509-1 current version eff. 12/01/2025. C.R.S. 26-6-903 was amended in 2025 and 2026 but not in subsections (15), (16), (21.5) or (28). No pending change to the kin definition was found.",
+  "confidence": "high",
+  "open_questions": "The address given (law.justia.com) blocks automated readers (Cloudflare challenge) and was not read; the official C.R.S. 2026 title PDFs were used instead. I did not read the whole of new rule 7.707 for a further restatement of 'kin'; the 12 CCR 2509-8 definitions section points to statute and 12 CCR 2509-1 for 'kin'."
+}
