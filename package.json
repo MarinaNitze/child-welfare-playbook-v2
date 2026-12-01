@@ -30,5 +30,19 @@
     "http-server": "^14.1.1",
     "linkinator": "^8.1.0",
     "luxon": "^3.6.1"
+  },
+  "overrides": {
+    "eleventy-auto-cache-buster": {
+      "glob": "^14.0.7"
+    },
+    "eleventy-plugin-svg-sprite": {
+      "glob": "^14.0.7",
+      "svg-sprite": {
+        "glob": "^7.2.3"
+      }
+    },
+    "linkinator": {
+      "glob": "^14.0.7"
+    }
   }
 }
