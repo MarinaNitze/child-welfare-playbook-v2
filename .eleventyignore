@@ -3,4 +3,5 @@ src
 README.md
 playwright-report
 test-results
+.claude
 scripts
