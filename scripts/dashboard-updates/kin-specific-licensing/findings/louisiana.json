@@ -193,14 +193,6 @@
       "source_url": "https://public.powerdms.com/LADCFS/documents/405471",
       "notes": "Earlier 9-210 A: 'The applicant shall provide proof of United States Citizenship or Legal Alien Status. Documentation of citizenship may include a birth certificate; and legal alien status may be documented with a permanent child card, as described in 8 U.S.C. 1151.' The kin application also collects Social Security numbers and the orientation guide asks for Social Security cards and birth certificates for all household members."
     },
-    "english_proficiency": {
-      "status": "silent",
-      "detail": "No English-language requirement found in LAC 67:V.7315-7316, R.S. 46:286.1, policies 9-537, 9-400, 9-405 (or earlier 9-551, 9-210, 9-215), the kin application, home evaluation, agreement, orientation guide or home study outline.",
-      "quote": "",
-      "citation": "",
-      "source_url": "",
-      "notes": ""
-    },
     "literacy_or_diploma": {
       "status": "required",
       "detail": "The general rule's functional-literacy requirement (at least one applicant) is 7315.A.11, which is conspicuously left out of the list of provisions that do not apply to kin homes (the exclusion covers A.1-10 and A.12-14). DCFS kin policy and forms do not mention literacy; no education level is required (the record lists 'level of education' only as household information).",

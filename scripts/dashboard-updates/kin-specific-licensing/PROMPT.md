@@ -15,7 +15,7 @@ Files in this folder:
 
 The data is in two files: `_data/dashboards/kinLicensingSteps.csv` (extra
 steps: the first five practices) and `_data/dashboards/kinLicensingWho.csv`
-(who can be licensed: the other six).
+(who can be licensed: the other five).
 
 ## Your job
 
@@ -60,7 +60,7 @@ child. National model standards say the process should be little more than a
 background check and a kin caregiver assessment. Many states carried over
 older requirements anyway. You are documenting, for each state assigned to
 you, exactly what the state's KIN-SPECIFIC standards require of a kin
-applicant on eleven points.
+applicant on ten points.
 
 ### Which texts count
 
@@ -97,7 +97,7 @@ applicant on eleven points.
   skimming: training, orientation, hours, reference, medication, locked,
   inaccessible, bed, bedroom, sleep, renew, expire, term, annual, age,
   twenty-one, 21, eighteen, income, financial, citizen, immigration, lawful,
-  resident, English, language, read, write, literate, diploma, GED,
+  resident, read, write, literate, diploma, GED,
   education, driver, license, insurance, liability, vehicle.
 - Never log in, create accounts, submit forms or send email. If a site blocks
   automated readers, do not try to get around it; record what you could not
@@ -119,7 +119,7 @@ Write one JSON file per state (one per jurisdiction):
   "do_general_foster_rules_also_apply_to_kin": { "answer": "yes | no | partly | unknown", "quote": "", "source_url": "" },
   "practices": {
     "<key>": { "status": "", "detail": "", "quote": "", "citation": "", "source_url": "", "notes": "" }
-    // one entry for each of the eleven keys below
+    // one entry for each of the ten keys below
   },
   "recent_or_pending_changes": "",
   "confidence": "high | medium | low",
@@ -130,7 +130,7 @@ Write one JSON file per state (one per jurisdiction):
 Every "quote" is copied word for word from the governing text (under 80
 words). Leave quote empty only when status is "silent" or "unknown".
 
-The eleven keys and their allowed status values:
+The ten keys and their allowed status values:
 
 1. `training_before_licensure` - must a kin applicant complete any training,
    orientation or class hours as a condition of getting the license/approval?
@@ -195,18 +195,11 @@ The eleven keys and their allowed status values:
    - `required`
    - `silent` | `unknown`
 
-9. `english_proficiency`
-   - `none` (no English requirement; "able to communicate with the child /
-     agency", in any language or with an interpreter, is fine)
-   - `required_with_interpreter_or_waiver_exception`
-   - `required` (must speak, read or write English)
-   - `silent` | `unknown`
-
-10. `literacy_or_diploma` - functional literacy, ability to read and write, or
+9. `literacy_or_diploma` - functional literacy, ability to read and write, or
     any education level.
     - `none` | `required` | `silent` | `unknown`
 
-11. `drivers_license_or_insurance` - driver's license, auto insurance, or
+10. `drivers_license_or_insurance` - driver's license, auto insurance, or
     homeowner's/renter's liability insurance.
     - `none` (a requirement that the child has reliable transportation is fine)
     - `only_if_caregiver_drives_child`
@@ -275,12 +268,6 @@ General rules for this dashboard. Grade the kin-specific licensing standard, usi
 - A Social Security number collected only for the background check doesn't count here.
 - Silent source: Fully.
 
-**No English proficiency requirement**
-- Fully: no English requirement. A requirement that the caregiver can communicate with the child or the agency in any language, with interpretation, is fine. Example: Nebraska.
-- Partially: English is required but an interpreter or waiver exception is written in.
-- Not: a caregiver must speak, read or write English.
-- Silent source: Fully.
-
 **No literacy or diploma requirement**
 - Fully: no literacy, education or diploma requirement. Example: Iowa.
 - Not: functional literacy or any education level is required. Example: North Dakota.
@@ -340,8 +327,6 @@ These settle the close calls from the first check. Apply them every month.
   `documents_required_no_threshold` is Partially; otherwise Fully.
 - `citizenship_or_immigration_status`: `required` is Not;
   `required_with_waiver_or_alternative` is Partially; otherwise Fully.
-- `english_proficiency`: `required` is Not;
-  `required_with_interpreter_or_waiver_exception` is Partially; otherwise Fully.
 - `literacy_or_diploma`: `required` is Not (subject to the literacy ruling
   above); otherwise Fully.
 - `drivers_license_or_insurance`: `required` is Not;

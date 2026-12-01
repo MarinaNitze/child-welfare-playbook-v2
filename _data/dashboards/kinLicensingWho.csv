@@ -1,22 +1,22 @@
-Jurisdiction,Licenses kin caregivers at age 18,No income requirement,No citizenship or immigration status requirement,No English proficiency requirement,No literacy or diploma requirement,No driver's license or insurance requirement
-Intro description,license kin caregivers at age 18,don't set an income requirement,don't require citizenship or immigration status,don't require English proficiency,don't require literacy or a diploma,don't require a driver's license or insurance
-Colorado,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Delaware,Fully implemented,Partially implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Illinois,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Iowa,Fully implemented,Fully implemented,Not implemented,Fully implemented,Fully implemented,Fully implemented
-Kansas,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Kentucky,Partially implemented,Fully implemented,Not implemented,Fully implemented,Not implemented,Partially implemented
-Louisiana,Partially implemented,Partially implemented,Not implemented,Fully implemented,Not implemented,Partially implemented
-Maryland,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Michigan,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
-Nebraska,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Nevada,Partially implemented,Not implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
-North Dakota,Partially implemented,Not implemented,Fully implemented,Fully implemented,Not implemented,Partially implemented
-Oklahoma,Fully implemented,Partially implemented,Not implemented,Fully implemented,Fully implemented,Fully implemented
-Oregon,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
-South Carolina,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-South Dakota,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
-Tennessee,Partially implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
-Texas,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Washington,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
-Wisconsin,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Jurisdiction,Licenses kin caregivers at age 18,No income requirement,No citizenship or immigration status requirement,No literacy or diploma requirement,No driver's license or insurance requirement
+Intro description,license kin caregivers at age 18,don't set an income requirement,don't require citizenship or immigration status,don't require literacy or a diploma,don't require a driver's license or insurance
+Colorado,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Delaware,Fully implemented,Partially implemented,Fully implemented,Fully implemented,Fully implemented
+Illinois,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Iowa,Fully implemented,Fully implemented,Not implemented,Fully implemented,Fully implemented
+Kansas,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Kentucky,Partially implemented,Fully implemented,Not implemented,Not implemented,Partially implemented
+Louisiana,Partially implemented,Partially implemented,Not implemented,Not implemented,Partially implemented
+Maryland,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Michigan,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
+Nebraska,Not implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Nevada,Partially implemented,Not implemented,Fully implemented,Fully implemented,Partially implemented
+North Dakota,Partially implemented,Not implemented,Fully implemented,Not implemented,Partially implemented
+Oklahoma,Fully implemented,Partially implemented,Not implemented,Fully implemented,Fully implemented
+Oregon,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
+South Carolina,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+South Dakota,Not implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
+Tennessee,Partially implemented,Fully implemented,Fully implemented,Fully implemented,Partially implemented
+Texas,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Washington,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Fully implemented
+Wisconsin,Fully implemented,Fully implemented,Fully implemented,Fully implemented,Not implemented

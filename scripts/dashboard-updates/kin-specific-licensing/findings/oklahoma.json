@@ -164,14 +164,6 @@
       "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
       "notes": "Whether OAC 340:75-7 offers a waiver or alternative for kin was not readable, so this may properly be 'required_with_waiver_or_alternative'. The application also requires a 'Copy of Social Security card for each applicant'. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
     },
-    "english_proficiency": {
-      "status": "unknown",
-      "detail": "Forms show no English requirement: the guidelines tell the worker to record 'languages spoken and fluency' and, 'If a translator was required, indicate who translated and what language was translated.' The rule was not readable.",
-      "quote": "",
-      "citation": "OAC 340:75-7 - not read",
-      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af002e.pdf",
-      "notes": "Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
-    },
     "literacy_or_diploma": {
       "status": "unknown",
       "detail": "Forms only ask the worker to record 'highest level of education achieved'; no literacy or diploma condition appears on the forms. The rule was not readable.",

@@ -116,14 +116,6 @@
       "source_url": "",
       "notes": "MDHHS-5770: 'Any document for which establishes the caregiver’s identity must be accepted. If documentary evidence is not readily available, use a collateral contact to verify identity.' Official Administrative Code text, R 400.9201(1): 'A foster home applicant or licensee must meet all the following qualifications: ... (f) Be residing in the United States legally.' (History: 1998-2000 AACS; 2014 AACS; 2023 AACS). The licensing rules have no relative exception to (f); R 400.9102 allows a department variance from any rule. Social Security or Tax ID number is collected on the forms."
     },
-    "english_proficiency": {
-      "status": "silent",
-      "detail": "Nothing on language in FOM 722-03B, MDHHS-5770 or DHS-3130-A.",
-      "quote": "",
-      "citation": "",
-      "source_url": "",
-      "notes": "Documents read: FOM 722-03B, MDHHS-5770, DHS-3130-A (keyword search for English, language, interpreter returned nothing)."
-    },
     "literacy_or_diploma": {
       "status": "silent",
       "detail": "Nothing on literacy or education in FOM 722-03B, MDHHS-5770 or DHS-3130-A.",
