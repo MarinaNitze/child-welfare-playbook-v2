@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Washington",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-04&full=true",
+      "what": "DCYF background check rules for child welfare (who is checked, what is covered, who pays, disqualification)",
+      "citation": "Chapter 110-04 WAC (WAC 110-04-0040, -0080, -0090, -0120, -0140)",
+      "effective_or_revision_date": "most sections last amended WSR 22-10-022, effective 5/26/22"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/6000-operations/6800-background-checks",
+      "what": "DCYF child welfare policy 6800, Background Checks",
+      "citation": "DCYF Policy 6800",
+      "effective_or_revision_date": "Revised July 1, 2024"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/pubs/ADM_0023.pdf",
+      "what": "DCYF Guide to Background Checks (table of which checks apply to whom)",
+      "citation": "DCYF Publication ADM_0023",
+      "effective_or_revision_date": "04-2026"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/secretaryslist.pdf",
+      "what": "DCYF Secretary's List of Crimes and Negative Actions for Employees and Providers",
+      "citation": "Secretary's List, 'Laws and Rules' and 'Background Check Requirements' sections",
+      "effective_or_revision_date": "September 2022 (file modified October 2025)"
+    },
+    {
+      "url": "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/rules/background-checks",
+      "what": "DCYF public page for kinship caregivers: Background Checks",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/Acceptable-Identification_Washington.pdf",
+      "what": "IdentoGO (IDEMIA) 'Acceptable Forms of Identification' for the Washington State program",
+      "citation": "",
+      "effective_or_revision_date": "list as of December 1, 2022"
+    },
+    {
+      "url": "https://www.dshs.wa.gov/ffa/fingerprinting-faqs",
+      "what": "DSHS Background Check Central Unit (BCCU) fingerprinting FAQs, pages 1 and 2 (BCCU processes the checks DCYF requests)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/forms/09-653.pdf",
+      "what": "Background Check Authorization form with instructions",
+      "citation": "DSHS 09-653",
+      "effective_or_revision_date": "REV. 07/2025"
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-20-01-applying-foster-parent-or-unlicensed-caregiver",
+      "what": "DCYF policy 3.20.01 (starting address; page fetched but body not needed for the six points)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "After the State Patrol accepts the prints, if the FBI rejects them twice, the DSHS Background Check Central Unit asks the FBI for a national name and date of birth check and the fingerprint process is treated as complete.",
+      "quote": "If the FBI rejects the prints, the applicant will need to be printed one more time. If the FBI rejects them a second time, BCCU will request a National Name Date of Birth check from the FBI and the fingerprint process will be completed.",
+      "citation": "DSHS BCCU Fingerprinting Frequently Asked Questions, 'Why do my fingerprints keep getting rejected?'",
+      "source_url": "https://www.dshs.wa.gov/ffa/fingerprinting-faqs?page=1",
+      "notes": "This is the DSHS unit's FAQ, not a DCYF rule; chapter 110-04 WAC and DCYF Policy 6800 are silent on rejected prints. DCYF's internal 'Background Check Desk Manual' is not published. State Patrol rejections have no stated limit: the person is reprinted until WSP accepts."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$0 to the caregiver",
+      "detail": "By rule DCYF pays the administrative and fingerprint processing fees for relative and other suitable caregivers and other adults in the home. The exception is homes 'not proposed by DCYF'.",
+      "quote": "DCYF pays the DSHS general administrative costs and WSP and FBI fingerprint processing fees for foster home applicants, DCYF relative and other suitable caregivers, DCYF adoptive home applicants, and other adults associated with the home requiring clearances under chapter 13.34 RCW.",
+      "citation": "WAC 110-04-0090(1)",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-04&full=true",
+      "notes": "DCYF kinship page: 'We pay the costs related to background checks.' DSHS FAQ: 'Applicants should not be charged for printing when using IdentoGO/IDEMIA.' WAC 110-04-0090(2)(b) excludes relative or suitable-person homes not proposed by DCYF."
+    },
+    "fingerprint_age": {
+      "status": "under_18_fingerprinted",
+      "youngest_age_fingerprinted": "16 (only if the youth lived outside Washington in the last three years); otherwise 18",
+      "detail": "Fingerprints are required for everyone 18 and older in the home. Household members aged 16 and 17 are fingerprinted only if they have lived out of state within the last three years; otherwise they get name and date of birth checks.",
+      "quote": "We also require fingerprinting for you and everyone in your household, age 18 and older. Youth age 16 and over will need to be fingerprinted if they have lived out of state within the last three years.",
+      "citation": "DCYF, 'Background Checks' page for kinship caregivers; WAC 110-04-0080(3)-(4); DCYF Guide to Background Checks ADM_0023 (04-2026)",
+      "source_url": "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/rules/background-checks",
+      "notes": "Name-based checks apply to everyone 16 and older, and can be run on younger children with supervisor approval (WAC 110-04-0040(2)(e)). The form requires a parent or guardian's signature if under 18."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Pending criminal charges for a permanently disqualifying or 5-year disqualifying crime are treated like convictions. Otherwise the child welfare columns of the Secretary's List are presented as the federal disqualifying crimes (42 U.S.C. § 671(a)(20)); all other crimes, founded findings and negative actions go to an individual character, suitability and competence assessment rather than an automatic bar.",
+      "waiver_for_kin": "None found for the disqualifying list. A Certificate of Restoration of Opportunity does not lift a federally disqualifying crime. Pardoned, expunged or vacated convictions are not counted.",
+      "detail": "WAC 110-04-0100, -0110 and -0130 (the former longer state lists) no longer appear in the chapter; disqualification now runs through WAC 110-04-0120 and the Secretary's List.",
+      "quote": "DCYF must disqualify a person with pending criminal charges or convictions on the DCYF secretary's list that are: (a) Permanently disqualifying; or (b) Five-year disqualifying if less than five years have passed since the date of conviction.",
+      "citation": "WAC 110-04-0120(1); Secretary's List of Crimes and Negative Actions, sections A and F",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-04&full=true",
+      "notes": "I did not compare the 16-page Secretary's List crime by crime with the federal statute; the classification rests on the list's own statement that child welfare programs 'must comply with the federal disqualifying crime requirements'. The only clear addition to the federal list is pending charges."
+    }
+  },
+  "recent_or_pending_changes": "DCYF Guide to Background Checks reissued 04-2026; authorization form revised 07/2025; Policy 6800 revised July 1, 2024 (sunset review July 31, 2028). No pending rule change found.",
+  "confidence": "high",
+  "open_questions": "Whether a consular ID would be accepted in practice (not on the IdentoGO list). Whether DCYF's unpublished Background Check Desk Manual sets a different rule for rejected prints than the DSHS FAQ."
+}

@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "Hawaii",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0346/HRS_0346-0017.htm",
+      "what": "HRS 346-17 Child placing organizations, child caring institutions, and resource family homes (criminal history record checks on all adults residing in the resource family home; consent; denial standard; name inquiry at renewal)",
+      "citation": "HRS section 346-17",
+      "effective_or_revision_date": "last amended L 2016, c 133"
+    },
+    {
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846/HRS_0846-0002_0007.htm",
+      "what": "HRS 846-2.7 Criminal history record checks (authority, fee, fingerprint retention)",
+      "citation": "HRS section 846-2.7",
+      "effective_or_revision_date": "amendments through L 2023 listed"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+      "what": "Hawaii Administrative Rules Title 17 chapter 1625, Licensing of Resource Family Homes for Children (scanned; read by OCR) - definitions, exceptions, renewal, personal qualifications",
+      "citation": "HAR 17-1625-2, -5, -11, -17",
+      "effective_or_revision_date": "effective 2010-12-09 (same file is linked as current from rcg.hawaii.gov)"
+    },
+    {
+      "url": "https://ag.hawaii.gov/hcjdc/files/2017/11/CHRC-for-NCJ-Purposes-Policy-Manual-2019-08.pdf",
+      "what": "Hawaii Criminal Justice Data Center, Criminal History Record Checks for Non-Criminal Justice Purposes Policy and Manual (identity verification, primary and secondary ID list, fees, rejection and FBI name check procedure)",
+      "citation": "HCJDC CHRC for NCJ Purposes Policy and Manual, sections 8.2, 8.2.1, 8.6, 8.7-8.7.3",
+      "effective_or_revision_date": "2019-08"
+    },
+    {
+      "url": "https://rcg.hawaii.gov/wp-content/uploads/2022/11/Resource-Caregiver-Licensing-Checklist-FINAL-10-28-2022.pdf",
+      "what": "DHS Child Welfare Services Resource Caregiver Applicant Licensing Checklist (required forms incl. DHS 1623 and FBI fingerprinting for every adult; ID requirement)",
+      "citation": "CWS Resource Caregiver Applicant Licensing Checklist (10/22)",
+      "effective_or_revision_date": "2022-10"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/ssd/?p=93",
+      "what": "DHS Social Services Division 'Foster and Adoptive Care' page with FAQ on disqualifying criminal or child abuse history",
+      "citation": "",
+      "effective_or_revision_date": "undated web page"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6ad9e7ae2f93a2fefff0f7a1/6ade76e2a74ce6d30ac94470_Becoming-a-Relative-Resource-Caregiver-Brochure-ENGLISH.pdf",
+      "what": "DHS brochure 'Becoming a Relative Resource Caregiver' (clearances of all adults living in the home, fingerprinting)",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "Statewide HCJDC procedure: a rejected submission must be re-taken (no charge if within 90 days). Only after the FBI rejects fingerprints a second time for low quality (error L0008), and one rejection notice says candidates were found, may the agency ask the FBI for a name check, within 90 days of the last rejection (first rejection within one year before the second). No provision was found for people who cannot be fingerprinted at all. HAR 17-1625 itself is silent on unreadable prints.",
+      "quote": "When fingerprint images are rejected a second time due to low quality prints by the FBI (Error L0008) and one of the rejection notices indicates \"The quality of characteristics is too low to be used. Candidate(s) were found.\" an agency has the option to request a name check through the FBI.",
+      "citation": "HCJDC CHRC for Non-Criminal Justice Purposes Policy and Manual (August 2019), section 8.7.3",
+      "source_url": "https://ag.hawaii.gov/hcjdc/files/2017/11/CHRC-for-NCJ-Purposes-Policy-Manual-2019-08.pdf",
+      "notes": "Manual adds: 'If neither rejection notice indicates that candidate(s) were found, an FBI name check may not be requested.' This is the HCJDC's general rule for all agencies, not a DHS child-welfare-specific procedure; DHS CWS internal procedures were not found. State name inquiries are also run at each license renewal (HAR 17-1625-11(b))."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "HRS 346-17, HAR 17-1625, the CWS licensing checklist and the relative caregiver brochure say nothing about who pays for fingerprinting. HRS 846-2.7 lets the Hawaii Criminal Justice Data Center charge a reasonable fee, and the HCJDC manual says agencies on a billing account are billed monthly, which is consistent with DHS paying, but no text read says resource caregivers or kin are not charged.",
+      "quote": "",
+      "citation": "HRS 846-2.7(a); HCJDC manual section 8.6; HAR 17-1625-17",
+      "source_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846/HRS_0846-0002_0007.htm",
+      "notes": "HRS 846-2.7(a): 'the Hawaii criminal justice data center may charge a reasonable fee for the criminal history record checks performed.' Fee amounts are in HAR chapter 5-24 (not read)."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18 (text says 'adult')",
+      "detail": "Statute and rule require criminal history record checks, including fingerprint-based FBI clearances, for the resource family and all adults residing in the home. Neither text extends fingerprinting to minors. The rule does not define 'adult' by age in the sections read; the checklist says 'EVERY adult in the home'.",
+      "quote": "The fingerprint-based FBI clearances for adult household members shall be completed in accordance with federal and state statutes and departmental procedures prior to full licensure of the home.",
+      "citation": "HAR 17-1625-17(b)(2); HRS 346-17(f), (j)",
+      "source_url": "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+      "notes": "Quote transcribed from an OCR reading of a scanned PDF; punctuation may differ slightly from the original. For child-specific (relative) homes, checks other than the FBI clearance must be done before provisional licensure. Child abuse/neglect registry checks cover adult household members (and, at renewal, 'household members')."
+    },
+    "automatic_disqualifiers": {
+      "status": "federal_list_only",
+      "added_disqualifiers": "None automatic beyond the federal list. The rule's absolute bars for the resource family and adult household members are: a felony conviction at any time for child abuse or neglect, spousal abuse, a crime against children (including child pornography), or a crime involving violence including rape, sexual assault or homicide (not other physical assault or battery); and a felony conviction within the last five years for physical assault, battery or a drug-related offense. Any other conviction 'may be grounds for denial' if circumstances indicate risk, and confirmed child abuse/neglect history is assessed for risk rather than an absolute bar.",
+      "waiver_for_kin": "The federal-list felonies are not waivable (the rule excludes them from the rehabilitation assessment). For everything else the department weighs the type of offense, when it occurred and evidence of rehabilitation; the same test applies to relatives and non-relatives. HAR 17-1625-5 allows discretionary exceptions to the chapter only where they do not violate federal or state statutes or pose a risk to children.",
+      "detail": "Governing text: HAR 17-1625-17(c); HRS 346-17(k); DHS FAQ.",
+      "quote": "The Department of Human Services adheres to the Federal Law which prohibits the licensing of a resource caregiver/home if: At any time, there has been a felony conviction for child abuse and neglect; spousal abuse; a crime against a child or children, including child pornography; or a crime involving violence, including rape, sexual assault, or homicide, but not including other physical assault or battery.",
+      "citation": "DHS Social Services Division, Foster and Adoptive Care FAQ no. 2; HAR 17-1625-17(c)(1)-(3)",
+      "source_url": "https://humanservices.hawaii.gov/ssd/?p=93",
+      "notes": "DHS FAQ continues: 'If within the last five years, there has been a felony conviction for physical assault, battery or a drug related offense. Other situations of confirmed child abuse and neglect cases and other criminal convictions would need to be assessed if they pose a risk to children in care.' HRS 346-17(k) frames denial as discretionary ('may deny') where the record 'poses a risk to the health, safety, or well-being of the children in care'. The rule applies the bar to adult household members as well as the caregiver."
+    }
+  },
+  "recent_or_pending_changes": "None identified. HAR 17-1625 as posted is still the December 9, 2010 text; HRS 346-17 last amended 2016. The statute site www.capitol.hawaii.gov blocked automated access; the same official text was read at data.capitol.hawaii.gov.",
+  "confidence": "medium",
+  "open_questions": "Who pays the fingerprint fee for relative/child-specific resource caregivers; whether DHS or its fingerprint contractor applies the 2019 HCJDC ID list unchanged (and whether a newer manual exists); content of DHS 1623 (SSN); DHS CWS internal procedures for unreadable prints; HRS 346-19.7 and CWS procedures manual were not read."
+}

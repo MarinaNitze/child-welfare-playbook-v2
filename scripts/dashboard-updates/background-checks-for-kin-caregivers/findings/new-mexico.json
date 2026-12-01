@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "New Mexico",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://srca.nm.gov/parts/title08/08.026.0004.html",
+      "what": "8.26.4 NMAC Licensing Requirements for Foster and Adoptive Homes (official State Records Center copy)",
+      "citation": "8.26.4.11, 8.26.4.12, 8.26.4.13, 8.26.4.21 NMAC",
+      "effective_or_revision_date": "effective 2/11/2020"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/Acceptable-Identification_New-Mexico.pdf",
+      "what": "IdentoGO (IDEMIA) Acceptable Forms of Identification, New Mexico State Enrollment Program",
+      "citation": "",
+      "effective_or_revision_date": "list as of May 1, 2023"
+    },
+    {
+      "url": "https://www.identogo.com/locations/new-mexico",
+      "what": "IdentoGO New Mexico state page (IDEMIA is the contracted statewide fingerprint vendor for NM DPS)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/NM-ES-FAQs_20230424_final.pdf",
+      "what": "IdentoGO New Mexico enrollment services FAQ",
+      "citation": "",
+      "effective_or_revision_date": "April 2023"
+    },
+    {
+      "url": "https://www.cyfd.nm.gov/?p=1430",
+      "what": "CYFD 'Forms and Documents' page: Criminal Records Check instructions for CYFD field offices and for TFC/private adoption agencies",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://cyfd.nm.gov/wp-content/uploads/2024/01/CYFD_CRC_Application.pdf",
+      "what": "CYFD Resource Family CRC Application (Protective Services Division, Criminal Records Check Unit)",
+      "citation": "",
+      "effective_or_revision_date": "updated 09.27.2022"
+    },
+    {
+      "url": "https://srca.nm.gov/parts/title08/08.008.0003.html",
+      "what": "8.8.3 NMAC background checks for CYFD-contracted direct care providers (covers treatment foster care parents, not PSD resource families) - read for scope only",
+      "citation": "8.8.3.2 NMAC",
+      "effective_or_revision_date": "effective 11/20/2024"
+    },
+    {
+      "url": "https://www.cyfd.nm.gov/wp-content/uploads/2024/06/chapter-32a-children-s-code-2023.pdf",
+      "what": "Starting address: NMSA Chapter 32A Children's Code compilation (641 pp.) - downloaded; background-check detail for foster licensing is in 8.26.4 NMAC, not located in the Code",
+      "citation": "NMSA 1978 ch. 32A",
+      "effective_or_revision_date": "2023 compilation"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Unusual kin-specific rule: a relative or fictive kin applicant who is a non-U.S. citizen without legal permanent residency may choose not to be fingerprinted at all and remains eligible for licensure; NCIC (name-based) and abuse/neglect checks are still mandatory and the worker must notify the Title IV-E specialist. No failed fingerprint attempts are needed. For everyone else (citizens/LPRs with unreadable or missing fingerprints) 8.26.4 NMAC contains no written alternative, apart from a general provision that licensing requirements may be waived case by case for a household member with a disability.",
+      "quote": "Fingerprinting is the preferred method for background checks, however, an individual who is a non-U.S. citizen without legal permanent residency in the United States may choose not to be fingerprinted and may provide other forms of identification for a background check.",
+      "citation": "8.26.4.21(B)(1)-(4) NMAC (eff. 2/11/2020)",
+      "source_url": "https://srca.nm.gov/parts/title08/08.026.0004.html",
+      "notes": "Also 8.26.4.21(B)(4): 'Relatives or fictive kin providers who are non-US citizens without legal permanent residency and who choose not to go through the fingerprinting process are still eligible to be foster care providers.' Disability waiver sentence is in the licensure section following 8.26.4.9/10: 'In the event of a household member who may not be able to meet all licensing requirements due to a disability, licensing requirements may be waived on a case by case basis by the PSD regional manager.' No CYFD procedure on prints rejected for quality was found."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$59 fingerprint registration fee, paid by CYFD",
+      "detail": "CYFD's instructions for its own field offices (which register resource-family applicants, including relatives and fictive kin licensed by PSD) state that CYFD is responsible for the $59 IDEMIA registration fee. By contrast, applicants going through treatment foster care or private adoption agencies pay the $59 themselves. The licensing rule 8.26.4 NMAC is silent on fees. Governing document treated: CYFD Forms and Documents page, 'CYFD Field Office Instructions and Forms'.",
+      "quote": "CYFD is responsible for the $59 fingerprint registration fee.",
+      "citation": "CYFD Forms and Documents page, CYFD Field Office Instructions and Forms",
+      "source_url": "https://www.cyfd.nm.gov/?p=1430",
+      "notes": "Same page, TFC & private adoption instructions: 'Applicants shall pay a $59 fingerprinting fee directly to Idemia via credit card and/or money order.' The CYFD-pays statement is not kin-specific; it covers all applicants registered by CYFD field offices, which is how kin licensed by CYFD are processed (8.26.4.12(D): PSD staff 'shall register applicants and adult household members to be fingerprinted')."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Criminal records checks (federal and state, by fingerprint) are required for all applicants and adults living in the home; the rule's definition of adult household member refers to a person 18 years of age and older (not participating in extended foster care), and a household member who turns 18 must complete a background check within 30 days.",
+      "quote": "CRCs are required for all applicants and adults living home.",
+      "citation": "8.26.4.12(A), (C)-(D) NMAC; 8.26.4.7 NMAC definitions",
+      "source_url": "https://srca.nm.gov/parts/title08/08.026.0004.html",
+      "notes": "Not fingerprinting: 8.26.4.12(K) imposes a duty to report juvenile offenses of household members, assessed case by case ('The existence of a household member with a juvenile offense does not automatically exclude the applicants')."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "The rule presents its list as the 'federally mandated automatic disqualifiers' but words it slightly more broadly than 42 U.S.C. 671(a)(20): (1) the 5-year bar covers a felony 'drug or alcohol related offense' (alcohol added); (2) the any-time violent-felony bar expressly names robbery and aggravated assault; (3) spousal abuse is extended to 'domestic abuse, or abuse against a household member'. In addition, a pending criminal charge with no disposition closes the home study (applicant may reapply after disposition).",
+      "waiver_for_kin": "No waiver of the automatic list is provided for anyone, kin included ('Licensure shall not be approved in any case'). All other convictions are expressly not automatic and are assessed on listed factors (type, number, nature, age at conviction, time elapsed, relationship to child care, rehabilitation, community opinion).",
+      "detail": "Essentially the federal list with marginal state wording additions; no misdemeanors, no longer look-back, and no abuse/neglect registry finding operates as an absolute bar (8.26.4.13 treats abuse/neglect history through assessment). Governing document treated: 8.26.4.12(H)-(J) NMAC.",
+      "quote": "Applicants who have a conviction for crimes other than those noted above are not automatically disqualified; however this information shall be used to determine suitability for licensure.",
+      "citation": "8.26.4.12(H)-(J) NMAC (eff. 2/11/2020)",
+      "source_url": "https://srca.nm.gov/parts/title08/08.026.0004.html",
+      "notes": "8.26.4.12(H)(5): 'a felony conviction within the past five years for assault, battery, or a drug or alcohol related offense.' 8.26.4.12(J): 'The home study process for any applicant or adult living in the home with a pending criminal charge and no disposition shall be closed.' A reader could reasonably code this as federal_list_only; coded as longer because of the alcohol-related felony and pending-charge closure, neither of which is waivable."
+    }
+  },
+  "recent_or_pending_changes": "8.26.4 NMAC has been in its current form since 2/11/2020 (including 8.26.4.21 on non-citizen kin). IDEMIA/IdentoGO became the statewide fingerprint vendor on May 1, 2023. No pending amendment was identified in the sources read.",
+  "confidence": "high",
+  "open_questions": "How the CRC Unit processes kin without an SSN given the required field; whether CYFD has a written procedure for citizens/LPRs whose prints are unreadable; whether the $59 CYFD-paid fee also covers re-prints."
+}

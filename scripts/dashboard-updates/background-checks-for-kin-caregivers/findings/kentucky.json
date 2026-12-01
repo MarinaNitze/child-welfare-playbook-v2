@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Kentucky",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/490/",
+      "what": "Administrative regulation: Background checks for foster and adoptive parents and relative and fictive kin caregivers",
+      "citation": "922 KAR 1:490",
+      "effective_or_revision_date": "Effective 2-13-2025"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57451",
+      "what": "Statute: criminal background investigation of foster, relative caregiver, fictive kin and adoptive applicants",
+      "citation": "KRS 199.462",
+      "effective_or_revision_date": "Effective July 15, 2026 (2026 Ky. Acts ch. 68, sec. 1)"
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/906/001/190/",
+      "what": "Administrative regulation: Kentucky National Background Check Program (NBCP) / KARES",
+      "citation": "906 KAR 1:190",
+      "effective_or_revision_date": "current version on LRC site, read 2026-12-01"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-2.aspx",
+      "what": "DCBS Standards of Practice (SOP) C8.2 Background Checks for Kinship Care Providers or Relative Caregivers",
+      "citation": "DCBS SOP C8.2",
+      "effective_or_revision_date": "Effective 5/21/2025"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-5-1.aspx",
+      "what": "DCBS SOP C9.5.1 Child Abuse/Neglect Central Registry and Fingerprint Checks for Resource Parents",
+      "citation": "DCBS SOP C9.5.1",
+      "effective_or_revision_date": "Effective 5/21/2025"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-159%20Background%20Check%20Request%20for%20Relative%20and%20Fictive%20Kin%20Caregivers%20or%20Adolescent%20and%20Adult%20Household%20Members.pdf",
+      "what": "DPP-159 Background Check Request for Relative and Fictive Kin Caregivers, or Adolescent and Adult Household Members (copy on SOP site)",
+      "citation": "DPP-159",
+      "effective_or_revision_date": "R. 04/21 (regulation incorporates a 10/24 edition, which was not found online)"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-162%20Kentucky%20National%20Background%20Check%20Program%20Applicant%20Waiver%20Agreement%20Statement.pdf.pdf",
+      "what": "DPP-162 Applicant Waiver Agreement and Statement (fingerprint consent)",
+      "citation": "DPP-162",
+      "effective_or_revision_date": "06/21"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-163%20Kentucky%20National%20Background%20Check%20Program%20(NBCP)%20Disclosures.pdf",
+      "what": "DPP-163 Disclosures to be Provided to and Signed by the Applicant and Adult Household Members",
+      "citation": "DPP-163",
+      "effective_or_revision_date": "06/21"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/KARES%20User%20Guide%20and%20Training%20Manual.pdf",
+      "what": "KARES Web Portal User Guide and Training Manual (DCBS; rejected fingerprints, payment, identity verification)",
+      "citation": "KARES Web Portal User Guide",
+      "effective_or_revision_date": "Revised January 2023"
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Tip%20Sheet%20for%20Providers%20for%20the%20National%20Background%20Check%20Program%20(NBCP).pdf",
+      "what": "DCBS Tip Sheet for Providers for the NBCP (SSN/ITIN, payment bypass, IdentoGO scheduling)",
+      "citation": "NBCP Tip Sheet",
+      "effective_or_revision_date": "Last updated February 2023"
+    },
+    {
+      "url": "https://wp.kentuckystatepolice.ky.gov/wp-content/uploads/2020/05/KentuckyAgencyAnnouncement_Locations_ID_Payment.pdf",
+      "what": "Kentucky State Police / IDEMIA announcement for Kentucky IdentoGO applicant fingerprinting: identification requirements list",
+      "citation": "Kentucky UEP - Identification Requirements (IDEMIA, hosted by Kentucky State Police)",
+      "effective_or_revision_date": "May 2020"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "The DCBS KARES user guide says that after fingerprints are rejected the person is re-printed, and if the second set is also bad the application moves to a name-based check. Separately, the regulation allows the department to exempt an adult household member of a foster/adoptive applicant from fingerprinting on medical grounds (written request with medical documentation).",
+      "quote": "When fingerprints are rejected, the applicant will be contacted to reschedule for another fingerprinting. If the fingerprints are not good a second time the application will be moved into a name-based check.",
+      "citation": "KARES Web Portal User Guide and Training Manual (Revised January 2023), 'Fingerprints Rejected', p. 29; 922 KAR 1:490 Section 2(3)",
+      "source_url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/KARES%20User%20Guide%20and%20Training%20Manual.pdf",
+      "notes": "922 KAR 1:490 Section 2(3): 'An exemption to the fingerprint check requirement ... may be granted by the department if an adult household member of the applicant is medically unable to appear for fingerprints'. By its terms that exemption covers adult household members of foster/adoptive applicants (Section 2), not the applicant, and is not repeated in Section 6 (relative/fictive kin caregivers)."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "No charge to the caregiver; DCBS staff select 'payment bypass' in KARES. (Private child-placing agencies pay KSP/FBI fees plus an NBCP fee 'not to exceed thirty (30) dollars' per applicant.)",
+      "detail": "The regulation puts the payment obligation on the cabinet or the child-placing agency, not on the applicant, relative or fictive kin caregiver. DCBS guidance tells staff to bypass the payment screen for DCBS cases.",
+      "quote": "the cabinet or child-placing agency shall submit payment by credit or debit card for a state and national fingerprint-supported criminal history background check performed by the Department of Kentucky State Police (KSP) and the Federal Bureau of Investigation (FBI), including the rap back system.",
+      "citation": "922 KAR 1:490 Section 4(4)(a)-(b); NBCP Tip Sheet ('Payment for DCBS- chose payment bypass')",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/490/",
+      "notes": "KRS 199.462(2) still says the Justice and Public Safety Cabinet 'may charge a fee to be paid by the applicant for the actual cost of processing the request' for the name-based conviction records request; no such charge to relatives appears in 922 KAR 1:490 or the SOP. Nothing found on whether a private agency may pass its cost on to a family."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Only adults are fingerprinted. Important kin-specific limit: a relative or fictive kin caregiver (not approved as a foster parent) and adult household members are fingerprinted ONLY if they lived outside Kentucky in the past five years; otherwise the criminal check is the in-state name-based check (AOC / Justice Cabinet). Kin who become approved foster parents under 922 KAR 1:350 are fingerprinted like any applicant.",
+      "quote": "A relative or fictive kin caregiver, and each adult member of the household, who has lived outside the state of Kentucky during the past five (5) years shall complete a fingerprint-based background check conducted through the NBCP, pursuant to Section 4 of this administrative regulation.",
+      "citation": "922 KAR 1:490 Section 6(2); Section 1(4) ('Adult member of the household ... Is eighteen (18) years of age or older'); DPP-159 ('fingerprint Criminal Records Check (adults only)')",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/490/",
+      "notes": "Minors: an 'adolescent member of the household' (age 12 through 17) completes a DPP-159 and gets a child abuse or neglect registry check only - no fingerprints. KRS 199.462(6)(c) also bars approval if a minor in the home is a sex offender registrant or declared juvenile sex offender."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Beyond the federal list: (1) felony conviction involving alcohol within 5 years; (2) any 'criminal conviction relating to child abuse or neglect' (not limited to felonies); (3) child abuse/neglect registry findings as absolute bars - committed sexual abuse or sexual exploitation of a child, responsible for a child fatality or near fatality, or parental rights terminated involuntarily (applies to the caregiver, adult household members AND adolescent household members 12-17); (4) a sex offender residing at the home address; (5) by statute, the individual, an adult in the home, or a minor child in the home being a sex offender registrant / declared juvenile sex offender.",
+      "waiver_for_kin": "None for the listed bars. Section 8 case-by-case approval (nature of offense, time elapsed, life experiences) is available to relative and fictive kin caregivers only for nonviolent felonies, misdemeanors, other substantiated abuse/neglect findings and voluntary termination of parental rights, and is expressly 'Except for the provisions of Section 4(7) or 6(5)'.",
+      "detail": "The regulation itself states it is stricter than the federal mandate. The same mandatory bars apply to relative and fictive kin caregivers through Section 6(5); everything outside the list is discretionary case-by-case review, with SRA approval per SOP C8.2.",
+      "quote": "A relative or fictive kin caregiver shall not be approved if a criminal records check, a child abuse and neglect check, or an address check of the Sex Offender Registry reveals a finding consistent with Section 4(7) of this administrative regulation.",
+      "citation": "922 KAR 1:490 Sections 4(7), 6(5), 8; KRS 199.462(6)",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/490/",
+      "notes": "Section 4(7): 'An applicant or individual shall not be approved if the results of the background check indicate a: (a) Felony conviction involving: 1. A spouse, a child, sexual violence, or death as established in 42 U.S.C. 671(a)(20); or 2. Physical abuse, battery, drugs, or alcohol within the five (5) year period prior to application; (b) Criminal conviction relating to child abuse or neglect; ...'. The regulation's preamble says it 'imposes a stricter requirement than the federal mandate'."
+    }
+  },
+  "recent_or_pending_changes": "922 KAR 1:490 was amended effective 2-13-2025 (forms DPP-157 and DPP-159 re-incorporated as 10/24 editions; NBCP fee cap raised from $25 to $30). KRS 199.462 was amended by 2025 Ky. Acts ch. 26 (effective June 27, 2025) and 2026 Ky. Acts ch. 68 (effective July 15, 2026); the current text was read. SOP C8.2 and C9.5.1 were revised 5/21/2025. The DPP-159 on the SOP site is still the 04/21 edition.",
+  "confidence": "medium",
+  "open_questions": "(1) The IdentoGO ID list is from May 2020 and general to KSP applicant fingerprinting; the current list shown during KARES pre-enrolment was not opened. (2) The 10/24 edition of DPP-159 incorporated by the regulation was not found online. (3) Whether the two-rejection name-based fallback in the January 2023 KARES guide is still current. (4) Whether the medical exemption in Section 2(3) is applied to relative/fictive kin households."
+}

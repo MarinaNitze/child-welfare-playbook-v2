@@ -1,0 +1,77 @@
+{
+  "jurisdiction": "New York",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/SOS/378-A",
+      "what": "Social Services Law 378-a (criminal history checks of prospective foster/adoptive parents and adult household members), read via WebFetch (fragments + paraphrase)",
+      "citation": "N.Y. Soc. Serv. Law 378-a(2)(a)-(j)",
+      "effective_or_revision_date": "site shows most recent revision 2021-04-09"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/NY_Solicitud-de-servicios-de-toma-de-huellas-dactilares.pdf",
+      "what": "IdentoGO New York 'Solicitud de servicios de toma de huellas dactilares del Estado de Nueva York - Formulario de informacion' (Spanish version of the NYS Fingerprinting Services Request Information Form, with the accepted-ID columns). The English version is not linked from the IdentoGO NY page.",
+      "citation": "DCJS (Rev. 12 - 24/08/09)",
+      "effective_or_revision_date": "2009 form revision; still posted 2026-12-01"
+    },
+    {
+      "url": "https://www.identogo.com/locations/new-york",
+      "what": "IdentoGO New York state page (IdentoGO is the exclusive live-scan provider for New York State)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/SOS/A6T10",
+      "what": "Starting address (SSL Article 6 Title 10) - blocked by Cloudflare challenge to curl",
+      "citation": "",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://www.nysnavigator.org/legal-resources/legal-fact-sheets/",
+      "what": "Starting address: NYS Kinship Navigator fact sheets and 2018 guide - third-party summaries, not used as evidence and not read",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "unknown",
+      "detail": "Social Services Law 378-a(2) contains no provision on unreadable or rejected fingerprints. Any written alternative would be in OCFS regulations (18 NYCRR 443.8) or OCFS administrative directives, none of which could be read from an official source.",
+      "quote": "",
+      "citation": "",
+      "source_url": "https://www.nysenate.gov/legislation/laws/SOS/378-A",
+      "notes": "Tried: ocfs.ny.gov (refused), nysenate.gov SSL 378-a (read via WebFetch; silent), web search for OCFS guidance on rejected prints (no official text surfaced). Access limits: ocfs.ny.gov returned an empty reply (still refusing automated readers; not retried). nysenate.gov served a Cloudflare 'Just a moment' challenge to curl; Social Services Law 378-a was read only through the WebFetch tool, which returns short verbatim fragments plus paraphrase rather than full raw text. 18 NYCRR 443.8 was not read from an official source."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$0 to the caregiver and household adults; fee paid by OCFS",
+      "detail": "The statute requires OCFS to submit the processing fee and forbids charging any part of it to the prospective foster parent or to adults over 18 living in the home. A relative or fictive kin fostering a child in agency custody is certified/approved as a foster parent under this section, so the no-charge rule applies; there is nothing kin-specific.",
+      "quote": "no part thereof shall be charged to the prospective foster parent",
+      "citation": "N.Y. Soc. Serv. Law 378-a(2)(b)",
+      "source_url": "https://www.nysenate.gov/legislation/laws/SOS/378-A",
+      "notes": "Companion fragment: 'the processing fee shall be submitted by the office of children and family services'. Quotes are fragments relayed verbatim by the fetch tool; the full sentence was not available as raw text. Access limits: ocfs.ny.gov returned an empty reply (still refusing automated readers; not retried). nysenate.gov served a Cloudflare 'Just a moment' challenge to curl; Social Services Law 378-a was read only through the WebFetch tool, which returns short verbatim fragments plus paraphrase rather than full raw text. 18 NYCRR 443.8 was not read from an official source."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "over 18 (statute says 'over the age of eighteen')",
+      "detail": "Fingerprints are obtained from the prospective foster parent and from any person over the age of eighteen currently residing in the home.",
+      "quote": "any person over the age of eighteen who currently resides in the home",
+      "citation": "N.Y. Soc. Serv. Law 378-a(2)(a)-(b)",
+      "source_url": "https://www.nysenate.gov/legislation/laws/SOS/378-A",
+      "notes": "Literal wording is 'over the age of eighteen'; search snippets of 18 NYCRR 443.8 (not read officially) use 'over the age of 18' as well. No fingerprinting of minors found. Access limits: ocfs.ny.gov returned an empty reply (still refusing automated readers; not retried). nysenate.gov served a Cloudflare 'Just a moment' challenge to curl; Social Services Law 378-a was read only through the WebFetch tool, which returns short verbatim fragments plus paraphrase rather than full raw text. 18 NYCRR 443.8 was not read from an official source."
+    },
+    "automatic_disqualifiers": {
+      "status": "federal_list_only",
+      "added_disqualifiers": "None found in the statute. Mandatory disqualification of the applicant tracks the federal list: felony at any time for child abuse or neglect, spousal abuse, a crime against a child including child pornography, or a crime involving violence including rape, sexual assault or homicide other than physical assault or battery; and felony within the past five years for physical assault, battery or a drug-related offense.",
+      "waiver_for_kin": "Not applicable (no additions). New York actually narrows the federal list slightly: an applicant may apply for relief from the spousal-abuse disqualification where the applicant was a victim of abuse and that was a factor in the offense, and the statute carves out certain five-year offenses by reference to Criminal Procedure Law 160.50. Any other charge or conviction of the applicant, and any charge or conviction of another household adult, is discretionary and must be weighed under Correction Law article 23-A, with a required safety assessment of the household.",
+      "detail": "Governing document treated: Soc. Serv. Law 378-a(2)(e), (g), (h), (j).",
+      "quote": "a felony conviction within the past five years for physical assault, battery, or a drug-related offense",
+      "citation": "N.Y. Soc. Serv. Law 378-a(2)(e)(1)(A)-(B), (e)(3), (g), (h), (j)",
+      "source_url": "https://www.nysenate.gov/legislation/laws/SOS/378-A",
+      "notes": "Other fragments: 'a crime involving violence, including rape, sexual assault, or homicide, other than a crime involving physical assault or battery'; 'the authorized agency shall perform a safety assessment of the conditions in the household'. Mandatory disqualification attaches to the applicant's own convictions; convictions of other household adults are discretionary grounds. OCFS regulations/directives could add detail but could not be read. Access limits: ocfs.ny.gov returned an empty reply (still refusing automated readers; not retried). nysenate.gov served a Cloudflare 'Just a moment' challenge to curl; Social Services Law 378-a was read only through the WebFetch tool, which returns short verbatim fragments plus paraphrase rather than full raw text. 18 NYCRR 443.8 was not read from an official source."
+    }
+  },
+  "recent_or_pending_changes": "None identified from the sources that could be read. The Senate site shows SSL 378-a last revised 2021-04-09.",
+  "confidence": "low",
+  "open_questions": "OCFS policy on unreadable fingerprints (name-based alternative); the OCFS consent form and whether it requires an SSN; the current OCFS/IdentoGO ID list for foster-care fingerprinting (the vendor-posted form is a 2009 revision); text of 18 NYCRR 443.8. All sit on ocfs.ny.gov or the NYCRR site, which could not be read."
+}

@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Missouri",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=210.487",
+      "what": "RSMo 210.487, Background checks for foster families",
+      "citation": "§ 210.487, RSMo",
+      "effective_or_revision_date": "Effective 28 Aug 2025"
+    },
+    {
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=210.565",
+      "what": "RSMo 210.565, relative placement preference and waiver of non-safety standards",
+      "citation": "§ 210.565, RSMo",
+      "effective_or_revision_date": "Effective 28 Aug 2025"
+    },
+    {
+      "url": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c35-60.pdf",
+      "what": "13 CSR 35-60, Licensing of Foster Family Homes (60.010 background checks, 60.080 relative waivers, 60.090 denial)",
+      "citation": "13 CSR 35-60.010(3)(D); 35-60.080; 35-60.090",
+      "effective_or_revision_date": "current CSR text as posted 2026-12-01"
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-19-background-checks-subsection-1-fingerprinting/",
+      "what": "Child Welfare Manual Section 6, Chapter 19, Subsection 1, Fingerprinting",
+      "citation": "CWM 6.19.1",
+      "effective_or_revision_date": "not shown on page"
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/section-6-chapter-19-background-checks-subsection-2-reviewing-criminal-history/",
+      "what": "Child Welfare Manual Section 6, Chapter 19, Subsection 2, Reviewing Criminal History",
+      "citation": "CWM 6.19.2",
+      "effective_or_revision_date": "Effective August 28, 2025"
+    },
+    {
+      "url": "https://apps.mshp.dps.mo.gov/MSHPWeb/PatrolDivisions/CRID/documents/UEP_MOnotificationsingleidrequirement_20180724.pdf",
+      "what": "Missouri State Highway Patrol notice to contributor agencies: acceptable identification at IdentoGO (IDEMIA) centers",
+      "citation": "",
+      "effective_or_revision_date": "dated 2018-07-24; effective August 6, 2018"
+    },
+    {
+      "url": "https://dss.mo.gov/cd/fingerprint-registration-numbers",
+      "what": "DSS Fingerprint Registration Numbers page (CD-26g): who must be fingerprinted and which codes the Division pays",
+      "citation": "CD-26g",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/wp-content/uploads/2026/07/CDP26-13-Missouri-Foster-Parent-Portal-Go-Live-Instructions.pdf",
+      "what": "Children's Division memo CDP26-13, Foster Parent Portal go-live (CD-26a consolidated and issued through the portal)",
+      "citation": "CDP26-13",
+      "effective_or_revision_date": "July 2026"
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/child-welfare-manual/chapter-2-1-common-placement-types/",
+      "what": "Child Welfare Manual chapter on placement types (starting address)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "When the ink-card method is used each person is printed twice; if both cards are rejected the worker can ask the FBI for a name-based check. Separately, a household member who is physically unable to be fingerprinted can have the requirement waived by the Resource Licensing Program Development Specialist in Central Office, without failed attempts; the manual does not say a name-based check replaces it.",
+      "quote": "If one fingerprint card is rejected, the worker will have another card to submit.  In the event both cards are rejected, the worker can request that the FBI perform a name-based check",
+      "citation": "Child Welfare Manual 6.19.1, Fingerprinting and Criminal Checks",
+      "source_url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-19-background-checks-subsection-1-fingerprinting/",
+      "notes": "Waiver sentence: 'If a household member is physically unable to complete the fingerprint process, the fingerprinting requirement may be waived with the permission of the Resource Licensing Program Development Specialist in the Central Office.' The manual states the name-check rule in the card-and-ink paragraph; it does not address two rejected live-scan submissions."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "not stated in the documents read",
+      "detail": "Foster and relative applicants and their adult household members get the CD-26a authorization letter with a four-digit registration number; entering it in MACHS makes the Children's Division pay. Unlicensed relatives printed after an emergency (Purpose Code X) placement are also on Division-paid codes. Biological parents and private or court-ordered studies pay their own way. Statute makes state payment 'subject to appropriation'.",
+      "quote": "Each authorization letter must also provide a registration number that payment-eligible recipients must enter into MACHS in order for the Division to pay the cost of fingerprinting.",
+      "citation": "Child Welfare Manual 6.19.1.1; § 210.487.2, RSMo; 13 CSR 35-60.010(3)(D)2; CD-26g",
+      "source_url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-19-background-checks-subsection-1-fingerprinting/",
+      "notes": "§ 210.487.2: 'Subject to appropriation, the total cost of fingerprinting required by this section may be paid by the state, including reimbursement of persons incurring fingerprinting costs under this section.' CD-26g page: 'Bolded codes are not paid by Children's Division.'"
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18; younger only if the child has been certified as an adult for a crime",
+      "detail": "Fingerprints are required from the applicant and household members 18 and older. The one exception below 18 is a household child who has been certified as an adult for the commission of a crime. Foster youth are not fingerprinted.",
+      "quote": "State and national criminal record checks shall be completed for each household member age 18 or older, or any household member under the age of 18 who has been certified as an adult for the commission of a crime.  Foster youth are not fingerprinted for resource home licensure and approval.",
+      "citation": "Child Welfare Manual 6.19.1; § 210.487.1(2), RSMo; 13 CSR 35-60.010(3)(D)",
+      "source_url": "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-19-background-checks-subsection-1-fingerprinting/",
+      "notes": "Status chosen as 18_and_older_only because the under-18 case is limited to juveniles certified as adults; a strict reading would be under_18_fingerprinted. The statute's wording is 'any person over the age of eighteen' (changed from seventeen in 2025). The rule also reaches a child under 18 who 'has been convicted or pled guilty or nolo contendere to any crime'."
+    },
+    "automatic_disqualifiers": {
+      "status": "federal_list_only",
+      "added_disqualifiers": "None beyond the federal list. The manual reads 'drug related offense' to include an alcohol-related offense, and treats a suspended imposition of sentence as not a conviction.",
+      "waiver_for_kin": "Even the automatic felony bars have a written exception: with a court order and approval up to the Deputy Director, a home can be licensed using state-only funds (no IV-E). All other criminal or child abuse/neglect history is assessed case by case.",
+      "detail": "The manual limits automatic disqualification to the federal felonies. The licensing rule's denial grounds (13 CSR 35-60.090) are discretionary ('may deny').",
+      "quote": "Except for certain felonies specified below, the fact that an applicant has criminal or child abuse and neglect history does not automatically preclude licensure.",
+      "citation": "Child Welfare Manual 6.19.2.3, Effect of Criminal History on Licensure; 13 CSR 35-60.090(1)(J)",
+      "source_url": "https://dssmanuals.mo.gov/section-6-chapter-19-background-checks-subsection-2-reviewing-criminal-history/",
+      "notes": "The manual's disqualifier text speaks of 'the applicant'; the exception paragraph refers to 'household members who have automatically disqualifying felonies'. § 210.565.8 and 13 CSR 35-60.080 allow relatives waivers of non-safety standards only."
+    }
+  },
+  "recent_or_pending_changes": "2025 legislation (effective Aug 28, 2025) changed the fingerprint age in § 210.487 from seventeen to eighteen; the CSR and manual now say 18. July 2026: Foster Parent Portal became the system of record and fingerprint authorization letters CD-26d, CD-26e and CD-26f were eliminated in favour of a consolidated CD-26a (CDP26-13). The fingerprinting manual page still mentions CD-26f for Purpose Code X relatives.",
+  "confidence": "medium",
+  "open_questions": "Current MSHP/IDEMIA ID list (2018 notice used); whether CD-26a or MACHS/FCSR registration requires an SSN; fee amount; whether a name-based check follows a physical-inability waiver."
+}

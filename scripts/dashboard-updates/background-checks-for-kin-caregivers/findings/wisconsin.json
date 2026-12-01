@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Wisconsin",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dcf.wisconsin.gov/files/publications/pdf/0131.pdf",
+      "what": "DCF's PDF edition of Wis. Admin. Code ch. DCF 56, Foster Home Care for Children (read in place of docs.legis.wisconsin.gov, which refused the connection); s. DCF 56.055 Background checks",
+      "citation": "Wis. Admin. Code s. DCF 56.055; DCF-P-PFS0131",
+      "effective_or_revision_date": "R. 12/2025 (rule changes effective December 1, 2025)"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/publications/pdf/5407.pdf",
+      "what": "DCF table 'Barred Crimes and Other Offenses Pursuant to Wis. Stat. s. 48.685 - Foster Care and Subsidized Guardianship'",
+      "citation": "DCF-P-5407",
+      "effective_or_revision_date": "R. 03/2026"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/cwportal/fc/licensing",
+      "what": "DCF 'Foster Home Licensing Information' page (background check requirements, exceptions, relative and like-kin pathway)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/forms/doc/2978.docx",
+      "what": "Background Information Disclosure (BID) form",
+      "citation": "DCF-F-2978-E",
+      "effective_or_revision_date": "current form on DCF forms search, read 2026-12-01"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2025-25.pdf",
+      "what": "DSP Numbered Memo 2025-25, Uniform Assessment System for Issuing Foster Home Licenses",
+      "citation": "DSP Numbered Memo Series 2025-25",
+      "effective_or_revision_date": "November 21, 2025"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/files/publications/pdf/5906.pdf",
+      "what": "DCF publication 'Exceptions that Apply to Relatives and Like-Kin' (no background check exceptions listed)",
+      "citation": "DCF-P-5906",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://media.wcwpds.wisc.edu/related-training/fcc/m4/docs/FCC-m4-Background-Check-Handout.pdf",
+      "what": "Foster Care Coordinator pre-service training handout on background checks (state training partner; context only, dated)",
+      "citation": "",
+      "effective_or_revision_date": "2018"
+    },
+    {
+      "url": "https://fieldprintwisconsin.com/individuals",
+      "what": "Fieldprint Wisconsin landing page (no ID list or fee shown without starting an appointment)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "DCF 56.055 (treated as governing) requires fingerprints 'sufficiently clear to submit' and says nothing about what happens when prints are rejected or cannot be taken. No foster care memo on the point was found.",
+      "quote": "the applicant shall provide the licensing agency or its designated agent with a set of fingerprints sufficiently clear to submit to the Wisconsin department of justice or other law enforcement agency for submission to the national crime information database as provided in s. 48.685 (2) (c) 1., Stats.",
+      "citation": "Wis. Admin. Code s. DCF 56.055 (1) (b)",
+      "source_url": "https://dcf.wisconsin.gov/files/publications/pdf/0131.pdf",
+      "notes": "Wis. Stat. s. 48.685 and ch. DCF 12 could not be read (docs.legis.wisconsin.gov refused the connection for curl and a headless browser). DCF's child care background check manual has a section on rejected fingerprint scans, but it governs child care, not foster care, and I did not rely on it."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "DCF 56 says nothing about who pays for the applicant's fingerprinting or background check, and the DCF foster home licensing page does not address it. Licensing is done by counties, tribes and child placing agencies, each with its own DOJ account.",
+      "quote": "",
+      "citation": "Wis. Admin. Code ch. DCF 56 (R. 12/2025)",
+      "source_url": "https://dcf.wisconsin.gov/files/publications/pdf/0131.pdf",
+      "notes": "Wis. Stat. s. 48.685 (which has a fee provision) could not be read. Payment practice may differ by licensing agency."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18 (applicants only, as the rule is written)",
+      "detail": "The rule requires fingerprints only from 'the applicant' for a foster home license, and a foster parent must be 18 or older. Other household members ('nonclient residents', from age 10) complete the Background Information Disclosure and get name-based Wisconsin DOJ, registry and child protective services checks, but DCF 56.055 does not require their fingerprints.",
+      "quote": "Before an initial foster home license is issued or a license is renewed after a break in licensure, the applicant shall provide the licensing agency or its designated agent with a set of fingerprints",
+      "citation": "Wis. Admin. Code s. DCF 56.055 (1) (b); s. DCF 56.05 (2) (age)",
+      "source_url": "https://dcf.wisconsin.gov/files/publications/pdf/0131.pdf",
+      "notes": "As written, adult household members who are not applicants are not fingerprinted under DCF 56.055; Wis. Stat. s. 48.685 (2) (c), which the rule cites, could not be read to confirm. The BID form has a box for 'Non-Client Resident (10 years of age and older)' - that is a name-based check, not fingerprints."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_all_added_crimes_waivable_for_kin",
+      "added_disqualifiers": "Beyond the federal list, DCF's barred-crimes table includes: several alcohol-beverage offenses and felony intoxicated driving (5-year bar, then rehabilitation approval needed); homicide or injury by intoxicated use of a vehicle; felony battery and felony drug convictions that stay a bar after 5 years unless rehabilitation is approved; misdemeanor child neglect, abuse of vulnerable adults or patients (misdemeanor or felony); threatening bodily harm; and any governmental finding of child abuse or neglect or of abuse, neglect or misappropriation involving a client.",
+      "waiver_for_kin": "Not kin-specific. Anyone, including a relative or like-kin applicant or household member, can apply for a 'rehabilitation review' under s. 48.685 (5) and ch. DCF 12 for offenses marked 'bar unless rehabilitation approval' (including after the 5-year period). Offenses marked 'permanent bar' cannot be reviewed.",
+      "detail": "The permanent bars in the table are homicide, sexual assault, felony crimes against children, spousal battery felonies, kidnapping, hostage-taking, mayhem, reckless injury, armed burglary/robbery/carjacking, felony endangering safety with a weapon and disarming a peace officer.",
+      "quote": "Some convictions are a bar unless the person obtains rehabilitation approval, some are a bar for 5 years after the crime is committed and then require rehabilitation approval, and some are a permanent bar.",
+      "citation": "DCF-P-5407 (R. 03/2026); Wis. Admin. Code s. DCF 56.055 (4) and (6)",
+      "source_url": "https://dcf.wisconsin.gov/files/publications/pdf/5407.pdf",
+      "notes": "I treated the permanent bars as falling within the federal list (violent felonies and felonies against children or a spouse) and did not check each one against federal law; if any permanent bar is wider than federal law, the right status would be 'longer_list_some_not_waivable'. Separately, an agency may deny a license for a non-barred conviction it finds 'substantially related' to caring for children; that is discretionary, with appeal but no rehabilitation review. The 'Exceptions that Apply to Relatives and Like-Kin' publication lists no exception to background checks."
+    }
+  },
+  "recent_or_pending_changes": "Ch. DCF 56 was revised effective December 1, 2025, creating two licensing pathways (relatives and like-kin; nonrelatives); see DSP Memo 2025-25. The barred-crimes table was reissued 03/2026. Court-ordered kinship care payments are governed separately by ch. DCF 58, which was not read (site refused the connection).",
+  "confidence": "medium",
+  "open_questions": "Text of Wis. Stat. s. 48.685 and chs. DCF 12 and DCF 58 (docs.legis.wisconsin.gov refused the connection): whether statute requires fingerprints from adult household members, any fee rule, and any rule on unreadable prints. What ID Fieldprint or local agencies require. Who pays the fingerprint fee for relative applicants. Whether every 'permanent bar' in the DCF table is within the federal list."
+}

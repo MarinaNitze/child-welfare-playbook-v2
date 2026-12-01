@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Arizona",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.azleg.gov/ars/8/00514-03.htm",
+      "what": "Statute: kinship foster care requirements (unlicensed kin fingerprinting)",
+      "citation": "A.R.S. § 8-514.03",
+      "effective_or_revision_date": "current on azleg.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/8/00509.htm",
+      "what": "Statute: foster home licensing; kinship fingerprint clearance card waiver / restricted license",
+      "citation": "A.R.S. § 8-509",
+      "effective_or_revision_date": "current on azleg.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.azleg.gov/ars/41/01758-07.htm",
+      "what": "Statute: Level I fingerprint clearance card precluding offenses",
+      "citation": "A.R.S. § 41-1758.07",
+      "effective_or_revision_date": "current on azleg.gov 2026-12-01"
+    },
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+      "what": "DCS Program Policy Chapter 4 Section 3, Kinship Care",
+      "citation": "DCS Policy and Procedure Manual Ch. 4 § 3",
+      "effective_or_revision_date": "Effective September 14, 2024"
+    },
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-16%20Fingerprint%20Clearance%20Card%20Unable%20to%20Print.pdf",
+      "what": "DCS administrative policy: Fingerprint Clearance Card Application - Adult Unable to Print",
+      "citation": "DCS 15-16",
+      "effective_or_revision_date": "Effective 09/07/2018; revised April 30, 2026"
+    },
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-07%20Kinship%20Waiver%20Policy.pdf",
+      "what": "DCS administrative policy: Kinship Waivers for Foster Homes",
+      "citation": "DCS 15-07",
+      "effective_or_revision_date": "Effective 02/04/2019; revised August 7, 2025"
+    },
+    {
+      "url": "https://fieldprintarizona.com/individuals",
+      "what": "Fieldprint (Arizona DPS contracted livescan vendor) FAQ: accepted ID, fees, rejected prints",
+      "citation": "Fieldprint Arizona FAQ 'What types of ID are accepted?'",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.azdps.gov/services/public/fingerprint",
+      "what": "Arizona DPS Fingerprint Clearance Card page and FAQ (fee)",
+      "citation": "AZDPS Clearance Card Section FAQ",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.azdps.gov/sites/default/files/2026-01/NON%20IVP%20Fingerprint%20Verification%20Affidavit_1.pdf",
+      "what": "DPS Non-IVP Fingerprint Affidavit (read by OCR)",
+      "citation": "DPS 802-06875",
+      "effective_or_revision_date": "11/2025"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "DCS 15-16 sets an alternative process for adults in licensed foster homes (including kin seeking a license) who cannot be printed because of finger contractures, pain, physical problems or mental health issues: the licensing agency sends the paper application with a letter (agency or doctor) explaining why the person cannot be printed, and DPS can issue the Level 1 card on a name search. It does not require prior rejected submissions, though 'efforts should be made to fingerprint if possible' and the FBI has final say. For unlicensed kin, the kinship policy only says additional Department resources can assist adults unable to submit fingerprints.",
+      "quote": "DPS has the ability to issue a Level 1 Fingerprint Clearance Card based on a “name search” when an applicant is unable to provide fingerprints for the required criminal records search.",
+      "citation": "DCS 15-16, § I and § V.C, VI.A",
+      "source_url": "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-16%20Fingerprint%20Clearance%20Card%20Unable%20to%20Print.pdf",
+      "notes": "Governing document: DCS 15-16 (applies to foster homes licensed by OLR). No written name-based alternative was found for unlicensed kinship placements; Ch. 4 § 3 says: 'Additional Department resources can be provided to assist adults that are unable to submit fingerprints' and 'If any adult household member fails to complete the fingerprint-based background check, the child cannot be placed in the home.'"
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "amount": "DPS fingerprint clearance card fee $67.00 plus Fieldprint collection fee $8.25 in Arizona ($10.25 out of state)",
+      "detail": "No text read states who pays for an unlicensed kin caregiver's fingerprint check. The kinship policy (Ch. 4 § 3) says to give adults fingerprinting instructions and is silent on cost. The statute lets a licensee or contract provider charge the cost to the person fingerprinted. The only written 'Department pays' statement found is inside DCS 15-16, the unable-to-print procedure for licensed homes. DPS says state agencies may set up direct billing and give applicants a funding code.",
+      "quote": "When an applicant is a potential foster parent, licensed foster parent, and/or adult household member, the Department shall pay the fee.",
+      "citation": "DCS 15-16 § VI.A.1; A.R.S. § 41-1758.07(H); AZDPS FAQ",
+      "source_url": "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-16%20Fingerprint%20Clearance%20Card%20Unable%20to%20Print.pdf",
+      "notes": "Tried: DCS Ch. 4 § 3, DCS 15-07, DCS 15-16, DCS 02-45, DPS fee FAQ, Fieldprint FAQ. The DCS fingerprint instruction sheet for unlicensed placements (CSO-2439), which probably answers this, is on DCS SharePoint / dcs.az.gov and could not be read (site blocks automated readers). A.R.S. § 41-1758.07(H): 'The licensee or contract provider shall assume the costs of fingerprint checks conducted pursuant to this section and may charge these costs to persons who are required to be fingerprinted.' DPS FAQ: 'The DPS fee* is currently $67.00**, except for volunteers'."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Unlicensed kin applicant and each household member at least 18 submit fingerprints. For licensed homes, persons under 18 are exempt from the Level I fingerprint clearance card.",
+      "quote": "The applicant and each member of the applicant's household who is at least eighteen years of age shall submit a full set of fingerprints to the department of child safety for the purpose of obtaining a state and federal criminal records check",
+      "citation": "A.R.S. § 8-514.03(B); see also A.R.S. § 41-1758.07(I)",
+      "source_url": "https://www.azleg.gov/ars/8/00514-03.htm",
+      "notes": "Governing document: A.R.S. § 8-514.03(B). § 41-1758.07(I): 'A person who is under eighteen years of age or who is at least ninety-nine years of age is exempt from the level I fingerprint clearance card requirements of this section.'"
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "A.R.S. § 41-1758.07(B) lists 48 offense categories that permanently preclude a Level I card, with no good cause exception, and it applies to persons awaiting trial as well as convicted and to sex offender registrants. Beyond the federal list it includes offenses not limited to felonies (for example 'Child abuse', 'Sexual abuse', prostitution-related offenses, furnishing harmful items to minors, 'Any offense involving a violent crime'), negligent homicide, terrorism, felony indecent exposure, and felony drug OR alcohol related offenses within five years. Subsection C adds 68 further categories (misdemeanor assault-chapter offenses, theft, shoplifting, forgery, weapons misconduct, misdemeanor drug offenses, older felony drug offenses, burglary, trespass, misdemeanor domestic violence, criminal damage, welfare fraud, kidnapping, robbery, etc.) that preclude a card unless a good cause exception is granted.",
+      "waiver_for_kin": "Subsection C offenses: yes. A kin caregiver can get a good cause exception from the Board of Fingerprinting, or DCS can itself waive the card requirement for good cause and issue a restricted license (A.R.S. § 8-509(C)); for unlicensed kin the same DCS good-cause waiver applies. Subsection B (non-appealable) offenses: no waiver; DCS policy says the kinship caregiver 'cannot be recommended' if the caregiver or any adult household member has one.",
+      "detail": "Arizona uses the Level I fingerprint clearance card list for licensed foster homes and applies the same list, via the DCS-1078 affidavit's 'non-appealable' and 'appealable' sections, to unlicensed kin.",
+      "quote": "If the potential caregiver or adult household member has a criminal history of one or more of the offenses listed in the non-appealable section of the Criminal History Self-Disclosure Affidavit, DCS-1078 , the potential kinship caregiver cannot be recommended.",
+      "citation": "DCS Policy Ch. 4 § 3 (Procedures); A.R.S. § 41-1758.07(B), (C); A.R.S. § 8-509(C)",
+      "source_url": "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+      "notes": "Governing documents: A.R.S. § 41-1758.07 and § 8-509(C); DCS Ch. 4 § 3. § 8-509(C): 'In its discretion and for good cause, the department may waive the requirement for a kinship foster care parent to obtain a fingerprint clearance card. In evaluating whether good cause exists, the department shall apply the criteria prescribed in section 41-1758.07, subsections B and C.' The DCS-1078 form and the Assessing Criminal History Guide (DCS-3390) themselves could not be read (SharePoint / blocked site), so the exact non-appealable list on the form was taken to be § 41-1758.07(B) on the strength of § 8-509(B)-(C). Central registry findings are checked but I did not find text making them an absolute bar."
+    }
+  },
+  "recent_or_pending_changes": "DCS 15-16 revised April 30, 2026 and DCS 15-07 revised August 7, 2025. DPS: from January 2026 only the current clearance card application is accepted and paper fingerprint cards must come with the new Non-IVP Fingerprint Affidavit (DPS 802-06875, 11/2025). No pending legislation was researched.",
+  "confidence": "medium",
+  "open_questions": "Who pays the $67 DPS fee and Fieldprint fee for unlicensed kin and their adult household members (CSO-2439 fingerprint instructions not readable). Whether DCS-1078 and the DPS clearance card application require an SSN. Whether the name-search route in DCS 15-16 is available to unlicensed kinship placements. Whether Arizona Administrative Code R21-6 adds anything on fees."
+}

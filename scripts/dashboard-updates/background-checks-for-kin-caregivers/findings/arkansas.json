@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "Arkansas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9034&sectionID=60175",
+      "what": "DCFS Policy and Procedure Manual as codified in the official Code of Arkansas Rules: resource home assessment process (background checks)",
+      "citation": "9 CAR § 40-806",
+      "effective_or_revision_date": "Code of Arkansas Rules, site last updated 11/30/2026"
+    },
+    {
+      "url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9034&sectionID=60170",
+      "what": "DCFS policy: resource home roles, provisional kinship resource homes",
+      "citation": "9 CAR § 40-801",
+      "effective_or_revision_date": "Code of Arkansas Rules, site last updated 11/30/2026"
+    },
+    {
+      "url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=160&subChapterID=203&partID=744&subPartID=4784&sectionID=29999",
+      "what": "Minimum Licensing Standards for Child Welfare Agencies - Placement: central registry and criminal record checks",
+      "citation": "9 CAR § 30-204",
+      "effective_or_revision_date": "Code of Arkansas Rules, site last updated 11/30/2026"
+    },
+    {
+      "url": "https://codeofarrules.arkansas.gov/Rules/AppendixDocument?appendixID=166&partID=744",
+      "what": "Minimum Licensing Standards - Placement, Appendix A: Prohibited Offenses (restates Ark. Code § 9-28-409 offense lists)",
+      "citation": "9 CAR pt. 30, Appendix A",
+      "effective_or_revision_date": "Code of Arkansas Rules, site last updated 11/30/2026"
+    },
+    {
+      "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=/BLR+Publications/Research+Service+Division%5CTask+Forces%5CLegislative+Task+Force+on+Abused+and+Neglected+Children%5CExhibits/Exhibit+11.pdf",
+      "what": "Child Welfare Agency Licensing Act text (Ark. Code § 9-28-401 et seq.) as reproduced in a 2007 legislative task force exhibit on the Arkansas Legislature's site; OLD version",
+      "citation": "Ark. Code § 9-28-409(d)(4) (as of early 2007)",
+      "effective_or_revision_date": "PDF created February 2007; not current law"
+    },
+    {
+      "url": "https://cbc.ark.org/static/faqs.html",
+      "what": "Arkansas State Police online criminal background check system FAQ (general fees)",
+      "citation": "ASP CBC FAQ",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.childwelfare.gov/resources/home-study-requirements-prospective-foster-parents-arkansas/",
+      "what": "Starting address (federal third-party summary); used only to locate citations",
+      "citation": "Child Welfare Information Gateway summary",
+      "effective_or_revision_date": "n/a"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "The Child Welfare Agency Licensing Act lets eligibility be decided on a State Police and FBI name check when a legible set of fingerprints cannot be obtained after a minimum number of attempts by qualified law enforcement personnel. The only official copy I could read is from 2007 and says three attempts; a search-engine summary of a newer copy says two attempts. I could not confirm the current number.",
+      "quote": "In the event a legible set of fingerprints as determined by the Department of Arkansas State Police and the Federal Bureau of Investigation cannot be obtained after a minimum of three (3) attempts by qualified law enforcement personnel, the board shall determine eligibility based upon a name check by the Department of Arkansas State Police and the Federal Bureau of Investigation.",
+      "citation": "Ark. Code § 9-28-409(d)(4) as reproduced in Legislative Task Force on Abused and Neglected Children, Exhibit 11 (2007)",
+      "source_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=/BLR+Publications/Research+Service+Division%5CTask+Forces%5CLegislative+Task+Force+on+Abused+and+Neglected+Children%5CExhibits/Exhibit+11.pdf",
+      "notes": "Governing document: Ark. Code § 9-28-409. CAVEAT: the quote is from a 2007 reproduction on the Legislature's website, not the current code; the current official code (hosted by a commercial publisher) and the DHS copy of the Act were not readable. The number of attempts (three in 2007, reportedly two now) and subsection lettering should be re-verified. 9 CAR § 30-204 and § 40-806 are silent on unreadable fingerprints."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "amount": "General State Police schedule: $22.00 per Arkansas state check and $13.00 for the FBI fingerprint-based check (volunteer rates lower); whether kin are charged is not stated",
+      "detail": "No text read says who pays for the State Police and FBI checks of a kin (provisional or approved) resource parent and household members. The codified DCFS policy describes DCFS initiating and submitting the checks and is silent on cost.",
+      "quote": "",
+      "citation": "",
+      "source_url": "https://cbc.ark.org/static/faqs.html",
+      "notes": "Tried: 9 CAR § 40-806, § 40-801, § 30-204, Appendix A; State Police CBC FAQ; 2007 copy of § 9-28-409 (no fee provision found by keyword). humanservices.arkansas.gov (DCFS policy manual with procedures, forms CFS-342 and the FBI fingerprint paperwork, Minimum Licensing Standards PDF) and dps.arkansas.gov (State Police fingerprinting page) both returned 403 to curl and to a headless browser; not circumvented. CBC FAQ: 'The cost is $22.00 per Arkansas state request or $11.00 for volunteers.' and 'The fee for the National/FBI fingerprint-based background check (if the entity is allowed access) is $13.00 or $11.00 for volunteers.'"
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18 and a half",
+      "detail": "The FBI fingerprint-based check (and the State Police check) applies to resource parents and household members aged 18 and a half and older, excluding children in foster care; paperwork starts as soon as a household member turns 18. Anyone living in the home more than three cumulative months a year is covered. Kin in provisional homes can receive a child before FBI results arrive, but the fingerprint check must be submitted within five business days.",
+      "quote": "Resource parents and all members of the resource home who are eighteen and a half (18 1/2) years of age and older, excluding children experiencing foster care, must also clear a Federal Bureau of Investigation fingerprint-based criminal background check.",
+      "citation": "9 CAR § 40-806(b)(4)(A); 9 CAR § 30-204(f)",
+      "source_url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9034&sectionID=60175",
+      "notes": "Governing document: 9 CAR § 40-806 (DCFS policy) and § 30-204 (licensing standard). Not fingerprint-based: Child Maltreatment Central Registry checks cover household members 14 and older, and foster parents 'shall certify in writing annually whether or not household members fourteen (14) through seventeen (17) years of age have criminal records' (§ 30-204(e)(3)(B)). The 2007 statute copy said FBI checks for 'all family members age sixteen (16) years and older'; the current rule says 18 1/2."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Two tiers under Ark. Code § 9-28-409 as restated in 9 CAR pt. 30 App. A. (1) Absolute, permanent bar on direct and unsupervised contact (10 offenses): felony abuse of an endangered or impaired person, arson, capital murder, endangering the welfare of an incompetent person in the first degree, kidnapping, murder in the first and second degree, rape, sexual assault in the first and second degree. (2) A list of 63 further offenses, any conviction including misdemeanors, with no time limit, e.g. assault in any degree, battery in any degree, burglary, breaking and entering, criminal impersonation, forgery, theft of property, theft by receiving, theft of services, resisting arrest, prostitution, cruelty to animals, any felony controlled substance violation, terroristic threatening, plus attempt, conspiracy and solicitation. All are an absolute bar while the person is confined or on probation or parole, and a presumed disqualification afterwards.",
+      "waiver_for_kin": "Tier 2 only, and not kin-specific: after sentence is complete the person may petition the Child Welfare Agency Review Board (the agency must support the petition) to find that they do not pose a risk of harm; the Board's refusal is final. Tier 1 offenses are 'absolutely and permanently' barred. For kin, DCFS policy allows alternative compliance or policy waivers only for 'nonsafety standards and policies'.",
+      "detail": "The same lists apply to foster parents, adoptive parents and their household members; provisional kinship homes need the State Police check cleared before placement.",
+      "quote": "A person who is required to have a criminal records check under the Child Welfare Agency Licensing Act shall be absolutely and permanently prohibited from having directand unsupervised contact with a child in the care of a child welfare agency if that person has pleaded guilty or nolo contendere to or been found guilty of any of the following offenses",
+      "citation": "9 CAR pt. 30, Appendix A, paras. 1, 2, 4, 6 (restating Ark. Code § 9-28-409); 9 CAR § 40-801(g)(2)",
+      "source_url": "https://codeofarrules.arkansas.gov/Rules/AppendixDocument?appendixID=166&partID=744",
+      "notes": "Governing documents: Ark. Code § 9-28-409 (current text not read directly) and 9 CAR pt. 30 Appendix A. Quote reproduced as printed (including the missing space in 'directand'). Appendix A para. 6(b)(iii): the Board 'may permit an applicant to be an owner, operator, volunteer, foster parent, adoptive parent ... notwithstanding having pleaded guilty or nolo contendere to or been found guilty of an offense listed in this section upon making a determination that the applicant does not pose a risk of harm'. Appendix A para. 5 (five-year rule for misdemeanors) is worded for people who 'work in a child welfare agency'. Child maltreatment registry records lead to case-by-case 'corrective action', not an automatic bar (§ 30-204(d)). 9 CAR § 40-801(g)(2): 'nonsafety standards and policies may be waived for kinship resource homes'."
+    }
+  },
+  "recent_or_pending_changes": "Arkansas rules were recodified into the official Code of Arkansas Rules effective January 1, 2025 (DCFS policy is now 9 CAR pt. 40; placement licensing standards 9 CAR pt. 30). The State Police CBC site carries a notice of an increase in the FBI portion of background check fees effective October 1, 2026 (seen only in a search summary; amount not confirmed).",
+  "confidence": "low",
+  "open_questions": "Current text of Ark. Code § 9-28-409 (number of fingerprint attempts before a name check; any fee provision). Who pays for kin fingerprinting and State Police checks. ID accepted at fingerprinting. Whether CFS-342 or the FBI fingerprint paperwork requires an SSN. All four need the DHS/DCFS procedures and forms, which the DHS website would not serve to automated readers."
+}

@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Minnesota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/245C.05",
+      "what": "Minn. Stat. 245C.05, Background study; information and data provided to commissioner (ID, SSN, fingerprints, minors)",
+      "citation": "Minn. Stat. § 245C.05",
+      "effective_or_revision_date": "current on revisor.mn.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/245C.10",
+      "what": "Minn. Stat. 245C.10, Background study; fees",
+      "citation": "Minn. Stat. § 245C.10, subds. 1b, 1c, 9b",
+      "effective_or_revision_date": "current on revisor.mn.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/245C.15",
+      "what": "Minn. Stat. 245C.15, Disqualifying crimes or conduct (subd. 4a, licensed family foster setting)",
+      "citation": "Minn. Stat. § 245C.15, subd. 4a",
+      "effective_or_revision_date": "current on revisor.mn.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/245C.24",
+      "what": "Minn. Stat. 245C.24, Disqualification; bar to set aside a disqualification",
+      "citation": "Minn. Stat. § 245C.24, subds. 2(e), 2(f), 6",
+      "effective_or_revision_date": "current on revisor.mn.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/statutes/cite/245C.30",
+      "what": "Minn. Stat. 245C.30, Variance for a disqualified individual (subd. 1b, relatives)",
+      "citation": "Minn. Stat. § 245C.30, subd. 1b",
+      "effective_or_revision_date": "current on revisor.mn.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.bentoncountymn.gov/DocumentCenter/View/8225/5-Acceptable-Forms-of-Identification-for-DHS-Fingerprinting?bidId=",
+      "what": "DHS handout 'Acceptable Forms of Identification for DHS Background Study Fingerprinting' (county-hosted copy of a DHS document; the mn.gov original could not be read)",
+      "citation": "",
+      "effective_or_revision_date": "9.2021"
+    },
+    {
+      "url": "https://edocs.mn.gov/forms/DHS-8173-ENG",
+      "what": "DHS-8173-ENG IDEMIA/IdentoGO Fingerprint and Photo Services Issue Report Form (mentions the vendor fee)",
+      "citation": "DHS-8173-ENG",
+      "effective_or_revision_date": "11-21"
+    },
+    {
+      "url": "https://www.lcc.mn.gov/inactive/hsbtf/Meetings/121021/bgs_taskforce_pres_12_10_2021.pdf",
+      "what": "DHS Background Studies presentation to legislative task force (who pays the fingerprint fee)",
+      "citation": "",
+      "effective_or_revision_date": "12/10/2021 (slides dated 1/11/2022)"
+    },
+    {
+      "url": "https://www.revisor.mn.gov/rules/2960/full",
+      "what": "Minn. Rules ch. 2960 (starting address; background study content is in ch. 245C)",
+      "citation": "Minn. R. ch. 2960",
+      "effective_or_revision_date": "current on revisor.mn.gov 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "unknown",
+      "detail": "Chapter 245C sections read (245C.02, .03, .05, .08, .10) require 'classifiable fingerprints' from every foster parent and say nothing about unreadable prints or a name-based fallback. Any DHS procedure would be in the NETStudy 2.0 / IDEMIA FAQs on mn.gov, which could not be read.",
+      "citation": "Minn. Stat. § 245C.05, subd. 5",
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/245C.05",
+      "notes": "Tried: revisor statutes (grep for unreadable, illegible, rejected, name-based), mn.gov/dhs background-studies FAQ and IDEMIA FAQ (blocked by bot check for both curl and the fetch tool; not circumvented), dcyf.mn.gov (blocked), two web searches. A non-official college instruction sheet says a second set of prints is sent automatically after an FBI rejection; not used as evidence.",
+      "quote": ""
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "general_fee_schedule_no_kin_exemption",
+      "amount": "Background study: no more than $44 per study (statute). Fingerprint and photo vendor fee is separate: $9.50 per DHS-8173 (11-21); later increases reported on mn.gov could not be read directly.",
+      "detail": "Statute sets a per-study fee for child foster care and adoption studies with no exemption for relatives, and allows fees to be paid by the initiating agency, the commissioner, the study subject, or a mix. A DHS presentation says the fingerprinting fee is 'paid by the provider or study subject, as determined by the program'. No official text read says who pays for a relative foster applicant; in practice the county or private licensing agency initiates the study.",
+      "quote": "The commissioner shall recover the cost of a background study required for child foster care and adoption studies through a fee of no more than $44 per study.",
+      "citation": "Minn. Stat. § 245C.10, subd. 9b; subd. 1b(c)",
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/245C.10",
+      "notes": "Subd. 9b does not say who is charged, unlike neighbouring subdivisions that say 'charged to the license holder'. Search snippets from mn.gov (not readable directly) say IDEMIA's fee rose from $10.50 to $13.50 on March 30, 2026 and the study fee rises $3 on October 1, 2026; unverified."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Foster and adoptive parents (adults) must give fingerprints for a national check. Household members aged 17 or younger in a licensed foster home are studied by the commissioner on name and date of birth only; the provisions requiring fingerprints from minors apply to child care studies, not foster care.",
+      "quote": "(b) The subject shall submit to the commissioner only the information under subdivision 1, paragraph (a).",
+      "citation": "Minn. Stat. § 245C.05, subd. 5a(a)-(c); subd. 5(a)",
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/245C.05",
+      "notes": "Name-based studies of minors: Minn. Stat. § 245C.02 refers to 'a state-based name and date of birth background study in which the subject is a minor'. Household members 13 and over are studied under § 245C.03 (not re-verified here beyond the minor provisions)."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "§ 245C.15 subd. 4a lists, for licensed family foster settings: (a) a long list of permanent felony disqualifiers by statute number (includes e.g. aggravated robbery, carjacking, false imprisonment, criminal vehicular homicide); (b) permanent bars for some non-felonies: gross misdemeanor criminal sexual conduct in the fifth degree, misdemeanor or gross misdemeanor dissemination of harmful materials to minors, and conduct that resulted in death or involved sexual abuse; (c) termination of parental rights within 20 years; (d) five-year felony list broader than assault/battery/drugs (e.g. felony DWI, simple robbery, criminal neglect); (e) five-year bars for order-for-protection violations, serious or recurring maltreatment, and listed gross misdemeanors and misdemeanors (domestic assault, malicious punishment, child neglect or endangerment).",
+      "waiver_for_kin": "Not waivable for adults: anything under subd. 4a(a) and (b) (permanent), and subd. 4a(d) felonies within five years. Waivable by set-aside or variance: subd. 4a(c) and (e) items. For a relative applicant the commissioner must treat keeping the child with relatives as an added significant factor in a variance decision. Household members under 18 can get a variance.",
+      "detail": "Minnesota's list is longer than the federal list and part of the addition (some gross misdemeanor and misdemeanor sex offences, conduct findings without conviction) is a permanent bar with no set-aside or variance, including for relatives.",
+      "quote": "For an individual 18 years of age or older affiliated with a licensed family foster setting, the commissioner must not set aside or grant a variance for the disqualification of any individual disqualified pursuant to this chapter, regardless of how much time has passed, if the individual was disqualified for a crime or conduct listed in section 245C.15, subdivision 4a, paragraphs (a) and (b).",
+      "citation": "Minn. Stat. § 245C.24, subd. 2(e); § 245C.24, subd. 6; § 245C.15, subd. 4a; § 245C.30, subd. 1b",
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/245C.24",
+      "notes": "§ 245C.30 subd. 1b: 'For an individual seeking a child foster care license who is a relative of the child, the commissioner shall consider the importance of maintaining the child's relationship with relatives as an additional significant factor in determining whether the individual should be granted a variance.'"
+    }
+  },
+  "recent_or_pending_changes": "Background-study functions for child foster care have been moving to the Department of Children, Youth, and Families (statute text now refers to chapters 142E etc.). Fee increases in 2026 (IDEMIA fee to $13.50 on March 30, 2026; study fee +$3 on October 1, 2026) appear in search snippets of mn.gov 'What's new' but could not be read directly.",
+  "confidence": "medium",
+  "open_questions": "Current DHS/IDEMIA ID list (2021 copy used); DHS procedure when prints are rejected; who actually pays the study and vendor fees for relative foster applicants in each county; mn.gov and dcyf.mn.gov block automated readers."
+}

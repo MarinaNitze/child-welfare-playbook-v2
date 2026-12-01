@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Georgia",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/19-08/",
+      "what": "DFCS Child Welfare Policy 19.8 Criminal Records Checks (CRC) - governs fingerprint (Live Scan) and name-based checks for foster, adoptive and kinship caregivers",
+      "citation": "DFCS Child Welfare Policy Manual 19.8",
+      "effective_or_revision_date": "November 2024 (Manual Transmittal 2024-09)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/19-09/",
+      "what": "DFCS Policy 19.9 Safety Screenings (CPS history, sex offender registry, other database screens; disqualifying results)",
+      "citation": "DFCS Child Welfare Policy Manual 19.9",
+      "effective_or_revision_date": "August 2026 (Manual Transmittal 2026-02)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-03/",
+      "what": "DFCS Policy 22.3 Kinship Assessment",
+      "citation": "DFCS Child Welfare Policy Manual 22.3",
+      "effective_or_revision_date": "November 2024 (Manual Transmittal 2024-08)"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-04/",
+      "what": "DFCS Policy 22.4 Kinship Foster Home Evaluation; 22.5 Re-evaluation and 22.2 Use of Kinship Caregivers in Foster Care also read",
+      "citation": "DFCS Child Welfare Policy Manual 22.2, 22.4, 22.5",
+      "effective_or_revision_date": "22.4: November 2024"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/22-06/",
+      "what": "DFCS Policy 22.6 Waiver of Non-Safety Approval Standards for Kinship Foster Homes",
+      "citation": "DFCS Child Welfare Policy Manual 22.6",
+      "effective_or_revision_date": "November 2024"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/14-01/",
+      "what": "DFCS Policy 14.1 (foster home safety and quality standards) and 14.10 Initial Family Evaluation - checked for added criminal disqualifiers (none found)",
+      "citation": "DFCS Child Welfare Policy Manual 14.1, 14.10",
+      "effective_or_revision_date": "current PAMMS version"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/_attachments/appendix-c/live-scan-application-form.docx",
+      "what": "DFCS/DHS OIG Live Scan Application Form (consent for national fingerprint-based check)",
+      "citation": "Live Scan Application Form (PAMMS Appendix C)",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://pamms.dhs.ga.gov/dfcs/cws/_attachments/appendix-c/consent-for-state-criminal-records-check.pdf",
+      "what": "Consent for Criminal History Records Check, Form 404 (consent for Georgia name-based GCIC check)",
+      "citation": "DFCS Form 404 (Rev. 02/01/16)",
+      "effective_or_revision_date": "Rev. 02/01/16"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Policy allows a name/biographic check (FBI 'CJIS Biographic Verification Request', submitted through the DHS OIG to GCIC) only for a person who is permanently physically incapable of giving fingerprint images or is a double amputee. It needs medical documentation, a valid picture ID and a completed Live Scan application; no rejected submissions are required. The policy expressly excludes people whose prints can be taken but are of poor quality, and gives no alternative for them.",
+      "quote": "Allow an exception to the fingerprinting requirement in case-specific situations for persons who are permanently physically incapable of providing fingerprint images or a double amputee.",
+      "citation": "DFCS Policy 19.8, Requirements and 'CJIS Biographic Verification Request' procedure",
+      "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/19-08/",
+      "notes": "Next sentences of the policy: 'In such instances, a Criminal Justice Information Services (CJIS) Biographic Verification Request must be submitted via the OIG' and 'This exception does not apply to persons who can be printed, but the quality of the fingerprints is poor.' So for worn or unreadable (but physically present) fingerprints there is no written name-based route."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "none charged to the caregiver in the texts read (GBI bills the county finance code)",
+      "detail": "The Live Scan is done by a DHS OIG technician and billed internally: the DFCS worker must put a service authorization number and a finance/UAS code on the application 'for GBI billing and payment purposes', and the form has 'Purchase Order Number' and 'County to Charge/Finance Code' boxes. Nothing in Policies 19.8, 22.3 or 22.4 asks the caregiver or household members to pay. The policy does not contain an explicit sentence that kin pay nothing.",
+      "quote": "A finance/UAS code is provided for GBI billing and payment purposes.",
+      "citation": "DFCS Policy 19.8, Procedures, 'National (NCIC) fingerprint-based CRC'; Live Scan Application Form",
+      "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/19-08/",
+      "notes": "Policy 22.4 adds: 'If approved, applicants may be reimbursed for certain expenses incurred during the approval process' (COSTAR manual). Status is an inference from the billing procedure, not an express fee waiver. O.C.G.A. § 49-5-69.1 (cited by the policy) was not read in an official copy."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint-based checks cover the kinship caregiver and all adults (18 and over) living in the home, permanently or temporarily; a household member who turns 18 must be checked within 30 days.",
+      "quote": "This includes all adults (age 18 and over) residing in the home (permanently or temporarily) who have access to children placed in the home",
+      "citation": "DFCS Policy 19.8, Requirements; Policy 22.3 (Live Scan on any prospective kinship caregiver and all adults residing in the home)",
+      "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/19-08/",
+      "notes": "Policy 19.8: 'Ensure a CRC is conducted within 30 calendar days on any new household member 18 years of age and older, as well as any current household member who attains 18 years of age.' Safety screenings (Policy 19.9) are also limited to adults 18 or older; no checks of household minors were found."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Criminal: the five-year felony category reads 'a drug or alcohol related offense' (alcohol is not in the federal list); otherwise the federal list. Non-criminal safety-screening bars (Policy 19.9): a caregiver or adult household member with substantiated CPS history as maltreater; a current open CPS investigation; unsubstantiated investigations that revealed safety concerns; two or more discipline or serious policy violations as a caregiver; a home previously closed for non-cooperation; and a caregiver or adult household member whose name appears on a sex offender registry in Georgia or any state.",
+      "waiver_for_kin": "CPS history: yes for kin - 'Kinship caregivers should not be disqualified based solely on the existence of DFCS history'; the County Director decides after analysing the history and sends the decision for second-level approval to the State Caregiver Recruitment and Retention Unit. Sex offender registry listing and the felony list: no waiver written. Policy 22.6 waivers cover non-safety standards only (income, sleeping space, training timing). Other criminal history is weighed case by case (nature, time elapsed, likelihood of recidivism).",
+      "detail": "Georgia's conviction list is essentially the federal list; the added automatic bars come from safety screenings, and the main one (substantiated CPS history) is relaxed for kin.",
+      "quote": "Kinship caregivers should not be disqualified based solely on the existence of DFCS history.",
+      "citation": "DFCS Policy 19.9, Requirements (disqualifying safety-screening results) and kinship procedures; Policy 19.8, Requirements; Policy 22.6",
+      "source_url": "https://pamms.dhs.ga.gov/dfcs/cws/19-09/",
+      "notes": "Policy 19.8 frames the felony list as 'Not approve any prospective foster or adoptive parent or claim Federal Financial Participation'. Policy 19.9: 'Disqualify any prospective or existing caregiver from serving as a placement resource for a child in foster care, if the safety screenings reveal any of the following circumstances'. Statute O.C.G.A. § 49-5-69.1 not read in official form (Georgia's official code is hosted on LexisNexis)."
+    }
+  },
+  "recent_or_pending_changes": "Policy 19.9 Safety Screenings was reissued August 2026 (Manual Transmittal 2026-02). Policies 19.8, 22.3 and 22.4 were reissued November 2024 (Transmittals 2024-08/2024-09), which created the separate kinship chapter (22). No pending changes were found.",
+  "confidence": "medium",
+  "open_questions": "Which photo IDs OIG fingerprint technicians accept for non-citizens (no list). What happens to a kin caregiver with no SSN, given the all-fields rule. Whether any waiver exists for a household member on a sex offender registry. Official text of O.C.G.A. § 49-5-69.1 (fees, records) was not read."
+}

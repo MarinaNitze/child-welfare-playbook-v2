@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Tennessee",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "what": "DCS Administrative Policy 16.20, Custodial Relative/Kinship Foster Home Approval (current version on DCS's public PowerDMS site)",
+      "citation": "DCS Policy 16.20, sections A-B",
+      "effective_or_revision_date": "Current effective date 02/09/2026 (supersedes 03/07/2024)"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2102506",
+      "what": "DCS Protocol for Fingerprint Procedures (vendor, SSN, ID, Code X name check, 15-day fingerprint deadline for kin placements)",
+      "citation": "Protocol for Fingerprint Procedures, sections A and E",
+      "effective_or_revision_date": "Current effective date September 2, 2026 (supersedes January 20, 2019)"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2103855",
+      "what": "DCS Waiver Tip Sheet for Employment, Volunteering, and Custodial Placements (which convictions and CPS substantiations can and cannot be waived)",
+      "citation": "Waiver Tip Sheet, items 1-7 (CS-0001)",
+      "effective_or_revision_date": "Current effective 12/23 (supersedes 7/22)"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099505",
+      "what": "DCS Policy 16.4, Foster Home Selection and Approval (background check components, forms required, substantiation rule)",
+      "citation": "DCS Policy 16.4",
+      "effective_or_revision_date": "Current effective date 04/11/24"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099465",
+      "what": "DCS Policy 14.22, Child Protective Services Background Checks (waiver/review of substantiations for placement)",
+      "citation": "DCS Policy 14.22",
+      "effective_or_revision_date": "12/01/23"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2071678",
+      "what": "Form CS-0691, Fingerprint Card Information",
+      "citation": "CS-0691, Rev. 3/20",
+      "effective_or_revision_date": "Rev. 3/20"
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2072617",
+      "what": "DCS 'Kinship 16.20 Packet' (bundle of forms kin caregivers complete, including CS-0691 and CS-1221 Waiver Agreement and Statement for Criminal History Checks (VECHS))",
+      "citation": "Kinship 16.20 Packet; CS-1221, Rev. 02/22",
+      "effective_or_revision_date": "CS-1221 Rev. 02/22"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/TN_7-Acceptable-Forms-of-Identification.pdf",
+      "what": "IdentoGO (IDEMIA) Tennessee: '7 Acceptable Forms of Identification' (the ID page DCS's protocol points to), linked from https://www.identogo.com/locations/tennessee",
+      "citation": "section 7.1 Primary, Secondary and Supporting Documents",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/TN_General_Fingerpring_Instructions-Service_Code_Update.pdf",
+      "what": "IdentoGO Tennessee general fingerprint scheduling instructions",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf",
+      "what": "Copy of the superseded 03/07/2024 version of Policy 16.20 (starting address; third-party host, used only for comparison with the current version)",
+      "citation": "DCS Policy 16.20 (2024 version)",
+      "effective_or_revision_date": "03/07/2024, superseded"
+    },
+    {
+      "url": "https://publications.tnsosfiles.com/rules_all/2018/0250-07-14.20230315.pdf",
+      "what": "Rules of DCS ch. 0250-07-14, Relative Caregiver Program (starting address; concerns the non-custodial support/stipend program, not foster background checks)",
+      "citation": "Tenn. Comp. R. & Regs. 0250-07-14",
+      "effective_or_revision_date": "effective March 15, 2023"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "The fingerprint protocol, Policy 16.20 and Policy 16.4 contain no procedure for a person whose fingerprints are rejected or unreadable. Name-based checks exist only as additional or interim steps: a 'Purpose I Name Check' is one of five required checks, and a Code X (Purpose Code X) name check is used for urgent placements, followed by fingerprinting within 15 days. For home-bound household members the protocol says alternatives are decided case by case by the DCS TIES Division.",
+      "quote": "All fingerprinting must be completed in-person at a DCS approved site where the fingerprints can be processed electronically.",
+      "citation": "DCS Protocol for Fingerprint Procedures A.2, E.1-E.2; Policy 16.20 B.1",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2102506",
+      "notes": "Protocol A.2.a: 'Steps for printing \"home-bound\" members of custodial and non-custodial placement families are determined on a case-by-case basis.' Protocol E.1: 'Per FBI guidelines, Purpose CODE X is to be utilized exclusively for urgent situations in which immediate fingerprinting is not possible.' A Code X cannot be run for a person with no SSN."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "not stated",
+      "detail": "No DCS policy, protocol or form read says who pays the IdentoGO fee for kin caregivers and household members, and no amount is published for the DCS foster/kinship service. The protocol makes DCS teams (Statewide Prevention Administration Team / Kinship Coordination Team) responsible for scheduling and 'completing' fingerprinting of caregivers, which suggests DCS handles registration and billing, but payment is not addressed in writing.",
+      "quote": "",
+      "citation": "DCS Protocol for Fingerprint Procedures, section E; Policy 16.20; Policy 16.4",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2102506",
+      "notes": "IdentoGO's general Tennessee instructions say the enrollment officer will 'verify or collect payment' and that agencies can pay by account or coupon code. The DCS foster parent handbook and eligibility pages returned 404 and were not read. The Tennessee statute on kinship foster care (T.C.A. § 37-2-414) was not read in official form (the official code is hosted on a site not fetched)."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "All adults in the kin caregiver's home are fingerprinted (within 15 days of an emergency placement). Children of the caregiver who turn 18 after approval go through the criminal history process without fingerprinting.",
+      "quote": "Upon the placement of a child/youth with an out-of-home caregiver(s), all adults in that home must be fingerprinted within 15 (fifteen) days of the placement being made.",
+      "citation": "DCS Protocol for Fingerprint Procedures E.2.a; Policy 16.20 B.1-B.3",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2102506",
+      "notes": "Policy 16.20 B.2: 'Older birth or adopted children who are living in the home of the relative/kinship placement that turn 18 (eighteen) years old after the home has been approved are to complete the full criminal history background check process, with the exception of fingerprinting, at the anniversary assessment after the child turns 18'. New adult household members staying more than 14 calendar days need complete background checks. No fingerprinting of minors found."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Not waivable beyond the federal list: any felony conviction within five years of the request (federal law: only assault, battery and drug felonies); felony domestic/family/spousal violence; pending charges or proceedings that could result in a felony conviction; a CPS substantiation where a child death resulted; substantiations by another agency (DCS cannot waive). Disqualifying unless a waiver is approved: felony physical assault or battery, crime against a person, drug-related felonies and other felonies more than five years old; five or more convictions (case by case); misdemeanors involving child safety concerns or domestic/family/spousal violence; pending misdemeanor charges; DUI/DWI (regional discretion); any DCS CPS substantiation (needs waiver by the Executive Director of the Office of Child Safety and the Due Process Procedures Division must overturn the substantiation).",
+      "waiver_for_kin": "Waivers exist for the waivable categories but are not kin-specific: the same Waiver Tip Sheet covers employment, volunteering and custodial placements, including relative/kinship homes under Policy 16.20. Waivers are documented on form CS-0921 and must be approved before foster home approval or any placement, including emergency placements. The non-waivable items stay non-waivable for kin.",
+      "detail": "Tennessee's written list goes well beyond the federal one: a blanket five-year bar on every felony, a set of misdemeanors that need a waiver, pending charges, and CPS substantiations.",
+      "quote": "Felonies that cannot be waived: Convictions for any of the following: Any crime against a child, including child abuse and neglect; Domestic, family or spousal violence; Any crime involving violence, including rape, sexual assault or homicide.",
+      "citation": "DCS Waiver Tip Sheet for Employment, Volunteering, and Custodial Placements, items 1-7; DCS Policy 16.4 (substantiation rule); DCS Policy 14.22",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2103855",
+      "notes": "Tip sheet item 1 continues: 'Felony convictions that have occurred within five (5) years of the date of request; and, Pending criminal charges or proceedings that could result in a felony conviction.' Item 6: 'If a child death resulted in any previous report, the substantiation cannot be waived.' Policy 16.4: 'No foster home is approved if the applicant or any other adult household member has been determined to have been substantiated of child abuse or neglect unless a waiver is granted, and the Due Process Procedures Division overturns the substantiation.' The tip sheet notes T.C.A. § 37-5-511 takes precedence over DCS policy. The quote's punctuation follows the PDF's bulleted list."
+    }
+  },
+  "recent_or_pending_changes": "Policy 16.20 was reissued effective 02/09/2026, superseding the 03/07/2024 version; the new text is shorter and moves background check detail to the 'Protocol for Statewide Custodial Relative/Kinship Placement' (not located). The Protocol for Fingerprint Procedures was revised effective September 2, 2026 (previous version January 20, 2019), adding the mandatory-SSN statement, the no-SSN/photo-ID rule for emergency placements and the 15-day fingerprint deadline. DCS moved its policies from files.dcs.tn.gov to public.powerdms.com/TNDCS; old links return 404.",
+  "confidence": "medium",
+  "open_questions": "1) Who pays the IdentoGO fee for kin caregivers and adult household members, and how much - not stated in any document read. 2) The 'Protocol for Statewide Custodial Relative/Kinship Placement' and form CS-0921 with its instruction grid were not located. 3) How a person who is not eligible for an SSN completes IdentoGO registration, given the protocol both says SSN is mandatory and provides a no-SSN path for emergency placements. 4) T.C.A. §§ 37-2-414 and 37-5-511 were not read in official form. 5) No written procedure for rejected/unreadable prints."
+}

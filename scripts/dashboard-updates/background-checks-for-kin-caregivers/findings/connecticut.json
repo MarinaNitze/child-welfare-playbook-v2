@@ -1,0 +1,131 @@
+{
+  "jurisdiction": "Connecticut",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://prdext2.cga.ct.gov/current/pub/chap_319a.htm",
+      "what": "Connecticut General Statutes ch. 319a - licensing of foster homes, criminal history checks, placement with relatives/fictive kin (www.cga.ct.gov failed TLS; read on the legislature's prdext2 host)",
+      "citation": "C.G.S. 17a-114",
+      "effective_or_revision_date": "current revision; last amended P.A. 24-79"
+    },
+    {
+      "url": "https://prdext2.cga.ct.gov/current/pub/chap_529.htm",
+      "what": "C.G.S. ch. 529 - criminal history records check procedure and fees",
+      "citation": "C.G.S. 29-17a",
+      "effective_or_revision_date": "current revision"
+    },
+    {
+      "url": "https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_17aSubtitle_17a-145Section_17a-145-152/",
+      "what": "DCF foster/adoptive home licensing regulation - criminal history and abuse/neglect history; waiver regulation 17a-145-159 also read",
+      "citation": "R.C.S.A. 17a-145-152, 17a-145-159",
+      "effective_or_revision_date": "effective 1997-02-20"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/chapters/24-1-1-fcd-policy.pdf",
+      "what": "DCF Policy 24-1-1 Foster Care Licensing",
+      "citation": "DCF Policy 24-1-1",
+      "effective_or_revision_date": "effective 2026-10-01"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/25-1-kinship-care.pdf",
+      "what": "DCF Policy 25-1 Kinship Care",
+      "citation": "DCF Policy 25-1",
+      "effective_or_revision_date": "2026 revision"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/bpguides/24-1-pg-fostercare.pdf",
+      "what": "DCF Practice Guide for Policy 24-1 (foster care, adoption, guardianship) - fingerprint procedure, licensing record contents",
+      "citation": "DCF Practice Guide 24-1",
+      "effective_or_revision_date": "June 2017"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/chapters/2251-barriers-to-placement-new-8112021.pdf",
+      "what": "DCF Policy 22-5-1 Elimination of Barriers to Licensure, Placement (waiver requests for criminal/CPS history)",
+      "citation": "DCF Policy 22-5-1",
+      "effective_or_revision_date": "2021-08-11"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf-009-foster-care-licensing-waiver-rev-12-2021.pdf",
+      "what": "DCF-009 Foster Care Licensing Placement Waivers Request Form",
+      "citation": "DCF-009",
+      "effective_or_revision_date": "Rev. 12/2021"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf2109pdf.pdf",
+      "what": "DCF-2109 Authorization for Release of Information for Foster Care License (consent form)",
+      "citation": "DCF-2109",
+      "effective_or_revision_date": "Rev. 05/2017"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3033-authorization-for-fc-or-adoption-dcf-cps-bgc-rev-7-2022.pdf",
+      "what": "DCF-3033 Authorization for Foster Care or Adoption DCF CPS Background Check",
+      "citation": "DCF-3033",
+      "effective_or_revision_date": "Rev. 7/2022"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-2125-fillin-o.pdf",
+      "what": "DCF-2125 Authorization for Local Police Records Search",
+      "citation": "DCF-2125",
+      "effective_or_revision_date": "Rev. 6/17"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/forms/universal-background-check-instructions-corrected-92425.pdf",
+      "what": "DCF-004 Universal Background Check Request Form and instructions (internal request form)",
+      "citation": "DCF-004 instructions",
+      "effective_or_revision_date": "form Rev. 8/2025; instructions corrected 9/24/25"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/dataconnect/legislative-reports/2026/dcf-2025-foster-care-licensing-practice-report.pdf",
+      "what": "DCF 2025 Foster Care Licensing Practice Report to the legislature",
+      "citation": "C.G.S. 17a-114g report",
+      "effective_or_revision_date": "Oct 2024-Sept 2025"
+    },
+    {
+      "url": "https://portal.ct.gov/-/media/dcf/policy/bulletins/2026/policy-bulletin-2026-08.pdf",
+      "what": "DCF Policy Bulletin 2026-08 (Public Act 26-26 kinship provisions)",
+      "citation": "Policy Bulletin 2026-08",
+      "effective_or_revision_date": "2026-09-30"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "unknown",
+      "detail": "No written procedure for unreadable fingerprints was found in Policy 24-1-1, the 24-1 Practice Guide or C.G.S. 17a-114. Two hints exist: C.G.S. 29-17a allows 'any other method of positive identification required by the State Police Bureau of Identification', and the DCF-009 waiver form lists a 'Fingerprint Exception: Social Security Act §471(a)(20)(A)' that only the Commissioner can approve. Neither text says when a name-based check may be substituted or whether rejected submissions are needed first.",
+      "quote": "Fingerprint Exception: Social Security Act §471(a)(20)(A)",
+      "citation": "DCF-009 (Rev. 12/2021), type-of-waiver table; C.G.S. 29-17a(a)",
+      "source_url": "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf-009-foster-care-licensing-waiver-rev-12-2021.pdf",
+      "notes": "The name-based federal search in 17a-114(c)(1) is the emergency-placement pre-check that must be followed by fingerprints within 10 days; it is not an alternative for unreadable prints."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "Policy 24-1-1, Policy 24-1-2 (Foster Care Expenses), Policy 25-1 and the Practice Guide say nothing about a fingerprint fee for applicants or household members. Fingerprints are taken by DCF staff at DCF Area Offices. The general statute lets a state agency pass the FBI fee on to the person but does not require it.",
+      "quote": "",
+      "citation": "DCF Policy 24-1-1; DCF Practice Guide 24-1 p. 17; C.G.S. 29-17a(b)(2)",
+      "source_url": "https://portal.ct.gov/-/media/dcf/policy/bpguides/24-1-pg-fostercare.pdf",
+      "notes": "C.G.S. 29-17a(b)(2): 'the state agency may charge the person a fee equal to the amount paid by the state agency under this subdivision.' Practice Guide: 'All fingerprints will be submitted electronically via Live Scan from the DCF Area Office or a portable location site'. No DCF text found saying kin are or are not charged."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The current statute requires state and national criminal history checks of the applicant and anyone 18 or older in the household, and the 2026 policy refers to 'adult household members'. Older DCF documents still on the website (2017 Practice Guide, DCF-2109 consent form) say age 16 and over.",
+      "quote": "the commissioner shall require each applicant for licensure or approval pursuant to this section and any person eighteen years of age or older living in the household of such applicant to submit to state and national criminal history records checks prior to issuing a license or approval",
+      "citation": "C.G.S. 17a-114(b)(2)(A); also (c)(1)-(2) for unlicensed relative/fictive kin placements",
+      "source_url": "https://prdext2.cga.ct.gov/current/pub/chap_319a.htm",
+      "notes": "Conflict to flag: DCF-2109 (Rev. 05/2017) lists 'Local, State and FBI Criminal History Records (including fingerprints) - All persons in the household age 16 and over', and the 2017 Practice Guide says 'each applicant and household member aged 16 years and older submit their fingerprints'. The 2025 practice report also says 'household members over the age of 16'. Statute (as amended through P.A. 24-79) and Policy 24-1-1 (eff. 10/1/2026) say 18/adult; practice may lag."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_all_added_crimes_waivable_for_kin",
+      "added_disqualifiers": "Regulation requires denial of an initial license if any household member: was convicted of injury/risk of injury to a minor or similar; impairing the morals of a minor; a violent crime against a person (not limited to felonies); possession, use or sale of controlled substances within 5 years (not limited to felonies); illegal use of a firearm; has ever had an abuse/neglect allegation substantiated; or had a minor removed from their care for abuse or neglect.",
+      "waiver_for_kin": "Yes for the regulatory list: the Commissioner may waive 17a-145-152 on form DCF-009 (regulation 17a-145-159; statute 17a-114(c)(4) allows waivers for relative/fictive kin except safety-related standards; Policy 22-5-1 requires a waiver request within one business day when criminal history is a barrier). Policy 24-1-1 bars waiver of a statutory requirement or a safety-related regulation, so the federal list itself is not waivable.",
+      "detail": "Connecticut's bars sit in regulation, not statute, and are broader than the federal list (misdemeanors, firearms, any substantiation ever). DCF treats each as needing Commissioner-level approval rather than as an absolute bar.",
+      "quote": "The granting of a license or approval shall be denied if any member of the household of a foster family or prospective adoptive family: (1) Has been convicted of injury or risk of injury to minor or other similar offenses against a minor",
+      "citation": "R.C.S.A. 17a-145-152(a); R.C.S.A. 17a-145-159; DCF-009; DCF Policy 22-5-1",
+      "source_url": "https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_17aSubtitle_17a-145Section_17a-145-152/",
+      "notes": "DCF-009 lists 'Criminal History; Pending Criminal Actions; History of Child Abuse or Neglect: Regulations of CT State Agencies §17a-145-152' with approving authority 'Commissioner'. 2025 practice report: 'A Commissioner level approval is required if the candidate for licensure' has any of the listed histories. No DCF text read spells out which convictions can never be waived; that follows from the federal Title IV-E rule and the policy's 'no waiver ... of a statutory requirement'."
+    }
+  },
+  "recent_or_pending_changes": "Public Act 26-26 (effective 2026-10-01) requires primary consideration of relative/fictive kin placement and gives denied licence applicants an appeal to the Commissioner; Policies 24-1-1 and 25-1 were reissued effective 2026-10-01 (Policy Bulletin 2026-08). P.A. 24-79 amended 17a-114 and repealed 17a-115a (emergency placement checks) effective 2024-07-01; the statute now reads 18 and older while 2017-era DCF guide and forms still say 16.",
+  "confidence": "medium",
+  "open_questions": "Whether DCF in practice still fingerprints 16- and 17-year-old household members. What the 'Fingerprint Exception' waiver covers and its procedure. Whether any fee is ever passed to kin (no text found either way). Which IDs DCF Live Scan staff accept (no list published)."
+}

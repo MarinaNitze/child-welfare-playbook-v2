@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "Florida",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0039/Sections/0039.0138.html",
+      "what": "Florida Statutes: criminal history and other records checks; limit on placement of a child (relative and nonrelative placements)",
+      "citation": "s. 39.0138, F.S. (2026)",
+      "effective_or_revision_date": "2026 Florida Statutes; last amended ch. 2026-18 and ch. 2026-20"
+    },
+    {
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0409/Sections/0409.175.html",
+      "what": "Florida Statutes: licensure of family foster homes (definition of screening, fingerprint exemption for severe disability)",
+      "citation": "s. 409.175, F.S. (2026)",
+      "effective_or_revision_date": "2026 Florida Statutes"
+    },
+    {
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0435/Sections/0435.04.html",
+      "what": "Florida Statutes ch. 435: Level 2 screening standards, exemptions from disqualification, payment, Clearinghouse registration",
+      "citation": "ss. 435.04, 435.07, 435.08, 435.12, F.S. (2026)",
+      "effective_or_revision_date": "2026 Florida Statutes"
+    },
+    {
+      "url": "https://flrules.org/gateway/ruleNo.asp?id=65C-28.011",
+      "what": "DCF rule: criminal, delinquency and abuse/neglect history checks for placement with a relative or non-relative",
+      "citation": "Rule 65C-28.011, F.A.C.",
+      "effective_or_revision_date": "amended 9-3-25"
+    },
+    {
+      "url": "https://flrules.org/gateway/ruleno.asp?id=65C-28.020",
+      "what": "DCF rule: fingerprint exemptions for household members",
+      "citation": "Rule 65C-28.020, F.A.C.",
+      "effective_or_revision_date": "new 4-7-19"
+    },
+    {
+      "url": "https://flrules.org/gateway/RuleNo.asp?ID=65C-45.001",
+      "what": "DCF rule: background screening requirements for all levels of foster home licensure (Level I is the child-specific licence for relatives/kin)",
+      "citation": "Rule 65C-45.001, F.A.C.",
+      "effective_or_revision_date": "amended 11-25-20"
+    },
+    {
+      "url": "https://flrules.org/gateway/RuleNo.asp?ID=65C-45.005",
+      "what": "DCF rule: Level I waivable (non-safety) requirements",
+      "citation": "Rule 65C-45.005, F.A.C.",
+      "effective_or_revision_date": "amended 12-28-21"
+    },
+    {
+      "url": "https://www.flrules.org/Gateway/reference.asp?No=Ref-11814",
+      "what": "Form CF-FSP 5090 Release of Information (incorporated in 65C-45.001)",
+      "citation": "CF-FSP 5090, Apr 2020",
+      "effective_or_revision_date": "April 2020"
+    },
+    {
+      "url": "https://www.flrules.org/Gateway/reference.asp?No=Ref-12404",
+      "what": "Form CF 1649 Affidavit of Good Moral Character (incorporated in 65C-45.001)",
+      "citation": "CF 1649, Nov 2020",
+      "effective_or_revision_date": "11/2020"
+    },
+    {
+      "url": "https://myflfamilies.com/services/background-screening/frequently-asked-questions-general-topics",
+      "what": "DCF Background Screening FAQ - general topics (fees, live scan providers) and Clearinghouse FAQ",
+      "citation": "DCF background screening FAQs",
+      "effective_or_revision_date": "undated; read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Statute and rule give a written exemption from fingerprinting, replaced by a name-based Level 1 screening, for a household member (not the caregiver) whose physical, developmental or cognitive disability prevents safely submitting fingerprints. It needs documentation from a licensed health professional and approval by the DCF regional managing director; no failed attempts are required. No current DCF text was found for a person whose prints are simply unreadable (rejected by FDLE/FBI).",
+      "quote": "If a fingerprint exemption is granted, a level 1 screening pursuant to s. 435.03 shall be completed on the person who is granted the exemption.",
+      "citation": "s. 39.0138(2), F.S.; Rule 65C-28.020, F.A.C.; s. 409.175(6)(a), F.S.; Rule 65C-45.001(9), F.A.C.",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0039/Sections/0039.0138.html",
+      "notes": "Rule 65C-28.020(1) limits the exemption to 'Household members, excluding current and potential caregivers, 18 years of age and older'. Form: 'Fingerprint Exemption Request', CF-FSP 5436, Feb 2019. A search result quoted a DCF placement-screening memo saying a name search is initiated after a second fingerprint rejection, but the document link was dead (404) and the text could not be verified."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "general_fee_schedule_no_kin_exemption",
+      "amount": "FDLE $8.00 + FBI $13.50 + 5-year FDLE retention $24.00 (Clearinghouse screenings; live scan provider charges vary)",
+      "detail": "Neither s. 39.0138, Rule 65C-28.011 nor Rule 65C-45.001 says who pays for fingerprinting a relative/kin caregiver or household members. The general screening statute makes 'the employer or the employee' responsible, and DCF's FAQ lists the standard fees. No written exemption or reimbursement for kin was found. In practice the department or lead agency may submit and pay, but that is not written in the texts read.",
+      "quote": "The employer or the employee is responsible for paying the costs of screening.",
+      "citation": "s. 435.08, F.S.; DCF Background Screening FAQ (general topics)",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0435/Sections/0435.08.html",
+      "notes": "A superseded licensing rule (former 65C-13.022(9), seen only in an old rule notice) said 'The cost of all background screening activities shall be borne by the supervising or lead agency'; the current Rule 65C-45.001 has no such sentence. Whether s. 435.08 governs unlicensed relative placement checks under s. 39.0138 is not stated."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprints are required of the caregiver and household members (and, for emergency placements, visitors) age 18 and older. Household members 12 to 17 get name-based and records checks only.",
+      "quote": "Household members who are between the ages of 12 and 18 years are not required to be fingerprinted but must be screened for delinquency records.",
+      "citation": "s. 409.175(2), F.S. (definition of screening for family foster homes); Rule 65C-28.011(1)(f); Rule 65C-45.001(1), (6)",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0409/Sections/0409.175.html",
+      "notes": "Name-based checks of minors: Rule 65C-28.011 requires, for household members age 12 or older, abuse/neglect records, local criminal records, an FCIC state name check and clerk-of-court search, and a DJJ delinquency check for ages 12-26. s. 39.0138(1) requires records checks on household members 12 and older."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Placement (s. 39.0138): the federal categories plus felony 'resisting arrest with violence' within 5 years; by rule, being the 'caregiver responsible' in a report verified for sexual abuse is an automatic disqualifier. Licensure, including Level I kin licences (Rule 65C-45.001, s. 409.175, s. 435.04): the much longer Level 2 list in s. 435.04 (many felonies with no time limit and some misdemeanors, e.g. assault or battery on a minor, domestic violence offences), plus the s. 39.0138 crimes and a verified sexual-abuse report as automatic disqualifiers.",
+      "waiver_for_kin": "Partly. Offences on the s. 435.04 list can be exempted by the agency head under s. 435.07 (felonies after 2 years from completion of sentence; misdemeanors after completion), but not for sexual predators, career offenders or registered sexual offenders. The rule calls s. 39.0138 offences and verified sexual abuse 'automatic' disqualifiers for licensure with no exemption route stated. For placement (not licensure), a court may review DCF's denial and the relative may show rehabilitation (s. 39.0138(8)). Level I waivers cover only non-safety items (Rule 65C-45.005).",
+      "detail": "Unlicensed relative/nonrelative placement uses a short list close to the federal one; licensing as a Level I foster home pulls in the general Level 2 employment-screening list.",
+      "quote": "Crimes identified as disqualifying offenses under Section 39.0138, F.S., are automatic disqualification for licensure.",
+      "citation": "Rule 65C-45.001(7), (2)(e)2., F.A.C.; s. 39.0138(3), (4), (8), F.S.; ss. 435.04, 435.07, F.S.; Rule 65C-28.011(1)(a), (7)",
+      "source_url": "https://flrules.org/gateway/RuleNo.asp?ID=65C-45.001",
+      "notes": "s. 39.0138(8)(b): a person denied placement 'has the burden of setting forth sufficient evidence of rehabilitation to show that the person will not present a danger to the child'. Rule 65C-28.011 still cites 's. 39.0138(2)-(3)' for the disqualifying offences, which are now subsections (3)-(4)."
+    }
+  },
+  "recent_or_pending_changes": "s. 39.0138 was amended twice in 2026 (ch. 2026-18, ch. 2026-20); the current text adds 'resisting arrest with violence', a 14-business-day deadline for DCF to finish the records check, and the emergency-placement name check with fingerprints due within 7/15 days. Rule 65C-28.011 was amended effective 9-3-25. Rule 65C-45.001 (2020) has not been updated to match renumbered statute subsections.",
+  "confidence": "medium",
+  "open_questions": "Accepted ID documents at live scan (vendor-specific; FDLE pages blocked). Current DCF procedure after two rejected fingerprint submissions. Who actually pays for kin fingerprints (department, lead agency or caregiver). Whether a consent form exists for unlicensed relative placement fingerprinting."
+}

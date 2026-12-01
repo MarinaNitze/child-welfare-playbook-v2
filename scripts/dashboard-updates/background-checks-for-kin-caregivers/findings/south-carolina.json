@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "South Carolina",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "what": "S.C. Children's Code, Title 63 Chapter 7 (official Legislature text): Kinship Foster Care Program, fingerprint-based background check, payment of FBI costs, placement restrictions",
+      "citation": "S.C. Code Ann. §§ 63-7-2320, 63-7-2330, 63-7-2340, 63-7-2345, 63-7-2350, 63-7-735",
+      "effective_or_revision_date": "§ 63-7-2320 and § 63-7-2350 last amended by 2026 Act No. 99 (S.415), eff. February 27, 2026; §§ 63-7-2340 and 63-7-2345 by 2024 Act No. 195, eff. May 21, 2024"
+    },
+    {
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "what": "S.C. Code of Regulations Chapter 114 (official): R. 114-550 foster home licensure and new R. 114-551 Kinship Foster Family Home and Kinship Adoptive Home Standards",
+      "citation": "S.C. Code Regs. 114-551(F), (G), (H); 114-550",
+      "effective_or_revision_date": "R. 114-551 added by SCSR 49-5 Doc. No. 5296, eff. May 23, 2025"
+    },
+    {
+      "url": "https://dss.sc.gov/media/cd1bucqh/policy-1652-sled-and-fbi-fingerprint-based-background-checks.pdf",
+      "what": "SCDSS Child Welfare Services Policy 1652, SLED and FBI Fingerprint-Based Background Checks (registration, ID check, SSN, rejected prints, name-based search)",
+      "citation": "SCDSS CWS Policy 1652, sections A, B, C",
+      "effective_or_revision_date": "Effective July 17, 2025"
+    },
+    {
+      "url": "https://dss.sc.gov/media/whjj2nll/740-intake-background-checks.pdf",
+      "what": "SCDSS Human Services Policy 740, Intake & Background Checks (foster family licensing)",
+      "citation": "SCDSS Policy 740",
+      "effective_or_revision_date": "Effective 07/21/2016"
+    },
+    {
+      "url": "https://dss.sc.gov/media/lijk4uop/7411-licensure-of-kinship-foster-families.pdf",
+      "what": "SCDSS Policy 741.1, Licensure of Kinship Foster Families",
+      "citation": "SCDSS Policy 741.1",
+      "effective_or_revision_date": "Effective 07/21/2016"
+    },
+    {
+      "url": "https://dss.sc.gov/media/22qeszro/51025-resource_kinship-care-protocol-for-licensing-kin-and-fictive-kin-final.pdf",
+      "what": "SCDSS Resource 510.2.5, Kinship Care Protocol for Licensing Kin and Fictive Kin",
+      "citation": "Resource 510.2.5",
+      "effective_or_revision_date": "undated (pandemic-era language)"
+    },
+    {
+      "url": "https://dss.sc.gov/media/u51bo5ft/51025_placement-with-kinship-caregivers-policy.pdf",
+      "what": "SCDSS Policy 510.2.5, Placement with Kinship Caregivers",
+      "citation": "Policy 510.2.5",
+      "effective_or_revision_date": "October 22, 2021"
+    },
+    {
+      "url": "https://dss.sc.gov/media/ms0jowqx/7503-license-waivers.pdf",
+      "what": "SCDSS Policy 750.3, License Waivers",
+      "citation": "Policy 750.3",
+      "effective_or_revision_date": "07-21-2016"
+    },
+    {
+      "url": "https://sc.state.identogo.com/",
+      "what": "IdentoGO (IDEMIA) South Carolina enrollment landing page; requires an agency service code, no ID list or fee shown without starting an enrollment (not started)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dss.sc.gov/media/xjbf1fb4/kc_booklet_031120.pdf",
+      "what": "SCDSS Kinship Care booklet",
+      "citation": "",
+      "effective_or_revision_date": "March 2020"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "Written policy: after a first rejection the applicant is re-fingerprinted; if prints are rejected twice a name-based search is run. One exception allows a name-based search with no failed attempts: an applicant who is an amputee or whose hands/fingers are so deformed they cannot be printed, as determined by a DSS Office of Inspector General investigator (who will also roll prints at home for bedridden applicants).",
+      "quote": "Per FBI policy, if fingerprints are rejected twice, the name-based search is performed simultaneously with the second fingerprinting.",
+      "citation": "SCDSS CWS Policy 1652, C.3; also B.2.d.i",
+      "source_url": "https://dss.sc.gov/media/cd1bucqh/policy-1652-sled-and-fbi-fingerprint-based-background-checks.pdf",
+      "notes": "Exception text: 'If the OIG Background Investigator determines the applicant is an amputee or their hands/fingers are severely deformed making them incapable of being printed, the OIG must request a name-based search from the FBI and SLED.'"
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "not published for the DSS foster/kinship service",
+      "detail": "The statute authorizes (does not require) DSS to pay FBI fingerprint costs for foster care families, and separately says costs for 'persons in a prospective placement household aged eighteen years and older' must be paid by 'the individual or entity requesting the background checks'. DSS Policy 1652 says the enrollment officer will 'collect/verify payment' without saying whose payment. Neither the kinship regulation (R. 114-551) nor DSS policies 740, 741.1 or 510.2.5 say that kin caregivers or their household members pay nothing, pay, or are reimbursed.",
+      "quote": "",
+      "citation": "S.C. Code Ann. § 63-7-2345(A)-(B); SCDSS CWS Policy 1652 B.1.d",
+      "source_url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "notes": "Statute text for reference: '(A) ... the department is authorized to pay from funds appropriated for foster care the costs of Federal Bureau of Investigation fingerprint-based background checks for foster care families recruited and selected as potential adoption and foster care providers for children in the custody of the department.' In practice DSS may issue a payment/authorization code so applicants do not pay, but no official text read says so."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint checks (SLED and FBI) apply to the applicant and household residents 18 or older. Children 12 and older in the home get sex offender registry checks only (name-based).",
+      "quote": "Residents of the household who are eighteen years of age or older must undergo the state and federal fingerprint review procedures as provided for in Section 63-7-2340.",
+      "citation": "S.C. Code Ann. § 63-7-2320(D)(3)(a); § 63-7-2340(A); R. 114-551(C)(5), (G)(1)",
+      "source_url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "notes": "§ 63-7-2350(C) and R. 114-551(G)(1)(d): National and State Sex Offender Registry checks cover 'children 12 and older who regularly live, share common areas, and sleep in the home' - registry check, not fingerprints."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Any conviction or guilty/nolo plea (felony or misdemeanor, no time limit) for: an 'Offense Against the Person' (Title 16, Ch. 3); an 'Offense Against Morality or Decency' (Title 16, Ch. 15); contributing to the delinquency of a minor; criminal domestic violence (including the misdemeanor-level offense in § 16-25-20); a felony drug-related offense at any time (federal law: 5 years); unlawful conduct toward a child; cruelty to children; child endangerment (DUI with a child, § 56-5-2947). Also an absolute bar for any 'substantiated history of child abuse or neglect' and, under the kinship regulation, for any kin or adult household member whose name appears on a sex offender registry.",
+      "waiver_for_kin": "Partly. Since 2026 Act No. 99 (eff. Feb. 27, 2026; mirrored in R. 114-551(G)(1)(e), eff. May 23, 2025) DSS may, in its discretion and in the child's best interest, place with a kin or fictive kin caregiver convicted of a listed offense if more than 5 years have passed and the offense was not a violent crime (§ 16-1-60) or a felony involving violence, including child abuse/neglect, domestic violence or any crime against a child. Listed offenses within the last 5 years, violent offenses, and a substantiated abuse/neglect history are not waivable; a pardon removes the bar. The kin exception is written for the 'kin or fictive kin caregiver'; it does not expressly cover other adult household members.",
+      "detail": "The statutory bar applies to the caregiver and anyone 18 or older living in the home. The kinship statute says safety elements such as background checks cannot be waived and that DSS may not license or place with kin if placement would violate § 63-7-2350.",
+      "quote": "a child may be placed in the home of a kin or fictive kin caregiver who has been convicted of or has plead guilty or nolo contendere to a criminal offense enumerated in subsection (A) if more than five years have elapsed since the conviction, guilty plea, or nolo contendere plea and that criminal offense was not a violent crime as defined in Section 16-1-60 or a felony involving violence",
+      "citation": "S.C. Code Ann. § 63-7-2350(A), (D), (F); § 63-7-2320(D)(4); S.C. Code Regs. 114-551(G)",
+      "source_url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "notes": "§ 63-7-2350(A)(1): 'has a substantiated history of child abuse or neglect' is a bar with no waiver language. Emergency/provisional kinship placement (R. 114-551(F)) runs on a signed attestation plus name-based registry and local law-enforcement record checks, with fingerprints to follow."
+    }
+  },
+  "recent_or_pending_changes": "2026 Act No. 99 (S.415), eff. February 27, 2026, rewrote § 63-7-2320(D) and (F) (kin may be licensed under different standards; non-safety waivers; unlicensed kin placement allowed in the child's best interests with same status and payments during licensure) and added § 63-7-2350(F), the 5-year kin exception to the criminal bars. New kinship-specific regulation R. 114-551 took effect May 23, 2025 (provisional license on attestation, no renewal, flexible identity verification). DSS Policy 1652 on fingerprinting took effect July 17, 2025. 2024 Act No. 195 extended fingerprinting to prospective legal guardians and added § 63-7-2345(B) on who pays. Older DSS licensing policies 740 and 741.1 (2016) have not been updated to match.",
+  "confidence": "medium",
+  "open_questions": "1) Who actually pays the IdentoGO fee for kin caregivers and adult household members, and the amount - no official text says. 2) Whether a consular ID is accepted as an 'international picture ID' and whether a foreign passport alone (with one other picture ID) suffices in practice. 3) What happens to a kin caregiver or household member with no SSN, given Policy 1652 A.4. 4) DSS Forms 1081, 1083 and 3072 were not located online. 5) Whether the 5-year kin exception in § 63-7-2350(F) is applied to adult household members."
+}

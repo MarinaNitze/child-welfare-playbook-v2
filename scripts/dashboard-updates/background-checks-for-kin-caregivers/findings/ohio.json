@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Ohio",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+      "what": "Rule on PCSA/PCPA approval of placements with relative and nonrelative (kinship) substitute caregivers who are not certified foster homes",
+      "citation": "Ohio Adm.Code 5180:2-42-18 (formerly 5101:2-42-18)",
+      "effective_or_revision_date": "Effective July 1, 2021; five-year review date 12/28/2026"
+    },
+    {
+      "url": "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5101/2/42/5101$2-42-18_PH_FF_A_APP1_20210614_1207.pdf",
+      "what": "Appendix A to the kinship approval rule: disqualifying offenses and rehabilitation status",
+      "citation": "Ohio Adm.Code 5180:2-42-18, Appendix A",
+      "effective_or_revision_date": "Final 06/14/2021"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-5-09.1",
+      "what": "Rule on background checks for foster caregivers (expressly including kinship specific certification) and agency staff",
+      "citation": "Ohio Adm.Code 5180:2-5-09.1",
+      "effective_or_revision_date": "Effective October 15, 2026"
+    },
+    {
+      "url": "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5180/2/5/5180$2-5-09$1_PH_FF_N_APP1_20261005_1529.pdf",
+      "what": "Appendix A to 5180:2-5-09.1: disqualifying offenses for foster caregivers and household members",
+      "citation": "Ohio Adm.Code 5180:2-5-09.1, Appendix A",
+      "effective_or_revision_date": "Enacted 10/05/2026"
+    },
+    {
+      "url": "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5180/2/5/5180$2-5-09$1_PH_FF_N_APP3_20261005_1529.pdf",
+      "what": "Appendix C to 5180:2-5-09.1: rehabilitation criteria for foster and adoptive applicants and household members",
+      "citation": "Ohio Adm.Code 5180:2-5-09.1, Appendix C",
+      "effective_or_revision_date": "Enacted 10/05/2026"
+    },
+    {
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-2151.86",
+      "what": "Statute on criminal records checks for foster caregivers, adoptive parents and out-of-home care staff",
+      "citation": "Ohio Rev. Code 2151.86",
+      "effective_or_revision_date": "Effective January 1, 2025"
+    },
+    {
+      "url": "https://www.ohioattorneygeneral.gov/Business/Services-for-Business/WebCheck",
+      "what": "Ohio Attorney General / BCI background check (WebCheck) page",
+      "citation": "Ohio Attorney General WebCheck page",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/BCI-Civilian-Background-Check-Procedures-PDF.aspx",
+      "what": "BCI Civilian Background Check Procedures (fee, card completion, ID validation)",
+      "citation": "BCI Civilian Background Check Procedures",
+      "effective_or_revision_date": "Revised 2/13/25"
+    },
+    {
+      "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/FBI-Background-Check-Procedures-PDF.aspx",
+      "what": "FBI Background Check Procedures with E-Payment (fee, card completion)",
+      "citation": "BCI FBI Background Check Procedures",
+      "effective_or_revision_date": "Revised 12/11/24"
+    },
+    {
+      "url": "https://www.ohioattorneygeneral.gov/Files/Forms/Forms-for-BCI-Criminal-Records-and-Background-Chec/Background-Check-Forms/2011-2-22_FBINameSearch_BCI-pdf.aspx",
+      "what": "BCI form: Request for FBI Name Search (and companion Request for BCI Name Search)",
+      "citation": "BCI Request for FBI Name Search; Request for BCI Name Search",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.ohioattorneygeneral.gov/FAQ/Background-Check-FAQs.aspx",
+      "what": "Ohio Attorney General Background Check FAQs",
+      "citation": "AG Background Check FAQs",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "BCI publishes 'Request for BCI Name Search' and 'Request for FBI Name Search' forms. Both ask for the transaction numbers of the rejected fingerprint submissions, and the FBI form says the FBI will only run a name search if at least one rejection was processed in the last 90 days. The forms do not state how many rejections are needed. The child welfare rules (5180:2-42-18 and 5180:2-5-09.1) say nothing about a person whose prints cannot be read.",
+      "quote": "ADDRESS TO SEND NAME SEARCH TO: (Address must match rejected submissions) *Please note the FBI will only process a name search request if at least one of the rejects processed within the last 90 days.",
+      "citation": "BCI form 'Request for FBI Name Search'",
+      "source_url": "https://www.ohioattorneygeneral.gov/Files/Forms/Forms-for-BCI-Criminal-Records-and-Background-Chec/Background-Check-Forms/2011-2-22_FBINameSearch_BCI-pdf.aspx",
+      "notes": "Governing document: BCI name search request forms and the AG FAQ. FAQ on rejection letters: 'You will need to submit a new set of fingerprints for the rejected background check.' The WebCheck page also lists a 'Request for Exemption from Electronic Fingerprint Submission Requirement' form, which is about submitting ink cards instead of electronic prints, not about skipping prints."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "general_fee_schedule_no_kin_exemption",
+      "amount": "BCI check $22.00 and FBI check $27.00 (BCI fees; WebCheck locations may add their own service charge)",
+      "detail": "For certified foster homes, including kinship specific certification, the agency pays BCI and may pass the cost on to the person checked, up to what the agency paid; no exemption for kin is written. For approved (non-certified) kinship placements, rule 5180:2-42-18 tells the agency to submit the fingerprints and is silent on who pays.",
+      "quote": "The agency may charge a person subject to a criminal records check, a fee for the costs incurred in obtaining a criminal records check. Pursuant to division (D) of section 2151.86 of the Revised Code, a fee charged by the agency is not to exceed the fee paid by the agency to BCI.",
+      "citation": "Ohio Adm.Code 5180:2-5-09.1(K)(3); Ohio Rev. Code 2151.86(D)",
+      "source_url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-5-09.1",
+      "notes": "Governing documents: R.C. 2151.86(D), Adm.Code 5180:2-5-09.1(K), Adm.Code 5180:2-42-18(B)(10) and the BCI fee statements ('The fee for a BCI check is $22.00'; 'The fee for the FBI check is $27.00'). If a fee is charged the agency must tell the applicant the amount at initial application and that the person will not be considered unless it is paid. Whether a given county agency absorbs the fee for kin is a local decision not covered by state text. No state kinship manual statement on fingerprint cost was found."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprints are submitted for the prospective kinship caregiver and all adults residing in the home. For certified homes, a minor household member is checked within thirty days of turning eighteen. Household members aged 12 to 17 are covered only by a written notification from the caregiver about certain convictions or delinquency adjudications.",
+      "quote": "Submit fingerprints for the prospective relative or nonrelative caregiver and all adults residing within the home according to the requirements of the bureau of criminal investigation (BCI).",
+      "citation": "Ohio Adm.Code 5180:2-42-18(B)(10); 5180:2-5-09.1(D)(6), (G)(5); Ohio Rev. Code 2151.86(A)(3)",
+      "source_url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+      "notes": "Governing documents: Adm.Code 5180:2-42-18(B)(10) and (B)(12); 5180:2-5-09.1(D)(6): 'All household members eighteen years of age or older in a foster care applicant or caregiver's home.' The age 12-17 written notification under 5180:2-42-18(B)(12) is not a fingerprint check."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Certified foster homes, including kinship specific certification (5180:2-5-09.1 and Appendix A, effective Oct. 15, 2026): 'non-rehabilitative' offenses that can never be approved include, beyond the federal categories, a set of abortion-related offenses marked non-rehabilitative for misdemeanors as well as felonies, plus strangulation, female genital mutilation, grooming and others; any other offense listed in R.C. 109.572(A)(4) bars certification unless every Appendix C rehabilitation condition is met, and the first condition is that the victim was not under 18; being registered or obligated to register as a sex offender is a separate bar. Approved, non-certified kinship placements (5180:2-42-18 and its Appendix A): felony homicide, sex, child endangering, domestic violence and trafficking offenses are 'non-rehabilitation' at any time, and felony assault and drug offenses (including drug possession) within five years; a much longer list (menacing, arson, burglary, robbery, weapons offenses, repeat OVI and more, misdemeanors included) blocks approval unless the agency finds and documents that the person will not jeopardize the children.",
+      "waiver_for_kin": "No kin-specific waiver of the non-rehabilitative offenses is written. For approved kinship placements the agency itself can approve despite any rehabilitative-status offense by documenting the factors in 5180:2-42-18(F). For kinship specific certification the same Appendix A and Appendix C apply as for other foster applicants.",
+      "detail": "Two tracks. A kin caregiver approved under 5180:2-42-18 faces a list that roughly tracks the federal permanent and five-year bars as absolute, with everything else on the appendix left to documented agency judgment. A kin caregiver seeking foster certification faces the full foster list, where some additions are absolute.",
+      "quote": "The PCSA or PCPA shall not approve the placement if the relative or nonrelative or other adults residing within the home have been convicted of or pleaded guilty to any offense listed in appendix A to this rule unless the agency finds and documents that person's residency in the relative or nonrelative caregiver's household will not jeopardize in any way the health, safety or welfare of the children the agency serves.",
+      "citation": "Ohio Adm.Code 5180:2-42-18(F)-(G) and Appendix A; Ohio Adm.Code 5180:2-5-09.1(M), (P) and Appendices A and C; Ohio Rev. Code 2151.86(C)(1)",
+      "source_url": "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+      "notes": "Governing documents as cited. Kinship Appendix A heading: 'Non-rehabilitative felony offenses. Misdemeanor offenses must be evaluated using the rehabilitative criteria in paragraph (G) of rule 5101:2-42-18 of the Administrative Code but are not automatically disqualifying.' Foster rule (M)(2): 'Being registered or obligated to be registered on the national or state sex offender registry or repository.' Foster Appendix C: the individual 'can not be approved or certified unless the recommending agency finds and documents that the person has met all of the following conditions: (1) The victim of the offense was not a person under the age of eighteen.' The kinship appendix still carries the old rule number 5101:2-42-18. I did not read Appendix B or D of 5180:2-5-09.1."
+    }
+  },
+  "recent_or_pending_changes": "Rule 5180:2-5-09.1 was replaced effective October 15, 2026 (appendices enacted 10/05/2026); it now lists 'kinship specific certification' among those needing background checks, and earlier versions took effect 12/1/2024 and 12/15/2025. Child welfare rules were renumbered from 5101:2 to 5180:2 on January 2, 2025. The kinship approval rule 5180:2-42-18 dates from July 1, 2021 and has a five-year review date of 12/28/2026, so an amended version may be filed soon.",
+  "confidence": "medium",
+  "open_questions": "Is there any statewide ID list for WebCheck, and do WebCheck locations accept a foreign passport or consular ID? How many rejected submissions does BCI require before a name search? Do PCSAs pay the BCI/FBI fee for approved kin as a matter of state guidance? What do Appendix B of 5180:2-5-09.1 and the separate kinship certification rules add?"
+}

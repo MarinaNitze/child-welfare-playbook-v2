@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Illinois",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "what": "DCFS Rule 415 Relative Home Certification (KIND Act implementing rule): definitions, background checks, fingerprint timing, disqualifying felonies, required elements of the application and authorization forms",
+      "citation": "89 Ill. Adm. Code 415 (415.30, 415.40, 415.50, 415.150, 415.160)",
+      "effective_or_revision_date": "Adopted at 49 Ill. Reg. 9346, effective 2025-07-07; DCFS print July 21, 2025 (PT 2025.09)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-415.pdf",
+      "what": "DCFS Procedures 415 Relative Caregiver Placement and Certification, with Appendix A (felony convictions prohibiting initial placement or certification)",
+      "citation": "DCFS Procedures 415",
+      "effective_or_revision_date": "2025-12-04 (PT 2025.12)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-400/cfs-450-1-authorization-for-background-check-for-relative-home-certification.pdf",
+      "what": "Authorization for Background Check for Certified Relative Homes",
+      "citation": "CFS 450-1 (Rev 3/2026)",
+      "effective_or_revision_date": "2026-03"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-400/cfs-450-relative-caregiver-application-form-for-certification.pdf",
+      "what": "Relative Caregiver Application Form for Certification",
+      "citation": "CFS 450",
+      "effective_or_revision_date": "not noted"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-385.pdf",
+      "what": "DCFS Rule 385 Background Checks (licensed foster homes and relative placements; foreign nationals; authorization contents; Appendix A reproducing Child Care Act 4.2 bars and foster home waiver conditions)",
+      "citation": "89 Ill. Adm. Code 385 (385.20, 385.30, 385.40, 385.60, Appendix A)",
+      "effective_or_revision_date": "amended effective 2021-09-28; DCFS print October 29, 2021 (PT 2021.08)"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-301.pdf",
+      "what": "DCFS Rule and Procedures 301 Placement and Visitation Services (301.80 relative home placement; Appendix A criminal convictions preventing placement with relatives and waiver)",
+      "citation": "89 Ill. Adm. Code 301.80 and Appendix A",
+      "effective_or_revision_date": "DCFS print September 24, 2026 (PT 2026.13); Appendix A last amended 1996-07-01"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-402.pdf",
+      "what": "DCFS Rule 402 Licensing Standards for Foster Family Homes (skimmed for fees and conviction provisions)",
+      "citation": "89 Ill. Adm. Code 402",
+      "effective_or_revision_date": "not noted"
+    },
+    {
+      "url": "https://dcfs.illinois.gov/for-providers/background-checks/background-checks-for-foster-parents-and-relative-caregivers.html",
+      "what": "DCFS web page on background checks for foster parents and relative caregivers (no vendor, fee or ID detail)",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Rule 415 and Procedures 415 use a name-based check (LEADS, State Central Register, sex offender registry) only as the gateway to emergency placement; every adult must then be fingerprinted within 14 days, extendable to 30 days for access problems (distance, vendor hours, medical emergencies, transportation). Neither Rule 415, Procedures 415 nor Rule 385 says what happens when a person's fingerprints cannot be read or taken, and none provides a name-based substitute for the fingerprint check. Rule 415 does require DCFS to help, including with mobile fingerprinting devices in the home.",
+      "quote": "Each adult shall be fingerprinted within 14 days after placement. The Department shall provide reasonable assistance to support the applicant to comply with the fingerprint requirement. The Department may make exceptions to extend the timeline up to 30 days on a case-by-case basis.",
+      "citation": "89 Ill. Adm. Code 415.40(d)(1)(B)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Procedures 385 (if any are published) were not found at the expected address, and the Child Care Act text on ilga.gov could not be fetched (connection failed), so a statutory or procedural fallback may exist that I did not see."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "Rule 415, Procedures 415, the CFS 450 and 450-1 forms and Rule 385 say nothing about a fingerprinting fee or who pays it. Rule 415 obliges the Department to assist with fingerprinting (mobile devices in the home, transportation, childcare, evening and weekend appointments), and Rule 402 says there is no fee for a foster home license or permit, but no text read states that fingerprinting is free to relatives.",
+      "quote": "",
+      "citation": "89 Ill. Adm. Code 415.40 and 415.50; DCFS Procedures 415; 89 Ill. Adm. Code 385",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "No official text found stating who pays; the vendor's DCFS page and fee schedule were not located. 225 ILCS 10/3.4 itself could not be read on ilga.gov (site unreachable from here); the portions quoted inside Rule 415 do not mention fees."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprints are required of the relative caregiver and every other adult living in the home age 18 or older (anyone living or sleeping there for more than two consecutive weeks). Rule 385 likewise defines the fingerprint check as for persons age 18 and over.",
+      "quote": "Criminal background records, including fingerprinting for any person 18 and older",
+      "citation": "89 Ill. Adm. Code 415.150 (application text); 415.160; Procedures 415; 89 Ill. Adm. Code 385.20",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Name-based checks reach minors: Procedures 415 run a name-based LEADS criminal check, State Central Register (child abuse/neglect) check and sex offender registry check on all household members 13 years old or older, including youth in care in the home, and the worker collects their Social Security numbers. CFS 450-1 has a 'Youth in Care' box and a parent/guardian signature line. Rule 385.40 bars persons 13 and over who were tried as adults and convicted of listed crimes."
+    },
+    "automatic_disqualifiers": {
+      "status": "federal_list_only",
+      "added_disqualifiers": "For the certified relative caregiver pathway (KIND Act, Rule 415) the automatic bar is the federal list, applied to the prospective certified relative caregiver: felony conviction for child abuse or neglect, spousal abuse, a crime against children (including child pornography), or a crime of violence (Procedures add human trafficking and sex trafficking by name), and a felony for physical assault, battery or a drug-related offense within the past 5 years. Procedures 415 Appendix A lists the specific Illinois offenses, and count the 5 years from the date the crime was committed. Any other conviction of the caregiver, and any felony of another adult in the home, is evaluated case by case (CFS 450-2), as are indicated abuse/neglect reports.",
+      "waiver_for_kin": "Even where the listed felony bars certification, the placing worker and supervisor may ask the DCFS Director in writing to waive the denial of placement clearance so the child can still be placed with the relative; Rule 415 cross-refers to Part 301 for that waiver. The texts do not say a waiver makes the home certifiable.",
+      "detail": "Governing texts: 89 Ill. Adm. Code 415.40(d)(1)(D)-(G); Procedures 415 (Reviewing Background Results, Waiver of Denial of Placement Clearance, Prohibitions to Certification, Appendix A). A kin caregiver who instead seeks a full foster family home license falls under Child Care Act section 4.2 as reproduced in Rule 385 Appendix A, which is much longer: lifetime non-waivable bars plus 'Additional Foster Home Restrictions' waivable only if the offense is more than 10 years old and was previously disclosed and assessed.",
+      "quote": "Final approval for placement shall not be granted if the record check of the prospective certified relative caregiver's background reveals a felony conviction for child abuse or neglect, for spousal abuse, for a crime against children (including child pornography), or for a crime involving violence, including rape, sexual assault, or homicide, but not including other physical assault or battery, or if there is a felony conviction for physical assault, battery, or a drug-related offense committed within the past 5 years.",
+      "citation": "89 Ill. Adm. Code 415.40(d)(1)(G) [quoting 20 ILCS 505/5(v-4)]",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Rule 415 continues: 'A waiver request for placement may be granted by the Department in accordance with 89 Ill. Adm. Code 301 (Placement and Visitation Services) based on a comprehensive evaluation of the caregiver and household members and conditions relating to the safety of the placement.' Part 301 Appendix A (1996) still carries an older, longer list of convictions preventing relative placement (asterisked offenses need the Director's personal waiver; others can be waived by designated staff) and has not been conformed to Rule 415. Rule 415 limits evaluation to information that 'bears a reasonable and rational relation to the caregiving capacity'. Expunged records and arrests without conviction are not to be used."
+    }
+  },
+  "recent_or_pending_changes": "The KIND Act (P.A. 103-1061) created certified relative caregiver homes; most provisions took effect July 1, 2025. DCFS Rule 415 was adopted effective July 7, 2025, Procedures 415 are dated December 4, 2025, and CFS 450-1 was revised 3/2026. Rule 385 (2021) and Rule 301 Appendix A (1996) have not been conformed. As of July 1, 2026 day care licensing moved to a different state agency (noted on DCFS pages); foster care is unaffected.",
+  "confidence": "medium",
+  "open_questions": "The 'fingerprinting ID form' and the vendor's ID list (foreign passport without visa, consular ID); who pays the fingerprint fee and the amount; any written rule for unreadable fingerprints; the text of 225 ILCS 10/3.4 and 4.2 and 20 ILCS 505/5(v-4) on ilga.gov (unreachable from this environment: TLS/connection failures on www.ilga.gov, ilga.gov and my.ilga.gov), read only as quoted in DCFS rules."
+}

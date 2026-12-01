@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Alaska",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=47.14.100&secEnd=47.14.100",
+      "what": "Statute: placement with relatives; criminal background check of relative's household (official akleg.gov text, replacing the Justia starting address)",
+      "citation": "AS 47.14.100(j)",
+      "effective_or_revision_date": "current on akleg.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=47.05.300&secEnd=47.05.390",
+      "what": "Statutes: criminal history; barrier crimes; variance; family/family-friend foster exception",
+      "citation": "AS 47.05.300 - 47.05.390 (esp. 47.05.310(e), (l); 47.05.360)",
+      "effective_or_revision_date": "current on akleg.gov 2026-12-01"
+    },
+    {
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=7.10.900&secEnd=7.10.990",
+      "what": "Regulations: Barrier Crimes, Criminal History Checks, and Centralized Registry",
+      "citation": "7 AAC 10.900 - 10.990 (esp. 10.905, 10.910, 10.930)",
+      "effective_or_revision_date": "current on akleg.gov 2026-12-01 (reflects 6/29/2017 amendments)"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/5_Background_Checks/3.5.1.htm",
+      "what": "OCS Child Protective Services Manual, policy 3.5.1 Background Checks for Placement Resources",
+      "citation": "OCS CPS Manual § 3.5.1",
+      "effective_or_revision_date": "Revision 8/1/21"
+    },
+    {
+      "url": "https://manuals.dfcs.alaska.gov/OCS/ResFamManual/Chapters/LICENSING.htm",
+      "what": "OCS Resource Family Manual, Licensing chapter (who is fingerprinted, where, cost)",
+      "citation": "OCS Resource Family Manual, 'Licensing'",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://dfcs.alaska.gov/ocs/Pages/fostercare/ready.aspx",
+      "what": "OCS foster care web page (fingerprinting Q&A)",
+      "citation": "OCS 'Ready to foster' page",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://health.alaska.gov/media/auch3uen/release-of-information-12025.pdf",
+      "what": "Background Check Program form: Release of Information Authorization for Background Check and privacy statement",
+      "citation": "DOH Background Check Program Release of Information form",
+      "effective_or_revision_date": "Effective 1/2025"
+    },
+    {
+      "url": "https://health.alaska.gov/media/d1qkxhpc/nabcs-provider-guide-202506.pdf",
+      "what": "Background Check Program NABCS Provider Guide",
+      "citation": "NABCS Provider Guide (2025-06)",
+      "effective_or_revision_date": "June 2025"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Two written routes. (1) OCS may waive the fingerprint requirement when a licensed physician documents that a medical or physical condition prevents the person from giving fingerprints; no rejected submissions are required. (2) Otherwise, when prints are rejected as unreadable a name-based check is run through DPS; the Background Check Program guide says the federal name-based check follows two FBI rejections. OCS warns that a name-based check satisfies the state requirement but not the federal one, so Title IV-E foster care or subsidy reimbursement may be refused.",
+      "quote": "The department may waive the fingerprint requirement under AS 47.06.010.310(e) if an individual is unable to provide fingerprints due to a medical or physical condition that is documented by a licensed physician.",
+      "citation": "OCS CPS Manual § 3.5.1 (Background Information, State Law); NABCS Provider Guide (status 'Name-Based Check Required')",
+      "source_url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/5_Background_Checks/3.5.1.htm",
+      "notes": "Governing document: OCS CPS Manual 3.5.1 (the statute citation in the quote appears as written in the manual; the matching statute is AS 47.05.310(e), which says the department 'may waive the requirement for fingerprint submission if an individual is unable to provide fingerprints due to a medical or physical condition that is documented by a licensed physician'). Same policy: 'If fingerprints are rejected as unreadable, a name-based criminal background check is conducted through the Department of Public Safety (DPS).' NABCS guide: 'An individual’s fingerprints have been rejected two times by the FBI, and the individual will receive a federal name-based background check.' For a person without a documented medical condition, the route is therefore only after two rejections."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "Regulation fee: DPS fees under 13 AAC 68.900 plus a $40 Background Check Program application fee; paid by OCS when printed at OCS",
+      "detail": "OCS pays fingerprinting and processing fees for foster care applicants, relatives, and adoption or guardianship homes when the person is printed at an OCS office or by an OCS employee. If the person chooses another agency for fingerprinting they may bear that agency's fingerprinting cost. The regulation also bars a foster home from being made to pass check costs on to the individual.",
+      "quote": "If you are printed at OCS or by an OCS employee, OCS will pay for the cost of fingerprinting and processing fees for foster care applicants, relatives, and adoption or guardianship homes. If you elect to have fingerprints taken by another agency, you may incur the cost for fingerprinting.",
+      "citation": "OCS Resource Family Manual, Licensing chapter, 'What is the Cost?'; 7 AAC 10.910(b)(4)-(5), (i)(1)",
+      "source_url": "https://manuals.dfcs.alaska.gov/OCS/ResFamManual/Chapters/LICENSING.htm",
+      "notes": "Governing document: OCS Resource Family Manual. OCS web page: 'OCS will pay for fingerprinting and processing fees for foster home applicants and for any household members who are 16 or older.' Homes licensed through a child placement agency: 'A child placement agency’s foster parent may incur a cost for fingerprinting, or the placement agency may cover those costs.' The dollar amount of the DPS fee (13 AAC 68.900) was not read."
+    },
+    "fingerprint_age": {
+      "status": "under_18_fingerprinted",
+      "youngest_age_fingerprinted": "16",
+      "detail": "Household members 16 and older must have a fingerprint-based background check, for licensed foster homes and unlicensed relative placements alike. A youth already living in the home must have the request submitted within 30 days after turning 16. Children in state custody placed in the home are excluded. A parent must co-sign the release for 16-17 year olds.",
+      "quote": "State regulations require a fingerprint-based criminal background check of prospective adoptive parents, guardians, and foster care applicants and all other members of the household who are age 16 or older.",
+      "citation": "OCS CPS Manual § 3.5.1; 7 AAC 10.910(a)(4); AS 47.14.100(j)",
+      "source_url": "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/5_Background_Checks/3.5.1.htm",
+      "notes": "Governing documents: 7 AAC 10.910(a)(4) and AS 47.14.100(j) ('The department may conduct a fingerprint background check on any member of the relative's household who is 16 years of age or older when the relative requests placement of the child.'). Release form: 'if the individual is 16-17 years of age, a parent signature must also be included.' Child protection/licensing history (ORCA) checks are also run on household members 16 and older."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_all_added_crimes_waivable_for_kin",
+      "added_disqualifiers": "7 AAC 10.905 sets permanent, 10-year, 5-year and 3-year barrier crimes going well beyond the federal list: e.g. failure to register as a sex offender, indecent viewing, property felonies (theft in the first degree, burglary, forgery, scheme to defraud), stalking, misdemeanors such as theft in the third degree, forgery in the third degree, criminal nonsupport and domestic-violence-related misdemeanors, and disorderly conduct. Barrier conditions also include civil findings of abuse, neglect or exploitation of a child or vulnerable adult (10 years; permanent if parental rights were terminated or relinquished), placement on exclusion lists and sex offender registries. A pending charge for a barrier crime also bars contact.",
+      "waiver_for_kin": "Yes. A variance may be requested from the department's variance review committee for any barrier crime or condition except one for which federal law prohibits approval or restricts payment, during the federal barrier period. This is a general variance, not limited to kin. In addition, AS 47.05.310(l) lets the department license or pay a home despite certain statutory bars where a person in the home is an adult family member or family friend of the child, placement is in the child's best interests, and the conduct occurred at least 10 years earlier.",
+      "detail": "So the only non-waivable crimes are those on the federal list for the federal time period; every state addition can be waived by variance.",
+      "quote": "The department will not grant a variance for a crime or civil finding for which federal law prohibits certain approvals, or restricts payment of benefits, during the most stringent barrier time set by federal law for that crime or civil finding.",
+      "citation": "7 AAC 10.930(a), (g); 7 AAC 10.905; AS 47.05.310(l); AS 47.05.360",
+      "source_url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=7.10.900&secEnd=7.10.990",
+      "notes": "Governing documents: 7 AAC 10.905 and 10.930; AS 47.05.310. 7 AAC 10.930(a) opens: 'Except for a crime or condition listed in (g) of this section ... the provider or the applicant may request a variance'. OCS policy 3.5.1: 'State regulations allow the department to grant a variance for any household member convicted of certain permanent barrier crimes or conditions (7 AAC 10.930).' Subsections (c), (i)(2), (i)(3) of AS 47.05.310 referenced by subsection (l) were not analysed in detail."
+    }
+  },
+  "recent_or_pending_changes": "Background Check Program release form reissued effective 1/2025 and NABCS Provider Guide dated June 2025. OCS policy 3.5.1 last revised 8/1/21. Statute now names the Department of Family and Community Services (post-2022 department split). No pending changes were researched.",
+  "confidence": "medium",
+  "open_questions": "Which IDs are accepted at OCS LiveScan, VPSO or police fingerprinting (no list found; DPS site not readable). Whether the fingerprint waiver for a medical condition results in a name-based check or no check at all, and the exact statutory basis (manual cites 'AS 47.06.010.310(e)'). What happens for a kin caregiver with no SSN or ITIN. Amount of the DPS fee."
+}

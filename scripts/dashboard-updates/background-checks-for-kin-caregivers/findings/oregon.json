@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "Oregon",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-120-en.pdf",
+      "what": "ODHS Office of Child Welfare Programs copy of OAR chapter 413 division 120, including 'Criminal Records Check Requirements for Relative Caregivers, Foster Parents, Adoptive Resources, and Other Persons in the Household'",
+      "citation": "OAR 413-120-0400 to 413-120-0475",
+      "effective_or_revision_date": "Division PDF amended 08/11/2025; 413-120-0440 and 0450 amended 06/29/2022; 0457 amended 12/01/2021"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/rules-policy/Documents/cw-procedure-manual.pdf",
+      "what": "ODHS Child Welfare Procedure Manual, Chapter 8 (certification): Section 6 Assessing Criminal History, Section 26 Management Approval",
+      "citation": "Child Welfare Procedure Manual, ch. 8 sec. 6 and sec. 26",
+      "effective_or_revision_date": "Rev. 10/16/2026"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/background-checks/Pages/fingerprinting.aspx",
+      "what": "ODHS Background Check Unit (BCU) fingerprinting page: Fieldprint, cost, law enforcement Livescan, hard cards",
+      "citation": "ODHS BCU Fingerprinting page",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/background-checks/Pages/faq.aspx",
+      "what": "ODHS Background Check Unit FAQ",
+      "citation": "ODHS BCU FAQ",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://www.oregon.gov/delc/providers/CCLD_Library/CEN-0003-CBR-Livescan-Fingerprinting-Process-EN.pdf",
+      "what": "Oregon Department of Early Learning and Care instructions for Fieldprint fingerprinting, with Fieldprint's list of acceptable identification (same state fingerprint vendor; a different agency's program)",
+      "citation": "DELC form CEN-0003 (4/2024)",
+      "effective_or_revision_date": "4/2024"
+    },
+    {
+      "url": "https://oregon.public.law/rules/oar_413-200-0308",
+      "what": "Starting address: third-party copy of OAR 413-200-0308 (personal qualifications). Read for orientation only; not relied on",
+      "citation": "OAR 413-200-0308",
+      "effective_or_revision_date": "third-party copy accessed May 26, 2025 per the site"
+    },
+    {
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=413-120-0440",
+      "what": "Secretary of State official rule database. NOT READ: the site's security service refused both curl and a headless browser",
+      "citation": "OAR 413-120-0440",
+      "effective_or_revision_date": "not read"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "The rule lets a Child Welfare Program Manager exempt a person from the FBI fingerprint check when the Department finds the person unable to submit fingerprints because of a physical or mental condition that makes compliance unreasonable. No failed attempts are required. The name-based Oregon LEDS check is still run on every subject individual. The exemption is reviewed at each renewal, and under the manual the exempted person must not be in a caregiving role. Nothing read addresses prints that are taken but rejected as unreadable.",
+      "quote": "a subject individual otherwise required to complete a fingerprint-based FBI background check who the Department determines is unable to submit fingerprints due to a physical or mental condition that makes compliance unreasonable to the subject individual may be exempted from the fingerprint requirement with a Child Welfare Program Manager approval.",
+      "citation": "OAR 413-120-0440(3); Child Welfare Procedure Manual ch. 8 sec. 6 and sec. 26 item 17",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-120-en.pdf",
+      "notes": "Governing document: OAR 413-120-0440(3) (ODHS-published copy). Manual: 'When an individual living in the home is unable to consent to a criminal records check, or it is unreasonable for that person to obtain a fingerprint-based records check those individuals must not be in a caregiving role or have child caring responsibilities.' So the exemption appears aimed at household members rather than the kin caregiver. Rejected or illegible prints: silent in rule and manual."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "general_fee_schedule_no_kin_exemption",
+      "amount": "$12.50 Fieldprint capture charge",
+      "detail": "The ODHS Background Check Unit page gives a Fieldprint capture charge of $12.50 and leaves it to the requesting agency whether the agency or the person pays. The Child Welfare rules (OAR 413-120-0400 to 0475) and the Child Welfare Procedure Manual say nothing about who pays for a relative resource parent or household member.",
+      "quote": "The current charge for fingerprint capture through FieldPrint is $12.50. It is up to your agency whether the agency or the SI pays this cost.",
+      "citation": "ODHS Background Check Unit, Fingerprinting page, 'Cost'",
+      "source_url": "https://www.oregon.gov/odhs/background-checks/Pages/fingerprinting.aspx",
+      "notes": "Governing document: BCU fingerprinting page (written mainly for provider and employee checks under OAR 407-007; Child Welfare caregiver checks are processed by the same unit). 'SI' means subject individual. Whether Child Welfare, as the agency, pays for kin is not stated in any text read; marked as a general fee with no written kin exemption."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The LEDS and FBI fingerprint checks are required of applicants and adult members of the household. A household member who turns 18 after the certificate is issued is not checked until renewal, and a young adult in the Department's care or custody is exempt.",
+      "quote": "An adult member of the household of an applicant to become a certified resource family or potential adoptive resource",
+      "citation": "OAR 413-120-0440(1)(c)",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-120-en.pdf",
+      "notes": "Governing document: OAR 413-120-0440(1). Manual: consent form 1011F is 'completed and signed for all members of the household age 18 and older.' Rule (7): 'A subject’s juvenile record is not a criminal record for the purposes of OAR 413-120-0400 to 413-120-0475.' The Department may also require checks of an adult frequenting the home."
+    },
+    "automatic_disqualifiers": {
+      "status": "federal_list_only",
+      "added_disqualifiers": "None beyond the federal categories. The rule's two 'must deny' groups restate the federal list (felony at any time involving violence including rape, sexual assault and homicide; abuse or neglect of a child; spousal abuse; a child as victim including child pornography; and felony physical assault, battery or drug-related offense within five years of signing the consent) and then name the Oregon statutes the Department treats as falling in each group. Every other conviction goes to a weighing test.",
+      "waiver_for_kin": "Not applicable to the must-deny convictions (no weighing test allowed). For all other convictions the weighing test must consider whether placement with a relative would mitigate the child's trauma, and felonies in the five-year list that are 5 to 10 years old need Child Welfare Director-level approval rather than denial.",
+      "detail": "Oregon's enumerated mapping of Oregon statutes to the federal categories includes some items a reader might not expect (for example Escape in the first degree, criminally negligent homicide, aggravated vehicular homicide, and several offenses only when the victim is a child or spouse), but the rule presents them as instances of the federal categories, not as additions. A founded child abuse disposition is not an absolute bar; it needs management approval.",
+      "quote": "An authorized designee may not conduct a weighing test and must deny approval if the conviction is for a felony crime that involves: (a) Violence, including rape, sexual assault, and homicide, but not including other physical assault or battery; (b) Abuse or neglect of a child; (c) Spousal abuse; (d) A child as the victim (including child pornography);",
+      "citation": "OAR 413-120-0450(4)-(8); OAR 413-120-0457",
+      "source_url": "https://www.oregon.gov/odhs/rules-policy/cwrules/413-120-en.pdf",
+      "notes": "Governing document: OAR 413-120-0450 (ODHS-published copy, amended 06/29/2022). Five-year group: 'A subject individual convicted of any crime listed in this section within five years preceding the signature of the consent for background check may not be a resource parent, relative resource parent, adoptive resource, member of the household'. The five-year statute list includes burglary I, robbery I and II, riot and first-degree bias crime as 'physical assault, battery', which is arguably a wide reading of the federal category. The manual's 'Criminal Conviction Levels of Approval' appendix (8.3) was not located. Expunged and juvenile records cannot be used to deny."
+    }
+  },
+  "recent_or_pending_changes": "The Child Welfare Procedure Manual chapter on certification was revised 10/16/2026. The criminal records rules were last amended 06/29/2022 (0440, 0450, 0455) and 12/01/2021 (0400, 0457, 0460, 0475); the weighing test now directs attention to kin relationships and to the effect of structural racism and poverty. No pending change was identified.",
+  "confidence": "medium",
+  "open_questions": "Does the CF 1011F require a Social Security number? Which ID list does Fieldprint show ODHS Child Welfare applicants, and is a consular ID ever accepted as a secondary document? Does Child Welfare pay the $12.50 capture charge for relative resource parents? What happens when prints are rejected as unreadable? The official Secretary of State rule text could not be opened, so rule quotes come from the ODHS-published PDF (amended 08/11/2025)."
+}

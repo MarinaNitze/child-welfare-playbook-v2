@@ -1,0 +1,119 @@
+{
+  "jurisdiction": "Vermont",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+      "what": "DCF Family Services Policy 221, Foster Care Licensing (background checks, variances, Appendix I suitability guidance)",
+      "citation": "Family Services Policy 221",
+      "effective_or_revision_date": "Effective 5/2/2019 (version posted on 2026-12-01)"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy91.pdf",
+      "what": "DCF Family Services Policy 91, Kinship Care & Collaboration with Relatives (same Appendix I)",
+      "citation": "Family Services Policy 91",
+      "effective_or_revision_date": "Effective 5/2/2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy84.pdf",
+      "what": "DCF Family Services Policy 84, Conditional Custody Orders",
+      "citation": "Family Services Policy 84",
+      "effective_or_revision_date": "Effective 5/2/2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy94.pdf",
+      "what": "DCF Family Services Policy 94, Resource Family Care (no background check content)",
+      "citation": "Family Services Policy 94",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Foster-Care-Licensing-Rules.pdf",
+      "what": "Licensing Rules for Foster Homes in Vermont (adopted rule; rules 035-038 on variances and denial)",
+      "citation": "Licensing Rules for Foster Homes in Vermont, rules 035, 038",
+      "effective_or_revision_date": "PDF created 2023-04-13 (adopted rule)"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Relatives-Friends-Brochure.pdf",
+      "what": "DCF brochure 'A Child You Know May Need Temporary Care: Information for Relatives & Friends' with tear-off 'Form for relatives and friends' (authorization to conduct background checks)",
+      "citation": "Relatives & Friends brochure, section A",
+      "effective_or_revision_date": "PDF dated 2019"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Care/PROVIDE-FOSTER-CARE.pdf",
+      "what": "DCF flyer 'Provide Foster Care' (how to get a foster care license)",
+      "citation": "",
+      "effective_or_revision_date": "PDF dated 2022-06-29"
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Kinship-Caregivers-Guide.pdf",
+      "what": "DCF Kinship Caregivers Guide",
+      "citation": "",
+      "effective_or_revision_date": "PDF dated 2022-04-20"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/20/117/02062",
+      "what": "Statute on fingerprinting fees charged by law enforcement agencies",
+      "citation": "20 V.S.A. § 2062",
+      "effective_or_revision_date": "amended 2021, No. 147 (Adj. Sess.), eff. May 31, 2022"
+    },
+    {
+      "url": "https://legislature.vermont.gov/statutes/section/33/001/00152",
+      "what": "Statute on DCF Commissioner's access to conviction records",
+      "citation": "33 V.S.A. § 152",
+      "effective_or_revision_date": "amended 2015"
+    },
+    {
+      "url": "https://vcic.vermont.gov/content/non-criminal-fingerprints",
+      "what": "Vermont Crime Information Center page on applicant (non-criminal) fingerprints",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://vcic.vermont.gov/sites/vcic/files/documents/Fingerprint%20Identification%20Centers_5.pdf",
+      "what": "VCIC list of Fingerprint Identification Centers (sheriffs and police departments); no ID list or fee schedule in it",
+      "citation": "",
+      "effective_or_revision_date": "Updated April 2024"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Policy 221 (treated as governing) describes the fingerprint-supported check and a 90-day deadline but says nothing about a name-based alternative for people whose prints cannot be read. The only related written rule found is the statute that retakes of unclassifiable prints are free.",
+      "quote": "No fee shall be charged to retake fingerprints determined by the Vermont Crime Information Center not to be classifiable.",
+      "citation": "20 V.S.A. § 2062; Family Services Policy 221, 'Background Checks'",
+      "source_url": "https://legislature.vermont.gov/statutes/section/20/117/02062",
+      "notes": "The DCF fingerprint instruction packet mailed to applicants is not published and could not be read; it may address rejected prints."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "Statutory cap of $35.00 for the fingerprint-taking fee charged by law enforcement agencies; record-check processing fee not found for foster care",
+      "detail": "Policy 221 and the licensing rules say nothing about who pays for a foster or kin applicant's fingerprinting. Statute lets law enforcement agencies charge up to $35 to take prints. VCIC says there is a cost. Nothing read states that DCF pays or that kin are exempt.",
+      "quote": "State, county, and municipal law enforcement agencies may charge a fee of not more than $35.00 for providing persons with a set of classifiable fingerprints.",
+      "citation": "20 V.S.A. § 2062",
+      "source_url": "https://legislature.vermont.gov/statutes/section/20/117/02062",
+      "notes": "Quote is the general fee statute, not a kin-specific rule. The DCF Child Development Division (child care) Fingerprint Authorization Certificate has a tick box saying the agency pays the record check fee, but that is a child care form, not the foster care one. The foster care packet is not published."
+    },
+    "fingerprint_age": {
+      "status": "under_18_fingerprinted",
+      "youngest_age_fingerprinted": "16 (per DCF flyer; see notes)",
+      "detail": "DCF's 'Provide Foster Care' flyer says background checks are run on all household members age 16 and older and that this includes a national criminal records check requiring fingerprints. Policy 221 is less clear: it says RLSI mails the fingerprint packet to 'the applicant' and separately lists name-based checks for 'all applicants and household members aged 16 and older'.",
+      "quote": "We conduct background checks on all members of your household age 16 and older. This includes a national criminal records check that requires fingerprints.",
+      "citation": "DCF flyer 'Provide Foster Care', 'How to get your foster care license', step 3",
+      "source_url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Care/PROVIDE-FOSTER-CARE.pdf",
+      "notes": "Ambiguous: the flyer can be read as fingerprinting everyone 16+, or as fingerprinting being one part of checks done on the household. Policy 221 does not state a fingerprint age. Name-based VCIC, child abuse registry, adult abuse registry, court, corrections and DMV checks clearly apply from age 16."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Policy 221 Appendix I 'UNSAFE/DANGEROUS' (RED) category: besides the federal felony list, current/pending charges for those crimes; cases where the parties or victims of a charge/conviction are related to the CHINS case; Department of Corrections or parole supervision for those felonies, supervision with violations, or supervision not expected to end within 6 months; being the defendant of a relief-from-abuse order protecting a child or parent in the home or due to current domestic violence; substantiation for serious physical injury or adult-to-child sexual abuse.",
+      "waiver_for_kin": "No. Variances are encouraged for kin on non-safety matters and 'minor background check concerns', but RED-category circumstances cannot be considered for variances, and district-approved unlicensed kin placements shall not occur when they are present.",
+      "detail": "The licensing rule itself is discretionary (a license 'may be denied' for a charge or conviction). The automatic bars are in Policy 221/91 Appendix I, which applies to licensing, district-approved unlicensed kin placements and conditional custody.",
+      "quote": "Behaviors or circumstances described in the unsafe/dangerous (RED) category cannot be considered for variances.",
+      "citation": "Family Services Policy 221, 'Variances to Foster Care Regulations' and Appendix I; Licensing Rules for Foster Homes in Vermont, rule 038",
+      "source_url": "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+      "notes": "Appendix I header for the RED column: 'The individual cannot be licensed as a foster home. District-approved unlicensed placements shall not occur.' Misdemeanors, non-violent felonies and civil DUI within 10 years fall in the YELLOW 'further assessment needed' category, not an automatic bar."
+    }
+  },
+  "recent_or_pending_changes": "The Licensing Rules for Foster Homes in Vermont were re-adopted in 2023 (PDF dated April 2023). The posted Policies 221, 91 and 84 still carry a 5/2/2019 effective date. No pending change on background checks was found.",
+  "confidence": "medium",
+  "open_questions": "What ID the fingerprint identification centers require and whether DCF pays the fingerprint and record-check fees for kin (the DCF fingerprint instruction packet and FS-221A are not published). Whether 16- and 17-year-old household members are actually fingerprinted or only name-checked. What DCF does when prints are repeatedly unclassifiable."
+}

@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "South Dakota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://sdlegislature.gov/api/Rules/67:42:18.html",
+      "what": "Administrative rule chapter 'Licensed Kinship Foster Home' (new kinship-specific licensing standards); read sections :01, :02, :06, :09, :12, :13 via the Legislature's rule API (the public page https://sdlegislature.gov/Rules/Administrative/67:42:18 needs JavaScript)",
+      "citation": "ARSD 67:42:18:01, :02, :06, :09, :12, :13",
+      "effective_or_revision_date": "51 SDR 127, effective June 1, 2025"
+    },
+    {
+      "url": "https://sdlegislature.gov/api/Rules/67:42:01:05.01.html",
+      "what": "General child welfare agency licensing rules: criminal record check and abuse/neglect screening for (non-kin) family foster homes",
+      "citation": "ARSD 67:42:01:05, 67:42:01:05.01, 67:42:01:05.02",
+      "effective_or_revision_date": "05.01 last amended 39 SDR 220, eff. June 27, 2013; 05.02 last amended 47 SDR 24, eff. September 10, 2020"
+    },
+    {
+      "url": "https://sdlegislature.gov/api/Statutes/26-6-14.3.html",
+      "what": "Statutes on criminal record checks for child welfare licenses, persons covered, fingerprinting and waiver, statutory bars",
+      "citation": "SDCL 26-6-14.3, 26-6-14.4, 26-6-14.5, 26-6-14.10, 26-6-14.11, 23-5-12",
+      "effective_or_revision_date": "26-6-14.4 last amended SL 2019, ch 124; 26-6-14.11 SL 2010, ch 138"
+    },
+    {
+      "url": "https://sdlegislature.gov/api/Statutes/26-7A-19.html",
+      "what": "Statute on placement preference for relatives/custodians/fictive kin after temporary custody hearing (starting address; says nothing about background checks)",
+      "citation": "SDCL 26-7A-19, 26-7A-19.1",
+      "effective_or_revision_date": "SL 2018, ch 165"
+    },
+    {
+      "url": "https://atg.sd.gov/LawEnforcement/Identification/backgroundcheckrequirements.aspx",
+      "what": "Attorney General / Division of Criminal Investigation (DCI): background check requirements, livescan process, fees",
+      "citation": "DCI Identification Section, 'Background Check Requirements'",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://atg.sd.gov/LawEnforcement/Identification/bgcheckmail.aspx",
+      "what": "DCI instructions for mailed fingerprint cards (state-only and state+FBI), required card data, fees",
+      "citation": "DCI, 'South Dakota Requirements for State and FBI Background checks'",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://atg.sd.gov/docs/AuthReleaseForm.pdf",
+      "what": "DCI Authorization and Release form (the SDCL 23-5-12 waiver)",
+      "citation": "Authorization and Release",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://atg.sd.gov/LawEnforcement/Identification/bgcheckfaqs.aspx",
+      "what": "DCI background check FAQ",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/ADOPFOSTER/Foster_Care_Handbook.pdf",
+      "what": "DSS Foster Care Handbook (relicensure items: fingerprint check for household members who turned 18; sex offender check at 14)",
+      "citation": "Foster Care Handbook, relicensure section",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://dss.sd.gov/docs/childprotection/2026.pdf",
+      "what": "DSS Child Protection Services Annual Progress and Services Report, SFY 2026 (describes licensing standards incl. DCI records check with fingerprint FBI check)",
+      "citation": "APSR SFY2026, foster and adoptive parent licensing section",
+      "effective_or_revision_date": "SFY 2026"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "The statutes, the foster and kinship licensing rules, and DCI's published instructions and FAQ contain no provision for a person whose fingerprints cannot be read. State law ties release of criminal history to fingerprint identification.",
+      "quote": "The person requesting such information shall supply the attorney general with a written request together with fingerprint identification.",
+      "citation": "SDCL 23-5-12; SDCL 26-6-14.5; ARSD 67:42:18:13",
+      "source_url": "https://sdlegislature.gov/api/Statutes/23-5-12.html",
+      "notes": "Low certainty: DSS's internal CPS/licensing procedures are not public, so an unpublished practice may exist. A state court (UJS) instruction sheet for guardianship applicants describes re-fingerprinting on a new card after an FBI rejection, with no name-based fallback; it is not a foster care document."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "DCI general fee: $50.00 for a state and FBI check (local agencies may add a fingerprinting charge)",
+      "detail": "No statute, rule or published DSS document says who pays for a kin caregiver's or household member's fingerprint check. The kinship rule says 'The department shall secure a criminal record check', which suggests DSS obtains (and may pay for) it, but payment is not addressed. DCI's general schedule charges $50.00 per state-and-FBI request and has no foster or kin exemption written into it.",
+      "quote": "",
+      "citation": "ARSD 67:42:18:13; DCI Background Check Requirements",
+      "source_url": "https://atg.sd.gov/LawEnforcement/Identification/backgroundcheckrequirements.aspx",
+      "notes": "DCI text: 'The fees for background checks are $50.00 for Request for Agency/State and FBI, $30.00 for Personal/State ONLY.' and, for mailed cards, 'There may be an additional charge by these agencies to cover the cost of fingerprinting.' DSS states on its child care pages that it pays background check fees for child care providers; no equivalent statement was found for foster or kinship care."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The criminal record check covers the prospective kinship foster parent and 'any other adult living in the prospective kinship foster home'. The DSS handbook describes the fingerprint check as applying to household members once they turn 18.",
+      "quote": "The department shall secure a criminal record check to obtain information concerning convictions for criminal offenses by a prospective kinship foster parent and any other adult living in the prospective kinship foster home.",
+      "citation": "ARSD 67:42:18:13; SDCL 26-6-14.4(2); DSS Foster Care Handbook (relicensure items)",
+      "source_url": "https://sdlegislature.gov/api/Rules/67:42:18:13.html",
+      "notes": "The rule itself says 'criminal record check' without the word fingerprint; fingerprinting comes from SDCL 26-6-14.5 and the handbook ('Fingerprint check (DCI/FBI) for any household members who turned 18 years old during the past licensing year'). Handbook also lists a 'Sex offender check for any household members who turned 14 years old' - a name-based registry check, not fingerprints. Central registry screening is for household members 18 and older."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "For a kinship foster license the applicant or any other adult in the home may not have: (1) a conviction for 'a crime that would indicate harmful behavior towards children' (no felony requirement, no time limit); (2) a conviction for a 'crime of violence' as defined by SDCL 22-1-2 at any time (federal law limits physical assault/battery to 5 years); (3) a conviction for a sex crime under SDCL chs. 22-22 or 22-24A or 22-22A-3; (4) any felony conviction within the past five years (federal law: only assault, battery and drug felonies). Separately, neither the applicant nor any household member 18 or older may have a substantiated report of child abuse or neglect (SD central registry, another state's registry in the last ten years, or a tribal program substantiation). Statute also bars anyone on the sex offender registry or central registry from residing in a licensed home.",
+      "waiver_for_kin": "None found. The 2025 kinship chapter repeats the same bars as the general foster rule and contains no waiver, variance or exception section; an applicant with 'any prohibited reports or records' does not meet general qualifications and the license must be denied. The only relief is due process to contest a central registry entry.",
+      "detail": "The kinship-specific rules (effective June 1, 2025) relaxed other standards but copied the criminal and registry bars unchanged.",
+      "quote": "An applicant is not eligible to receive a kinship foster parent license if the individual or any other adult living in the prospective kinship foster home has : (1) A conviction for a crime that would indicate harmful behavior towards children ; (2) A conviction for a crime of violence as defined by SDCL 22-1-2 or a similar statute from another state ;",
+      "citation": "ARSD 67:42:18:13; 67:42:18:12; 67:42:18:09(8); 67:42:18:06; SDCL 26-6-14.3, 26-6-14.11",
+      "source_url": "https://sdlegislature.gov/api/Rules/67:42:18:13.html",
+      "notes": "The definition of 'crime of violence' in SDCL 22-1-2 was not read for this review. These bars apply to licensure; whether DSS applies the same list to an unlicensed relative placement approved by home study under SDCL 26-7A-19 ('determined by the department to be qualified') is not stated in any published text found."
+    }
+  },
+  "recent_or_pending_changes": "A new rule chapter, ARSD 67:42:18 'Licensed Kinship Foster Home', took effect June 1, 2025 (51 SDR 127), creating a separate kinship license (applicant age 19+, kin includes relatives, custodians and people with an emotionally significant relationship). It carries over the criminal-record and central-registry bars with no kin waiver. No pending changes to background check provisions were found.",
+  "confidence": "low",
+  "open_questions": "1) DSS Child Protection Services' procedures manual and its foster/kinship application and consent forms are not public: who pays the $50 DCI fee, which IDs local agencies require, and what happens with unreadable prints or a missing SSN could not be confirmed from official text. 2) Whether the licensing bars are applied to unlicensed relative placements. 3) Contents of SDCL 22-1-2 ('crime of violence') were not checked."
+}

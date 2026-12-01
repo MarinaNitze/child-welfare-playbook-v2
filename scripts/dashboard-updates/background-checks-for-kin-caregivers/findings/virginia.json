@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Virginia",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.1/",
+      "what": "Statute: criminal history and central registry check for placements of children (covers kinship foster homes)",
+      "citation": "Va. Code § 63.2-901.1",
+      "effective_or_revision_date": "as amended through 2026, c. 726; text shown as of 11/30/2026"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.2/",
+      "what": "Statute: barrier crime waivers for kinship foster parents",
+      "citation": "Va. Code § 63.2-901.2",
+      "effective_or_revision_date": "2026, cc. 647, 648"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/vacode/title19.2/chapter23/section19.2-392.02/",
+      "what": "Statute defining 'barrier crime'",
+      "citation": "Va. Code § 19.2-392.02",
+      "effective_or_revision_date": "two versions shown: effective until July 1, 2027 and effective July 1, 2027"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/admincode/title22/agency40/chapter211/section30/",
+      "what": "Regulation: local department foster/adoptive home approval, background checks",
+      "citation": "22VAC40-211-30",
+      "effective_or_revision_date": "eff. December 1, 2018"
+    },
+    {
+      "url": "https://law.lis.virginia.gov/admincode/title22/agency40/chapter211/section90/",
+      "what": "Regulation: waivers, including barrier crime waiver for kinship foster parents",
+      "citation": "22VAC40-211-90",
+      "effective_or_revision_date": "amended eff. October 7, 2026"
+    },
+    {
+      "url": "https://dss.virginia.gov/office-of-background-investigations/resources/fieldprint/",
+      "what": "VDSS Office of Background Investigations page on Fieldprint (vendor) registration, payment options and accepted IDs",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01; refers to changes after Jan. 1, 2026"
+    },
+    {
+      "url": "https://dss.virginia.gov/office-of-background-investigations/foster-care-providers/",
+      "what": "VDSS Office of Background Investigations page for foster care providers",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.dss.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/past-memos-and-notices/ARC2026_obi_fee_increase_notice.pdf",
+      "what": "OBI memo: increase to fingerprint fees, with fee table by role",
+      "citation": "OBI memo dated December 1, 2025",
+      "effective_or_revision_date": "fees effective January 1, 2026"
+    },
+    {
+      "url": "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/additional-resources/Request-to-Discontinue-Reprints.doc",
+      "what": "VDSS form 'Request to Discontinue Reprints/Name Check'",
+      "citation": "Form 032-04-0020-03-eng",
+      "effective_or_revision_date": "revised 12-10"
+    },
+    {
+      "url": "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/forms-and-documents/Sworn-Statement-for-Parents-Household-Members.pdf",
+      "what": "VDSS model form 'Sworn Statement or Affirmation for Foster and Adoptive Parents, Adult Household Members'",
+      "citation": "Form 032-05-0973-04-eng",
+      "effective_or_revision_date": "07/14"
+    },
+    {
+      "url": "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/additional-resources/Request-for-Criminal-Background-Investigation.doc",
+      "what": "VDSS OBI mail-in request form for a fingerprint background investigation (foster parent / adoptive parent / adult household member)",
+      "citation": "",
+      "effective_or_revision_date": "file saved July 2026"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "VDSS has a form to ask the Office of Background Investigations to stop reprints and do a name check. It requires three rejections by the Virginia State Police, or two rejections by the FBI when only the FBI is rejecting, and prints taken by two different people.",
+      "quote": "IF FINGERPRINTS REJECTED BY THE VA. STATE POLICE THEN YOU MUST HAVE THREE REJECTIONS FROM VA. STATE POLICE. HOWEVER, IF THE VA STATE POLICE PROCESSED THE PRINTS AND ONLY THE FBI IS REJECTING, THEN YOU MUST HAVE TWO REJECTIONS BY THE FBI. IN ADDITION, TWO DIFFERENT INDIVIDUALS MUST HAVE TRIED TO OBTAIN GOOD PRINTS",
+      "citation": "VDSS form 'Request to Discontinue Reprints/Name Check', 032-04-0020-03-eng (revised 12-10)",
+      "source_url": "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/additional-resources/Request-to-Discontinue-Reprints.doc",
+      "notes": "The form is dated 2010 (file re-saved July 2026) and is posted under licensed child-placing agency resources; it predates the move to Fieldprint electronic prints. No newer written rule was found in statute, 22VAC40-211 or the OBI pages."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "general_fee_schedule_no_kin_exemption",
+      "amount": "$63.23 per person from January 1, 2026 (FBI $13.25, State Police $13.75, OBI $28.28, Fieldprint $7.95), same for foster care, relative and household member",
+      "detail": "The statute leaves it to each local board: the board pays, or it may require the individual to pay. The state criminal record and central registry searches are free to the individual. The OBI fee table charges 'Relative' and 'Household Member' the same as foster care, and Fieldprint accounts are set up as either 'Applicant Pay' or 'Provider Pay'.",
+      "quote": "The local board or licensed child-placing agency shall pay for the national fingerprint criminal history record check or may require such individual to pay the cost of the fingerprinting or the national fingerprinting criminal history record check or both.",
+      "citation": "Va. Code § 63.2-901.1(A); OBI memo of December 1, 2025",
+      "source_url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.1/",
+      "notes": "Who pays therefore varies by local department; no statewide kin exemption or reimbursement rule was found."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The statute requires fingerprint checks of the individual with whom the child is placed and 'all adult household members'. The VDSS sworn statement and OBI request form are likewise for foster/adoptive parents and adult household members.",
+      "quote": "The local board or licensed child-placing agency shall also obtain such background checks on all adult household members residing in the home of the individual with whom the child is to be placed pursuant to subsection B.",
+      "citation": "Va. Code § 63.2-901.1(A)",
+      "source_url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.1/",
+      "notes": "Subsection J adds fingerprint checks for Fostering Futures participants aged 18-20 placed in the home. No fingerprinting of minors found."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Any 'barrier crime' in § 19.2-392.02, a list far longer than the federal one: it includes many misdemeanors (for example assault and battery under § 18.2-57 and family assault under § 18.2-57.2), burglary, arson, felony drug offenses at any time, felony drug possession, any sex-offender-registry offense, and any other felony within 5 years. A founded child abuse or neglect complaint is also an absolute bar.",
+      "waiver_for_kin": "Partly. § 63.2-901.1(G) lets a local board approve a kinship foster home despite felony drug possession (5 years), misdemeanor assault not involving a minor (5 years) or misdemeanor arson-type offenses (10 years) with a specific safety finding. Since 2026, § 63.2-901.2 lets the local department apply to VDSS for a barrier crime waiver for kin for any barrier crime that is not a federal barrier crime, a violent felony under § 17.1-805(C), or a registry offense. Violent felonies beyond the federal list and registry offenses stay non-waivable; the founded-complaint bar has no waiver.",
+      "detail": "Subsections F, H and I give time-limited exceptions for all foster homes (one old misdemeanor assault; felony drug possession; felony drug distribution after 20 years with civil rights restored).",
+      "quote": "A local board or child-placing agency shall not approve a foster or adoptive home, including a kinship foster home, if any individual has been convicted of any barrier crime as defined in § 19.2-392.02 or is the subject of a founded complaint of abuse or neglect as maintained in registries pursuant to § 63.2-1515 and 42 U.S.C. 16901 et seq.",
+      "citation": "Va. Code § 63.2-901.1(E)-(I); § 63.2-901.2; § 19.2-392.02; 22VAC40-211-90(F)",
+      "source_url": "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.1/",
+      "notes": "§ 63.2-901.1(B)(2) also has the state agency report on pending charges for barrier crimes. 22VAC40-211-30 still cites § 63.2-1719 for precluding convictions."
+    }
+  },
+  "recent_or_pending_changes": "2026: new § 63.2-901.2 (cc. 647, 648) creates a barrier crime waiver for kinship foster parents; 22VAC40-211-90 was amended effective October 7, 2026 to implement it; § 63.2-901.1 was amended by 2026 c. 726. VDSS must report on waivers by December 1 each year, starting December 1, 2026. Fingerprint fees rose by $5 on January 1, 2026. A revised definition of 'barrier crime' in § 19.2-392.02 takes effect July 1, 2027.",
+  "confidence": "medium",
+  "open_questions": "Whether the 2010 reprint/name-check form is still the operative procedure under Fieldprint. Which local departments pay the $63.23 for kin. Whether the Fieldprint ID list on the VDSS page matches what Fieldprint sites enforce (the State Police guide may be stricter on foreign passports). The VDSS foster care / resource family guidance manual chapter on background checks was not located."
+}

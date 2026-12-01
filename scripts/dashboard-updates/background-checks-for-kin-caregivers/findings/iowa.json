@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Iowa",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://hhs.iowa.gov/media/3923/download?inline",
+      "what": "Iowa HHS Employees' Manual, Title 18, Chapter C(4) Kinship Support (Kinship Foster Care Approval: record checks, criminal history record check, evaluation)",
+      "citation": "Employees' Manual 18-C(4)",
+      "effective_or_revision_date": "2026-08-14"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/19283/download",
+      "what": "General Letter No. 18-C4-5 transmitting the August 14, 2026 revision (fingerprinting of all adults 18 and over for Kinship Foster Care approval)",
+      "citation": "General Letter 18-C4-5",
+      "effective_or_revision_date": "2026-08-14"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/code/237.8.pdf",
+      "what": "Iowa Code section 237.8 Personnel (record checks, excluded felonies, fingerprints, cost)",
+      "citation": "Iowa Code 2026, section 237.8",
+      "effective_or_revision_date": "Iowa Code 2026 (amended by 2025 Acts ch 135)"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/code/702.11.pdf",
+      "what": "Iowa Code section 702.11 definition of forcible felony",
+      "citation": "Iowa Code 2026, section 702.11",
+      "effective_or_revision_date": "Iowa Code 2026"
+    },
+    {
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "what": "441 Iowa Administrative Code chapter 125, Kinship Foster Care Approval Standards (rule 125.7 record checks)",
+      "citation": "441 IAC 125.7(237) [ARC 0110D]",
+      "effective_or_revision_date": "IAC 6/10/26; ARC 0110D effective 2026-05-01"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/16684/download",
+      "what": "Kinship Foster Care Approval Application",
+      "citation": "Form 470-0179 (10/25)",
+      "effective_or_revision_date": "2025-10"
+    },
+    {
+      "url": "https://dps.iowa.gov/media/152/download",
+      "what": "Iowa DCI Criminal History Record Check Billing Form and Request Form (release authorization)",
+      "citation": "Forms DCI-76 and DCI-77 (9/22/21)",
+      "effective_or_revision_date": "2021-09-22"
+    },
+    {
+      "url": "https://dps.iowa.gov/divisions/criminal-investigation/criminal-history/record-check-forms",
+      "what": "Iowa DPS record check forms page (what fields are required)",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://hhs.iowa.gov/media/19117/download",
+      "what": "HHS Checklist for Initial Foster Licensing/Adoption Home Approvals (lists DCI-77 and fingerprinting)",
+      "citation": "",
+      "effective_or_revision_date": "2026-07"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Governing texts read (Iowa Code 237.8, 441 IAC 125.7, Employees' Manual 18-C(4)) require fingerprints for every adult 18 and over and say nothing about illegible or unobtainable fingerprints or a name-based substitute. Separately, state name-based checks (DCI/SING, courts online, registries) are always run alongside fingerprints and allow provisional approval pending the fingerprint result.",
+      "quote": "Each adult age 18 years of age or older shall also be fingerprinted for a national criminal history check.",
+      "citation": "441 IAC 125.7(3); Iowa Code 237.8(2)(a)(4)-(5)",
+      "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "notes": "Iowa Code 237.8(2)(a)(5) lets a kin caregiver be 'provisionally licensed or approved pending the outcome of the fingerprint-based criminal history check' once in-state checks are clear. I did not find a DPS/DCI rule on rejected prints applicable to this purpose; the foster family licensing manual chapter was not located."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$0 to the caregiver (department pays; amount not stated)",
+      "detail": "Statute puts the cost of the fingerprint-based national criminal history check on the department for anyone considered for licensure or approval under chapter 237, which includes approved kinship caregivers.",
+      "quote": "The cost of the criminal history check conducted under this subparagraph shall be the responsibility of the department.",
+      "citation": "Iowa Code section 237.8(2)(a)(4)",
+      "source_url": "https://www.legis.iowa.gov/docs/code/237.8.pdf",
+      "notes": "The DCI name-based check (DCI-77) carries a $15 per-request fee on the DCI billing form; in the kinship process the contractor runs it through the SING repository and the manual does not charge the caregiver."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "All adults 18 and over living in the home are fingerprinted for Kinship Foster Care Approval. The manual says record checks are not completed on children living in the home who turn 18 (during the approval period), and children in foster care are excluded.",
+      "quote": "Fingerprinting must be completed on all adults age 18 and over in the household for Kinship Foster Care Approval.",
+      "citation": "Employees' Manual 18-C(4), Record Checks (rev. August 14, 2026); 441 IAC 125.7",
+      "source_url": "https://hhs.iowa.gov/media/3923/download?inline",
+      "notes": "Kinship rule 125.7 checks registries only for persons 18 or older. A search result for the separate foster family licensing rule (441 IAC 113) indicated registry checks of household members 14 and older there; I did not verify that text and it is not a fingerprint check."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "No evaluation (automatic denial) for felony convictions of: a drug-related offense within 5 years; child endangerment or neglect/abandonment of a dependent person; domestic abuse; a crime against a child including sexual exploitation of a minor; a 'forcible felony'. 'Forcible felony' (Iowa Code 702.11) reaches beyond the federal list: any felonious assault at any time (federal bar on physical assault/battery is 5 years), robbery, first-degree arson, first-degree burglary, kidnapping and human trafficking, with no time limit. Beyond that list, any other conviction, founded child or dependent adult abuse report, or sex offender registry placement bars approval unless an evaluation finds it does not warrant prohibition.",
+      "waiver_for_kin": "The excluded felonies cannot be evaluated or waived for kin ('an evaluation shall not be performed'). All other crimes, founded abuse reports and registry placement go to a record check evaluation (form 470-2310) decided by the central Record Check Decision Unit within 30 days; failure to return the form in 10 days results in denial. Same rule for kin and licensed foster parents.",
+      "detail": "Governing texts: Iowa Code 237.8(2)(a)(6); 441 IAC 125.7(4)-(5); Employees' Manual 18-C(4). The statute's exclusion names 'the applicant'; the manual applies it to 'the applicant or any adult living in the applicant's home'.",
+      "quote": "An applicant for a license as an individual licensee or for approval as an approved kinship caregiver shall not be granted a license or approval, and an evaluation shall not be performed under this subsection, if the applicant has been convicted of any of the following felony offenses",
+      "citation": "Iowa Code section 237.8(2)(a)(6); 441 IAC 125.7(5); Iowa Code 702.11",
+      "source_url": "https://www.legis.iowa.gov/docs/code/237.8.pdf",
+      "notes": "Manual: 'the application shall be denied without an evaluation when the applicant or any adult living in the applicant's home has been convicted of any of the following felony offenses'. Juvenile convictions are not used unless waived to adult court. Deferred judgments are not convictions but can be used in evaluation during the deferral period."
+    }
+  },
+  "recent_or_pending_changes": "Kinship Foster Care Approval is a new pathway: 2025 Acts ch 135 amended Iowa Code 237.8 to add approved kinship caregivers; 441 IAC chapter 125 (ARC 0110D) took effect May 1, 2026; the kinship manual chapter was revised August 14, 2026 specifically to update fingerprinting of all adults 18 and over; form 470-0179 is dated 10/25.",
+  "confidence": "medium",
+  "open_questions": "The 'fingerprinting ID form' referenced by the application (ID list, foreign passport, consular ID) was not found; no written rule found for people whose fingerprints cannot be read; which fingerprint vendor/process the RRTS contractor uses and what its consent/waiver form asks."
+}

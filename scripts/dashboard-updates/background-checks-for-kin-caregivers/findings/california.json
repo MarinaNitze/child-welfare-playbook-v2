@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "California",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf?ver=2022-11-02-102947-957",
+      "what": "CDSS Resource Family Approval (RFA) Written Directives, Version 8 (latest version posted on the CDSS RFA page; has force of regulation)",
+      "citation": "RFA Written Directives §§ 3-01, 5-03B, 6-03A, 6-03B",
+      "effective_or_revision_date": "Effective 11/01/2022"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/CCR/RFA/RFA%20BAG.pdf",
+      "what": "CDSS RFA Background Assessment Guide (BAG)",
+      "citation": "RFA-BAG § 105 Name Search",
+      "effective_or_revision_date": "rev. 6-6-22"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/cdssweb/entres/forms/English/RFA01B.pdf",
+      "what": "Form RFA 01B Resource Family Criminal Record Statement",
+      "citation": "RFA 01B (10/16)",
+      "effective_or_revision_date": "10/16"
+    },
+    {
+      "url": "https://oag.ca.gov/fingerprints",
+      "what": "California DOJ Fingerprint Background Checks page (rejections, name check)",
+      "citation": "CA DOJ applicant fingerprint page",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://www.oag.ca.gov/sites/all/files/agweb/pdfs/fingerprints/handbook.pdf",
+      "what": "California DOJ Fingerprint Rolling Certification Program Reference Handbook (ID list for live scan)",
+      "citation": "DOJ handbook, p. 5-6",
+      "effective_or_revision_date": "November 2015"
+    },
+    {
+      "url": "https://www.leginfo.ca.gov/pub/15-16/bill/sen/sb_0901-0950/sb_942_bill_20160801_amended_asm_v94.html",
+      "what": "Official Legislature bill text (SB 942, 2016, amended version) reproducing Welfare and Institutions Code § 361.4 including the foreign consulate ID sentence",
+      "citation": "W&IC § 361.4(b)(2) as shown in SB 942 (Aug. 1, 2016 version)",
+      "effective_or_revision_date": "2016 bill version; current code text not readable"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/lettersnotices/entres/getinfo/acl05/pdf/05-13.pdf",
+      "what": "CDSS All County Letter 05-13, relative/NREFM approvals FAQ",
+      "citation": "ACL 05-13, Q3",
+      "effective_or_revision_date": "June 16, 2005"
+    },
+    {
+      "url": "https://policy.dcfs.lacounty.gov/wwwroot/elfinder/files/Attachments/007055910_att3.pdf",
+      "what": "Los Angeles County DCFS policy attachment: acceptable primary photo IDs for Live Scan (county-level only)",
+      "citation": "LA DCFS policy 0070-559.10 att. 3",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/CCLD/Old/res/pdf/livescanfees.pdf",
+      "what": "CDSS Live Scan Fingerprint Rate Schedule (Community Care Licensing)",
+      "citation": "CDSS Live Scan rate schedule",
+      "effective_or_revision_date": "Effective December 11, 2015"
+    },
+    {
+      "url": "https://www.cdss.ca.gov/Portals/9/CCR/RFA/2020/Background%20Check%20FAQs.%207-16-20.pdf",
+      "what": "CDSS RFA Background Check FAQs",
+      "citation": "RFA Background Check FAQs",
+      "effective_or_revision_date": "7-16-20"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "DOJ runs a name check after fingerprints are rejected twice for poor quality; for the FBI, the county must send form BCIA 8020 within 75 days of the second rejection. Exception: a person physically unable to give any fingerprint at all (e.g. dual amputee) can get a DOJ name check without rejections using form BCIA 9010. Everyone able to give any print must still be live scanned.",
+      "quote": "Under normal circumstances, a person’s fingerprints must be rejected twice due to poor quality before DOJ will conduct a name check. However, there are individuals, such as dual amputees, who are physically incapable of providing any images at all, legible or not. For those specific individuals, DOJ has implemented a process to conduct a name check upon receipt of verification of the person’s inability to provide any fingerprints.",
+      "citation": "CDSS RFA Background Assessment Guide § 105(a)-(b) (rev. 6-6-22); Penal Code § 11105.7 (cited there); CA DOJ fingerprint page",
+      "source_url": "https://www.cdss.ca.gov/Portals/9/CCR/RFA/RFA%20BAG.pdf",
+      "notes": "Governing document: RFA-BAG § 105, which restates the DOJ process. Worn or unreadable prints (as opposed to no fingers) follow the two-rejection route."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "amount": "CDSS 2015 schedule lists Foster Family Home: DOJ $32 + FBI $17 + CACI $15 = $64, plus the Live Scan site's rolling fee; no line for Resource Family applicants",
+      "detail": "I could not find text saying who pays for a relative RFA applicant's Live Scan. The RFA Written Directives say only that a county may not charge an application processing fee and are silent on fingerprint fees. The CDSS Live Scan rate schedule (2015, pre-RFA) says fees are the applicant's responsibility but has no Resource Family row. Health and Safety Code § 1522, which may address fee exemptions for foster/resource family applicants, could not be read (official code site blocked).",
+      "quote": "",
+      "citation": "",
+      "source_url": "https://www.cdss.ca.gov/Portals/9/CCLD/Old/res/pdf/livescanfees.pdf",
+      "notes": "Tried: Written Directives V8 (searched fee/cost/charge), RFA-BAG, RFA Background Check FAQs, ACL 22-33, CDSS Live Scan page and rate schedule, two web searches. Related official text: Written Directives § 5-03B(g): 'A County may not charge an applicant an application processing fee.' CDSS rate schedule: 'Fees are the responsibility of the Live Scan applicant.' Counties typically supply their own BCIA 8016 with a billing number, but I did not find that in a state text."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The RFA background check (state and federal criminal record via Live Scan) covers the applicant and all adults residing or regularly present in the home; 'adult' is defined as 18 or older. A nonminor dependent placed in the home is not checked.",
+      "quote": "A County shall conduct a background check for an applicant and all adults residing or regularly present in the home of an applicant or Resource Family and not exempt pursuant to subsection (g).",
+      "citation": "RFA Written Directives V8 § 6-03A(a); § 3-01(a)(4) definition of 'Adult'",
+      "source_url": "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf?ver=2022-11-02-102947-957",
+      "notes": "Governing document: Written Directives § 6-03A. Definition: '“Adult” means a person who is 18 years of age or older.' § 6-03A(j): 'A nonminor dependent shall not be subject to a background check for purposes of Resource Family Approval.' From memory only (not verified, code site blocked): W&IC § 361.4 lets a county run a name-based CLETS check on a household member over 14 it believes may have a criminal record; that is not a fingerprint check."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_all_added_crimes_waivable_for_kin",
+      "added_disqualifiers": "Any conviction other than an infraction bars approval unless the county grants a criminal record exemption. For non-relatives, Health and Safety Code § 1522(g)(2)(A)(i)-(iii) crimes (the 'non-exemptible' list, a long list of violent, sexual and child-related offenses) cannot be exempted, or can be exempted only after 10 years.",
+      "waiver_for_kin": "Yes. Since SB 354 (effective January 1, 2022), for a relative applicant seeking placement of a specific related child, the county may grant an exemption to the applicant or an adult in the home notwithstanding a non-exemptible conviction, provided there is no felony conviction within the last five years for child abuse or neglect, spousal abuse, rape, sexual assault, homicide or another crime against a child. The exemption is child-specific and cannot be transferred. For relatives the remaining absolute bar is therefore narrower than the federal lifetime list.",
+      "detail": "Exemption-based system: everything is disqualifying until exempted; a 'simplified exemption' must be granted for older, lower-risk convictions (no misdemeanor in 3 years, no felony in 5 years, not a § 1522(g)(2)(A) or (B) crime).",
+      "quote": "a County may grant a criminal record exemption to the applicant, or an adult residing in the applicant’s home, pursuant to subsection (g), notwithstanding a conviction for a crime specified in HSC section 1522(g)(2)(A)(i)-(iii), provided there has been no felony conviction within the last five years for a child abuse or neglect, spousal abuse, rape, sexual assault, homicide, or any other crime against a child, including child pornography.",
+      "citation": "RFA Written Directives V8 § 6-03B(b)(1) (the sentence opens: 'For relative RFA applicants seeking placement of a specific child or children with whom the applicant is related,'); § 6-03A(e)(3)",
+      "source_url": "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf?ver=2022-11-02-102947-957",
+      "notes": "Governing document: Written Directives § 6-03A/6-03B (implementing W&IC § 16519.5 and HSC § 1522). § 6-03A(e)(3): 'If a County finds that an individual described in subdivision (a) has been convicted of a crime other than an infraction, the application shall be denied or approval shall be rescinded, as applicable, unless the County grants a criminal record exemption pursuant to Section 6-03B.' The relative provision says 'relative' with whom the child 'is related'; whether nonrelative extended family members (fictive kin) get the same treatment is not stated in the text read. Child Abuse Central Index entries are considered, not an automatic bar (§ 6-03A(b)(2)). Because the relative-only bar is 5 years rather than lifetime for the federal-list felonies, federal IV-E eligibility for such homes may be affected; not researched."
+    }
+  },
+  "recent_or_pending_changes": "SB 354 (effective January 1, 2022) widened criminal record exemptions for relatives; Written Directives Version 8 (effective 11/01/2022) is the latest version posted on the CDSS RFA page as of 2026-12-01. Nothing newer was found, but current statute text could not be read directly.",
+  "confidence": "medium",
+  "open_questions": "Current wording and subdivision of the foreign consulate ID sentence in W&IC § 361.4 / § 309(d) (official code site blocked automated readers). Who pays Live Scan fees for relative RFA applicants and household adults (HSC § 1522 fee provisions not read). Whether the SB 354 relative exemption reaches nonrelative extended family members. Whether the BCIA 8016 Live Scan form treats SSN as optional."
+}

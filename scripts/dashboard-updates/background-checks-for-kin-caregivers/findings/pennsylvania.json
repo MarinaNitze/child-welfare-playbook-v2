@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "Pennsylvania",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.063..HTM",
+      "what": "Child Protective Services Law, section on clearances for employees, foster and adoptive parents and adult household members",
+      "citation": "23 Pa.C.S. 6344",
+      "effective_or_revision_date": "last amended Feb. 17, 2022 (Act 12); (c)(4) added by Act 47 of 2019"
+    },
+    {
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/67/00.075..HTM",
+      "what": "Title 67 chapter 75 (kinship care, family finding, subsidized permanent legal custodianship) definitions referring to foster approval under 6344",
+      "citation": "67 Pa.C.S. ch. 75",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    },
+    {
+      "url": "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/fbi-fingerprinting.html",
+      "what": "DHS Keep Kids Safe page on the FBI fingerprint-based check: cost, IdentoGO service codes, ID, payment",
+      "citation": "PA DHS FBI Fingerprinting page",
+      "effective_or_revision_date": "cost effective October 1, 2026"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/FAQs_03_6_26.pdf",
+      "what": "IDEMIA/IdentoGO Pennsylvania fingerprinting program FAQ (name-based check process)",
+      "citation": "IdentoGO Pennsylvania FAQs",
+      "effective_or_revision_date": "Updated March 6, 2026"
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/professional-licensing/identification-documents-accepted-identogo.pdf",
+      "what": "IdentoGO list of identification documents accepted at Pennsylvania enrollment, as published by the PA Department of State for its licensing applicants",
+      "citation": "PA Department of State, 'Fingerprint Service' ID document list",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/early-learning/certification/child-care-forms/cy113-form-english-accessible.pdf",
+      "what": "Pennsylvania Child Abuse History Certification application (one of the three clearances a foster or kinship parent and adult household members submit)",
+      "citation": "Form CY 113",
+      "effective_or_revision_date": "12/15"
+    },
+    {
+      "url": "https://www.identogo.com/locations/pennsylvania",
+      "what": "IdentoGO Pennsylvania landing page (links to FAQ and forms)",
+      "citation": "IdentoGO Pennsylvania page",
+      "effective_or_revision_date": "as posted 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "The vendor FAQ says no waiver from fingerprinting can be granted for physical incapacity. Prints must be taken and submitted twice and rejected both times; the second rejection automatically starts an FBI name-based search, which takes four to six weeks.",
+      "quote": "Prints must be taken and submitted twice and be rejected both times to initiate a name-based search. The second rejection triggers an automatic name-based search.",
+      "citation": "IdentoGO Pennsylvania FAQs (updated March 6, 2026)",
+      "source_url": "https://www.identogo.com/uploads/general/FAQs_03_6_26.pdf",
+      "notes": "Governing document: the Commonwealth vendor's Pennsylvania FAQ. Same FAQ: 'There is no waiver that can be granted. Obtaining prints, whatever the quality due to physical incapacity, is required. If prints are unusable they will be rejected and processed as a name-based check.' 23 Pa.C.S. 6344 is silent on unreadable prints. A DHS/OCYF bulletin on the point was not found."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "general_fee_schedule_no_kin_exemption",
+      "amount": "$27.95 per person for 'Employees & Foster/Adoptive Parents' (effective October 1, 2026); the child abuse clearance is a separate fee",
+      "detail": "DHS posts one price for employees and foster/adoptive parents. Service codes exist for 'Foster Parent' (1KG71B) and 'Individual >=18 Years in Foster Home' (1KG76Q). The applicant pays at the time of service unless the agency supplies an authorization code under a billing agreement with IDEMIA. No exemption or reimbursement rule for kinship caregivers is stated; the statute's fee subsection was repealed.",
+      "quote": "Employees or volunteers are required to pay for fingerprinting at the time of service. If an employer is paying, an authorization code must be provided; otherwise the employee or volunteer will be required to pay out of pocket.",
+      "citation": "PA DHS FBI Fingerprinting page, 'Cost' and 'Payment Process'; 23 Pa.C.S. 6344(h) (repealed), (h.1)",
+      "source_url": "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/fbi-fingerprinting.html",
+      "notes": "Governing document: DHS FBI Fingerprinting page. Whether a county children and youth agency or foster family care agency pays for kin through a No Charge Authorization Code is a local choice not addressed in state text read. OCYF bulletins and 55 Pa. Code ch. 3700 were not searched for a kin fee rule."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "In a foster (including kinship foster) home the clearances, including the FBI fingerprint check, are required of the foster parent and of any individual 18 or older who resides in the home for at least 30 days in a calendar year. The age-14 threshold in the same statute applies to paid employees who work with children, not to household members.",
+      "quote": "An individual 18 years of age or older who resides in the home of a foster parent for at least 30 days in a calendar year or who resides in the home of a prospective adoptive parent for at least 30 days in a calendar year.",
+      "citation": "23 Pa.C.S. 6344(a)(7), (d)(2)",
+      "source_url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.063..HTM",
+      "notes": "Governing document: 23 Pa.C.S. 6344. DHS service code 1KG76Q is described as 'An individual 18 years or older who resides in the home of a foster parent for at least 30 days in a calendar year.'"
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "A foster family care agency may not approve a prospective foster parent if the applicant or any household member 18 or older (resident 30 days a year) (1) is named as perpetrator of a founded child abuse report committed within the preceding five years, or (2) has ever been found guilty of an offense on the subsection (c) list. That list has no felony limit and no time limit for: criminal homicide, aggravated assault, stalking, kidnapping, unlawful restraint, rape and the other listed sexual offenses including indecent assault and indecent exposure, incest, concealing death of child, endangering welfare of children, dealing in infant children, felony prostitution offenses, obscenity offenses under 5903(c) or (d), corruption of minors, sexual abuse of children, and attempt, solicitation or conspiracy to commit any of them. It also bars a felony drug conviction committed within five years.",
+      "waiver_for_kin": "None found. Subsection (o) is written as an absolute bar and the kinship provisions of 67 Pa.C.S. ch. 75 refer back to approval under 6344 without an exception.",
+      "detail": "Pennsylvania goes beyond the federal list in several ways: listed offenses bar approval whether graded as felony or misdemeanor (for example stalking, unlawful restraint, indecent exposure, corruption of minors, endangering welfare of children); aggravated assault is a lifetime rather than five-year bar; and a founded child abuse report within five years is an absolute bar. On the other hand the statute's five-year drug bar is the only five-year item, and simple assault is not listed.",
+      "quote": "A foster family care agency may not approve a prospective foster parent if the prospective foster parent or an individual 18 years of age or older who resides for at least 30 days in a calendar year with the prospective foster parent meets either of the following:",
+      "citation": "23 Pa.C.S. 6344(o), (c)(1)-(3)",
+      "source_url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.063..HTM",
+      "notes": "The two conditions that follow the quoted stem are: '(1) Is named in the Statewide database as the perpetrator of a founded report committed within the five-year period immediately preceding verification pursuant to this section.' and '(2) Has been found guilty of an offense listed in subsection (c).' Governing document: 23 Pa.C.S. 6344(c) and (o). Subsection (c)(4) (strangulation, arson, sex offender registry, any child abuse registry listing) is limited by its terms to child day-care centers and homes; because (o)(2) refers to 'an offense listed in subsection (c)' as a whole, whether the (c)(4) offenses also bar foster approval is not clear from the text. Federal Title IV-E five-year bar for felony physical assault or battery is not separately listed in the statute read. Regulations (55 Pa. Code ch. 3700) and OCYF bulletins were not read and may add detail for kinship homes."
+    }
+  },
+  "recent_or_pending_changes": "DHS fingerprint price for employees and foster/adoptive parents is $27.95 effective October 1, 2026 (a search result showed $24.95 from January 1, 2025, so the price has risen). IdentoGO Pennsylvania FAQ updated March 6, 2026. No amendment to 23 Pa.C.S. 6344 after Act 12 of 2022 appeared in the text read. No pending kinship-specific background check change was identified, but bills were not searched.",
+  "confidence": "medium",
+  "open_questions": "Is the ID list shown under the DHS foster service codes identical to the Department of State list (in particular 'Foreign passport')? Do OCYF bulletins or 55 Pa. Code ch. 3700 give county agencies a rule on paying fingerprint fees for kin or any kinship flexibility on the 6344(c) offenses? Do the (c)(4) child-care-only bars reach foster approval through subsection (o)? Does the IdentoGO DHS registration require a Social Security number?"
+}

@@ -1,0 +1,77 @@
+{
+  "jurisdiction": "Puerto Rico",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://docs.pr.gov/files/Familia/Leyes/Ley%20N%C3%BAm%20173%20del%2012%20de%20agosto%20de%202016%20Ley%20para%20el%20Licenciamiento%20de%20Establecimientos%20de%20Cuidado,.pdf",
+      "what": "Ley 173-2016, licensing law for child care establishments including foster homes (hogares de crianza); scanned original text posted by the Departamento de la Familia (OCR quality is poor)",
+      "citation": "Ley Núm. 173 de 12 de agosto de 2016, Arts. 1.03, 2.10, 5.01",
+      "effective_or_revision_date": "original 2016 text; later amendments (Leyes 196-2018, 6-2020, 206-2024) not reflected in this copy"
+    },
+    {
+      "url": "https://docs.pr.gov/files/Familia/AvisosPublicos/Borrador%20Regla%20Prevenci%C3%B3n%20Maltrato%20Preservaci%C3%B3n%20de%20la%20Familia%20Protecci%C3%B3n%20de%20Menores.pdf",
+      "what": "DRAFT regulation of the Departamento de la Familia / ADFAN implementing Ley 57-2023 (placement with relatives, foster home network); posted for public notice",
+      "citation": "Borrador, Reglamento para la Prevención del Maltrato, Preservación de la Familia y Protección de Menores (noviembre 2023)",
+      "effective_or_revision_date": "draft dated November 2023; final adopted version and number not found"
+    },
+    {
+      "url": "https://poderjudicial.pr/Documentos/JPN/2023/Ley-57-2023-responsabidades-del-estado.pdf",
+      "what": "Judicial Branch training presentation on Ley 57-2023 (orientation only; contains no fingerprint text)",
+      "citation": "Poder Judicial, 'Ley 57-2023 y las responsabilidades del Estado'",
+      "effective_or_revision_date": "2023"
+    },
+    {
+      "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/57-2023.pdf",
+      "what": "Ley 57-2023 (child protection law that replaced Ley 246-2011), official compiled text. NOT READ: connection reset / HTTP 503 on 2026-12-01",
+      "citation": "Ley Núm. 57 de 11 de mayo de 2023, según enmendada",
+      "effective_or_revision_date": "not read"
+    },
+    {
+      "url": "https://law.justia.com/codes/puerto-rico/title-eight/",
+      "what": "Starting address (third-party copy of Title 8, L.P.R.A.). Not used as evidence",
+      "citation": "8 L.P.R.A.",
+      "effective_or_revision_date": "not relied on"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "unknown",
+      "detail": "Nothing in the texts read addresses a person whose fingerprints cannot be read or taken. The governing law for placements (Ley 57-2023) and any final ADFAN regulation or foster home licensing regulation could not be read, so this is recorded as unknown rather than as no written alternative.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Ley 173-2016 Art. 2.10 and the draft regulation both require, alongside fingerprints, name-based documents (a negative criminal record certificate from the Puerto Rico Police, sex offender registry certification, NCIC verification through the Puerto Rico Department of Justice), but neither presents these as a substitute for fingerprints."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "amount": "",
+      "detail": "No text read states who pays for fingerprinting or the criminal record certificates for a relative resource or foster home. Ley 173-2016 has an article on the cost of the license but the passages on background checks do not mention a fingerprint fee.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Tried the same sources as above. Not read: Ley 57-2023 final text, the final regulation, any Departamento de la Familia fee schedule."
+    },
+    "fingerprint_age": {
+      "status": "unknown",
+      "youngest_age_fingerprinted": "",
+      "detail": "The draft regulation says the Department's evaluation of a relative resource includes taking 'their' fingerprints, and that every person considered as a relative resource must have fingerprints verified through the FBI system; it does not give an age or say whether other household members are printed. Ley 173-2016 requires negative criminal record certificates of all household members over 18 for a day-care home (hogar de cuidado), but that is a name-based certificate and a different type of home.",
+      "quote": "",
+      "citation": "Borrador de Reglamento (nov. 2023), Sección XII(B) and plan de permanencia provisions; Ley 173-2016 Art. 2.10(b)(4)(v)",
+      "source_url": "https://docs.pr.gov/files/Familia/AvisosPublicos/Borrador%20Regla%20Prevenci%C3%B3n%20Maltrato%20Preservaci%C3%B3n%20de%20la%20Familia%20Protecci%C3%B3n%20de%20Menores.pdf",
+      "notes": "Draft text (not a final rule): 'hará una evaluación completa del recurso tomando en consideración los recursos personales y económicos para atender las necesidades de su núcleo familiar, incluyendo tomar sus huellas dactilares'. Because the governing final texts were not read, status is unknown rather than silent."
+    },
+    "automatic_disqualifiers": {
+      "status": "unknown",
+      "added_disqualifiers": "Not determined. Ley 173-2016 Art. 2.10 ties licensing to Ley 300-1999: no one may provide care to children without a certification that they are not registered as convicted of a violent sexual offense, child abuse, or any offense listed in Article 4 of Ley 300-1999. The Article 4 list was not read. The draft regulation requires relatives to hold negative certifications (child maltreatment record, sex offender registry, criminal record) and FBI fingerprint verification, and excludes traffic offenses other than gross reckless driving from counting as crimes.",
+      "waiver_for_kin": "The draft regulation contains an exception for relative resources or institutions with a prior child maltreatment record (not sexual abuse; corrective plan completed; at least two years elapsed; favorable investigation and recommendations). No exception for criminal convictions was seen. This is draft text.",
+      "detail": "The offense list that controls (Ley 300-1999 Art. 4), Ley 57-2023 and the final regulation were not read, so the comparison with the federal list cannot be made from official text.",
+      "quote": "",
+      "citation": "Ley 173-2016 Art. 2.10(a); Borrador de Reglamento (nov. 2023), Sección XII(B)-(C)",
+      "source_url": "https://docs.pr.gov/files/Familia/Leyes/Ley%20N%C3%BAm%20173%20del%2012%20de%20agosto%20de%202016%20Ley%20para%20el%20Licenciamiento%20de%20Establecimientos%20de%20Cuidado,.pdf",
+      "notes": "Draft exception text: 'Vía excepción, aquellos recursos o instituciones que hayan tenido antecedentes de maltrato podrán ser considerados para ubicar un menor, solo bajo las siguientes circunstancias.' Requiring a negative criminal record certificate suggests any conviction on the certificate could block a relative, but the texts read do not say so in terms."
+    }
+  },
+  "recent_or_pending_changes": "Ley 57-2023 (May 11, 2023) replaced Ley 246-2011 as the child protection law and was amended by Leyes 71-2024 and 200-2024 according to search results. The Departamento de la Familia published a draft implementing regulation in November 2023 that would repeal Reglamento 8319 (2012); I could not confirm its final adoption or number. Ley 173-2016 was amended by Leyes 196-2018, 6-2020 and 206-2024 according to search results; the copy read is the 2016 original. Senate bills from 2025-2026 touching Ley 57-2023 appeared in search results but were not read.",
+  "confidence": "low",
+  "open_questions": "Everything of substance. The official compiled texts on bvirtualogp.pr.gov (Ley 57-2023, Ley 173-2016 as amended, Ley 300-1999) could not be reached on 2026-12-01 (connection reset, then HTTP 503). Needed: Ley 57-2023 provisions on evaluating a 'recurso familiar'; the final ADFAN regulation; the foster home licensing regulation under Ley 173-2016; Ley 300-1999 Article 4 offense list; who takes fingerprints for the Departamento de la Familia, what ID is accepted, any fee; and the consent form. What is established from official text: FBI fingerprint verification is required for establishments receiving federal funds or serving ADFAN (Ley 173-2016 Art. 2.10(b)(4)(v): 'Verificación de las huellas dactilares mediante el Sistema Automatizado de Identificación Dactilar, del Negociado de Investigaciones Federales (FBI)'), and the 2023 draft regulation would require it of every relative resource."
+}

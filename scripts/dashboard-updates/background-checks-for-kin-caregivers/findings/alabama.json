@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "Alabama",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=38-12-3",
+      "what": "Statute: investigation of prospective kinship foster parent (official Alabama Legislature code site; also read §§ 38-12-2 and 38-12-32)",
+      "citation": "Ala. Code § 38-12-3",
+      "effective_or_revision_date": "Act 99-437; current on site 2026-12-01"
+    },
+    {
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-3",
+      "what": "Statute: who must have a criminal history check; fingerprints; disability exception",
+      "citation": "Ala. Code § 38-13-3",
+      "effective_or_revision_date": "current on site 2026-12-01"
+    },
+    {
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-4",
+      "what": "Statute: mandatory criminal history check notice and disqualifying convictions",
+      "citation": "Ala. Code § 38-13-4",
+      "effective_or_revision_date": "last amended by Act 2019-322"
+    },
+    {
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-7",
+      "what": "Statute: suitability determinations and reversal of unsuitability",
+      "citation": "Ala. Code § 38-13-7",
+      "effective_or_revision_date": "current on site 2026-12-01"
+    },
+    {
+      "url": "https://admincode.legislature.state.al.us/api/chapter/660-5-46",
+      "what": "DHR rule chapter: Criminal History Checks",
+      "citation": "Ala. Admin. Code ch. 660-5-46 (rules .03, .04, .07, .08)",
+      "effective_or_revision_date": "New rules effective September 8, 2000 (operative November 1, 2000); Supp. 12/31/07"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2024/03/Foster-Family-Home-Adoptive-Resource-Approval-Policy.pdf",
+      "what": "DHR Foster Family Home/Adoptive Resource Approval Policies and Procedures",
+      "citation": "DHR Approval Policy, 'Criminal History Check Application Process' and 'Fingerprint Process', pp. 17-19",
+      "effective_or_revision_date": "Revised March 15, 2024 (criminal history pages carry footer 'Effective October 2, 2017')"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2024/03/Minimum-Standards-for-Foster-Family-Homes.pdf",
+      "what": "DHR Minimum Standards for Foster Family Homes (reprints ch. 38-13)",
+      "citation": "Minimum Standards for Foster Family Homes",
+      "effective_or_revision_date": "posted 2024/03"
+    },
+    {
+      "url": "https://dhr.alabama.gov/wp-content/uploads/2026/03/Suitability-Criteria.pdf",
+      "what": "DHR Suitability Criteria (list of disqualifying convictions)",
+      "citation": "DHR Suitability Criteria",
+      "effective_or_revision_date": "posted 2026/03"
+    },
+    {
+      "url": "https://dhr.alabama.gov/quick-links/community-provider-links/office-of-criminal-history/",
+      "what": "DHR Office of Criminal History page (vendor, cost, DHR-paid fees)",
+      "citation": "DHR Office of Criminal History web page",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    },
+    {
+      "url": "https://fieldprintalabama.com/individuals",
+      "what": "Fieldprint Alabama (DHR's contracted vendor) FAQ: ID list, cost, rejected prints",
+      "citation": "Fieldprint Alabama FAQ",
+      "effective_or_revision_date": "as displayed 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Statute, rule and policy all exempt a person whose disability prevents fingerprinting (loss of both hands, severe scarring of all fingers, closed paralytic hands, and similar) and substitute a name-based check on written consent; DHR policy requires medical documentation naming the disability. No prior rejected submissions are required. For ordinary rejected prints the vendor FAQ only says the person is told to schedule another appointment; no name-check fallback after repeated rejections was found.",
+      "quote": "Fingerprints shall not be required when a disability prevents a person from being fingerprinted. In cases involving disability, a written consent to obtain available criminal history background information by name and Social Security number only shall be obtained.",
+      "citation": "DHR Foster Family Home/Adoptive Resource Approval Policy, 'Fingerprint Process', p. 17; Ala. Code § 38-13-3(c); Ala. Admin. Code r. 660-5-46-.04(3)",
+      "source_url": "https://dhr.alabama.gov/wp-content/uploads/2024/03/Foster-Family-Home-Adoptive-Resource-Approval-Policy.pdf",
+      "notes": "Governing documents: Ala. Code § 38-13-3(c) and the DHR approval policy. Policy adds: 'Medical documentation is required and the disability preventing fingerprinting must be specified in the medical documentation.' The exception is limited to disability; worn or low-quality prints are not expressly covered."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$47.20 per application per the DHR web page ($49.20 per the Fieldprint Alabama FAQ); paid by DHR for foster family home approvals",
+      "detail": "DHR policy says the Department pays any criminal history check fees for approving its foster family/adoptive homes, and the application used is titled 'DHR Fee Paid'. Relatives approved as kinship foster parents go through the same approval. The DHR web page tells applicants who want DHR to pay to get pre-approval from the local DHR office before applying on Fieldprint. The underlying rule is permissive ('may pay').",
+      "quote": "The Department shall pay any fees related to criminal history checks required pursuant to approving the agency’s foster family/adoptive homes.",
+      "citation": "DHR Foster Family Home/Adoptive Resource Approval Policy, p. 18; Ala. Admin. Code r. 660-5-46-.07(5)",
+      "source_url": "https://dhr.alabama.gov/wp-content/uploads/2024/03/Foster-Family-Home-Adoptive-Resource-Approval-Policy.pdf",
+      "notes": "Governing document: DHR approval policy. Rule 660-5-46-.07(5): 'the Department of Human Resources may pay the fee for adult and child foster care applicants and child adoption applicants.' DHR web page: 'Applicants, except DHR contractors, seeking to have their fees paid by DHR should contact their local DHR office for pre-approval prior to completing an application.' The policy sentence covers DHR-approved homes ('the agency’s'); homes approved by a private child-placing agency may differ. Fee figures on the DHR page and the vendor FAQ disagree ($47.20 vs $49.20)."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "19",
+      "detail": "Alabama's age of majority is 19. Criminal history (fingerprint) checks cover applicants and adult household members 19 and older; DHR's system alerts workers when a youth in the home turns 19 so they can be fingerprinted. So 18-year-olds are not fingerprinted.",
+      "quote": "All prospective foster parent/adoptive resources seeking approval to operate a foster family/adoptive home, all adult household members (19 years and older) of such home, all employees who work or plan to work in the prospective foster family/adoptive home, and all volunteers who provide or intend to provide a service to children in approved foster family/adoptive homes shall be required to undergo criminal background checks.",
+      "citation": "DHR Foster Family Home/Adoptive Resource Approval Policy, 'Criminal History Check Application Process', p. 17; Ala. Admin. Code r. 660-5-46-.03(1); Ala. Code § 38-12-3(a)",
+      "source_url": "https://dhr.alabama.gov/wp-content/uploads/2024/03/Foster-Family-Home-Adoptive-Resource-Approval-Policy.pdf",
+      "notes": "Governing documents: DHR approval policy and rule 660-5-46-.03(1) ('ADULT. An individual 19 years of age and older.'). Status chosen as the closest option: nobody under 18 is fingerprinted, and the actual floor is 19. Name-based: the policy mentions child abuse/neglect (CAN) clearances on children in the home turning 14."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Any conviction (felony or misdemeanor, any age) for: a violent offense as defined in Ala. Code § 12-25-32 (a list of about 50 offenses including assault I and II, burglary I-III, robbery, stalking, domestic violence I-III, intimidating a witness, escape I, drug trafficking); a sex crime under § 15-20A-5 (includes misdemeanors such as sexual misconduct and indecent exposure); a crime involving physical or mental injury or maltreatment of a child, elderly person or person with disabilities; a crime committed against a child; a crime involving the sale or distribution of a controlled substance (no time limit); and equivalent out-of-state or federal offenses. The federal 471(a)(20) list is incorporated separately.",
+      "waiver_for_kin": "No kin-specific waiver found. A general 'reversal of the determination of unsuitability' can be requested within 30 days, but not for a sex crime, a crime against a child, an elderly person or a person with disabilities, or a conviction excluded by federal law; and only after 10 years (felony) or 5 years (misdemeanor) since the sentence, probation or parole ended, with rehabilitation shown by clear and convincing evidence. So added crimes such as old drug-sale or burglary convictions are reversible after the waiting period; added sex crimes and crimes against children are not.",
+      "detail": "The same suitability criteria apply to kinship foster parents and other foster parents; a relative paid foster care must meet the Minimum Standards for Foster Family Homes.",
+      "quote": "an individual determined to be unsuitable for approval, licensure, employment, or volunteer work by the Department of Human Resources based upon a disqualifying conviction may request in writing reversal of the determination of unsuitability if the conviction is not for a sex crime or a crime committed against a child, an elderly individual, or an individual with disabilities.",
+      "citation": "Ala. Code § 38-13-7(e)-(f); Ala. Code § 38-13-4(a); DHR Suitability Criteria; Ala. Admin. Code r. 660-5-46-.08(5)",
+      "source_url": "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-7",
+      "notes": "Governing documents: Ala. Code §§ 38-13-4 and 38-13-7. § 38-13-7(e) continues: 'An individual with a conviction excluded by federal law from being approved as a foster or adoptive parent, as any other child care or adult care provider, or volunteer may not be considered for reinstatement.' Child abuse/neglect central registry clearance is a separate requirement; I did not find text making a registry finding an absolute bar, but did not research it fully."
+    }
+  },
+  "recent_or_pending_changes": "DHR approval policy last revised March 15, 2024; Suitability Criteria document posted March 2026 (reflects the Act 2019-322 list: violent offenses under § 12-25-32 and sex crimes under § 15-20A-5). DHR moved criminal history applications online to Fieldprint; paper applications are no longer available. No pending legislation was researched.",
+  "confidence": "medium",
+  "open_questions": "Whether Fieldprint's online DHR application can be completed without an SSN. Whether a name-based check is available when prints are repeatedly rejected for quality rather than disability. Which fee figure is current ($47.20 on DHR's page vs $49.20 on Fieldprint's). Whether the DHR-pays policy covers household members of homes approved through private child-placing agencies. No kin-specific waiver of the added disqualifiers was found; confirm none exists in the Out-of-Home Care policy on provisionally approved (relative) foster homes, which was not read."
+}

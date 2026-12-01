@@ -1,0 +1,83 @@
+{
+  "jurisdiction": "Oklahoma",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://oklahoma.gov/okdhs/services/cws/fingerprint.html",
+      "what": "Oklahoma Human Services Child Welfare Services page 'Criminal History Background Checks' with FAQ (process for OKDHS foster and adoptive applicants, card instructions, costs, after-hours kinship checks)",
+      "citation": "OKDHS CWS Criminal History Checks page",
+      "effective_or_revision_date": "as posted 2026-12-01 (page date not shown)"
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04ad003e.pdf",
+      "what": "Form 04AD003E, Request for Background Check (consent and signature; lists Kinship - relative and Kinship - non-relative)",
+      "citation": "OKDHS Form 04AD003E",
+      "effective_or_revision_date": "3/13/2026"
+    },
+    {
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "what": "Oklahoma Statutes Title 10A (Children and Juvenile Code), sections on foster placement criminal history searches and placement bars",
+      "citation": "10A O.S. 1-7-111; 10A O.S. 1-4-705",
+      "effective_or_revision_date": "current compilation; 1-4-705 last amended eff. Nov. 1, 2024; 1-7-111 last amended 2012"
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/services/obi/digital.html",
+      "what": "OKDHS Office of Background Investigations page on digital fingerprinting through IdentoGO (private adoption checks only)",
+      "citation": "OKDHS OBI Digital Background Checks page",
+      "effective_or_revision_date": "Last modified Jan 21, 2026"
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/services/obi/priv_fc.html",
+      "what": "OKDHS Office of Background Investigations page on private foster care background checks (fees for private agencies, required card fields)",
+      "citation": "OKDHS OBI Private Foster Care Background Check page",
+      "effective_or_revision_date": "Last modified Jul 31, 2024"
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/library/policy/current/oac-340/chapter-75/subchapter-7/parts-2/kinship-placement-for-the-child-in-oklahoma-department-of-human-services-dhs-custody.html",
+      "what": "Starting address (OAC 340:75-7-24, kinship placement). NOT READ: returned 404 on 2026-12-01",
+      "citation": "OAC 340:75-7-24",
+      "effective_or_revision_date": "not read"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Statute lets the agency director or designee excuse from fingerprinting a household member with a severe physical condition that precludes fingerprinting; no failed attempt is required. OKDHS also runs an OSBI name-based check on its foster applicants. For illegible prints, the OKDHS page describes only re-fingerprinting after an OSBI rejection; it does not describe a name-based fallback. The department rule that reportedly addresses low-quality prints (OAC 340:75-7-15) could not be read.",
+      "quote": "The director of such state agency or designee may authorize an exception to the fingerprinting requirement for any person residing in the home who has a severe physical condition which precludes such person from being fingerprinted.",
+      "citation": "10A O.S. 1-7-111(A)(1)",
+      "source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "notes": "Governing document: 10A O.S. 1-7-111(A)(1) and the OKDHS fingerprint page. The statute does not itself say a name-based search replaces the fingerprint search; that is drawn from OKDHS processing name-based OSBI checks for foster applicants. OKDHS page on rejections: 'The Oklahoma State Bureau of Investigation (OSBI) rejects fingerprint cards if the prints are illegible.' and the applicant is told to be re-fingerprinted. Status would be better confirmed against OAC 340:75-7-15."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$0 processing for OKDHS foster care applicants; OKDHS reimburses the fingerprinting vendor up to $15 per person; reprints are expected to be free from the vendor",
+      "detail": "OKDHS processes fingerprint-based and name-based checks for its own foster care and adoptive applicants at no charge, and gives applicants a Fingerprinting Services Authorization form (where county procedures require it) that pays the vendor up to $15 per person. Applicants are told not to use vendors that charge but refuse the form. OKDHS does not pay for reprints; the same vendor is expected to redo rejected prints free.",
+      "quote": "The Fingerprinting Services Authorization form allows reimbursement to the fingerprint vendor of up to $15 per person.",
+      "citation": "OKDHS CWS Criminal History Checks page, 'What is the DHS Foster Care & Adoptive applicant process' and 'Fingerprinting Section Dos and Don'ts'",
+      "source_url": "https://oklahoma.gov/okdhs/services/cws/fingerprint.html",
+      "notes": "Governing document: OKDHS fingerprint page. Also: 'Process fingerprint-based backgrounds check requests for: OKDHS foster care and adoptive applicants, at no charge;' and 'Applicants are not given another Fingerprinting Services Authorization form as OKDHS does not pay for reprints.' The page does not name kinship applicants separately; form 04AD003E lists kinship as a foster care request type. Private agencies and private adoptions pay $50 (fingerprint) or $20 (name-based) per person; statute 10A O.S. 1-7-111(D) puts costs on the individual only when a court awards custody outside OKDHS."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint cards are given to each person in the home age 18 and older; the statute requires the fingerprint-based national search for any adult residing in the home.",
+      "quote": "A child welfare worker gives each person in the home age 18 and older: two fingerprint cards; a Request for Background Check form (04AD003E) and a Fingerprinting Services Authorization form, if required by county procedures.",
+      "citation": "OKDHS CWS Criminal History Checks page; 10A O.S. 1-7-111(A)(1)(b)",
+      "source_url": "https://oklahoma.gov/okdhs/services/cws/fingerprint.html",
+      "notes": "Governing documents as cited. Statute: 'a national criminal history records search based upon submission of fingerprints for any adult residing in the home'. Any name-based or registry check of minors would be in OAC 340:75-7-15, which was not read."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "The statutory felony list matches the federal one (five-year bar for physical assault, battery or drug-related felony; lifetime bar for child abuse or neglect, domestic abuse, a crime against a child, and a crime involving violence), and it applies to the applicant and 'any other person residing in the home'. The addition is an absolute bar on placing a child with a person subject to the Oklahoma Sex Offenders Registration Act or with anyone married to or living with such a person.",
+      "waiver_for_kin": "None written in the statute; the sex offender registration bar says 'Under no circumstances'.",
+      "detail": "Read from statute only. The OKDHS rule that sets out how background results are assessed for resource homes, and any further agency-level disqualifiers or kinship exceptions, is OAC 340:75-7-15, which could not be read.",
+      "quote": "Under no circumstances shall a child be placed with or in the custody of an individual subject to the Oklahoma Sex Offenders Registration Act or an individual who is married to or living with an individual subject to the Oklahoma Sex Offenders Registration Act.",
+      "citation": "10A O.S. 1-4-705(C)-(D)",
+      "source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "notes": "Governing document: 10A O.S. 1-4-705. Subsection C: 'A prospective foster or adoptive parent shall not be an approved placement for a child if the prospective foster or adoptive parent or any other person residing in the home of the prospective foster or adoptive parent has been convicted of any of the following felony offenses'. Not read: OAC 340:75-7-15 (may add misdemeanor or registry-based restrictions and kinship-specific exceptions), so the true list may be longer."
+    }
+  },
+  "recent_or_pending_changes": "Form 04AD003E was revised 3/13/2026. Since 09-01-2025 private adoption checks can be done digitally through IdentoGO (service code 2B7RB5, $53.25); the OKDHS pages read do not extend digital fingerprinting to OKDHS foster or kinship applicants. 10A O.S. 1-4-705 was amended effective Nov. 1, 2024 (terminology change to 'child sexual abuse material'). A search result indicated OAC 340:75-7-15 has a new version effective 9/14/2025, which I could not read.",
+  "confidence": "low",
+  "open_questions": "What does OAC 340:75-7-15 (background information search and assessment of results) say about low-quality fingerprints, name-based alternatives, additional disqualifiers and exceptions for kinship homes? I did not read it: the OKDHS policy library starting address returned 404, further automated requests to the policy library were not permitted in this session, and rules.ok.gov is known to refuse automated readers. Does OKDHS now use IdentoGO for kinship applicants, and if so what ID list applies? Is the $15 vendor reimbursement still current?"
+}

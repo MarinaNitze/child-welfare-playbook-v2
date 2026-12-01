@@ -1,0 +1,56 @@
+Jurisdiction,Offers a name-based check when fingerprints fail,No fingerprinting fee for kin,Fingerprints only adults 18 and older,Limits automatic disqualifiers to the federal list
+Intro description,offer a name-based check when fingerprints aren't possible,don't charge kin for fingerprinting,fingerprint only household members 18 and older,limit automatic disqualifiers to the federal list
+Alabama,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Alaska,Fully implemented,Fully implemented,Not implemented,Partially implemented
+American Samoa,Not implemented,Fully implemented,Fully implemented,Fully implemented
+Arizona,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Arkansas,Partially implemented,Fully implemented,Fully implemented,Not implemented
+California,Partially implemented,Fully implemented,Fully implemented,Partially implemented
+Colorado,Not implemented,Not implemented,Fully implemented,Not implemented
+Connecticut,Not implemented,Fully implemented,Fully implemented,Partially implemented
+Delaware,Not implemented,Not implemented,Fully implemented,Not implemented
+"Washington, D.C.",Not implemented,Not implemented,Fully implemented,Fully implemented
+Florida,Fully implemented,Not implemented,Fully implemented,Not implemented
+Georgia,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Guam,Not implemented,Fully implemented,Fully implemented,Not implemented
+Hawaii,Partially implemented,Fully implemented,Fully implemented,Fully implemented
+Idaho,Not implemented,Fully implemented,Fully implemented,Not implemented
+Illinois,Not implemented,Fully implemented,Fully implemented,Fully implemented
+Indiana,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Iowa,Not implemented,Fully implemented,Fully implemented,Not implemented
+Kansas,Not implemented,Fully implemented,Fully implemented,Not implemented
+Kentucky,Partially implemented,Fully implemented,Fully implemented,Not implemented
+Louisiana,Not implemented,Fully implemented,Fully implemented,Not implemented
+Maine,Not implemented,Fully implemented,Fully implemented,Not implemented
+Maryland,Not implemented,Fully implemented,Fully implemented,Not implemented
+Massachusetts,Not implemented,Fully implemented,Not implemented,Not implemented
+Michigan,Not implemented,Fully implemented,Fully implemented,Not implemented
+Minnesota,Not implemented,Not implemented,Fully implemented,Not implemented
+Mississippi,Partially implemented,Fully implemented,Not implemented,Not implemented
+Missouri,Partially implemented,Fully implemented,Fully implemented,Fully implemented
+Montana,Partially implemented,Fully implemented,Fully implemented,Not implemented
+Nebraska,Not implemented,Fully implemented,Fully implemented,Not implemented
+Nevada,Fully implemented,Not implemented,Fully implemented,Not implemented
+New Hampshire,Not implemented,Fully implemented,Fully implemented,Not implemented
+New Jersey,Fully implemented,Fully implemented,Fully implemented,Not implemented
+New Mexico,Fully implemented,Fully implemented,Fully implemented,Not implemented
+New York,Not implemented,Fully implemented,Fully implemented,Fully implemented
+North Carolina,Partially implemented,Fully implemented,Fully implemented,Not implemented
+North Dakota,Partially implemented,Fully implemented,Fully implemented,Not implemented
+Ohio,Partially implemented,Not implemented,Fully implemented,Not implemented
+Oklahoma,Fully implemented,Fully implemented,Fully implemented,Not implemented
+Oregon,Fully implemented,Not implemented,Fully implemented,Fully implemented
+Pennsylvania,Partially implemented,Not implemented,Fully implemented,Not implemented
+Puerto Rico,Not implemented,Fully implemented,Fully implemented,Fully implemented
+Rhode Island,Not implemented,Fully implemented,Fully implemented,Not implemented
+South Carolina,Partially implemented,Fully implemented,Fully implemented,Not implemented
+South Dakota,Not implemented,Fully implemented,Fully implemented,Not implemented
+Tennessee,Not implemented,Fully implemented,Fully implemented,Not implemented
+Texas,Partially implemented,Not implemented,Not implemented,Not implemented
+Utah,Not implemented,Not implemented,Fully implemented,Not implemented
+Vermont,Not implemented,Fully implemented,Not implemented,Not implemented
+Virginia,Partially implemented,Not implemented,Fully implemented,Not implemented
+Washington,Partially implemented,Fully implemented,Not implemented,Not implemented
+West Virginia,Partially implemented,Fully implemented,Fully implemented,Not implemented
+Wisconsin,Not implemented,Fully implemented,Fully implemented,Partially implemented
+Wyoming,Not implemented,Fully implemented,Fully implemented,Not implemented
