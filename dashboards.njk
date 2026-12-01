@@ -23,15 +23,34 @@ tags:
 
 <div class="l-wrapper">
   <div class="l-section">
-    <ul class="l-stack-basic strategy-list dashboard-index">
+    <div class="l-grid story-list-wrapper dashboard-index">
     {%- for dashboard in collections.dashboard | sort(false, false, "data.title") -%}
-      <li class="strategy-card">
-        <a href="{{ dashboard.url }}">
-          <span class="strategy-card-name">{{ dashboard.data.title }}</span>
-          {% icon 'arrow-right' %}
+      {#- Borrow the picture from the dashboard's topic -#}
+      {%- set image = banner.image -%}
+      {%- for topic in collections.topics -%}
+        {%- if topic.data.image and topic.data.id in dashboard.data.tags -%}
+          {%- set image = topic.data.image -%}
+        {%- endif -%}
+      {%- endfor -%}
+
+      {#- Count practices and jurisdictions from the dashboard's spreadsheet -#}
+      {%- set rows = dashboards[dashboard.data.dashboardData | replace(".csv", "")] -%}
+      {%- set practiceCount = (rows | first | length) - 1 if rows else 0 -%}
+      {%- set jurisdictionCount = (rows | length) - 1 if rows else 0 -%}
+
+      <div class="story-card-wrapper">
+        <a class="story-card" href="{{ dashboard.url }}">
+          <img src="{{ image }}" alt="" />
+          <div class="story-card-content">
+            <h3>{{ dashboard.data.title }}</h3>
+            <p>{{ dashboard.data.description }}</p>
+            {%- if rows %}
+            <p class="story-card-meta subhead">{{ practiceCount }} {{ "practice" if practiceCount == 1 else "practices" }} tracked across {{ jurisdictionCount }} jurisdictions</p>
+            {%- endif %}
+          </div>
         </a>
-      </li>
+      </div>
     {%- endfor -%}
-    </ul>
+    </div>
   </div>
 </div>
