@@ -157,14 +157,6 @@
       "source_url": "https://www.nd.gov/eforms/Doc/sfn00893.pdf",
       "notes": "Read: NDAC 75-03-14-03, -04, -09; Manual 622-05 (keyword search of all 55 topics); SFN 844, 889, 893, 1037. Manual 622-05-10-10-04 (older PDF) says 'SSN is not required' for the data system."
     },
-    "english_proficiency": {
-      "status": "none",
-      "detail": "No rule or policy text requires English. Functional literacy is framed as the ability to read the agency's communications and to communicate daily with the child. The home study form asks whether the applicant can read/write in English but the rule does not make it a condition.",
-      "quote": "A foster care provider must also be able to engage in common daily communication with children in need of placement.",
-      "citation": "HHS Manual 622-05-15-02; NDAC 75-03-14-04(1)(c); SFN 889",
-      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_02.htm",
-      "notes": "SFN 889 (4-2025) asks: 'Can you read/write in English in efforts to understand and communicate regarding the child's case plan, school and medical needs, etc.' In practice the functional-literacy standard (reading state policy, emails, medication labels) may operate as an English requirement; no interpreter provision found. Functional literacy is a relative waiver category."
-    },
     "literacy_or_diploma": {
       "status": "required",
       "detail": "Functional literacy is an applicant qualification in rule and policy (no diploma requirement). For identified relatives, 'Functional Literacy' is a listed waiver category on SFN 844.",

@@ -115,14 +115,6 @@
       "source_url": "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
       "notes": "CONFLICT: the DCFS relative-care web page lists 'Be a legal resident of the United States' under 'Additional considerations' and says 'Certain standards about criminal and CPS histories or the legal residency of the caregiver and other persons residing in the home cannot be waived.' I found no rule or policy text behind that statement. Coded from the 2024 policy; treat as unresolved."
     },
-    "english_proficiency": {
-      "status": "none",
-      "detail": "No English requirement. The general rule requires only the ability to communicate with the child, the agency and service providers.",
-      "quote": "Be able to communicate with any child placed in the foster home, the agency which provides child welfare services and providers of health care and others who provide services to a child placed in the foster home.",
-      "citation": "NAC 424.255(18)",
-      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
-      "notes": "Policy 1306 is silent."
-    },
     "literacy_or_diploma": {
       "status": "required",
       "detail": "No diploma or general literacy requirement for family foster parents, but at least one foster parent must be able to understand and follow medication label directions - a limited functional-literacy requirement. Policy 1306 is silent.",

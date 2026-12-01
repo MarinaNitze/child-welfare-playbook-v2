@@ -109,14 +109,6 @@
       "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
       "notes": "The background-check authorization form has a 'Citizenship' field among personal identifiers (415.160(c)(11)) and asks for 'Social security or ITIN number'. To receive the monthly payment 'The caregiver must have a social security number (SSN) or an individual taxpayer identification number (TIN)' (415.120(c)). ID for fingerprinting can be 'a driver's license or passport'. None of this is framed as a status requirement."
     },
-    "english_proficiency": {
-      "status": "none",
-      "detail": "No English requirement; the rule requires DCFS to help applicants access language services, give orientation in the caregiver's preferred language, and send denial notices in the applicant's primary language.",
-      "quote": "The options offered shall include, but are not limited to, one-on-one sessions held at the residence after business hours in the caregivers' preferred language.",
-      "citation": "89 Ill. Adm. Code 415.60(g); also 415.40(h)(3), 415.40(i)",
-      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
-      "notes": "Application asks 'Whether a language other than English is spoken and if so what language and proficiency' (415.150) - informational."
-    },
     "literacy_or_diploma": {
       "status": "silent",
       "detail": "",

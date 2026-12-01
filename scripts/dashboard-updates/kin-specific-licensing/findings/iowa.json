@@ -137,14 +137,6 @@
       "source_url": "https://hhs.iowa.gov/media/3923/download?inline",
       "notes": "The August 1, 2025 version read: 'A lawful permanent resident of the United States may be approved for Kinship Foster Care. If a married couple or a cohabitating couple, both must be legally in the United States to obtain approval. If legal status is in question, ask to see immigration documents.' The 2026 text adds visa holders 'on a case-by-case basis'. SSN: the application says 'If you have a social security number or a tax ID number (ITIN), we recommend sharing it to get the fastest background checks results' (optional)."
     },
-    "english_proficiency": {
-      "status": "none",
-      "detail": "No English requirement found; the application offers the forms in other languages.",
-      "quote": "Talk with your caseworker if you need these forms in a different language, accommodations for a disability, or do not understand something for any reason.",
-      "citation": "Form 470-0179 (07/25), introduction",
-      "source_url": "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf",
-      "notes": "Rule and manual are otherwise silent on language."
-    },
     "literacy_or_diploma": {
       "status": "silent",
       "detail": "",

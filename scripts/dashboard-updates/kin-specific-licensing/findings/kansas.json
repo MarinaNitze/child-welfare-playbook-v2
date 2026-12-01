@@ -116,14 +116,6 @@
       "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
       "notes": "Nothing in the regulations or kin forms. The background check request form FCL 002 was not read."
     },
-    "english_proficiency": {
-      "status": "silent",
-      "detail": "",
-      "quote": "",
-      "citation": "K.A.R. 30-47-800 to -825 (abridged); FCL forms",
-      "source_url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
-      "notes": "The general rule 30-47-802(c) ('have functional literacy and be able to communicate with the department, child-placing agent, ... child in foster care, health care providers') names no language and is waived for kin anyway. DCF publishes the abridged kin regulations and FCL 661/662 in Spanish."
-    },
     "literacy_or_diploma": {
       "status": "none",
       "detail": "Functional literacy (30-47-802(c) and the definition at 30-47-800(o)) is expressly removed for kin.",
