@@ -1,0 +1,147 @@
+{
+  "jurisdiction": "Michigan",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Michigan-Kin-Specific-Licensing-Standards",
+      "what": "Grandfamilies.org Michigan page (states Michigan's amended title IV-E plan adopting kin approval standards was approved in 2024; links three documents)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "what": "MDHHS Children's Foster Care Manual: Relative Engagement and Placement (the relative approval policy). Official copy is byte-identical to the grandfamilies.org copy. Read the approval, safety screen, home study, annual review and fingerprint sections in full and keyword-searched the whole item",
+      "citation": "FOM 722-03B (FOB 2024-003)",
+      "effective_or_revision_date": "3-1-2024 (still the version served on the official site on the check date)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder90/Folder2/Folder190/Folder1/Folder290/MDHHS-5770.dotx",
+      "what": "Form: MDHHS-5770 Relative Approval & Placement Safety Screen (official copy; same revision as grandfamilies.org PDF)",
+      "citation": "MDHHS-5770",
+      "effective_or_revision_date": "Rev. 2-24",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder95/Folder2/Folder195/Folder1/Folder295/DHS-3130-A.dotx",
+      "what": "Form: DHS-3130-A Relative Placement Home Study (required within 30 days of an emergency relative placement and annually for unlicensed relatives)",
+      "citation": "DHS-3130-A",
+      "effective_or_revision_date": "Revised 10-22",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/MI-903-03.pdf",
+      "what": "MDHHS Children's Foster Care Manual: Payment for Foster Family/Relative Care (payment policy; confirms payment to 'licensed/approved' caregivers). Keyword-searched",
+      "citation": "FOM 903-03 (FOB 2025-004)",
+      "effective_or_revision_date": "8-1-2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20400.9101%20to%20R%20400.9506.pdf",
+      "what": "Michigan Administrative Code (official LARA copy): Foster Family Homes and Foster Family Group Homes licensing rules. Read R 400.9101-.9203 in full; keyword-searched the rest",
+      "citation": "Mich. Admin. Code R 400.9101 to R 400.9506",
+      "effective_or_revision_date": "R 400.9201 history: 1998-2000 AACS; 2014 AACS; 2023 AACS",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "All relatives, who are unlicensed at the time of placement, must be approved. Initial approval occurs with the completion of the MDHHS-5770 Relative Approval & Placement Safety Screen. Final approval is achieved when the relative(s) fingerprint results are obtained, the case manager completes the fingerprint assessment, and the assessment is approved by the supervisor.",
+    "source_url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+    "notes": "Michigan's kin-specific standard is a relative APPROVAL (not a license) under FOM 722-03B and form MDHHS-5770. The foster home licensing rules (R 400.9101-.9506) govern a 'foster home applicant or licensee'; they are not incorporated into the approval standard. A relative who chooses to apply for an actual foster home license is an 'applicant' under those rules and they then apply in full (the rules contain no relative carve-out; a rule variance is available under R 400.9102)."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "silent",
+      "detail": "No training or orientation is mentioned as a condition of relative approval. The word 'training' does not appear in FOM 722-03B, MDHHS-5770 or DHS-3130-A; the case manager only discusses the 'expectations and process of foster home licensure' with the relative.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: FOM 722-03B (3-1-2024), MDHHS-5770 (Rev. 2-24), DHS-3130-A (Rev. 10-22). The kin approval does not sit under the licensing rules; if a relative instead seeks a foster home license, orientation (R 400.9203) and pre-licensure training (R 400.9206) apply."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "No reference checks in the approval policy or either form.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: FOM 722-03B, MDHHS-5770, DHS-3130-A. FOM 722-03B says case managers 'cannot rely solely on the caregiver’s self-report' for the home study and must use 'other information sources', but names no reference requirement."
+    },
+    "medication_storage": {
+      "status": "no_blanket_lockup_rule",
+      "detail": "The checklist asks only that children not have access to medicines 'if age or developmentally applicable' / 'as appropriate for age and development levels'. No lock requirement and no express self-administration clause, but the standard is scaled to the child's age and development.",
+      "quote": "If age or developmentally applicable, children will not have access to cleaning supplies, medicines and/or other dangerous chemicals.",
+      "citation": "MDHHS-5770 (Rev. 2-24) Section 6; DHS-3130-A (Rev. 10-22) Section 7",
+      "source_url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder90/Folder2/Folder190/Folder1/Folder290/MDHHS-5770.dotx",
+      "notes": "DHS-3130-A: 'Children do not have access (as appropriate for age and development levels) to cleaning supplies, medicines, and/or other dangerous chemicals. ... Describe where medications, cleaning supplies, and/or other dangerous chemicals are stored and include how this is appropriate given the child(ren)'s age and development level.'"
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "An adequate number of 'sleeping spaces' (bed, crib, bassinet, pack and play); related children over 12 months may share a bed if appropriate. Rooms occupied by children need an egress window, fixed walls and acceptable flooring.",
+      "quote": "There are an adequate number of sleeping spaces (e.g., bed, crib, bassinet, pack and play) for the children being placed. Related children over the age of 12 months may share a bed if developmentally and behaviorally appropriate.",
+      "citation": "MDHHS-5770 (Rev. 2-24) Section 6",
+      "source_url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder90/Folder2/Folder190/Folder1/Folder290/MDHHS-5770.dotx",
+      "notes": "A 'No' on any checklist item does not bar approval by itself; it requires the concern and a safety plan to be documented."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual. The relative home study (DHS-3130-A) with all clearances must be redone every 365 days for unlicensed caregivers and expires 365 days after completion. Fingerprints are not repeated: they are valid for the duration of the placement.",
+      "quote": "The DHS-3130A, including all clearances, must be completed by the case manager annually (within 365 days of the previous DHS-3130A completion date) for unlicensed caregivers.",
+      "citation": "FOM 722-03B, Relative Placement Home Study, Annual Review",
+      "source_url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "notes": "Same section: 'An approved DHS-3130A is valid for 365 days and will expire 365 days from the completion date.' Fingerprint Expiration: 'Fingerprints are valid for the duration of the relative placement.' The policy does not say the 'approval' itself lapses, but the home study that supports it does."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18 (built into the definition of relative).",
+      "quote": "\"Relative\" means an individual who is at least 18 years of age and is any of the following:",
+      "citation": "FOM 722-03B, Definition of Relative (tracking MCL 712A.13a(1)(j))",
+      "source_url": "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf",
+      "notes": "The licensing rule for licensed homes is also 18 (R 400.9201(1)(a))."
+    },
+    "income": {
+      "status": "none",
+      "detail": "No threshold and no documents listed. The safety screen is a yes/no on whether household resources (including benefits and non-monetary assistance) are adequate to maintain the household; the home study asks the worker to describe income, resources and expenses and, if resources are inadequate, the plan to obtain them.",
+      "quote": "Are there adequate household resources (earned/unearned income, monetary/non-monetary assistance, or benefit) to maintain the household?",
+      "citation": "MDHHS-5770 (Rev. 2-24) Section 6; DHS-3130-A (Rev. 10-22) Section 10",
+      "source_url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder90/Folder2/Folder190/Folder1/Folder290/MDHHS-5770.dotx",
+      "notes": "DHS-3130-A Section 10: 'Describe the family’s financial and employment status, including the family’s sources and stability of income, resources, and expenses. ... If the caregiver does not have adequate resources ... describe the resources needed to maintain the placement and the plan to obtain them.' A wage stub appears only as one optional way to verify identity."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "The relative approval policy and forms contain no citizenship, lawful-presence or immigration requirement. Identity must be verified, but any document that establishes identity must be accepted (or a collateral contact), and the forms take a 'Social Security or Tax ID Number'. The licensing rule R 400.9201(1)(f) ('Be residing in the United States legally') does NOT govern the relative approval; it applies to a 'foster home applicant or licensee', so it applies to a relative only if the relative applies for a foster home license.",
+      "quote": "",
+      "citation": "FOM 722-03B (Clearances, Identity); MDHHS-5770 Section 5; compare Mich. Admin. Code R 400.9201(1)(f)",
+      "source_url": "",
+      "notes": "MDHHS-5770: 'Any document for which establishes the caregiver’s identity must be accepted. If documentary evidence is not readily available, use a collateral contact to verify identity.' Official Administrative Code text, R 400.9201(1): 'A foster home applicant or licensee must meet all the following qualifications: ... (f) Be residing in the United States legally.' (History: 1998-2000 AACS; 2014 AACS; 2023 AACS). The licensing rules have no relative exception to (f); R 400.9102 allows a department variance from any rule. Social Security or Tax ID number is collected on the forms."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "Nothing on language in FOM 722-03B, MDHHS-5770 or DHS-3130-A.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: FOM 722-03B, MDHHS-5770, DHS-3130-A (keyword search for English, language, interpreter returned nothing)."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "Nothing on literacy or education in FOM 722-03B, MDHHS-5770 or DHS-3130-A.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: FOM 722-03B, MDHHS-5770, DHS-3130-A."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "At least one caregiver needs a reliable means of transportation, which may be public transportation. A valid driver's license is asked about only if the means of transportation is a personal vehicle. No auto or homeowner's/renter's insurance requirement.",
+      "quote": "Does at least one caregiver have a reliable means of transportation (including public transportation)? ... If the caregiver’s means of transportation is a personal vehicle does the caregiver have a valid driver’s license, and access to required safety seats, if applicable?",
+      "citation": "MDHHS-5770 (Rev. 2-24) Section 6; DHS-3130-A Section 11",
+      "source_url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Folder3/Folder90/Folder2/Folder190/Folder1/Folder290/MDHHS-5770.dotx",
+      "notes": "A driver's license is also listed as one of several optional identity documents."
+    }
+  },
+  "recent_or_pending_changes": "FOM 722-03B was reissued 3-1-2024 (FOB 2024-003) and MDHHS-5770 was revised 2-24 to create the relative approval process; grandfamilies.org reports the amended title IV-E plan was approved in 2024. The same 3-1-2024 version was still on the official MDHHS policy site on the check date. FOM 903-03 was reissued 8-1-2025. The foster home licensing rules were last amended in 2023. I did not search for pending bills or rule proposals.",
+  "confidence": "high",
+  "open_questions": "1) DHS-3130-A on the MDHHS forms page is still the 10-22 revision and still calls the 5770 the 'Relative Placement Safety Screen'; it may be superseded by the electronic case-management version. 2) FOM 722-03B does not state that the approval itself expires; only the annual home study does. 3) For relatives who choose full licensure, the general rules including R 400.9201(1)(f) apply and I did not examine how often variances are granted."
+}

@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "Nevada",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "what": "DCFS statewide policy 1306, Kinship Licensing Standards (same file as the grandfamilies.org copy; still the version linked from the DCFS policy index on 2026-12-01)",
+      "citation": "DCFS Policy 1306 / MTL 1306-04012024",
+      "effective_or_revision_date": "Effective 04/01/2024 (policy dated 03/12/2024)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/MTL_And_Policy_1305.pdf",
+      "what": "DCFS policy 1305, Use of Waivers - Foster Care and Adoption (waiver/variance procedure for NAC 424 standards). Examples appendix at the end skimmed, not read line by line.",
+      "citation": "DCFS Policy 1305 / MTL 1305-02182022",
+      "effective_or_revision_date": "Effective 02/18/2022",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "what": "Nevada Administrative Code chapter 424, Foster Homes for Children (general foster home regulations). Read the family-foster-home sections that bear on the eleven points (424.160-424.180, 424.255-424.275, 424.375, 424.490, 424.560, 424.800) and keyword-searched the whole chapter; foster care agency sections not read in full.",
+      "citation": "NAC 424",
+      "effective_or_revision_date": "Legislature copy marked 'NAC-424 Revised Date: 9-25'",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.leg.state.nv.us/nrs/NRS-424.html",
+      "what": "Nevada Revised Statutes chapter 424 (NRS 424.030 license term; NRS 424.090 exemption for unlicensed relatives). Keyword-searched; relevant sections read.",
+      "citation": "NRS 424",
+      "effective_or_revision_date": "current on legislature site 2026-12-01",
+      "read_in_full": false
+    },
+    {
+      "url": "https://dcfs.nv.gov/Programs/CWS/Foster_Care/RelativeFosterCare/",
+      "what": "DCFS 'Kinship (Relative) Care' web page describing the licensing process for relatives",
+      "citation": "DCFS web page",
+      "effective_or_revision_date": "retrieved 2026-12-01",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.dcfs.nv.gov/policies/cw/1300/",
+      "what": "DCFS policy index, section 1300 (checked for a newer 1306; none listed)",
+      "citation": "",
+      "effective_or_revision_date": "retrieved 2026-12-01",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "The agency which provides child welfare services may waive a Nevada Administrative Code in relation to licensing a relative or fictive kin. The agency will need to follow the waiver process outlined in 1305 Waivers for Foster Care and Adoption and their internal agencies policies.",
+    "source_url": "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "8 hours of agency-approved foster parenting training before licensure, plus training on the reasonable and prudent parent standard. Policy 1306 lists 'Must meet the minimum training standards' as one of four kinship licensing minimums and restates NAC 424.270. NAC 424.165(7) makes completion a condition of the initial license. (4 hours a year after licensure.)",
+      "quote": "NAC 424.270(1) includes a minimum requirement for a license to operate a foster home must attend at least eight (8) hours of training in foster parenting provided or approved by the agency which provides child welfare services.",
+      "citation": "DCFS Policy 1306, Standards/Procedures item 4(d); NAC 424.270(1), (5); NAC 424.165(7)",
+      "source_url": "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "notes": "Policy 1306 also says applicants with a pool or hot tub must obtain water-safety information and are 'recommended' to complete pool safety and CPR training. NAC 424.270(1) itself lists first aid and CPR among the 8-hour subjects."
+    },
+    "references": {
+      "status": "required_unless_waived",
+      "detail": "Five satisfactory references are a minimum requirement for an initial foster home license under NAC 424. Policy 1306 does not list references among its four kinship minimums and does not exempt kin from them; it says NAC requirements may be waived for kin through the policy 1305 process. The DCFS relative-care web page tells relatives to provide five references.",
+      "quote": "Documentation of contact, either verbal or written, with five satisfactory references;",
+      "citation": "NAC 424.165(6); NAC 424.275(1); DCFS Policy 1306 Funding Requirements item 4",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "Waiver is the general case-by-case NAC 424.800 / policy 1305 waiver, not a references-specific kin exception. DCFS web page: 'Provide five names and contact information for personal references.'"
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "All medication locked, except medication a physician says must be kept with the child. Policy 1306 is silent on medication; the rule is the general NAC provision.",
+      "quote": "Except as otherwise provided in this subsection, all medication must be kept in a locked place, including, without limitation, any medication that requires refrigeration. Medication that must be kept with a child pursuant to the instructions of a physician is not required to be kept in a locked place.",
+      "citation": "NAC 424.560(5)",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "The exception turns on a physician's instruction, not on the child's permission to self-administer. NAC 424.560(1) separately requires foster parents to 'supervise or administer all prescription and nonprescription medication taken by a foster child'."
+    },
+    "sleeping_space": {
+      "status": "inconsistent_or_waiver_only",
+      "detail": "NAC 424.375(7) requires each child to have their own bed of set dimensions, raised off the floor. Policy 1306 asks only for an assessment 'focused on evaluating a safe living space' and says the kin assessment need not include all non-relative safety assessment requirements; the DCFS web page names space accommodations as a standard that can be waived for kin.",
+      "quote": "Except as otherwise provided in this subsection, each child must be provided with his or her own bed, which must be at least 27 inches wide and of a length which is adequate for the child’s height, and the bottom of which is elevated off the floor. Siblings of the same sex may share a double bed.",
+      "citation": "NAC 424.375(7); DCFS Policy 1306 item 3",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "DCFS web page: 'relatives and fictive kin do not always have to meet certain standards (such as space accommodations) that are applied to other licensed foster caregivers.' Policy 1306 item 3(d): 'This does not have to include all of the same requirements included in the safety assessment required for licensing of non-relative foster homes.'"
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Up to 2 years for a regular license; 1 year, renewable annually, for a 'special license' issued to a home that does not meet minimum standards. Policy 1306 says nothing about the term of a kinship license, so the general statute governs.",
+      "quote": "must receive a regular license from the licensing authority, which may be in force for 2 years after the date of issuance. On reconsideration of the standards maintained, the license may be renewed upon expiration.",
+      "citation": "NRS 424.030(3)-(4); NAC 424.180",
+      "source_url": "https://www.leg.state.nv.us/nrs/NRS-424.html",
+      "notes": "NAC 424.180: licensee must apply for renewal at least 60 days before the license expires."
+    },
+    "minimum_age": {
+      "status": "above_18_waivable_or_conditional",
+      "detail": "21 under the general regulation. Policy 1306 sets no kin age and creates no age-specific exception; the only route below 21 is the general case-by-case waiver of a NAC requirement for a relative or fictive kin.",
+      "quote": "An applicant to be a foster parent must be 21 years of age or older.",
+      "citation": "NAC 424.260; NAC 424.800; DCFS Policy 1306 Funding Requirements item 4",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "If the reader treats 'waivable' as requiring an age-specific kin exception, this would be 'above_18_no_kin_exception'. The DCFS web page also lists 'Be at least 21 years old' for unlicensed kinship caregivers."
+    },
+    "income": {
+      "status": "threshold_or_sufficiency_test",
+      "detail": "Financial solvency is a condition of licensure: the home must show it can meet all its obligations whether or not it receives foster care payments, and must disclose bankruptcy. Financial records are due on request. Policy 1306 is silent.",
+      "quote": "Demonstrate the ability to meet all of its financial obligations regardless of whether the foster home receives payments for providing foster care;",
+      "citation": "NAC 424.168(1)(b)",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "DCFS web page: 'Must have adequate income to take care of your own family’s needs (aside from the children in care).' Waivable only through the general NAC 424.800 / policy 1305 process."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "none_or_kin_exempt",
+      "detail": "No citizenship or immigration requirement appears in policy 1306, NAC 424 or NRS 424. Policy 1306 expressly contemplates kin caregivers without immigration documentation and recommends a name-based check for them (with a non-IV-E, state/county-funded license by Administrator exception).",
+      "quote": "The immigration status of the kin caregiver alone does not preclude the provision of foster care maintenance payments.",
+      "citation": "DCFS Policy 1306, Funding Requirements item 3(a)",
+      "source_url": "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "notes": "CONFLICT: the DCFS relative-care web page lists 'Be a legal resident of the United States' under 'Additional considerations' and says 'Certain standards about criminal and CPS histories or the legal residency of the caregiver and other persons residing in the home cannot be waived.' I found no rule or policy text behind that statement. Coded from the 2024 policy; treat as unresolved."
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No English requirement. The general rule requires only the ability to communicate with the child, the agency and service providers.",
+      "quote": "Be able to communicate with any child placed in the foster home, the agency which provides child welfare services and providers of health care and others who provide services to a child placed in the foster home.",
+      "citation": "NAC 424.255(18)",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "Policy 1306 is silent."
+    },
+    "literacy_or_diploma": {
+      "status": "required",
+      "detail": "No diploma or general literacy requirement for family foster parents, but at least one foster parent must be able to understand and follow medication label directions - a limited functional-literacy requirement. Policy 1306 is silent.",
+      "quote": "At least one foster parent or member of the staff must be capable of understanding and following directions on the label of any medication.",
+      "citation": "NAC 424.255(18)",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "Borderline: the text does not say the label must be read in English or read unaided. The high school diploma / GED requirement in NAC 424 applies to foster care agency staff, not family foster parents."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "Liability insurance at the state minimum is required of any person who transports a foster child; no driver's license or homeowner's/renter's insurance requirement for family foster homes. A home with no access to public transportation must have a working vehicle.",
+      "quote": "Any person who provides transportation to a foster child: (a) Must possess at least the minimum liability insurance coverage required by state law;",
+      "citation": "NAC 424.490(4)-(5)",
+      "source_url": "https://www.leg.state.nv.us/nac/NAC-424.html",
+      "notes": "Policy 1306 is silent. NAC 424.820 liability insurance applies to foster care agencies."
+    }
+  },
+  "recent_or_pending_changes": "Policy 1306 is a new policy effective 04/01/2024 and is still the version on the DCFS policy index. The legislature's copy of NAC 424 is marked revised 9-25; I did not find kin-specific amendments in it (the words 'relative' and 'kinship' do not appear in the family foster home sections).",
+  "confidence": "medium",
+  "open_questions": "(1) Policy 1306 is thin: it names four minimums and leaves county agencies (Clark County DFS, Washoe County HSA, DCFS Rural Region) to write internal procedures and tools, which I did not read; those may set kin-specific practice on references, beds, age and income. (2) Whether NAC 424 requirements not named in 1306 (references, own bed, age 21, financial solvency) are applied to kin by default or routinely waived is not stated; I coded them as applying unless waived because 1306 says NAC requirements 'may' be waived for kin. (3) The DCFS web page's 'legal resident' statement conflicts with policy 1306."
+}

@@ -1,0 +1,181 @@
+{
+  "jurisdiction": "Tennessee",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "what": "DCS Policy 16.20, Custodial Relative/Kinship Foster Home Approval (current, 4 pages). NOTE: the two PowerDMS addresses in the assignment are swapped: document 2099489 is Policy 16.20 and 2099505 is Policy 16.4.",
+      "citation": "DCS Administrative Policies and Procedures 16.20",
+      "effective_or_revision_date": "Current effective date 02/09/2026; supersedes 03/07/2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2363397",
+      "what": "Protocol for Statewide Custodial Relative/Kinship Placement, supplemental to Policy 16.20 (identical to the copy at https://www.grandfamilies.org/Portals/0/TN-DCS-Protocol-for-Kin-Placement.pdf)",
+      "citation": "DCS Protocol for Statewide Custodial Relative/Kinship Placement",
+      "effective_or_revision_date": "Original and current effective date 2/9/2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2072421",
+      "what": "Form CS-4254, Relative/Kinship Home Study (current version, 11 pages) - the kin home study and home safety assessment",
+      "citation": "DCS form CS-4254, rev. 7/25",
+      "effective_or_revision_date": "7/25 (grandfamilies.org hosts the superseded 3/24 version, also read)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2104686",
+      "what": "Documentation of the Relative/Kinship Home Study (manual for completing CS-4254)",
+      "citation": "DCS, Documentation of the Relative/Kinship Home Study",
+      "effective_or_revision_date": "March 2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2632614",
+      "what": "Form CS-4305, Relative-Kin Home Study Checklist (staff packet checklist)",
+      "citation": "DCS form CS-4305, rev. 12/25",
+      "effective_or_revision_date": "12/25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf",
+      "what": "Tenn. Code Ann. s. 37-2-414, Kinship Foster Care Program (2024 text hosted on grandfamilies.org)",
+      "citation": "Tenn. Code Ann. s. 37-2-414",
+      "effective_or_revision_date": "As amended by 2024 Tenn. Acts ch. 688, eff. 7/1/2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099505",
+      "what": "DCS Policy 16.4, Foster Home Selection and Approval (general/traditional foster home policy, 21 pages): policy statement, sections A-D and first part of E read; remainder keyword-searched for kin/relative",
+      "citation": "DCS Administrative Policies and Procedures 16.4",
+      "effective_or_revision_date": "Current effective date 04/11/24 (grandfamilies.org hosts the superseded 9/08/23 version)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf",
+      "what": "Superseded Policy 16.20 (effective 3/07/24), read for comparison",
+      "citation": "DCS Policy 16.20 (3/07/24)",
+      "effective_or_revision_date": "3/07/24, superseded",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2099509",
+      "what": "DCS Policy 16.9, Required Foster Parent In-Service Training (pages 1-3 read)",
+      "citation": "DCS Policy 16.9",
+      "effective_or_revision_date": "03/07/24",
+      "read_in_full": false
+    },
+    {
+      "url": "https://public.powerdms.com/TNDCS/documents/2425633",
+      "what": "Forms CS-0921-3 Waiver of Non-Safety Issues (rev. 8/25), CS-0921-4 Training and Education Waiver Request (rev. 3/26, document 2425080), CS-4224 Exception to be Approved as a Kinship Foster Home (7/22, document 2072325)",
+      "citation": "DCS forms CS-0921-3, CS-0921-4, CS-4224",
+      "effective_or_revision_date": "8/25; 3/26; 7/22",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Tennessee-Kin-Specific-Licensing-Standards",
+      "what": "Grandfamilies.org Tennessee page (all seven linked documents downloaded)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "This policy is applicable to traditional non-related applicants desiring to become a potential placement resource for children. Approved relative/kinship foster parents desiring to serve children with whom they do not already have a significant relationship must meet all requirements of this policy.",
+    "source_url": "https://public.powerdms.com/TNDCS/documents/2099505"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "Policy 16.20 and its protocol list no pre-approval training for kin: the assessment is documents, background checks and the home assessment, after which training opportunities are 'shared'. The 25-hour TN KEY pre-service requirement in Policy 16.4 applies to 'traditional applicants' and to kin only if they want to foster traditionally.",
+      "quote": "All traditional applicants are required to complete twenty-five (25) hours of TN KEY Pre-Service training. Relative/Kinship foster parents desiring to foster traditionally will be required to complete twenty-five (25) hours of TN Key Pre-Service training.",
+      "citation": "DCS Policy 16.4 s. D.3; Policy 16.20 s. A.2; Protocol s. D.3",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099505",
+      "notes": "Protocol D.3: \"The assigned FCS worker will share training opportunities available to equip the relative/kinship caregiver with the child placed in their home.\" The superseded 9/08/23 version of 16.4 (still the copy on grandfamilies.org) required an 18-hour 'Condensed Kinship TN KEY'; that language is gone from the 04/11/24 policy. Policy 16.9 says 'All foster parents' complete annual in-service hours and does not expressly exempt kin, so after-approval in-service training may apply."
+    },
+    "references": {
+      "status": "required",
+      "detail": "Statute requires review of personal and professional references; the home study manual asks for two references, recorded on CS-4254. No waiver stated.",
+      "quote": "Obtain from the caregiver two references (name, address, phone number and relationship) to contact regarding their knowledge of",
+      "citation": "Documentation of the Relative/Kinship Home Study, s. B; Tenn. Code Ann. s. 37-2-414(b)(3)(D)(i); form CS-4254 'References'",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2104686",
+      "notes": "Statute: the department determines ability to care by \"Reviewing personal and professional references\"."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "The kin home study asks whether medications are stored locked and out of reach, with a stated exception for a child who takes their own medication or has emergency medication.",
+      "quote": "Exceptions: A child who takes their own medication, or who has emergency medication, like an EpiPen or inhaler.",
+      "citation": "DCS form CS-4254 (7/25), Home Safety Assessment, 'Medications'",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2072421",
+      "notes": "Preceding sentence on the form: \"Are prescription and over-the-counter medications (including vitamins, herbal remedies, and pet medications) stored locked and out of reach of children?\" The 3/24 form said 'stored out of reach'; the 7/25 form added 'locked'. Staff checklist CS-4305 (12/25) lists 'Medications & chemicals locked' with no exception noted. The form also says answers 'should not be used to automatically disqualify'."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Asks for a safe sleeping space with bedding; 'typically' each child has a bed, but rooms other than bedrooms can be sleeping spaces and bed or room sharing is to be considered flexibly.",
+      "quote": "Common space: Consider flexibility for those who have limited living space. Rooms other than bedrooms can be sleeping spaces. If using a common space for sleep, ensure the child has space for privacy.",
+      "citation": "DCS form CS-4254 (7/25), Home Safety Assessment, 'Sleeping space'",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2072421",
+      "notes": "Also: \"Does the home have a safe sleeping space with bedding for each child? Typically, each child should have their own bed.\" The 3/24 version listed sleeper sofa/futon and temporary air mattress or couch; the 7/25 version dropped that list."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual 'anniversary assessment' (home visit plus form CS-0692, Foster Home Assessment or Reactivation) within one month of each approval anniversary until permanency is reached and the home is closed. The current policy states no expiry date; the 3/07/24 version said homes were 'fully approved for a period of two years', which the 2/9/2026 policy and protocol no longer say.",
+      "quote": "Foster Care Support (FCS) staff will complete on-going anniversary assessments within one (1) month of the approval anniversary adding a new assessment in the electronic record until permanency is reached and the relative/kinship home is closed.",
+      "citation": "DCS Policy 16.20 s. E (eff. 02/09/2026)",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "notes": "This is a scheduled yearly reassessment rather than an expiring license; if the playbook treats 'approval lasts until permanency with an annual check-in' as no_renewal, this could be read that way. The policy does not say what happens if the anniversary assessment is missed."
+    },
+    "minimum_age": {
+      "status": "above_18_waivable_or_conditional",
+      "detail": "Two texts differ. Statute: kinship foster parent must be 21, but the department may waive for a relative aged 18-21 whose spouse or partner is 21+ and lives in the home. DCS protocol (and Policy 16.4 s. A.1.a): an applicant fostering 'a sibling or other blood relative' need only be 18. Neither kin text states an age for non-blood kin.",
+      "quote": "The kinship foster parent shall be twenty-one (21) years of age or older, except that if the spouse or partner of the relative is twenty-one (21) years of age or older and living in the home, and the relative is between eighteen (18) and twenty-one (21) years of age, the department may waive the age requirement.",
+      "citation": "Tenn. Code Ann. s. 37-2-414(b)(3)(B); Protocol for Statewide Custodial Relative/Kinship Placement s. A.1",
+      "source_url": "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf",
+      "notes": "Protocol A.1 (https://public.powerdms.com/TNDCS/documents/2363397): \"An applicant to be a foster parent for a sibling or other blood relative must be at least 18 (eighteen) years old.\" In practice DCS policy sets 18 for blood relatives without the statute's spouse condition; graded on the statute because it is the higher authority."
+    },
+    "income": {
+      "status": "none",
+      "detail": "No income threshold or required proof for kin. CS-4254 has a 'Monthly Income' field for each caregiver and a W-9 is completed for payment set-up. The Policy 16.4 requirement to 'Provide documentation of sufficient income or resources' applies to traditional applicants only.",
+      "quote": "Employer: Monthly Income:",
+      "citation": "DCS form CS-4254 (7/25), Caregiver Information",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2072421",
+      "notes": "The quote is the form's field labels; the form asks the amount but neither the form, Policy 16.20, the protocol nor the manual asks for proof or sets a test."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "Policy 16.20, the protocol, CS-4254, the home study manual and s. 37-2-414 say nothing about citizenship or immigration status. Policy 16.4's requirement (U.S. citizen or Legal Permanent Resident; 3 months' Tennessee residence) is written for traditional applicants.",
+      "quote": "",
+      "citation": "DCS Policy 16.20; Protocol; CS-4254; Tenn. Code Ann. s. 37-2-414",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "notes": "Read in full: Policy 16.20 (2/9/2026), Protocol (2/9/2026), CS-4254 (7/25), manual (3/2024), CS-4305, s. 37-2-414. CS-4254 collects SSNs for caregivers and household members and CS-4305 says the TN Abuse Registry is 'run with social security number' (background-check use). Policy 16.4 A.1.c: \"A United States citizen or have been approved by the United States Citizen and Immigration Service as a Legal Permanent Resident\" - not applied to kin by its own policy statement, but DCS practice on this point is not confirmed."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No English or language requirement in the kin texts. (Policy 16.4's 'able to effectively communicate' requirement is for traditional applicants and names no language.)",
+      "quote": "",
+      "citation": "DCS Policy 16.20; Protocol; CS-4254; manual; Tenn. Code Ann. s. 37-2-414",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "notes": "Read in full: same documents as above."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "No literacy or education requirement in the kin texts. Policy 16.4's rule that 'At least one applicant in the home must have functional literacy, such as having the ability to read medication labels' is for traditional applicants.",
+      "quote": "",
+      "citation": "DCS Policy 16.20; Protocol; CS-4254; manual; Tenn. Code Ann. s. 37-2-414",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2099489",
+      "notes": "Read in full: same documents as above. Kin caregivers must keep form CS-0630 medication records, but no literacy standard is stated."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "The home study asks whether the caregiver has a way to transport the child, 'including' car seats, valid driver's license, car registration and proof of insurance, but accepts public transportation, someone else's car or a plan for others to help. No homeowner's/renter's insurance requirement.",
+      "quote": "This may include: Public transportation, access to someone else’s car, or a plan for others to support.",
+      "citation": "DCS form CS-4254 (7/25), Home Safety Assessment, 'Transportation'",
+      "source_url": "https://public.powerdms.com/TNDCS/documents/2072421",
+      "notes": "The manual adds only: 'Will they need assistance with transportation?'"
+    }
+  },
+  "recent_or_pending_changes": "Policy 16.20 was reissued effective 02/09/2026 (4 pages, superseding 03/07/2024) and its detail moved into a new Protocol for Statewide Custodial Relative/Kinship Placement (effective 2/9/2026). Form CS-4254 was revised 7/25 (medications now 'stored locked and out of reach', exception kept). Form CS-4305 checklist revised 12/25; waiver form CS-0921 split into CS-0921-1 to -4 (2025-26). The protocol cites a retitled 'Policy 16.4, Foster Home Approval and Requirements' and a 'Protocol for Foster Home Approval and Requirements', but the version of 16.4 published on PowerDMS on 2026-12-01 is still the 04/11/24 'Foster Home Selection and Approval', so a revised 16.4 may be pending.",
+  "confidence": "medium",
+  "open_questions": "(1) Minimum age: statute (21, conditional waiver) and DCS protocol (18 for sibling/blood relative) differ; age for non-blood kin is unstated. (2) Whether annual in-service training under Policy 16.9 is enforced on kin homes. (3) Whether DCS applies Policy 16.4's citizenship, literacy or income items to kin in practice; the texts say 16.4 is for traditional applicants. (4) Section 37-2-414 refers to department 'rules and regulations'; I did not search Tenn. Comp. R. & Regs. ch. 0250 for a kinship foster care rule. (5) The 'Kinship16.20 Packet' (PowerDMS 2072617, a compilation of the forms) was downloaded but not read page by page."
+}

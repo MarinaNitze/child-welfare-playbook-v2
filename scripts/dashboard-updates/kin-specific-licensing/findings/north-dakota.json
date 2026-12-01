@@ -1,0 +1,188 @@
+{
+  "jurisdiction": "North Dakota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "what": "N.D. Admin. Code chapter 75-03-14, Family Foster Home for Children (includes 75-03-14-09 identified relative licensing, approval and waiver). Sections 75-03-14-03, -04 and -09 read; rest keyword-searched.",
+      "citation": "NDAC 75-03-14",
+      "effective_or_revision_date": "Sections last amended effective April 1, 2024",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.nd.gov/dhs/policymanuals/62205/62205.htm",
+      "what": "HHS Manual Chapter 622-05, Foster Care for Children Licensing Standards - current online manual (all 55 topics downloaded; build dated 1/2/2026). Read in full: 622-05-10-05 through 622-05-15-30 and 622-05-25-05; the rest keyword-searched.",
+      "citation": "HHS Service Chapter 622-05",
+      "effective_or_revision_date": "Sections variously revised 4/1/2024 to 1/1/2026 (ML #3803, #3807, #3867, #3904, #3925, #3944, #3957)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf",
+      "what": "Older PDF copy of Manual Chapter 622-05 hosted on grandfamilies.org (superseded in part by the online manual)",
+      "citation": "HHS Service Chapter 622-05",
+      "effective_or_revision_date": "Revised 4/1/2024 (ML #3803)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00844.pdf",
+      "what": "SFN 844, Identified Relative License - Family Foster Homes (relative waiver form)",
+      "citation": "SFN 844",
+      "effective_or_revision_date": "4-2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00889.pdf",
+      "what": "SFN 889, Initial Home Study Foster Care for Children (keyword-searched)",
+      "citation": "SFN 889",
+      "effective_or_revision_date": "4-2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00893.pdf",
+      "what": "SFN 893, Application to Provide Family Foster Care for Children",
+      "citation": "SFN 893",
+      "effective_or_revision_date": "7-2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn01037.pdf",
+      "what": "SFN 1037, Licensing Packet - Foster Care for Children (keyword-searched)",
+      "citation": "SFN 1037",
+      "effective_or_revision_date": "current on nd.gov 2026-12-01",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.nd.gov/eforms/Doc/sfn00851.pdf",
+      "what": "SFN 851, Annual Licensing Specialist Checklist for Family Foster Homes (keyword-searched)",
+      "citation": "SFN 851",
+      "effective_or_revision_date": "7-2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/ND%20Levels%20of%20Family%20Licensure%20-%20April%202024%20%281%29.pdf",
+      "what": "CFS Licensing Unit chart, Family Foster Care Provider - Levels of Licensure",
+      "citation": "",
+      "effective_or_revision_date": "April 1, 2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/One%20Pager%20-%20%20Relative%20Caregivers%20vs_%20Licensed%20Providers.pdf",
+      "what": "Placement & Reimbursement Options for Identified Relatives chart",
+      "citation": "",
+      "effective_or_revision_date": "Effective 4.1.2024; updated March 2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/ND%20HHS%20Levels%20of%20licensure%20training%20presentation.pdf",
+      "what": "HHS Levels of Licensure training presentation (downloaded; not read closely)",
+      "citation": "",
+      "effective_or_revision_date": "2024",
+      "read_in_full": false
+    },
+    {
+      "url": "https://ndlegis.gov/cencode/t50c11.pdf",
+      "what": "N.D. Century Code chapter 50-11 (license term keyword-searched)",
+      "citation": "NDCC 50-11",
+      "effective_or_revision_date": "current on ndlegis.gov 2026-12-01",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "yes",
+    "quote": "Applicants who meet the definition of identified relative, who apply to be an identified relative foster care provider shall comply with this chapter and standards for relative licensing prescribed by the department. The department may grant a waiver from a provision of this chapter to an applicant to provide foster care for children if the applicant is an identified relative of a child in foster care.",
+    "source_url": "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "6 hours: abbreviated PRIDE or UNITY 101 (3 hours, before placement), fire safety (1.5 hours) and orientation (1.5 hours). 'Full pre-service training' (27-30 hours) is a listed relative waiver category, i.e. relatives take the abbreviated version. 8 hours per two-year renewal period afterward.",
+      "quote": "Each certified or identified relative foster care provider must complete: Abbreviated PRIDE or UNITY 101 (3 hours) prior to child placement; Fire Safety (1.5 hours); and Orientation (1.5 hours) training detailing the North Dakota child welfare system and the licensing process.",
+      "citation": "HHS Manual 622-05-15-05 (rev. 4/1/2024); NDAC 75-03-14-04(12)",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_05.htm",
+      "notes": ""
+    },
+    "references": {
+      "status": "not_required",
+      "detail": "References are not a fixed requirement; the licensing agent may ask for at least three personal references (two unrelated) at its discretion. Applies to all levels of licensure, including identified relatives.",
+      "quote": "Upon request, provide information of at least three personal references with at least two individuals not related. References may be requested at the discretion of the authorized licensing agent.",
+      "citation": "HHS Manual 622-05-15-02 (new 1/1/2026; formerly 622-05-10-10)",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_02.htm",
+      "notes": "Discretionary, so a given relative applicant may still be asked for references (form SFN 902)."
+    },
+    "medication_storage": {
+      "status": "all_locked_no_exception",
+      "detail": "Policy: medications are to be kept out of reach of children, and locked 'if necessary'. No carve-out for medication a child is allowed to self-administer. The rule itself is softer - storage 'to prevent access to children, which is appropriate for the age and development of the children in placement'.",
+      "quote": "Foster care providers are to keep medications stored safely, out of reach of children and secured or locked, if necessary.",
+      "citation": "HHS Manual 622-05-25-30-03 (rev. 10/1/25); NDAC 75-03-14-03(1)(i)",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_25_30_03.htm",
+      "notes": "Borderline with 'no_blanket_lockup_rule': locking is not always required and the policy says storage should be 'appropriate to the age and developmental level of each child', but the stated goal is 'to eliminate access' and nothing lets a child keep an inhaler or EpiPen. 'Physical characteristics of the home' is a relative waiver category."
+    },
+    "sleeping_space": {
+      "status": "inconsistent_or_waiver_only",
+      "detail": "An individual bed for each child is required by rule and policy; temporary beds (air mattress, futon, couch) are capped at 14 days. For identified relatives, 'Bedrooms/Sleeping Arrangements' is a listed waiver category on SFN 844.",
+      "quote": "The home must have adequate bedrooms to accommodate the size of the household including an individual bed and bedding for each child in foster care.",
+      "citation": "HHS Manual 622-05-25-05 (rev. 4/1/25); NDAC 75-03-14-03(2); HHS Manual 622-05-15-17; SFN 844",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_25_05.htm",
+      "notes": "Waiver is discretionary: 'The Department is not required to grant any non-safety related relative waivers.' Levels chart for the identified relative license: 'Must have at least 1 permanent bed; Temporary beds = 14 day max'."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "2 years maximum, with an in-person onsite visit every year and a new application (SFN 893), licensing packet and renewal home study each renewal. Applies to the identified relative license.",
+      "quote": "After receiving an initial foster care license, certification or Tribal Affidavit approval the foster care provider(s) must reapply (SFN 893) each licensing renewal period. Each renewal period may not exceed 2 years.",
+      "citation": "HHS Manual 622-05-10-05 (rev. 7/1/2025); 622-05-15-30 (rev. 1/1/2026); NDCC 50-11",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_10_05.htm",
+      "notes": "Levels chart, identified relative license: '2-year licensing maximum; Annual Onsite visit; Quarterly Check ins'. A lapse of even one day requires a new fingerprint check."
+    },
+    "minimum_age": {
+      "status": "above_18_waivable_or_conditional",
+      "detail": "21 by rule; for identified relatives the department may waive down to no less than 18 'if determined appropriate for the child'.",
+      "quote": "Age 21; waiver issued to a prospective provider no less than age 18 if determined appropriate for the child.",
+      "citation": "HHS Manual 622-05-15-17 (rev. 4/1/24); NDAC 75-03-14-04(1)(a); SFN 844",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm",
+      "notes": ""
+    },
+    "income": {
+      "status": "threshold_or_sufficiency_test",
+      "detail": "Applicant must be 'financially stable with reasonable income or resources'; a signed financial assessment (income and expense ranges, SFN 1037 Section F) is required before licensure and at each renewal; foster care reimbursement may not be the primary income or needed for the provider's own expenses. No kin exception and finances are not a listed relative waiver category (other than 'Other').",
+      "quote": "Foster care reimbursement shall not be the primary source of income or needed to meet the foster care providers own personal expenses.",
+      "citation": "HHS Manual 622-05-15-12 (new 1/1/2026); NDAC 75-03-14-04(1)(b); SFN 1037 Section F",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_12.htm",
+      "notes": "No dollar threshold; policy says 'overall management of the household income' matters more than the amount, and SFN 1037 says receipt of public assistance does not exclude a family."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "NDAC 75-03-14 and Manual 622-05 state no citizenship or immigration requirement. The application form (SFN 893) asks each applicant 'US Citizen Yes/No' without saying what follows from the answer.",
+      "quote": "",
+      "citation": "SFN 893 (7-2024)",
+      "source_url": "https://www.nd.gov/eforms/Doc/sfn00893.pdf",
+      "notes": "Read: NDAC 75-03-14-03, -04, -09; Manual 622-05 (keyword search of all 55 topics); SFN 844, 889, 893, 1037. Manual 622-05-10-10-04 (older PDF) says 'SSN is not required' for the data system."
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No rule or policy text requires English. Functional literacy is framed as the ability to read the agency's communications and to communicate daily with the child. The home study form asks whether the applicant can read/write in English but the rule does not make it a condition.",
+      "quote": "A foster care provider must also be able to engage in common daily communication with children in need of placement.",
+      "citation": "HHS Manual 622-05-15-02; NDAC 75-03-14-04(1)(c); SFN 889",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_02.htm",
+      "notes": "SFN 889 (4-2025) asks: 'Can you read/write in English in efforts to understand and communicate regarding the child's case plan, school and medical needs, etc.' In practice the functional-literacy standard (reading state policy, emails, medication labels) may operate as an English requirement; no interpreter provision found. Functional literacy is a relative waiver category."
+    },
+    "literacy_or_diploma": {
+      "status": "required",
+      "detail": "Functional literacy is an applicant qualification in rule and policy (no diploma requirement). For identified relatives, 'Functional Literacy' is a listed waiver category on SFN 844.",
+      "quote": "Have functional literacy, demonstrating their ability to read communications delivered by the authorized licensing agent or supervising agency, policy, child care plans, and medication labels.",
+      "citation": "NDAC 75-03-14-04(1)(c); HHS Manual 622-05-15-02 and 622-05-15-17; SFN 844",
+      "source_url": "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "notes": "Required by default; waivable for relatives at the department's discretion."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "Rule asks only that transportation be 'available, reliable, legal, and safe'. Policy requires liability insurance on vehicles the provider owns in which foster children may ride, and the licensing packet requires a copy of the driver's license of each provider and household member who 'may be transporting children'. Homeowner's/renter's insurance is discussed, not required. 'Transportation' is a relative waiver category.",
+      "quote": "Vehicular Insurance: All foster care providers are required, by law, to carry liability insurance on all vehicles owned by them in which children in foster care may be passengers.",
+      "citation": "HHS Manual 622-05-25-30 (rev. 7/1/2025); NDAC 75-03-14-03(6); SFN 1037 Section A; SFN 851",
+      "source_url": "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_25_30.htm",
+      "notes": "SFN 1037 words the licence copy as for 'each foster care provider and any other household members that may be transporting children'; SFN 851 checklist says 'Driver's License Copy - Copy required on file.' SFN 889: 'Discussed the importance of homeowners/renters insurance coverage.'"
+    }
+  },
+  "recent_or_pending_changes": "April 1, 2024: NDAC 75-03-14 and Manual 622-05 overhauled, creating the identified relative license with reduced training, no physical exam and the SFN 844 waiver categories; license term extended from one to two years. The online manual has since been revised (7/1/2025, 10/1/2025, 1/1/2026 - applicant qualifications and financial stability renumbered to 622-05-15-02 and 622-05-15-12) without changing the points above. The grandfamilies.org PDF is the April 2024 version.",
+  "confidence": "high",
+  "open_questions": "How often relative waivers of age, bed, literacy and transportation are actually granted is not stated; the department 'is not required to grant' them and refusal is not appealable. Whether the 'US Citizen' question on SFN 893 has any licensing consequence is not stated anywhere I read."
+}

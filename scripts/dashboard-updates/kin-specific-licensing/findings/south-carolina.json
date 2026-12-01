@@ -1,0 +1,167 @@
+{
+  "jurisdiction": "South Carolina",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "what": "S.C. Code of Regulations chapter 114 - Reg. 114-551, Kinship Foster Family Home and Kinship Adoptive Home Standards (official compilation; text matches the grandfamilies.org copy). Also read Reg. 114-550(E)(4) and (V), the general rule's kin provisions.",
+      "citation": "S.C. Code Regs. 114-551; 114-550",
+      "effective_or_revision_date": "Added by SCSR 49-5 Doc. No. 5296, eff May 23, 2025 (subsection K: 'takes effect upon receipt of kinship foster program funding')",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "what": "Document No. 5296, Reg. 114-551 as promulgated (grandfamilies.org copy)",
+      "citation": "S.C. Code Regs. 114-551",
+      "effective_or_revision_date": "2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.scstatehouse.gov/code/t63c007.php",
+      "what": "S.C. Code § 63-7-2320, Kinship Foster Care Program, as amended by 2026 Act No. 99 (S.415)",
+      "citation": "S.C. Code Ann. § 63-7-2320",
+      "effective_or_revision_date": "eff February 27, 2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/SC-SB-415.pdf",
+      "what": "S.415 (2025-26) bill text (keyword-searched; enacted version read in the Code)",
+      "citation": "2026 Act No. 99",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/SC%20Kinship%20Foster%20Family%20Home%20Standards%20Policy.pdf",
+      "what": "SCDSS Child Welfare Services policy, Kinship Foster Family Home Standards ('Attachment 2'; effective-date field blank)",
+      "citation": "SCDSS CWS policy",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Form%2030212_Caregiver%20Suitability%20Assessment_Kinship%20Site%20Visit.pdf",
+      "what": "DSS Form 30212, Kinship Caregiver Site Visit (caregiver suitability / safety assessment)",
+      "citation": "DSS Form 30212",
+      "effective_or_revision_date": "SEPT 25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Form%201219%20Licensed%20Kinship%20Home%20Waiver%20Request.pdf",
+      "what": "DSS Form 1219, Licensed Kinship Home Waiver Request",
+      "citation": "DSS Form 1219",
+      "effective_or_revision_date": "SEPT 25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Form%201001%20Prospective%20Kinship%20Placement%20Acknowledgement.pdf",
+      "what": "DSS Form 1002 (posted as 'Form 1001'), Prospective Kinship Placement Acknowledgement",
+      "citation": "DSS Form 1002",
+      "effective_or_revision_date": "SEPT 25",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kinship%20Licensure%20vs_%20Unrelated%20Caregiver%20Licensure.pdf",
+      "what": "SCDSS chart, Kinship Licensure vs Unrelated Caregiver Licensure",
+      "citation": "",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "The department shall establish, in accordance with this section and the rules and regulations promulgated hereunder, eligibility standards for becoming a kinship foster parent and no other rules, regulations, or standards shall apply.",
+    "source_url": "https://www.scstatehouse.gov/code/t63c007.php"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "silent",
+      "detail": "Reg. 114-551 contains no training, orientation or class-hour requirement, and a license issues 'when all requirements found in these regulations are met'. SCDSS's comparison chart lists 'Pre-Service Training (14hrs per Parent)' and '30 Training Hours (Every 2 Years)' only in the unrelated-caregiver column.",
+      "quote": "",
+      "citation": "S.C. Code Regs. 114-551(E)(1); S.C. Code § 63-7-2320(D)",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "notes": "Read in full: Reg. 114-551, § 63-7-2320, the SCDSS kinship standards policy, Forms 30212, 1219, 1002 and the comparison chart. The word 'training' does not appear in 114-551. The policy says only that applicants 'shall be provided information regarding Reasonable and Prudent Parenting Standards'. Effectively none required."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "Reg. 114-551, the policy and the kin forms say nothing about references. The comparison chart lists 'Three References (Form 1571)' only for unrelated caregivers.",
+      "quote": "",
+      "citation": "S.C. Code Regs. 114-551",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "notes": "Read in full: Reg. 114-551, § 63-7-2320, the SCDSS policy, Forms 30212, 1219, 1002 and the comparison chart. Effectively none required."
+    },
+    "medication_storage": {
+      "status": "no_blanket_lockup_rule",
+      "detail": "Medications are grouped with other hazardous materials and must be stored out of reach 'in accordance with the age, development, and other needs of the child'. No lock requirement and no express self-administration carve-out.",
+      "quote": "alcohol, prescription and over-the-counter medications, and tobacco, must be stored out of reach of children in accordance with the age, development, and other needs of the child.",
+      "citation": "S.C. Code Regs. 114-551(I)(6)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "notes": "Borderline with 'all_locked_no_exception': the site visit form (30212, item 16) is flatter - 'The children do not have access to cleaning supplies, medicines and/or other dangerous chemicals'."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Requires 'an adequate number of safe sleep spaces'; a bed is one option among several, and rooms other than bedrooms may be used.",
+      "quote": "For children over 12 months, based on age and development, options include, but are not limited to, a bed, bunk bed, sleeper sofa, futon, air mattress, or temporarily, a couch.",
+      "citation": "S.C. Code Regs. 114-551(I)(2)(c), (g)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "notes": "(I)(2)(g): 'It is permissible to utilize rooms, other than bedrooms, as sleeping spaces'."
+    },
+    "renewal": {
+      "status": "no_renewal",
+      "detail": "The kinship license stays in effect without renewal; background, sex offender registry and central registry checks are repeated annually and FBI fingerprints every 5 years.",
+      "quote": "Once issued, a license to provide kinship foster care remains in effect and need not be renewed.",
+      "citation": "S.C. Code Regs. 114-551(E)(4)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "notes": "A provisional kinship license lasts no more than 90 days unless extended (114-551(F)(1)(h))."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18, in both the regulation and (since Feb. 27, 2026) the statute.",
+      "quote": "Kinship foster parents and kinship adoptive parents must be at least 18 years of age.",
+      "citation": "S.C. Code Regs. 114-551(H)(2)(a); S.C. Code § 63-7-2320(D)(2)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "notes": "The general rule, Reg. 114-550(E)(4)(c), still says kin must be twenty-one for a provisional kinship license; it is displaced by 114-551(F)(1)(a) and the amended statute."
+    },
+    "income": {
+      "status": "none",
+      "detail": "Only a general statement that kin have adequate resources to maintain the household, which may be unearned income, non-monetary assistance or benefits. No proof of income or threshold; the kin waiver form lists 'Financial' as a waivable item.",
+      "quote": "Kinship foster parents and adoptive parents must have adequate resources to maintain the household, for example, earned or unearned income, non-monetary assistance, or benefits.",
+      "citation": "S.C. Code Regs. 114-551(H)(2)(c); DSS Form 1219",
+      "source_url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "notes": "Form 30212 asks 'Does the Kinship Caregivers have financial resources to maintain the household? Yes/No'. The comparison chart lists 'Income Verification Financial Form (Form 1573 w/ 3 months verification)' only for unrelated caregivers."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "Reg. 114-551, the statute, the policy and the kin forms contain no citizenship or immigration requirement. Identity may be verified by many documents (driver's license, passport, state or school ID, health benefits card, voter card, wage stub, birth certificate).",
+      "quote": "",
+      "citation": "S.C. Code Regs. 114-551(H)(2)(b)",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "notes": "Read in full: Reg. 114-551, § 63-7-2320, the SCDSS policy, Forms 30212, 1219, 1002. The kinship application form itself (format 'provided by the department') and Consent Form 3072 were not found/read. Fingerprint-based checks are required of kin and adult household members."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No mention of English or language in Reg. 114-551, the statute, the policy or the kin forms.",
+      "quote": "",
+      "citation": "S.C. Code Regs. 114-551",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "notes": "Read in full: Reg. 114-551, § 63-7-2320, the SCDSS policy, Forms 30212, 1219, 1002 and the comparison chart."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "No mention of literacy or education level of the caregiver in Reg. 114-551, the statute, the policy or the kin forms.",
+      "quote": "",
+      "citation": "S.C. Code Regs. 114-551",
+      "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "notes": "Read in full: Reg. 114-551, § 63-7-2320, the SCDSS policy, Forms 30212, 1219, 1002 and the comparison chart."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only a reliable transportation plan and required safety seats. A driver's license appears solely as one of many acceptable identity documents. No insurance requirement.",
+      "quote": "Kinship foster parents and kinship adoptive parents must have a reliable plan for transportation to meet the needs of the child and required safety seats to meet the needs of the child.",
+      "citation": "S.C. Code Regs. 114-551(I)(3)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/S_C_%20Code%20of%20Regulations%20114-551_Kin%20Specific%20Regulations.pdf",
+      "notes": ""
+    }
+  },
+  "recent_or_pending_changes": "Reg. 114-551 was added effective May 23, 2025, but subsection K says it 'takes effect upon receipt of kinship foster program funding'. S.415 became 2026 Act No. 99, effective February 27, 2026: it rewrote § 63-7-2320(D) to lower the kinship foster parent age to 18, authorize kin standards that differ from those for unrelated applicants, and state that 'no other rules, regulations, or standards shall apply'. The general rule, Reg. 114-550(V) (section last amended effective May 26, 2023), still reads 'kin must be licensed in accordance with the same requirements as nonrelative applicants' subject to non-safety waivers; that sentence predates and conflicts with 114-551 and the amended statute.",
+  "confidence": "high",
+  "open_questions": "(1) Whether the funding condition in 114-551(K) has been met is not stated in the regulation; the SEPT 25 kin forms and the 2026 statute indicate the kin-specific process is in use. (2) Reg. 114-550(V) has not been conformed. (3) The SCDSS policy copy has a blank effective date and I did not locate the current version in the SCDSS policy manual; the kinship application and Form 3072 were not read."
+}

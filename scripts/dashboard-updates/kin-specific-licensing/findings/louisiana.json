@@ -1,0 +1,224 @@
+{
+  "jurisdiction": "Louisiana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Louisiana-Kin-Specific-Licensing-Standards",
+      "what": "Grandfamilies.org Louisiana page (index of links)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "what": "Louisiana Administrative Code Title 67 (official compilation). Read §7316 (DCFS Certified Relative/Kinship Foster Homes) in full and §7315 (Foster and Adoptive Certification) subsections A-V in full",
+      "citation": "LAC 67:V.7315, 7316",
+      "effective_or_revision_date": "§7316 promulgated LR 50:1446 (October 2024), effective November 1, 2024",
+      "read_in_full": false
+    },
+    {
+      "url": "https://legis.la.gov/legis/Law.aspx?d=100822",
+      "what": "Statute: Kinship Foster Care Program",
+      "citation": "La. R.S. 46:286.1",
+      "effective_or_revision_date": "Acts 1997, No. 1374; Acts 2000, 1st Ex. Sess., No. 22",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405335",
+      "what": "Current DCFS Child Welfare policy 9-537 Relative/Kin Certification (one-page policy statement; formerly 9-551)",
+      "citation": "DCFS CW Policy 9-537",
+      "effective_or_revision_date": "Revised November 1, 2026 (earlier: June 1, 2025)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "what": "Current DCFS policy 9-400 Qualifications of the Foster and Adoptive Caregivers (formerly 9-210)",
+      "citation": "DCFS CW Policy 9-400",
+      "effective_or_revision_date": "Effective June 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405431",
+      "what": "Current DCFS policy 9-405 Environmental, Health, and Fire Safety of the Home (formerly 9-215)",
+      "citation": "DCFS CW Policy 9-405",
+      "effective_or_revision_date": "Effective June 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405415",
+      "what": "Current DCFS policy 9-410 Variances and Waivers of Minimum Requirements for Foster and Adoptive Homes",
+      "citation": "DCFS CW Policy 9-410",
+      "effective_or_revision_date": "current on PowerDMS (date not captured)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405037",
+      "what": "Current DCFS policy 9-610 Recertification of Foster and Adoptive Homes",
+      "citation": "DCFS CW Policy 9-610",
+      "effective_or_revision_date": "Effective June 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405344",
+      "what": "Current DCFS policy 9-503 Pre-Service Training; also 9-600 In-Service Training (rev. Oct 1, 2026), 9-645 Liability Insurance, 9-500, 9-505",
+      "citation": "DCFS CW Policies 9-503, 9-600, 9-645, 9-500, 9-505",
+      "effective_or_revision_date": "Effective June 1, 2025 (9-600 revised October 1, 2026)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx",
+      "what": "Earlier detailed DCFS policy 9-551 Relative/Kin Certification with procedures (copy on grandfamilies.org; renumbered 9-537 in June 2025)",
+      "citation": "DCFS CW Policy 9-551",
+      "effective_or_revision_date": "undated copy; DCFS revision history shows April 1, 2024 revision",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/9-210-Parent-Qualifications.doc",
+      "what": "Earlier detailed DCFS policy 9-210 Qualifications of the Foster and Adoptive Parents (replaced by 9-400 on June 1, 2025)",
+      "citation": "DCFS CW Policy 9-210",
+      "effective_or_revision_date": "undated copy",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/9-215-Home-Safety.docx",
+      "what": "Earlier detailed DCFS policy 9-215 Environmental, Health and Fire Safety of the Home (replaced by 9-405 on June 1, 2025)",
+      "citation": "DCFS CW Policy 9-215",
+      "effective_or_revision_date": "undated copy",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kin-Caregiver-Application.doc",
+      "what": "Form HDU 15RK Relative/Kin Foster Caregiver Application",
+      "citation": "CW Form HDU 15RK",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kin-Home-Evaluation.doc",
+      "what": "Form HDU 5RK Foster/Adoptive Relative/Kinship Home Evaluation for Environmental, Health and Fire Safety",
+      "citation": "CW Form HDU 5RK",
+      "effective_or_revision_date": "undated",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/DCFS-Kin-Foster-Caregiver-Agreement_1.doc",
+      "what": "Form 427 RK Agreement between DCFS and Relative/Kinship Foster Caregivers",
+      "citation": "CW Form 427 RK",
+      "effective_or_revision_date": "undated",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kin-Orientation-Guide.docx",
+      "what": "Relative/Kin Orientation Guide (script)",
+      "citation": "",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Kin-Home-Study-Outline.docx",
+      "what": "Relative/Kin Home Study Outline and its Instructions",
+      "citation": "",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "Pursuant to federal register 88 FR 66700, Sections 7315.A.1-10, 7315.A.12-14, 7315.B.-C., 7315.E.1.k, 7315.E.4-5, 7315.F.12, 7315.G.1-4, 7315.G.10-15, 7315.N, 7315.P.–R. shall not apply to relative/kinship family homes as defined by child welfare policy and certified by DCFS for foster placement. These homes shall only be required to follow the certification standards detailed in child welfare policy.",
+    "source_url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+    "notes": "LAC 67:V.7316. The listed subsections of the general foster certification rule (home study, income assessment, most bedroom rules, transportation, training, support systems) are switched off for DCFS-certified kin homes; the subsections NOT listed (for example 7315.A.11 functional literacy, 7315.E.1.c-d driver's license and vehicle insurance records, 7315.E.2-3 proof of income and expenses, 7315.H safety) are not expressly switched off, although the last sentence says kin homes 'shall only be required to follow' child welfare policy. DCFS policy 9-400 and 9-405 are general policies with kin-specific lines inside them."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "3.5 hours of in-person 'A Journey Home-Kinship (AJH-K)' pre-service training before certification, plus 3 hours of 'Navigating the Journey' within 6 months after certification. The hour counts come from the earlier detailed policy 9-551 and the kin agreement form; the current one-page policy 9-537 (rev. Nov 1, 2026) keeps pre-service training mandatory but does not state hours.",
+      "quote": "These caregivers must ensure that they meet Department eligibility criteria and complete all certification requirements, including pre-service training.",
+      "citation": "DCFS CW Policy 9-537 (rev. 11/1/2026); earlier 9-551 II; Form 427 RK",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405335",
+      "notes": "Earlier 9-551: 'Relative/kin families will attend 3.5 hours of in-person A Journey Home-Kinship (AJH-K) pre-service training. ... Certified relative/kin families are to attend the 3 hour \"Navigating the Journey\" training within 6 months of certification.' LAC 67:V.7316 exempts kin homes from the general training rule 7315.P."
+    },
+    "references": {
+      "status": "required",
+      "detail": "At least one adult child and one non-related person who has known the family three or more years; if no adult children, one relative not living in the home. Contacted by phone. Employment references are not required of kin under the earlier 9-210.",
+      "quote": "For relative/kin caregivers, the following references are required: a. One adult child (at minimum) b. One non-related individual who has known the family for three or more years c. If no adult children, one relative who does reside in the home.",
+      "citation": "DCFS CW Policy 9-400 item 11; La. R.S. 46:286.1(F)(1)",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "notes": "9-400(11)(c) reads 'does reside in the home'; the earlier 9-210 and the application say a family member who does NOT live in the home, so the current text looks like a drafting slip. Statute R.S. 46:286.1(F)(1) requires 'Reviewing personal and professional references.'"
+    },
+    "medication_storage": {
+      "status": "all_locked_no_exception",
+      "detail": "The kin caregiver agreement (Form 427 RK) commits the caregiver to store the child's medications and medical supplies out of reach of the child, with no carve-out for self-administered or emergency medication. The rule and policy themselves only require 'safe storage' and a written storage plan, not a lock.",
+      "quote": "Be responsible for making available medications ordered for the child, for storing those medications and medical supplies out of reach of the child, and for dispensing the medications in accordance with the prescription directions;",
+      "citation": "CW Form 427 RK, Medication; LAC 67:V.7315.H.3; earlier DCFS policy 9-215; Form HDU 5RK item D",
+      "source_url": "https://www.grandfamilies.org/Portals/0/DCFS-Kin-Foster-Caregiver-Agreement_1.doc",
+      "notes": "LAC 67:V.7315.H.3 (not excluded for kin): 'There shall be safe storage for medication, poisons, and other harmful materials in the home.' HDU 5RK: 'The parent(s) have ensured the safe storage of drugs, poisons, and/or other harmful materials and there is a plan for the storage of these materials.' If only the rule and checklist are graded, the status would be no_blanket_lockup_rule. The 427 RK copy read is the undated one on grandfamilies.org; the current form is not on the public DCFS policy site."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Kin homes need 'own bed or sleeping area such as a trundle bed, fold-out couch or futon'; same-sex siblings aged 2+ may share a double or larger bed after assessment; a pack-and-play is allowed for an infant for up to 3 months. The general rule requiring each child's own bed (7315.G.1) does not apply to kin homes. A child may not share a bed with an adult.",
+      "quote": "Each child  has his own bed or sleeping area i.e. fold-out couch, futon, trundle bed.",
+      "citation": "CW Form HDU 5RK, Interior Environment item C; earlier DCFS policy 9-215 (relative/kinship sleeping arrangements); LAC 67:V.7316 (excluding 7315.G.1-4, G.10-15)",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Kin-Home-Evaluation.doc",
+      "notes": "Earlier 9-215: 'provide each child with his/her own bed or sleeping area such as a trundle bed, fold-out couch or futon'. Current policy 9-405 defers to 'CW Form HDU-5' without restating the kin sleeping rule."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Recertification study six months after initial certification, then annually or up to every three years depending on the family's standing. The kin agreement has a recertification/renewal signing sheet. Criminal record clearance is repeated every 3 years and the child abuse registry check annually.",
+      "quote": "A recertification study is required six months after initial certification and must subsequently be done annually or up to every three years, depending on the family’s standing and compliance.",
+      "citation": "DCFS CW Policy 9-610 (eff. 6/1/2025); Form 427 RK",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405037",
+      "notes": "9-610 is a general policy with no kin carve-out. Form 427 RK: 'Fully participate in the home study for recertification'."
+    },
+    "minimum_age": {
+      "status": "above_18_waivable_or_conditional",
+      "detail": "21 by default. Current policy: relatives aged 18 to 21 'may be considered' if they have an established relationship and certification is in the family's best interest. Statute: 21, but the age requirement is waived for a relative aged 18-21 whose spouse or partner in the home is 21 or older. The policy exception is worded for relatives, not for non-related kin.",
+      "quote": "Age: Be at least 21 years of age. Relatives aged 18 and 21 years of age may be considered if they have an established relationship, and certification would be in the best interest of the family.",
+      "citation": "DCFS CW Policy 9-400 item 3; La. R.S. 46:286.1(D)(2); LAC 67:V.7315.E.1.o",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "notes": "R.S. 46:286.1(D)(2): 'The kinship foster parent shall be twenty-one years of age or older, except that if the spouse or partner of the relative is twenty-one years of age or older and living in the home, and the relative is between eighteen and twenty-one years of age, the office of children and family services shall waive the age requirement.' The earlier policy 9-210 simply said a relative is considered if 'age 18 and over' and able to meet the child's needs."
+    },
+    "income": {
+      "status": "documents_required_no_threshold",
+      "detail": "Sources conflict. Current policy 9-400 (June 2025) says only 'Demonstrate stable and sufficient income to support the family', with no kin line. The general rule's income-separate-from-reimbursement test (7315.A.12) is switched off for kin, but 7315.E.2-3 (proof of income for the past 60 days and itemized monthly expenses in the record) are not on the excluded list. The kin orientation script asks for a completed financial statement and income verification (check stubs, W-2). The earlier policy 9-210 said kin need not provide copies of income documents and stability is self-reported. No dollar threshold anywhere.",
+      "quote": "Financial stability (able to meet the needs of your family) including a completed financial statement, which shows financial commitments, and income verification (copy of check stubs, w-2, etc.)",
+      "citation": "Relative/Kin Orientation Guide; DCFS CW Policy 9-400 item 6; LAC 67:V.7315.E.2-3 and 7316; earlier 9-210 F",
+      "source_url": "https://www.grandfamilies.org/Portals/0/Kin-Orientation-Guide.docx",
+      "notes": "Earlier 9-210 F: 'Foster/adoptive relative/kin caregivers, are not required to provide copies of income documents for certification purposes. Determination of their stability of income is gathered during the assessment process, through applicant self-reporting.' That text was replaced on June 1, 2025 by 9-400, which does not repeat the kin exemption; 9-400 item 5 also now says 'Provide employment verification' with no kin exemption. If the earlier exemption still governs in procedure, the status would be 'none'. The kin application (HDU 15RK) asks for employer, monthly salary and other income."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "required",
+      "detail": "All caregivers, with no kin exception, must provide proof of Louisiana residency and of U.S. citizenship or legal alien status. No waiver or alternative is stated (policy 9-410 allows case-by-case waivers of non-safety minimum requirements for relative homes generally).",
+      "quote": "Residency: Provide proof of Louisiana residency, which may include a valid Louisiana driver’s license, voter registration card, or vehicle registration, and United States citizenship or legal alien status.",
+      "citation": "DCFS CW Policy 9-400 item 1 (eff. 6/1/2025); earlier 9-210 A",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "notes": "Earlier 9-210 A: 'The applicant shall provide proof of United States Citizenship or Legal Alien Status. Documentation of citizenship may include a birth certificate; and legal alien status may be documented with a permanent child card, as described in 8 U.S.C. 1151.' The kin application also collects Social Security numbers and the orientation guide asks for Social Security cards and birth certificates for all household members."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No English-language requirement found in LAC 67:V.7315-7316, R.S. 46:286.1, policies 9-537, 9-400, 9-405 (or earlier 9-551, 9-210, 9-215), the kin application, home evaluation, agreement, orientation guide or home study outline.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": ""
+    },
+    "literacy_or_diploma": {
+      "status": "required",
+      "detail": "The general rule's functional-literacy requirement (at least one applicant) is 7315.A.11, which is conspicuously left out of the list of provisions that do not apply to kin homes (the exclusion covers A.1-10 and A.12-14). DCFS kin policy and forms do not mention literacy; no education level is required (the record lists 'level of education' only as household information).",
+      "quote": "At least one applicant shall be functionally literate as required by Public Law 115-123.",
+      "citation": "LAC 67:V.7315.A.11, read with 7316.A",
+      "source_url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "notes": "7316.A also says kin homes 'shall only be required to follow the certification standards detailed in child welfare policy', and child welfare policy is silent on literacy, so there is some ambiguity about whether A.11 is enforced for kin."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "A copy of the driver's license of the caregiver and/or household members who transport children, and a written statement of legally required vehicle liability insurance for vehicles that transport children. A transportation plan is an accepted alternative to owning a vehicle. Homeowner's/renter's insurance is only encouraged.",
+      "quote": "Have a safe means of transportation or transportation plan adequate to meet the needs of the household (including the foster/adoptive child) ... Provide a copy of their driver’s license and/or copies of all driver’s licenses household members that transport children in foster care.",
+      "citation": "Earlier DCFS policy 9-215 Transportation Safety (applies to 'Foster/adoptive and relative/kinship foster/adoptive caregivers'); Form HDU 5RK section VII; LAC 67:V.7315.E.1.c-d; DCFS policy 9-645",
+      "source_url": "https://www.grandfamilies.org/Portals/0/9-215-Home-Safety.docx",
+      "notes": "HDU 5RK: 'The parent(s) or other HH member transporting the children are properly licensed to operate a vehicle according to state law.' LAC 7315.E.1.c-d (not excluded for kin) require a license copy 'for all household members providing transportation' and insurance 'for all vehicles used to transport foster children'. The orientation guide asks every kin applicant for 'driver's license for you (and your spouse) ... vehicle registration, insurance and inspection sticker', and a Louisiana driver's license is one of the accepted proofs of residency. 9-645: 'Foster caregivers are encouraged to secure homeowner’s or renter’s insurance'."
+    }
+  },
+  "recent_or_pending_changes": "LAC 67:V.7316 (kin carve-out from the general certification rule) took effect November 1, 2024. DCFS rewrote and renumbered its Home Development policy chapter effective June 1, 2025 (9-551 became 9-537; 9-210 became 9-400; 9-215 became 9-405); the new public versions are short policy statements and the detailed kin procedures in the older versions are no longer on the public policy site. 9-537 was revised again November 1, 2026 and 9-600 on October 1, 2026. The current 9-537 says certification must be finalized within 30 days (earlier 45) with at least one home visit (earlier two).",
+  "confidence": "medium",
+  "open_questions": "1) The detailed procedures and current kin forms (HDU 15RK, HDU 5RK, 427 RK, home study outline) behind the 2025-2026 policies are not on DCFS's public PowerDMS site; hours of kin pre-service training, the sleeping-space rule and the medication wording come from undated copies on grandfamilies.org. 2) Whether kin must still hand over income and employment documents: the June 2025 policy 9-400 dropped the earlier express kin exemptions. 3) Whether 7315.A.11 (functional literacy) and 7315.E.2-3 (proof of income, itemized expenses) are enforced for kin, given 7316.A's closing sentence. 4) Statute (21 unless spouse/partner is 21+) and policy (18-21 relatives if in the family's best interest) state the age exception differently."
+}

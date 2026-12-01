@@ -1,0 +1,125 @@
+{
+  "jurisdiction": "South Dakota",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "what": "ARSD chapter 67:42:18, Licensed Kinship Foster Home (all 35 sections, :01 through :35), read from the Legislature's rules service (https://sdlegislature.gov/api/Rules/67:42:18)",
+      "citation": "ARSD 67:42:18:01 to 67:42:18:35",
+      "effective_or_revision_date": "51 SDR 127, effective June 1, 2025 (every section carries this source note; no later amendment shown)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/South-Dakota-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org South Dakota kin-specific licensing page (links only chapter 67:42:18 and the adoptive home chapter 67:14:32; no forms or policy posted)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://sdlegislature.gov/Rules/Administrative/67:42:01",
+      "what": "ARSD chapter 67:42:01 (general family foster home rules), searched only to see whether it reaches kinship homes; not graded",
+      "citation": "ARSD 67:42:01",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "The licensing agency shall issue a license to a kinship foster parent upon review of the initial evaluation, the written home study of the applicant, and a finding the kinship foster parent meets the standards for care found in this chapter.",
+    "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "No pre-licensure training, orientation or hours appear anywhere in the chapter. The only training provision puts a duty on the agency to assess each kinship parent's training needs and help find resources; training is not among the general qualifications (:09) or the initial-evaluation items (:02).",
+      "quote": "The licensing agency shall assess the unique training needs of each kinship foster parent, consider the specific needs of the family and any children in the family's care, and assist in identifying appropriate training resources to support the kinship foster parent.",
+      "citation": "ARSD 67:42:18:14",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "The rule does not say in so many words that no training is required; it simply imposes none. Graded not_required rather than silent because the chapter has a training section that sets an individualized, agency-side duty only."
+    },
+    "references": {
+      "status": "required",
+      "detail": "Minimum of three reference checks; at least one family member and at least one non-relative. No waiver provision in the chapter.",
+      "quote": "A minimum of three reference checks with at least one reference being a family member and at least one reference being a non-relative;",
+      "citation": "ARSD 67:42:18:02(1)",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": ""
+    },
+    "medication_storage": {
+      "status": "all_locked_no_exception",
+      "detail": "Medications must be inaccessible to children; no carve-out for a child's self-administered or emergency medication (the supervised-access exception in the same section covers only firearms, ammunition, bows and matches).",
+      "quote": "Alcoholic beverages, medications, poisonous materials, cleaning supplies, and other hazardous materials must be inaccessible to children.",
+      "citation": "ARSD 67:42:18:32",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "The rule says 'inaccessible', not 'locked'."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Requires sufficient sleeping space, bed linens/blankets/pillows, an agency-approved 'sleep space plan', and safe sleep for infants. No requirement of a bed or a bedroom. (:26 separately says a ladder, folding stairs or trap door may not be the only access to a bedroom.)",
+      "quote": "A kinship foster home must have sufficient sleeping space to comfortably accommodate a kinship child in care as well as the kinship foster parent's family.",
+      "citation": "ARSD 67:42:18:27",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "Also: \"The licensing agency must approve the sleep space plan for the kinship child placed with a kinship foster parent\"."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual. A renewal study is required if the child is still in the home 12 months after the initial license; the license is closed when 12 months have passed and the child is no longer placed there.",
+      "quote": "The licensing agency must complete an annual renewal study of the kinship foster parent if the relative kinship child continues to live in the home twelve months after the initial kinship foster home license was issued.",
+      "citation": "ARSD 67:42:18:02; 67:42:18:05",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": ""
+    },
+    "minimum_age": {
+      "status": "above_18_no_kin_exception",
+      "detail": "Applicant must be at least 19. The chapter contains no waiver, variance or exception provision of any kind.",
+      "quote": "The applicant is at least nineteen years of age and resides in a stand-alone dwelling or a unit in a multiple-unit dwelling, which provides personal living space for one family, in this state;",
+      "citation": "ARSD 67:42:18:09(1)",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "Only a general statement that the applicant has the resources to meet the family's and child's needs. No threshold and no required proof of income in the rule.",
+      "quote": "The applicant has the resources necessary to meet the needs of the family and to support, care for, and educate a kinship child;",
+      "citation": "ARSD 67:42:18:09(2)",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "The state's application and home study forms were not found online, so whether a form asks for income documents is not known."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "Chapter 67:42:18 says nothing about citizenship, immigration status or lawful presence. The only residence condition is that the applicant resides 'in this state'.",
+      "quote": "",
+      "citation": "ARSD 67:42:18 (all sections)",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "Read in full: ARSD 67:42:18:01-:35. Application/home study forms not located."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No English or other language requirement anywhere in the chapter.",
+      "quote": "",
+      "citation": "ARSD 67:42:18 (all sections)",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "Read in full: ARSD 67:42:18:01-:35."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "No literacy, reading/writing or education requirement anywhere in the chapter. (The kinship parent must 'maintain a record on each kinship child' under :16, but no literacy standard is stated.)",
+      "quote": "",
+      "citation": "ARSD 67:42:18 (all sections)",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": "Read in full: ARSD 67:42:18:01-:35."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "Liability insurance is required on any vehicle used to transport the kinship child. No driver's license requirement is stated, and no homeowner's/renter's insurance requirement. The caregiver need only 'identify a safe way to transport' the child.",
+      "quote": "Each vehicle used for transporting a kinship child must have liability insurance that covers the child being transported.",
+      "citation": "ARSD 67:42:18:20; 67:42:18:19",
+      "source_url": "https://sdlegislature.gov/Rules/Administrative/67:42:18",
+      "notes": ""
+    }
+  },
+  "recent_or_pending_changes": "Chapter 67:42:18 is new, adopted at 51 SDR 127 and effective June 1, 2025. No later amendments appear on the Legislature's site as of 2026-12-01. I did not search the South Dakota Register for pending proposals.",
+  "confidence": "high",
+  "open_questions": "The chapter refers to an application, a 'written home study' and a 'sleep space plan', but no kin application, home study or checklist form was found on grandfamilies.org or dss.sd.gov, so the forms were not read. The section list at the top of the chapter prints the renewal section as 67:42:18:01 (a typo for :02)."
+}

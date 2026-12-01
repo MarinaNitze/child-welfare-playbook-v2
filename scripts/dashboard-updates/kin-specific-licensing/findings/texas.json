@@ -1,0 +1,132 @@
+{
+  "jurisdiction": "Texas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC&title=26&part=1&chapter=749&subchapter=W",
+      "what": "26 Tex. Admin. Code ch. 749 (Minimum Standards for Child-Placing Agencies), Subchapter W, Kinship Foster Homes: all 55 sections in Divisions 1-7, read on the Secretary of State's official TAC site (rendered with a browser), with the three attached figures that bear on these points: Figure 749.4403(b), Figure 749.4427 (training chart), Figure 749.4503(c) (home screening chart)",
+      "citation": "26 TAC ss. 749.4401-749.4581",
+      "effective_or_revision_date": "Adopted effective November 6, 2025, 50 TexReg 7107 (source note on every section); queried as of 11/30/2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=189563&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "what": "26 TAC ss. 749.605 and 749.607 (Subchapter E, general requirements for employees and caregivers), read because Subchapter E applies under s. 749.4403(a)",
+      "citation": "26 TAC ss. 749.605, 749.607",
+      "effective_or_revision_date": "Effective January 1, 2007; 749.607 amended September 1, 2010",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.hhs.texas.gov/sites/default/files/documents/chapter-749-rule-changes-nov-2025.pdf",
+      "what": "HHSC PDF of the November 2025 chapter 749 rule changes: NOT read (server returned 'Access Denied' to the automated request); the same rules were read on the Secretary of State site",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Texas-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org Texas page. Its link to the Texas Register issue for ch. 745 subch. J (waivers and variances) returned 'file was not found'; the criminal-history chart PDF it hosts was downloaded but is not relevant to these eleven points",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "A child-placing agency (CPA) must comply with the rules in the following subchapters of this chapter, as applicable, before issuing a kinship foster home verification and while the kinship foster home verification is in effect:",
+    "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226470&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "Before verification each kinship caregiver must have 'pre-verification training' on five listed topics (rules overview, agency policies, reasonable and prudent parent standard, agreements, rights and responsibilities form); NO number of hours is specified. Also before verification: one kinship foster parent must be certified in pediatric first aid and pediatric CPR, and (if caring for children under two) one kinship foster parent must complete safe-sleep training. After verification: 4 hours general caregiver training and at least 6 hours emergency behavior intervention training within 60 days; other caregivers' first aid/CPR within 90 days. No waiver in the subchapter.",
+      "quote": "Prior to a child-placing agency (CPA) verifying a kinship foster home, each kinship caregiver must have pre-verification training that includes:",
+      "citation": "26 TAC s. 749.4423; s. 749.4425(a); s. 749.4427 and Figure 749.4427",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226472&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": "749.4425(a): \"One kinship foster parent must be certified in pediatric first aid and pediatric CPR before a child-placing agency (CPA) issues the kinship foster home verification.\" Hours: none stated pre-verification; 4 + at least 6 hours within 60 days after."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "Subchapter W does not mention references. The kinship home screening (s. 749.4503 and its 13-item figure) covers age, basic competency, personal characteristics, relationships, residence history, financial status, background checks, health, discipline, abuse sensitivity, household attitudes, support systems and other agencies' background information, with no reference checks. The general foster home screening subchapter (M) is not among the subchapters s. 749.4403(a) applies to kinship homes.",
+      "quote": "",
+      "citation": "26 TAC s. 749.4503; Figure 749.4503(c); s. 749.4403",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226497&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": "Read in full: all 55 sections of 26 TAC ch. 749 subch. W (749.4401-749.4581) and the figures to 749.4403(b), 749.4427 and 749.4503(c), plus general ss. 749.605 and 749.607. Not read: the other subchapters that 749.4403(a) applies to the agency 'as applicable' (A, B, C, D, G, I, L, N, P and the rest of E), HHSC's Environmental Health Checklist for Kinship Foster Homes form, and any child-placing agency's own policies."
+    },
+    "medication_storage": {
+      "status": "all_locked_no_exception",
+      "detail": "All medications must be stored securely and inaccessible to kinship foster children; Subchapter W has no exception for self-administered or emergency medication.",
+      "quote": "All medications must be stored securely and in a way that makes them inaccessible to kinship foster children.",
+      "citation": "26 TAC s. 749.4463(d)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226483&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": "The rule says 'stored securely', not 'locked'. Subchapter G (children's rights) and HHSC's Environmental Health Checklist for Kinship Foster Homes were not read."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Each child needs their own sleeping space and sleep surface unless sharing is approved; the surface may be a bed, mattress, air mattress, futon or couch. No bedroom requirement.",
+      "quote": "Sleep surface, which may include a bed, mattress, air mattress, futon, or couch.",
+      "citation": "26 TAC s. 749.4571(a)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226518&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": "Infants: crib and safe-sleep rules in ss. 749.4475-749.4477; an infant may not share a sleeping surface."
+    },
+    "renewal": {
+      "status": "no_renewal",
+      "detail": "The kinship foster home verification is defined as non-expiring. The agency must evaluate the home annually for non-compliance (s. 749.4429) and the rules refer to a 'two-year evaluation' (s. 749.4565(c)), but neither is a renewal. Only a temporary verification after a move expires (6 months).",
+      "quote": "A kinship foster home must meet certain requirements for a non-expiring foster home verification, as provided in this subchapter, and may only care for kinship foster children.",
+      "citation": "26 TAC s. 749.4401(6); s. 749.4515; s. 749.4429",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": ""
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "Each kinship foster parent must be at least 18 years old.",
+      "citation": "26 TAC s. 749.4501(a)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226496&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "The screening discusses 'financial status' but only requires the agency to assess and document that the family has, or has reasonable access to, sufficient resources. No threshold, no listed documents, and no exclusion of the foster care payment.",
+      "quote": "The CPA must assess and document that the prospective kinship foster parents have or have reasonable access to sufficient resources to support the household and all children in care.",
+      "citation": "26 TAC s. 749.4503(c), Figure item (6)(B)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226497&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": ""
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "Nothing in Subchapter W on citizenship, immigration status or lawful presence.",
+      "quote": "",
+      "citation": "26 TAC ch. 749, subch. W (ss. 749.4401-749.4581)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC&title=26&part=1&chapter=749&subchapter=W",
+      "notes": "Read in full: all 55 sections of 26 TAC ch. 749 subch. W (749.4401-749.4581) and the figures to 749.4403(b), 749.4427 and 749.4503(c), plus general ss. 749.605 and 749.607. Not read: the other subchapters that 749.4403(a) applies to the agency 'as applicable' (A, B, C, D, G, I, L, N, P and the rest of E), HHSC's Environmental Health Checklist for Kinship Foster Homes form, and any child-placing agency's own policies. Background checks are under 26 TAC ch. 745 subch. F, not read."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "Nothing in Subchapter W requires English. ('Basic reading, writing, and math' in the screening figure names no language.)",
+      "quote": "",
+      "citation": "26 TAC ch. 749, subch. W (ss. 749.4401-749.4581)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?interface=VIEW_TAC&title=26&part=1&chapter=749&subchapter=W",
+      "notes": "Read in full: all 55 sections of 26 TAC ch. 749 subch. W (749.4401-749.4581) and the figures to 749.4403(b), 749.4427 and 749.4503(c), plus general ss. 749.605 and 749.607. Not read: the other subchapters that 749.4403(a) applies to the agency 'as applicable' (A, B, C, D, G, I, L, N, P and the rest of E), HHSC's Environmental Health Checklist for Kinship Foster Homes form, and any child-placing agency's own policies."
+    },
+    "literacy_or_diploma": {
+      "status": "required",
+      "detail": "The agency must ensure and document that each prospective kinship foster parent can meet 'basic competencies, including basic reading, writing, and math', OR has a support system that can immediately assist with these. No diploma or education level.",
+      "quote": "(A) Can meet basic competencies, including basic reading, writing, and math; or (B) Have a support system in place that can immediately assist with these subjects.",
+      "citation": "26 TAC s. 749.4503(c), Figure item (2)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226497&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": "A literacy requirement with a built-in alternative (support system); the allowed status values have no 'required with alternative' option, so graded 'required'."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only 'safe and reliable transportation' and proper child restraints are required. No driver's license, auto insurance or homeowner's/renter's insurance requirement in Subchapter W.",
+      "quote": "Kinship caregivers must utilize safe and reliable transportation for a kinship foster child.",
+      "citation": "26 TAC s. 749.4577(a)",
+      "source_url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226521&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US",
+      "notes": ""
+    }
+  },
+  "recent_or_pending_changes": "Subchapter W is new, adopted effective November 6, 2025 (50 TexReg 7107). No later amendments appeared on the Secretary of State site when queried as of 11/30/2026. I did not search the Texas Register for 2026 proposals.",
+  "confidence": "medium",
+  "open_questions": "(1) In Texas the kin 'license' is a verification issued by a child-placing agency (including DFPS or an SSCC acting as one); each agency's own policies and forms (application, home screening template) are not standardized by HHSC and were not read. (2) HHSC's Environmental Health Checklist for Kinship Foster Homes form (s. 749.4553) and Form 2907 could not be fetched because hhs.texas.gov denies automated requests; the checklist might add detail on medication storage. (3) Subchapters A, B, C, D, E, G, I, L, N and P apply 'as applicable'; I read only ss. 749.605 and 749.607 of them, so a requirement touching these points in, say, Subchapter N (two-year evaluations) cannot be ruled out. (4) Chapter 745 Subchapter J (waivers and variances of minimum standards) was not read; it is the route by which any of these standards could be waived."
+}

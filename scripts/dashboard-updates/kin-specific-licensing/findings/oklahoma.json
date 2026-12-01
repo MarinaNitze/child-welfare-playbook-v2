@@ -1,0 +1,195 @@
+{
+  "jurisdiction": "Oklahoma",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "what": "10A O.S. § 1-9-106, Kinship Foster Care Program (read in the legislature's complete Title 10A file because oscn.net blocked automated access)",
+      "citation": "10A O.S. § 1-9-106",
+      "effective_or_revision_date": "Last amended Laws 2009, c. 233, § 62",
+      "read_in_full": true
+    },
+    {
+      "url": "https://rules.ok.gov/code?titleNum=340&chapterNum=75",
+      "what": "OAC 340:75-7 (Foster Home Care / resource family rules, including 340:75-7-24 kinship placement) - NOT READ: site blocks automated readers (Cloudflare verification, HTTP 403)",
+      "citation": "OAC 340:75-7",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/library/policy/current.html",
+      "what": "OKDHS online policy library - index page loads but the OAC-340 link and all OAC 340:75-7 topic pages returned Error 404 - NOT READ",
+      "citation": "OAC 340:75-7 with Instructions to Staff",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510",
+      "what": "OSCN copy of 10A O.S. § 1-9-106 - NOT READ (Cloudflare Turnstile); statute read from the legislature's file instead",
+      "citation": "10A O.S. § 1-9-106",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "what": "Form 04AF004E, House Assessment (has kinship-specific 'not applicable' items)",
+      "citation": "04AF004E",
+      "effective_or_revision_date": "5/28/2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af042e.pdf",
+      "what": "Form 04AF042E, Request for a Waiver or Variance to Resource Requirements",
+      "citation": "04AF042E",
+      "effective_or_revision_date": "3/25/2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
+      "what": "Form 04AF001E, Resource Family Application (keyword-searched; required-documents list read)",
+      "citation": "04AF001E",
+      "effective_or_revision_date": "6/24/2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af002e.pdf",
+      "what": "Form 04AF002E, Guidelines for Resource Family Assessment (keyword-searched; references, vehicle, finances, applicant-information sections read)",
+      "citation": "04AF002E",
+      "effective_or_revision_date": "5/7/2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af003e.pdf",
+      "what": "Form 04AF003E, Resource Family Assessment (keyword-searched)",
+      "citation": "04AF003E",
+      "effective_or_revision_date": "4/1/2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af010e.pdf",
+      "what": "Form 04AF010E, Resource Family Financial Assessment",
+      "citation": "04AF010E",
+      "effective_or_revision_date": "3/27/2026",
+      "read_in_full": true
+    },
+    {
+      "url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af048e.pdf",
+      "what": "Form 04AF048E, Guidelines for the Resource Family Annual Update (keyword-searched)",
+      "citation": "04AF048E",
+      "effective_or_revision_date": "3/31/2026",
+      "read_in_full": false
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/services/foster/require.html",
+      "what": "OKDHS web page 'How to Become a Foster Parent - Qualifications and Requirements' (general, not kin-specific)",
+      "citation": "",
+      "effective_or_revision_date": "retrieved 2026-12-01",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/Oklahoma-Kin-Specific-Licensing-Documents",
+      "what": "grandfamilies.org Oklahoma page - links only the statute and says related policies and forms 'will be added as they become available'",
+      "citation": "",
+      "effective_or_revision_date": "retrieved 2026-12-01",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "For kinship resource homes only, OKDHS may, at its discretion, grant a waiver of specific rules or standards that do not compromise a child's safety and does not violate federal or state statutes.",
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af042e.pdf"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "unknown",
+      "detail": "Not determinable from what I could read. The Resource Family Assessment form records 'the OKDHS pre-service training dates the applicants are enrolled in, or the completion date(s)' for every resource type, and the general OKDHS web page says all applicants must 'complete all required training in a timely manner'; neither states the hours or whether kin must finish before approval.",
+      "quote": "",
+      "citation": "OAC 340:75-7 (training requirements) - not read",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af003e.pdf",
+      "notes": "Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "references": {
+      "status": "required",
+      "detail": "Statute requires OKDHS to review personal and professional references for a kinship foster parent. The assessment guidelines (used for all resource types, with no kin exception stated) require a minimum of six references per applicant, including three personal references obtained by phone or in person; three more each year at the annual update.",
+      "quote": "The Department shall determine whether the person is able to effectively care for the foster child by: 1. Reviewing personal and professional references;",
+      "citation": "10A O.S. § 1-9-106(F)(1); Form 04AF002E (5/7/2026), 'Applicant References'",
+      "source_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "notes": "04AF002E: 'A minimum of six references are required.' Whether OAC 340:75-7 reduces the number for kin or allows waiver was not readable. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "medication_storage": {
+      "status": "all_locked_no_exception",
+      "detail": "From the House Assessment form only: the worker checks that prescription and over-the-counter medications are stored out of reach of children (a lock is an example, not a requirement); no carve-out for a child's own self-administered medication appears on the form.",
+      "quote": "Are prescription and over-the-counter medications (including vitamins, herbal remedies, alcohol, marijuana, tobacco, and pet medications) stored out of reach of children?",
+      "citation": "Form 04AF004E (5/28/2026), item 4",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "notes": "Quote omits the form's 'Yes / No' checkbox labels, which sit beside the question. Low confidence: this is a form question with a support plan ('What is needed to support this family in making sure prescriptions and medications are out of reach of children? Some examples include: child safety lock, locked box, etc.'), not the rule text. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "From the House Assessment form: the worker asks whether an individual bed is available for each child, but a 'No' is explained rather than disqualifying, and the standard is 'a safe sleeping space and bedding for each child' - bed, bunk bed, sleeper sofa or futon, with an air mattress or couch temporarily.",
+      "quote": "For child over 12 months (based on age and development): options are a bed, bunk bed, sleeper sofa, or futon. An air mattress or couch may be used temporarily until children have a permanent bed.",
+      "citation": "Form 04AF004E (5/28/2026), 'Assess the Family's Sleeping Arrangements' item 3",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "notes": "The form applies to all resource homes, not only kin. Rule text (OAC 340:75-7) not read. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual. Forms describe an 'annual update' for all resource families at least yearly from the approval date (new references, records checks, home contact); FBI fingerprints every five years. The forms do not describe the approval as expiring.",
+      "quote": "An annual update is completed, at a minimum, yearly from the date of approval for all resource families.",
+      "citation": "Form 04AF048E (3/31/2026), Guidelines for the Resource Family Annual Update",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af048e.pdf",
+      "notes": "This is an annual redetermination rather than a dated licence renewal; whether kin are treated differently in OAC 340:75-7 was not readable. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "minimum_age": {
+      "status": "unknown",
+      "detail": "The general OKDHS foster parent web page says all applicants must 'be at least 21 years of age'; I could not read the rule to see whether kin have a lower age or a waiver. The statute sets no age.",
+      "quote": "",
+      "citation": "OAC 340:75-7 - not read",
+      "source_url": "https://oklahoma.gov/okdhs/services/foster/require.html",
+      "notes": "Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "income": {
+      "status": "documents_required_no_threshold",
+      "detail": "Every applicant must submit Form 04AF010E (income, expenses, remaining balance, bankruptcy, tax liens, signed under penalty of perjury) and a 'Copy of paycheck stub(s) or income verification'. No dollar threshold appears on the forms.",
+      "quote": "Copy of paycheck stub(s) or income verification for each applicant.",
+      "citation": "Form 04AF001E (6/24/2026), required-documents list; Form 04AF010E (3/27/2026)",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
+      "notes": "May in fact be a sufficiency test: the general OKDHS web page says all applicants must 'have the ability to manage personal and household financial needs without relying on the foster care reimbursement', and the guidelines ask how the applicant will meet obligations if they exceed income. Whether kin can get this waived is in the unread rule. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "required",
+      "detail": "The application asks each applicant and other adult 'Are you a U.S. citizen?' and lists, among documents applicants are required to provide within 20 days, verification of lawful residence for anyone not born in the United States. No kin exception is shown on the form.",
+      "quote": "Verification of lawful residence when not born in the United States, when applicable.",
+      "citation": "Form 04AF001E (6/24/2026), required-documents list",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af001e.pdf",
+      "notes": "Whether OAC 340:75-7 offers a waiver or alternative for kin was not readable, so this may properly be 'required_with_waiver_or_alternative'. The application also requires a 'Copy of Social Security card for each applicant'. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "english_proficiency": {
+      "status": "unknown",
+      "detail": "Forms show no English requirement: the guidelines tell the worker to record 'languages spoken and fluency' and, 'If a translator was required, indicate who translated and what language was translated.' The rule was not readable.",
+      "quote": "",
+      "citation": "OAC 340:75-7 - not read",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af002e.pdf",
+      "notes": "Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "literacy_or_diploma": {
+      "status": "unknown",
+      "detail": "Forms only ask the worker to record 'highest level of education achieved'; no literacy or diploma condition appears on the forms. The rule was not readable.",
+      "quote": "",
+      "citation": "OAC 340:75-7 - not read",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af002e.pdf",
+      "notes": "Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "For kin, the House Assessment marks automobile liability insurance verification 'not applicable for kinship families', and asks for the family's plan to transport the child. The application asks for a 'Copy of driver license or state issued ID for each applicant' (identity, either document) and auto insurance only 'when applicable'.",
+      "quote": "Verified state-mandated liability insurance for automobile (not applicable for kinship families)?",
+      "citation": "Form 04AF004E (5/28/2026), Transportation Information item 3; Form 04AF001E required-documents list",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04af004e.pdf",
+      "notes": "Quote omits the form's 'Yes / No / N/A' checkbox labels. The same form still has 'Current driver license verified for head of household (HOH) 1?' with no kinship carve-out, and the general web page says all applicants must 'have a working vehicle'. Rule text not read, so medium-low confidence. Could not read OAC 340:75-7 (the governing rule and OKDHS instructions to staff): rules.ok.gov and oscn.net returned a Cloudflare bot check, and every page of the OKDHS online policy library under oklahoma.gov/okdhs/library/policy/current/oac-340/ returned 'Error 404' on 2026-12-01."
+    }
+  },
+  "recent_or_pending_changes": "grandfamilies.org reports Oklahoma had an amended title IV-E plan approved to adopt kin-specific standards and that 'Related policies and forms will be added as they become available.' The OKDHS forms carry 2026 revision dates (House Assessment 5/28/2026 now marks pet vaccination records and auto insurance 'not applicable for kinship families'), which suggests the kin-specific standards have been built into OAC 340:75-7 and the shared resource-family forms. The statute, 10A O.S. § 1-9-106, has not been amended since 2009.",
+  "confidence": "low",
+  "open_questions": "The governing rule, OAC 340:75-7 (the forms cite 340:75-7-18, resource family assessment, and 340:75-7-24, kinship placement), could not be read from any state source, so training, minimum age, English and literacy are 'unknown' and the other entries rest on forms and the statute. Someone with a browser should read the rule at rules.ok.gov (Title 340, Chapter 75, Subchapter 7) and confirm: pre-service hours for kin and whether they must be completed before approval; whether age 21 applies or can be waived for kin; the number of references for kin; and whether the lawful-residence document is waivable."
+}

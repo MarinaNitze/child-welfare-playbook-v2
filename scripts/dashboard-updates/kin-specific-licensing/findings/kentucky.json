@@ -1,0 +1,189 @@
+{
+  "jurisdiction": "Kentucky",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.grandfamilies.org/Resources/Kentucky-Kin-Specific-Licensing-Standards",
+      "what": "Grandfamilies.org Kentucky page (index of links only)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "what": "Administrative regulation: requirements for public child welfare agency foster parents, adoptive parents, respite providers. Section 3 is the kin-specific section; Sections 5, 8, 9, 11, 14 apply to all foster homes",
+      "citation": "922 KAR 1:350",
+      "effective_or_revision_date": "eff. 11-18-2024 (51 Ky.R. 405, 932)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/495/",
+      "what": "Administrative regulation: training requirements for foster/adoptive parents (kin waiver of pre-service curriculum in Section 2(2)(b))",
+      "citation": "922 KAR 1:495",
+      "effective_or_revision_date": "eff. 6-19-2024",
+      "read_in_full": false
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "what": "DCBS Standards of Practice Manual C9.9 Approval and Denial of Relative and Fictive Kin Foster and Adoptive Homes",
+      "citation": "SOP C9.9",
+      "effective_or_revision_date": "Effective 3/24/2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-3.aspx",
+      "what": "SOP C8.3 Relative and Fictive Kin Placement Foster Care Payments (D.O. v. Glisson payments, placements before 4/1/2019; not a licensing standard)",
+      "citation": "SOP C8.3",
+      "effective_or_revision_date": "Effective 5/14/2020",
+      "read_in_full": true
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-14.aspx",
+      "what": "SOP C9.14 Home Environment Prerequisites (all DCBS foster homes)",
+      "citation": "SOP C9.14",
+      "effective_or_revision_date": "Effective 2/28/2022",
+      "read_in_full": false
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-17.aspx",
+      "what": "SOP C9.17 Foster or Adoptive Home Re-Evaluation",
+      "citation": "SOP C9.17",
+      "effective_or_revision_date": "Effective 7/2/2024",
+      "read_in_full": false
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-6.aspx",
+      "what": "SOP C9.6 Pre-Service Training Requirements for Foster and Adoptive Parent Applicants",
+      "citation": "SOP C9.6",
+      "effective_or_revision_date": "Effective 7/2/2024",
+      "read_in_full": false
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Relative-Fictive%20Foster-Adopt%20Homestudy%20Checklist.pdf",
+      "what": "Form: Relative/Fictive Kin Foster/Adoptive Family Checklist (items the kin applicant must submit)",
+      "citation": "",
+      "effective_or_revision_date": "undated",
+      "read_in_full": true
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Annual%20Relative%20Fictive%20Foster%20Parent%20Approval%20Letter.pdf",
+      "what": "Form letter: Annual Relative Fictive Foster Parent Approval Letter",
+      "citation": "",
+      "effective_or_revision_date": "Rev 7/2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Relative%20and%20Fictive%20Re-evaluation%20Coversheet.pdf",
+      "what": "Form: Relative and Fictive Re-evaluation Coversheet",
+      "citation": "",
+      "effective_or_revision_date": "Rev 7/2024",
+      "read_in_full": true
+    },
+    {
+      "url": "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Relative-Fictive%20Kin%20Initial%20Approval%20Letter.pdf",
+      "what": "Form letter: Relative/Fictive Kin Initial Approval Letter",
+      "citation": "",
+      "effective_or_revision_date": "6/2024",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "This section establishes the requirements for a foster or adoptive parent applicant who is a relative or fictive kin to a child in state custody.",
+    "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+    "notes": "922 KAR 1:350 Section 3 replaces Section 2 (the nonfamilial applicant requirements: health forms, income, references, adult-child interviews, marriage/divorce papers) for kin. The rest of the same regulation is not limited to nonfamilial homes and applies to kin: Section 5 (Home Environment), Section 8-9 (approval: 'The applicant meets all applicable requirements of this administrative regulation'), Section 11 (Expectations of a Foster or Adoptive Home), Section 14 (Reevaluation). SOP C9.9: 'Relative and fictive kin foster homes go through a separate approval process from other DCBS foster homes.'"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "The pre-service curriculum (18 hours for nonfamilial applicants per SOP C9.6) is waived for kin unless the cabinet identifies an unmet need, but five cabinet electronic courses must be completed before approval and cannot be waived: Pediatric Abusive Head Trauma; First Aid and Universal Precautions; Medication Administration; Medical Passports; Reasonable and Prudent Parenting. No hour count for these courses is stated in the regulation or SOP.",
+      "quote": "The cabinet shall waive the pre-service training curricula for an applicant seeking approval as a relative or fictive kin foster home unless the cabinet identifies an unmet need that necessitates training. (c) The cabinet shall not waive the required electronic courses required by subsection (3) of this section.",
+      "citation": "922 KAR 1:495 Section 2(2)(b)-(c), (3); 922 KAR 1:350 Section 8(5); SOP C9.9 Procedure",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/495/",
+      "notes": "SOP C9.9 (eff. 3/24/2025): approval considered if 'The applicant has completed the following required ... approved training for relative and fictive kin foster and adoptive parents' and lists the same five courses. Annual ongoing training may be waived for kin (922 KAR 1:495 Section 3(4))."
+    },
+    "references": {
+      "status": "not_required",
+      "detail": "The three personal references and two credit references required of nonfamilial applicants (Section 2(12)) are not in the kin section (Section 3). SOP C9.9 lists the approval packet without references and says references could be requested only if needed to mitigate a concern.",
+      "quote": "Additional documentation, such as the DPP 107 Health form, references, etc., could be requested if needed to mitigate any concerns identified in the home study process.",
+      "citation": "SOP C9.9 footnote 4; 922 KAR 1:350 Section 3 (no reference requirement) compared with Section 2(12)",
+      "source_url": "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx",
+      "notes": "922 KAR 1:350 Section 3(7) allows the cabinet to require 'additional documentation to mitigate needs or concerns identified in the home study process.'"
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "Medication must be inaccessible to a child, but designated cabinet staff may grant an exception where a health professional has approved the child to self-administer under supervision, or emergency access may be life-saving (allergic reaction, asthma), with measures to keep other children out. The exception is staff-granted, not automatic.",
+      "quote": "An exception may be provided by designated cabinet staff to subsection (11)(a) of this section if: (a) 1. The child is approved by a health care professional to self-administer medicine under the supervision of the foster or adoptive parent; or 2. Emergency access to the medication may be necessary to save the child's life, such as in the case of severe allergic reaction or asthma attack;",
+      "citation": "922 KAR 1:350 Section 5(11)-(12)",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "The rule says 'inaccessible', not 'locked'. Section 5 applies to all foster or adoptive homes, including kin."
+    },
+    "sleeping_space": {
+      "status": "inconsistent_or_waiver_only",
+      "detail": "The regulation (Section 5(6)), which applies to kin homes, requires a separate bed for each child and restricts a foster parent sharing a bedroom with the child. The current regulation text (eff. 11-18-2024) contains no general kin waiver section. SOP C9.14 (2022) says a waiver of the separate-bed rule may apply in child-specific (kin) approvals.",
+      "quote": "Each child shall have: (a) A separate bed that is age and size appropriate for the child; or (b) If the child is under age one (1), a crib that meets Consumer Products Safety Commission standards pursuant to 16 C.F.R. 1219-1220.",
+      "citation": "922 KAR 1:350 Section 5(6), (8); SOP C9.14",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "SOP C9.14 (eff. 2/28/2022): 'Each child is to have a separate bed that is age and size appropriate for the child. A waiver may apply in child-specific foster home approvals.' The earlier 'Non Safety Standard Waiver Process' (separate bed, bed sharing/room sharing case by case) now appears only in the Revisions history of SOP C9.9 as content replaced on 3/24/2025, and the earlier regulation's kin waiver section ('The department may waive requirements for a relative or fictive kin seeking approval as a child specific foster home') is not in the current engrossed text. Whether a separate-bed waiver is still available to kin after 3/24/2025 is unclear."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Re-evaluation (in-home interview and re-evaluation report / 're-certification') every three years; background checks and training status are reviewed annually. Kin-specific re-evaluation forms and letters exist.",
+      "quote": "A cabinet staff member shall conduct a personal, in-home interview with a foster or adoptive parent prior to or during the month of the anniversary date of the third year of the initial approval as a foster or adoptive home.",
+      "citation": "922 KAR 1:350 Section 14(3); SOP C9.17; Annual Relative Fictive Foster Parent Approval Letter (Rev 7/2024)",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "Annual Relative Fictive Foster Parent Approval Letter: 'The next annual review date for your training and background checks will be in ___ The re-certification process for your foster home will occur every three (3) years.'"
+    },
+    "minimum_age": {
+      "status": "above_18_waivable_or_conditional",
+      "detail": "21, but a kin applicant aged 18 to 21 may be approved if cabinet staff determine the placement is in the child's best interest.",
+      "quote": "Unless an exception is approved pursuant to paragraph (b) of this subsection, a foster or adoptive parent applicant shall be at least twenty-one (21) years of age. (b) A foster or adoptive parent applicant between eighteen (18) and twenty-one (21) years of age may be approved as a foster or adoptive parent if cabinet staff determine the placement is in the best interest of the child.",
+      "citation": "922 KAR 1:350 Section 3(2)",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": ""
+    },
+    "income": {
+      "status": "none",
+      "detail": "The nonfamilial requirement of a source of income sufficient to meet household expenses and separate from foster care reimbursement (Section 2(9)) and the credit references (Section 2(12)(b)) are not carried into the kin section (Section 3). The kin checklist and the SOP C9.9 approval packet list no income documents.",
+      "quote": "This section establishes the requirements for a foster or adoptive parent applicant who is a relative or fictive kin to a child in state custody.",
+      "citation": "922 KAR 1:350 Section 3 (no income provision); Relative/Fictive Kin Foster/Adoptive Family Checklist",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "The finding rests on the absence of any income provision in Section 3, the kin checklist and SOP C9.9; the quote is Section 3(1), which defines the scope of the kin requirements. The SAFE home study and application form themselves were not available to read, so questions asked about finances in those instruments are not known. Section 11(5)(d) requires any approved home to report 'income loss'."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "required",
+      "detail": "Kin applicants must provide proof of U.S. citizenship or legal immigrant status. No waiver or alternative is stated. Applies to the applicant (not stated for other household members).",
+      "quote": "A foster or adoptive parent applicant shall provide proof of the applicant's United States citizenship or legal immigrant status, as described in 8 U.S.C. 1151, 8 U.S.C. 1181, and 42 C.F.R. 435.407.",
+      "citation": "922 KAR 1:350 Section 3(3); SOP C9.9; Relative/Fictive Kin Foster/Adoptive Family Checklist",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "SOP C9.9 approval packet lists 'Proof of citizenship or legal immigrant status'; the kin checklist lists 'Proof of Citizenship or legal immigration status'."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No English-language requirement found in 922 KAR 1:350, 922 KAR 1:495 Section 2-3, SOP C9.9, or the kin checklist.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Documents read: 922 KAR 1:350 (full current text), SOP C9.9, kin checklist, kin approval/re-evaluation letters. A Spanish-language foster home contract (DPP-111) is offered."
+    },
+    "literacy_or_diploma": {
+      "status": "required",
+      "detail": "Every foster or adoptive home providing services for a child in cabinet custody, which includes relative/fictive kin foster homes, must demonstrate functional literacy. It is listed among the expectations of an approved home rather than in the kin applicant section. No education level is required.",
+      "quote": "Expectations of a Foster or Adoptive Home. A foster or adoptive home providing services for a child in the custody of the cabinet shall: ... (23) Demonstrate functional literacy.",
+      "citation": "922 KAR 1:350 Section 11(23)",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "Section 11 has no kin carve-out. Not repeated in SOP C9.9."
+    },
+    "drivers_license_or_insurance": {
+      "status": "only_if_caregiver_drives_child",
+      "detail": "A foster parent who drives must have a valid driver's license and proof of (vehicle) liability insurance; SOP C9.9 asks for copies 'for anyone transporting children'. No homeowner's/renter's insurance requirement found.",
+      "quote": "A foster or adoptive parent who drives shall: (a) Possess a valid driver's license; (b) Possess proof of liability insurance; and (c) Abide by passenger restraint laws.",
+      "citation": "922 KAR 1:350 Section 5(3)-(4); SOP C9.9",
+      "source_url": "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/",
+      "notes": "SOP C9.9: 'Copy of driver's license and proof of insurance for anyone transporting children'. The kin checklist lists 'Copy of Driver's License' and 'Vehicle Liability Insurance Verification' without the 'if you drive' qualifier, so in practice a kin applicant may be asked for both regardless. Section 5(3) separately requires only 'access to reliable transportation'."
+    }
+  },
+  "recent_or_pending_changes": "922 KAR 1:350 was amended effective 11-18-2024 to create a separate Section 3 for relative/fictive kin applicants (dropping health forms, income, references, adult-child interviews and marriage/divorce documents for kin and adding the 18-21 age exception), replacing the earlier 'child specific foster home' waiver model. 922 KAR 1:495 was amended effective 6-19-2024 to waive the pre-service curriculum for kin. SOP C9.9 was wholly replaced 3/24/2025 to match. I did not find a later pending amendment on the LRC page as of the check date, but did not search the Administrative Register for 2026 filings.",
+  "confidence": "medium",
+  "open_questions": "1) Whether a separate-bed waiver for kin survives: the regulation's kin waiver section was removed in 2024 and SOP C9.9's waiver text was replaced in 2025, but SOP C9.14 (2022) still mentions it. 2) Hours of the five mandatory electronic courses are not stated. 3) The relative/fictive kin application form and SAFE home study instruments were not available to read (SAFE is proprietary), so income, language or education questions inside them are unverified. 4) The kin checklist asks for a driver's license copy and vehicle insurance verification with no 'if you drive' qualifier, which is broader than the regulation."
+}

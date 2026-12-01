@@ -1,0 +1,167 @@
+{
+  "jurisdiction": "Washington",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "what": "Chapter 110-149 WAC, Licensing Requirements for Kinship Homes (all 41 sections, 110-149-0010 to -0410)",
+      "citation": "WAC 110-149-0010 to 110-149-0410",
+      "effective_or_revision_date": "WSR 25-12-071, filed 5/30/25, effective 6/30/25; page shows 'Last update: 5/30/25'",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-01-applying-licensed-or-unlicensed-kinship-caregiver",
+      "what": "DCYF Licensing Division policy 3.15.01 Applying as a Licensed or Unlicensed Kinship Caregiver",
+      "citation": "DCYF Policy 3.15.01",
+      "effective_or_revision_date": "Effective July 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-10-completing-kinship-home-studies",
+      "what": "DCYF policy 3.15.10 Completing Kinship Home Studies",
+      "citation": "DCYF Policy 3.15.10",
+      "effective_or_revision_date": "Effective July 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-20-initial-kinship-and-provisional-expedited-licenses",
+      "what": "DCYF policy 3.15.20 Initial, Kinship, and Provisional Expedited Licenses",
+      "citation": "DCYF Policy 3.15.20",
+      "effective_or_revision_date": "Effective July 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-40-use-administrative-approvals-and-waivers-kinship-licenses",
+      "what": "DCYF policy 3.15.40 Use of Administrative Approvals and Waivers for Kinship Licenses",
+      "citation": "DCYF Policy 3.15.40",
+      "effective_or_revision_date": "Effective November 16, 2026 (original July 1, 2025)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-80-review-licensing-requirements-kinship-homes",
+      "what": "DCYF policy 3.15.80 Review of Licensing Requirements for Kinship Homes",
+      "citation": "DCYF Policy 3.15.80",
+      "effective_or_revision_date": "Effective July 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/dcyf-policies/3-15-100-kinship-caregiver-training",
+      "what": "DCYF policy 3.15.100 Kinship Caregiver Training",
+      "citation": "DCYF Policy 3.15.100",
+      "effective_or_revision_date": "Effective July 1, 2025",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/roles-responsibilities",
+      "what": "DCYF public 'Caregiver Roles and Responsibilities' pages for kinship caregivers (transportation, health and medicine, training and services, kinship licensing options, license renewals, special circumstances)",
+      "citation": "",
+      "effective_or_revision_date": "Pages state the rules 'were created on June 30, 2025'",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Resources/washington-Kin-Specific-Licensing-Documents",
+      "what": "Grandfamilies.org Washington page (links the WAC chapter and DCYF pages)",
+      "citation": "",
+      "effective_or_revision_date": "",
+      "read_in_full": true
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "This chapter contains licensing requirements for kinship homes licensed directly by the department or certified through a child placing agency (CPA). Unless noted otherwise, these requirements apply to caregivers licensed to provide kinship care.",
+    "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true"
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "No training is listed in the kinship licensing process (WAC 110-149-0330). Training is something caregivers 'may request' (-0070) and may be required case by case to address a placed child's needs (-0130(2)); DCYF policy 3.15.100 says workers verify training only 'when requested by LD' or for specific children (e.g. sexually aggressive / physically assaultive youth training before such a placement).",
+      "quote": "Caregivers may request the following from the department to assist in meeting the needs of kinship children or youth: (1) Training;",
+      "citation": "WAC 110-149-0070; 110-149-0130(2); 110-149-0330; DCYF Policy 3.15.100",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "WAC 110-149-0130(2): caregivers \"May be required to complete trainings or participate in in-home services to address the needs of children or youth placed in their home.\" Not a general pre-licensure condition."
+    },
+    "references": {
+      "status": "not_required",
+      "detail": "References are not part of the licensing process. 'Collaterals' appear only as an additional assessment 'in rare circumstances when related to the safety and specific needs' of the child.",
+      "quote": "Additional assessments, in rare circumstances when related to the safety and specific needs of the children or youth in care including, but not limited to: (I) Mental health; (II) Substance abuse; or (III) Collaterals;",
+      "citation": "WAC 110-149-0330(1)(a)(iii)(C)",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "The rule does not say 'no references' in terms; the standard process lists only documents, age verification, background checks, home study and inspection. The application documents sit in the WA CAP licensing portal (login), which I did not read."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "Lifesaving medications (inhalers, EpiPens, naloxone) must be accessible to children; youth approved to take their own medicine must be given access; other medications are made inaccessible only 'when there is a concern about unsafe access' given age and development.",
+      "quote": "Provide accessibility to medications for children or youth to: (a) Others who are approved to provide medications; and (b) Youth who are approved to take their own medicine;",
+      "citation": "WAC 110-149-0180(2)-(3); 110-149-0190(1)(b)-(c)",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "Also -0190(1)(b): \"Verifying lifesaving medications are accessible to them including, but not limited to: (i) Inhalers; (ii) Epi-Pens; and (iii) Naloxone\"."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Requires a safe sleeping space with bedding for children over 12 months unless the caseworker approves other arrangements; no bed or bedroom requirement. Infants need a safe-sleep bassinet, cradle board/moss bag, portable crib or crib.",
+      "quote": "Children and youth older than 12 months must have their own safe sleeping space with bedding, unless other arrangements have been approved by their caseworker.",
+      "citation": "WAC 110-149-0160",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": ""
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "3 years. Caregiver must apply for renewal before expiry (renewal documents, background checks, reassessment, home inspection); the department may close the license if no application is received.",
+      "quote": "(ii) For a three-year period; and",
+      "citation": "WAC 110-149-0350(3)(a)(ii); 110-149-0380",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "Quote is the term clause under -0350(3)(a) (\"The department may: (a) Issue kinship licenses:\"); -0380(1)(a): \"Submit applications for kinship license renewals prior to the expiration date on the current license\". DCYF Policy 3.15.20 says licenses are issued 'For a maximum of three years minus one day.'"
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "Verification that the caregivers are at least 18 years old;",
+      "citation": "WAC 110-149-0330(1)(a)(i)(B)",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": ""
+    },
+    "income": {
+      "status": "silent",
+      "detail": "Chapter 110-149 WAC and the 3.15 kinship policies say nothing about income, financial stability or proof of income.",
+      "quote": "",
+      "citation": "WAC 110-149 (all sections); DCYF Policies 3.15.01, .10, .20, .40, .80, .100",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "Read in full: all of chapter 110-149 WAC and the listed policies. The 'required licensing documents as outlined in the licensing provider portal' (WAC 110-149-0330) and the kinship home study template are behind the WA CAP portal / DCYF intranet and were not read, so a form-level income question cannot be ruled out."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "No citizenship, residency or immigration requirement in the chapter or the kinship policies.",
+      "quote": "",
+      "citation": "WAC 110-149 (all sections); DCYF Policies 3.15.x",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "Read in full: chapter 110-149 WAC and policies 3.15.01, .10, .20, .40, .80, .100. Background checks are under chapter 110-04 WAC, which I did not read; portal application not read."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "No English or language requirement in the chapter. DCYF's renewal page offers applications in languages other than English on request.",
+      "quote": "",
+      "citation": "WAC 110-149 (all sections)",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "Read in full: chapter 110-149 WAC and policies 3.15.x."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "No literacy or education requirement for the caregiver in the chapter ('Education requirements' in -0220 concern the child's schooling).",
+      "quote": "",
+      "citation": "WAC 110-149 (all sections)",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "Read in full: chapter 110-149 WAC and policies 3.15.x."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only a transportation plan is required. If the caregiver drives the child in a private vehicle they must follow state traffic laws and use proper car/booster seats; the rule names no driver's license, auto insurance or homeowner's/renter's insurance requirement. DCYF's public guidance states: 'You do not need to own a vehicle. If you do not drive, you do not need to have a driver's license.'",
+      "quote": "Caregivers must have a plan to transport children or youth to appointments and activities based on children's or youth's age, development, and specific needs.",
+      "citation": "WAC 110-149-0250",
+      "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149&full=true",
+      "notes": "'Follow all state traffic laws' (-0250(2)(a)) would indirectly carry the state's ordinary licensing and insurance laws for a caregiver who drives; arguably 'only_if_caregiver_drives_child', but the licensing rule itself asks for no license or insurance document."
+    }
+  },
+  "recent_or_pending_changes": "Chapter 110-149 WAC is new (WSR 25-12-071, effective June 30, 2025); no later amendment shown on the Code Reviser's page as of 2026-12-01. DCYF policy 3.15.40 (administrative approvals and waivers for kinship licenses) was revised effective November 16, 2026. WAC 110-149-0400 lets the department approve an exemption from any licensing requirement. I did not search the State Register for pending rule-making.",
+  "confidence": "medium",
+  "open_questions": "The kinship application, 'required licensing documents', and home study template are in the WA CAP provider portal / DCYF intranet (login) and were not read; that is the reason income, citizenship, language and literacy are 'silent' on the rule and policy text rather than confirmed absent on the forms. WAC 110-149-0040 lets a child placing agency add its own requirements 'related directly to the children's or youth's needs or case plans'. Chapter 110-04 WAC (background checks) was not read."
+}

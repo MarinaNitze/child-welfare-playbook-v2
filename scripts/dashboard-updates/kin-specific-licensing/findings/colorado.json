@@ -1,0 +1,175 @@
+{
+  "jurisdiction": "Colorado",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "what": "Code of Colorado Regulations, Child Care Facility Licensing - official current version from the Secretary of State; section 7.707 Kinship Foster Care Home Certification (7.707 through 7.707.12). Read line by line: 7.707 intro, 7.707.2-.28, 7.707.35, 7.707.41, 7.707.7-.12. Keyword-searched only: 7.707.31-.34, 7.707.42-.6 (care of children, rights, records) and the rest of the 29,000-line rule.",
+      "citation": "12 CCR 2509-8, section 7.707",
+      "effective_or_revision_date": "effective 10/01/2026 (adopted 08/07/2026; listed as current version on sos.state.co.us on 2026-12-01)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/OM-CW-2025-0019%20Kinship%20Foster%20Care%20Certification.pdf",
+      "what": "CDHS Operation Memo, Kinship Foster Care Certification (interim standards before the rule; reissue with FAQ reference)",
+      "citation": "OM-CW-2025-0019",
+      "effective_or_revision_date": "issued/effective 2025-08-21, expires 2028-08-20; pre-dates the 10/01/2026 rule",
+      "read_in_full": true
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/CO-Kin-Certification-OM.pdf",
+      "what": "CDHS Operation Memo, Kinship Foster Care Certification (original; superseded by OM-CW-2025-0019)",
+      "citation": "OM-CW-2024-0018",
+      "effective_or_revision_date": "2024-12-18",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/CO-Kin-Certification-Training-IM.pdf",
+      "what": "CDHS Information Memo, Kinship Foster Care Certification Training Program",
+      "citation": "IM-CW-2025-0012",
+      "effective_or_revision_date": "2025-03-19 (expired 2026-03-18)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://olls.info/crs/crs2026-title-26.pdf",
+      "what": "Colorado Revised Statutes 2026, Title 26; read sections 26-6-904.5 and 26-6-911, searched 26-6-909/910",
+      "citation": "C.R.S. 26-6-904.5, 26-6-910, 26-6-911",
+      "effective_or_revision_date": "2026 edition",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/C_R_S__%2026-6-910.Pdf",
+      "what": "Copy of C.R.S. 26-6-910 (certification and annual recertification; background checks)",
+      "citation": "C.R.S. 26-6-910",
+      "effective_or_revision_date": "undated copy",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/C_R_S__26-6-904_5.Pdf",
+      "what": "Copy of C.R.S. 26-6-904.5 (older text than the 2026 edition)",
+      "citation": "C.R.S. 26-6-904.5",
+      "effective_or_revision_date": "undated copy",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/CO-Kin-Licensing-Regs.pdf",
+      "what": "Older copy of 12 CCR 2509-8 (pre-dates section 7.707 kinship certification; in that copy 7.707 is family child care homes). Not used as evidence; superseded by the 10/01/2026 version.",
+      "citation": "12 CCR 2509-8",
+      "effective_or_revision_date": "superseded",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/CO-SB-24-008.pdf",
+      "what": "Senate Bill 24-008 (downloaded, not read line by line; current statute read instead)",
+      "citation": "SB24-008",
+      "effective_or_revision_date": "signed 2024-05-30",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/C_R_S__19-3-406.Pdf",
+      "what": "C.R.S. 19-3-406 (background checks for kin placement; downloaded, keyword-searched only)",
+      "citation": "C.R.S. 19-3-406",
+      "effective_or_revision_date": "undated copy",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "partly",
+    "quote": "All kinship foster care homes must comply with the “Kinship Foster Care Home Certification” and all governing bodies certifying kinship foster care homes must comply with the applicable “General Rules for Child Care Facilities”.",
+    "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+    "detail": "Section 7.707 is a stand-alone set of home standards for kinship foster care homes. The general foster home standards (7.708) are addressed to 'certified and licensed foster care homes' and are not applied to kinship foster care homes, apart from two cross-references inside 7.707 (infant co-sleeping at 7.708.22 and children's rights at 7.708.33). The General Rules for Child Care Facilities (7.701) apply to the certifying county/agency and, by their own terms, to facilities under the Foster Care, Kinship Foster Care ... Act."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "required",
+      "detail": "6 hours of training before the initial one-year certificate (child welfare overview, trauma-informed care, parenting, reasonable and prudent parent standards, safe sleep if the child is 1 or younger). A further 6 hours plus one-time CPR/First Aid before recertification. A provisional certificate (up to 6 months) can be issued before the training is done.",
+      "quote": "Each kinship foster parent must complete six (6) hours of training prior to the initial one-year certificate",
+      "citation": "12 CCR 2509-8, 7.707.22.B.1",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "7.707.7 lets a county director waive 'non-safety certification standards' case by case, but 7.707 does not list which standards are non-safety, so I did not record this as waivable. CHRP-waiver kin homes need 32 hours a year (7.707.1.B.2)."
+    },
+    "references": {
+      "status": "not_required",
+      "detail": "No personal references. The only 'reference check' is with agencies/counties where the applicant previously applied or was certified for foster care.",
+      "quote": "if an applicant for a kinship foster care home has previously applied to be certified or has been certified for foster care or kinship foster, the child placement agency or county department shall conduct a reference check of the applicant and any adult resident of the kinship foster care home by contacting all of the child placement agencies and county departments identified by the applicant",
+      "citation": "12 CCR 2509-8, 7.707.9.C",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "Interim memo OM-CW-2025-0019 says: 'Semi-annual Safety training, personal references, and SAFE-related documents will not populate.' The waiver list for kin in the general rules (7.708.7) still mentions references but relates to 7.708.21, which 7.707 does not apply."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "Medication must be inaccessible, with express carve-outs for emergency medication (inhalers, epinephrine) and other medication a youth is found able to carry and use safely.",
+      "quote": "All medication must be kept in a clean storage area inaccessible to children/youth in foster care and stored according to pharmacy instructions. This does not apply to: a. Emergency medications such as inhalers or epinephrine injection (also known as epi pen) when the placing entity in partnership with the kinship foster parent and consultation with the parents has determined the youth is able to carry and use the medication safely.",
+      "citation": "12 CCR 2509-8, 7.707.41.K.2",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "7.707.28.A separately says medicines 'shall be safely stored and monitored in a manner consistent with the child's/youth's developmental level, behaviors, and needs.' No lock requirement."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Bed, crib 'or other safe sleeping accommodation'; siblings/related children may share a bed with county approval. No bedroom requirement found. Infants (to age 1) must sleep in a crib or bassinet.",
+      "quote": "A bed, crib or other safe sleeping accommodation and bedding shall be available for all children/youth in the home. Siblings or other related children/youth may share a bed if they are accustomed to the arrangement, when appropriate and approved by the custodial county.",
+      "citation": "12 CCR 2509-8, 7.707.24.D",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "Infant safe-sleep rules are at 7.707.32."
+    },
+    "renewal": {
+      "status": "renews_on_schedule",
+      "detail": "Annual: one-year time-limited certificate; renewal notice 90 days before expiry; recertification requires sex-offender registry searches, review of abuse/arrest records, on-site inspection, assessment update, 6 hours of training.",
+      "quote": "If all requirements are met, a one (1) year time-limited certificate shall be issued.",
+      "citation": "12 CCR 2509-8, 7.707.10.B.6 (also 7.707.9.A)",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "C.R.S. 26-6-911(2)(f) requires rules that foster care homes 'must be recertified annually'. A certificate 'may be closed' when the child leaves, 'but this is not required' (7.707.10.E)."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "18.",
+      "quote": "Certificates may be approved for applicants who are at least eighteen years (18) of age on the date of application.",
+      "citation": "12 CCR 2509-8, 7.707.21.G",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": ""
+    },
+    "income": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "12 CCR 2509-8, 7.707",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "Keyword search of all of 7.707 for income/financial found nothing about the caregiver's income or proof of income. The state-prescribed Kinship Foster Care Assessment tool and the CWS 61 application were not found online and were not read; they could ask about finances."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "12 CCR 2509-8, 7.707",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "No citizenship, residence or lawful-presence requirement in 7.707 or in OM-CW-2025-0019. Application form (CWS 61) not read."
+    },
+    "english_proficiency": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "12 CCR 2509-8, 7.707",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "Nothing in 7.707 or the memos. Training memo notes the certification training was to be offered in Spanish."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "12 CCR 2509-8, 7.707",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "7.707.21.B asks only for 'basic knowledge of nutrition, child care'."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only that transportation is available and child restraints are used. The interim memo's checklist lists driver's license, auto liability insurance and auto registration as 'Optional'.",
+      "quote": "The home shall ensure that transportation is available to meet the needs of children and youth in care.",
+      "citation": "12 CCR 2509-8, 7.707.35.A",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "notes": "OM-CW-2025-0019 checklist: 'Optional: Driver’s license / Auto liability insurance / Auto registration / Health evaluation / Annual agency policy review'. No homeowner/renter insurance requirement found."
+    }
+  },
+  "recent_or_pending_changes": "Kin-specific certification was authorised by SB24-008 (effective 2024-09-01) and ran on interim memo guidance (OM-CW-2024-0018, reissued as OM-CW-2025-0019). Section 7.707 'Kinship Foster Care Home Certification' is in the version of 12 CCR 2509-8 effective 10/01/2026 (adopted 08/07/2026, eDocket 2026-00227). The memo says homes certified under memo guidance follow the promulgated rules at recertification. Differences memo vs rule: memo required CPR/First Aid before recertification and listed precertification training of 6 hours 'training and/or support'; the rule is consistent on both.",
+  "confidence": "medium",
+  "open_questions": "The state-prescribed Kinship Foster Care Assessment, Kinship Foster Care Home Inspection Checklist and the CWS 61 application were not located and not read, so income, references or ID questions on those forms are unverified. Which standards count as 'non-safety' and waivable under 7.707.7 is not stated in 7.707. County-side rules in 12 CCR 2509-6 (7.500) were not read. The rule text has an internal numbering slip ('7.701.1 KINSHIP FOSTER CARE HOMES' under 7.707)."
+}

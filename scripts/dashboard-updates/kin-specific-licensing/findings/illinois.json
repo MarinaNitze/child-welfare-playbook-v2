@@ -1,0 +1,140 @@
+{
+  "jurisdiction": "Illinois",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "what": "DCFS Rules 415, Relative Home Certification (89 Ill. Adm. Code 415), including Subpart C 'essential elements' of the application, background-check authorization and Relative Safety, Needs, and Caregiver Assessment forms. Sections 415.30-415.60, 415.110-415.130, 415.150-415.190 read; whole document keyword-searched.",
+      "citation": "89 Ill. Adm. Code 415",
+      "effective_or_revision_date": "adopted at 49 Ill. Reg. 9346, effective July 7, 2025; DCFS print July 21, 2025 (PT 2025.09)",
+      "read_in_full": true
+    },
+    {
+      "url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-415.pdf",
+      "what": "DCFS Procedures 415, Relative Caregiver Placement and Certification (found on the DCFS site, not linked from grandfamilies). Relative Safety and Needs Assessment guidance, 415.50 and 415.60 read; rest keyword-searched.",
+      "citation": "DCFS Procedures 415",
+      "effective_or_revision_date": "December 4, 2025 (PT 2025.12)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf",
+      "what": "Public Act 103-1061 (KIND Act, HB4781); read new section 3.4 of the Child Care Act (225 ILCS 10/3.4), keyword-searched the rest",
+      "citation": "P.A. 103-1061; 225 ILCS 10/3.4",
+      "effective_or_revision_date": "Public Act of the 103rd General Assembly (date of enactment not verified)",
+      "read_in_full": false
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Documents/Wikihow/Illinois%20KIND%20Act%20Summary%202025.pdf",
+      "what": "KIND Act summary (third-party summary; downloaded, not used as evidence)",
+      "citation": "",
+      "effective_or_revision_date": "2025",
+      "read_in_full": false
+    },
+    {
+      "url": "https://ilga.gov/agencies/JCAR/EntirePart?titlepart=08900415",
+      "what": "JCAR online copy of Part 415 - COULD NOT BE READ (TLS certificate error from this environment). The DCFS-hosted copy of the same Part was read instead.",
+      "citation": "89 Ill. Adm. Code 415",
+      "effective_or_revision_date": "",
+      "read_in_full": false
+    }
+  ],
+  "do_general_foster_rules_also_apply_to_kin": {
+    "answer": "no",
+    "quote": "Certified relative caregivers shall meet the standards prescribed by this Part, which are intended to ensure the health, safety, and welfare of related youth in care.",
+    "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+    "detail": "Part 415 is a self-contained certification standard (background checks, safety and needs assessment, caregiver assessment). Licensure under Part 402 is a separate optional track: 'Relatives who care for youth in care may apply for licensure as a foster family home in accordance with the requirements of 89 Ill. Adm. Code 402' (415.120(b))."
+  },
+  "practices": {
+    "training_before_licensure": {
+      "status": "not_required",
+      "detail": "Training is expressly not required. An orientation is given by the placing worker to the certified caregiver (court rights, expectations, supports) but is not framed as a condition of certification.",
+      "quote": "Residents of certified relative caregiver homes shall be provided with training opportunities. Training shall not be required and shall not cause a delay in the certification process for certified relative caregiver homes.",
+      "citation": "89 Ill. Adm. Code 415.60(g), citing 225 ILCS 10/3.4(e)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "415.60: 'A placing worker shall provide a certified relative caregiver with an orientation'."
+    },
+    "references": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "89 Ill. Adm. Code 415; Procedures 415",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "No reference requirement in Rules 415 or Procedures 415. 'Character references' appear only as optional mitigating evidence in the criminal history evaluation form (415.170)."
+    },
+    "medication_storage": {
+      "status": "self_administered_exception",
+      "detail": "The rule requires drugs to be stored 'in places inaccessible to youth in care' (no lock requirement, no carve-out in the rule). DCFS Procedures 415 instruct workers to be flexible and say a child who takes their own or emergency medication needs access.",
+      "quote": "Flexibility is key in medication storage and child access to medications in specific circumstances. For example, a child who takes their own medication or who has emergency medication, like an EpiPen or inhaler needs to have access.",
+      "citation": "DCFS Procedures 415, section 415.41(a) Relative Safety and Needs Assessment (hazardous material storage); rule text at 89 Ill. Adm. Code 415.40(d)(2)(A)(viii)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-415.pdf",
+      "notes": "Rule quote: 'prescription and non-prescription drugs, dangerous household supplies, and dangerous tools are stored in places inaccessible to youth in care'. The exception is in procedures, not in the rule itself; if only the rule is graded this would read as a blanket inaccessibility rule."
+    },
+    "sleeping_space": {
+      "status": "alternatives_allowed",
+      "detail": "Sleeping arrangements must be 'safe and suitable'; no bed or bedroom requirement. Procedures say 'sleeping space' is used instead of 'bedroom', bed sharing can be appropriate, and other arrangements can be considered.",
+      "quote": "sleeping arrangements are safe and suitable to the age and needs of the youth in care, taking into consideration such factors as the child's preference, gender identity, and any prior sexual trauma",
+      "citation": "89 Ill. Adm. Code 415.40(d)(2)(A)(xv)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Procedures 415: 'The term “sleeping space” is used instead of “bedroom”.' and 'Other sleeping arrangements can be considered as needed. Beds and proper bedding can be provided with flex funds.'"
+    },
+    "renewal": {
+      "status": "no_renewal",
+      "detail": "No renewal for the same placement unless circumstances change (e.g. move, significant change in household). Re-evaluation only if the child has not been placed within six months of certification, and re-examination if someone in the home is indicated for abuse/neglect.",
+      "quote": "Renewals. The Department shall not require a certification renewal for the same placement unless original circumstances change.",
+      "citation": "89 Ill. Adm. Code 415.50(e)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Compliance is monitored through the permanency worker's visits at least every 30 days (415.110)."
+    },
+    "minimum_age": {
+      "status": "18_or_lower_or_none",
+      "detail": "No minimum age for the applicant is stated anywhere in Part 415 or Procedures 415. The statute and rule speak of placement with 'an adult related to the youth in care'.",
+      "quote": "preference shall be given to an adult related to the youth in care who is best able to adequately provide for the youth in care’s safety and welfare",
+      "citation": "89 Ill. Adm. Code 415.40(e), citing 20 ILCS 505/7(b)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Strictly the text is silent on a numeric age; 'adult' implies 18. 415.40(b) also bars discrimination on the basis of age."
+    },
+    "income": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "89 Ill. Adm. Code 415; Procedures 415",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "No income requirement or proof of income in Rules 415 or Procedures 415. The application's essential elements (415.150) contain no income or employment fields. Finances appear only as assistance DCFS provides to caregivers."
+    },
+    "citizenship_or_immigration_status": {
+      "status": "silent",
+      "detail": "No citizenship or immigration requirement is stated.",
+      "quote": "",
+      "citation": "89 Ill. Adm. Code 415.150, 415.160, 415.120(c)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "The background-check authorization form has a 'Citizenship' field among personal identifiers (415.160(c)(11)) and asks for 'Social security or ITIN number'. To receive the monthly payment 'The caregiver must have a social security number (SSN) or an individual taxpayer identification number (TIN)' (415.120(c)). ID for fingerprinting can be 'a driver's license or passport'. None of this is framed as a status requirement."
+    },
+    "english_proficiency": {
+      "status": "none",
+      "detail": "No English requirement; the rule requires DCFS to help applicants access language services, give orientation in the caregiver's preferred language, and send denial notices in the applicant's primary language.",
+      "quote": "The options offered shall include, but are not limited to, one-on-one sessions held at the residence after business hours in the caregivers' preferred language.",
+      "citation": "89 Ill. Adm. Code 415.60(g); also 415.40(h)(3), 415.40(i)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "Application asks 'Whether a language other than English is spoken and if so what language and proficiency' (415.150) - informational."
+    },
+    "literacy_or_diploma": {
+      "status": "silent",
+      "detail": "",
+      "quote": "",
+      "citation": "89 Ill. Adm. Code 415",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "The rule requires the agency to help by 'filling out paperwork with the Applicants, or for the Applicant, if feasible' (415.40(h)(1))."
+    },
+    "drivers_license_or_insurance": {
+      "status": "none",
+      "detail": "Only a 'transportation plan'. No driver's licence or insurance requirement.",
+      "quote": "the Applicant has a transportation plan to transport youth in care to appointments and activities.",
+      "citation": "89 Ill. Adm. Code 415.40(d)(2)(A)(xvi)",
+      "source_url": "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "notes": "A driver's licence is mentioned only as one acceptable ID for fingerprinting."
+    }
+  },
+  "recent_or_pending_changes": "Part 415 was adopted effective July 7, 2025 under the KIND Act (P.A. 103-1061); IV-E plan amendment approved August 2025 (per the grandfamilies page). DCFS Procedures 415 dated December 4, 2025. No later amendment seen on the DCFS-hosted copy.",
+  "confidence": "high",
+  "open_questions": "Could not open the JCAR (ilga.gov) copy to confirm there are no amendments after July 2025; relied on the DCFS-hosted rule file. The actual CFS forms (e.g. CFS 450-1, 450-4) were not read; the rule prescribes their 'essential elements', which were read."
+}
