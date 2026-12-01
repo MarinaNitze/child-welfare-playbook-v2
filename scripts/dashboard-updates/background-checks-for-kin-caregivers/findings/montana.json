@@ -1,0 +1,77 @@
+{
+  "jurisdiction": "Montana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "what": "CFSD Policy Manual 402-4, Placement in Unlicensed Kinship Care (background checks, payment, convictions, fingerprint card rejections)",
+      "citation": "CFSD Policy 402-4",
+      "effective_or_revision_date": "02/15"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/802-3.pdf",
+      "what": "CFSD Licensing Policy Manual 802-3, Resource Family Criminal Records and Protective Service Checks (licensed kinship and foster homes)",
+      "citation": "CFSD Licensing Policy 802-3",
+      "effective_or_revision_date": "07/15"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/802-4.pdf",
+      "what": "CFSD Licensing Policy Manual 802-4, Kinship Foster Care Licensing Procedure",
+      "citation": "CFSD Licensing Policy 802-4",
+      "effective_or_revision_date": "not noted"
+    },
+    {
+      "url": "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/cfs-lic-018releaseofinformation.pdf",
+      "what": "DPHHS CFSD-LIC-018 Release of Information, Criminal/Motor Vehicle/Protective Service Background Checks",
+      "citation": "DPHHS CFSD-LIC-018",
+      "effective_or_revision_date": "Revised May 16, 2022"
+    },
+    {
+      "url": "https://dphhs.mt.gov/cfsd/BackgroundChecks",
+      "what": "CFSD Background Checks web page",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "A national name-based check is available only after two fingerprint cards have been rejected by the FBI; for a person with a medical condition a memo goes with each card. Where the Montana DOJ rejects two cards for reasons other than poor print quality, a Montana name-based check may be used (plus criminal history requests to every state lived in during the past 15 years if the person has lived outside Montana, with an affidavit fallback after 45 days).",
+      "quote": "Note * Two fingerprint cards will need to be rejected by the FBI in order to obtain a national name based check.",
+      "citation": "CFSD Policy 402-4, Fingerprint Card Rejections; Exceptions (pp. 11-12 of 20); CFSD Licensing Policy 802-3, Exceptions to Fingerprint Based Results",
+      "source_url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "notes": "402-4 also says 'If a person cannot be successfully fingerprinted or has had two fingerprint cards rejected by DOJ a name based check may be used for applicants who have not lived anywhere other than Montana', within a section that starts from rejected cards. Rejections due to poor-quality prints (operator error) do not qualify. Emergency kin placements start with a Purpose Code X federal name-based check, with fingerprint cards due within 3 business days."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "not stated",
+      "detail": "The regional CFSD office pays for fingerprint-based checks for unlicensed kinship providers and adult household members; DOJ bills the Division when a billing memo is attached to the card. For licensed/approved resource families the same office pays; if a local site charges for taking the prints, the Division tries to be billed, otherwise the applicant pays and may ask for reimbursement.",
+      "quote": "The regional CFSD office will pay the costs incurred in conducting fingerprint based criminal records checks.",
+      "citation": "CFSD Policy 402-4, Payment for Fingerprint Based Checks (p. 9 of 20); CFSD Licensing Policy 802-3, Obtaining Fingerprints; Payment for Criminal Records Checks",
+      "source_url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "notes": "802-3: 'In some instances, the applicant may have to pay the cost of having the fingerprints taken and may request reimbursement from the Division.' Applicants of private licensed child-placing agencies are not covered: fees 'are the responsibility of the agency or the applicants'."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint-based checks are required for the kinship provider and all adults in the household (household members 18 years and over). No fingerprinting of minors is described.",
+      "quote": "Fingerprint based criminal records checks are required for all adults in a kinship provider’s household.",
+      "citation": "CFSD Policy 402-4, kinship placement agreement attachment (p. 18 of 20) and checklist ('Fingerprint Card(s) for each household member 18 years and over'); 802-3",
+      "source_url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "notes": "The LIC-018 release notes that for adoption the Department may complete a youth court records check on any person living in the home; that is a records check, not fingerprints."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Unlicensed kin (402-4): placement barred for convictions of 'other serious crimes' with no felony or time limit stated, including prostitution, robbery or burglary, kidnapping, assault on an officer, assault with a weapon, aggravated interference with parent-child contact; the five-year drug bar includes alcohol-related convictions such as DUI. Licensed homes (802-3): deny, revoke or restrict for misdemeanor assault, misdemeanor battery, misdemeanor partner-family member assault, robbery or burglary within five years, and for abuse or exploitation of an elderly or developmentally disabled person.",
+      "waiver_for_kin": "No waiver is written for the felony lists or the 'other serious crimes' list. For unlicensed kin, a conviction for abuse or exploitation of an elderly or developmentally disabled person can be approved by the Regional Administrator. Pending charges hold licensing in pending status.",
+      "detail": "Both the kinship placement policy and the licensing policy go beyond the federal list (misdemeanors, property crimes, DUI) and state the additions as mandatory.",
+      "quote": "A placement must not be made, or a child who has already been placed must be moved if the criminal records check reveals that the prospective placement has been convicted of other serious crimes not listed above including:",
+      "citation": "CFSD Policy 402-4, Criminal History Check Results (pp. 9-11 of 20); CFSD Licensing Policy 802-3 (pp. 5-6 of 13); Mont. Admin. R. 37.51.216 (cited, not read)",
+      "source_url": "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "notes": "Both policies are dated 2015. The administrative rule ARM 37.51.216 they cite was not read; it may have changed."
+    }
+  },
+  "recent_or_pending_changes": "None found. The governing policies are old (402-4 dated 02/15, 802-3 dated 07/15) and still posted as current; the LIC-018 form was revised May 16, 2022.",
+  "confidence": "medium",
+  "open_questions": "What ID local fingerprinting sites require; whether ARM 37.51.216 as currently in force matches the 2015 policy lists; whether CFSD has moved to live-scan with a different process."
+}

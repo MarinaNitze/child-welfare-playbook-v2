@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "New Jersey",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.nj.gov/dcf/documents/providers/licensing/laws/DCF-Kinship-Resource-Manual.pdf",
+      "what": "N.J.A.C. 3A:51A Manual of Requirements for Kinship Resource Family Providers (DCF Office of Licensing)",
+      "citation": "N.J.A.C. 3A:51A-2.2(b), 3A:51A-5.4, 3A:51A-5.5",
+      "effective_or_revision_date": "Effective January 20, 2026; expires January 20, 2033"
+    },
+    {
+      "url": "https://pub.njleg.gov/bills/2004/PL04/130_.HTM",
+      "what": "P.L.2004, c.130 sec. 65, text of N.J.S.A. 30:4C-26.8 as amended (official chapter law on the Legislature's site; statute itself read here rather than a third-party copy)",
+      "citation": "N.J.S.A. 30:4C-26.8 (a)-(e)",
+      "effective_or_revision_date": "P.L.2004, c.130"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/NJ_FAQ_UEP.pdf",
+      "what": "IdentoGO (IDEMIA) New Jersey Fingerprint and Background Check Services FAQ, incl. list of acceptable identification",
+      "citation": "",
+      "effective_or_revision_date": "Updated February 2020"
+    },
+    {
+      "url": "https://www.identogo.com/locations/new-jersey",
+      "what": "IdentoGO New Jersey state page (service-code enrollment, forms list)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-A-11-200.pdf",
+      "what": "CP&P policy: Placement of Children with Kinship Caregivers Who Are Undocumented Immigrants",
+      "citation": "CP&P-IV-A-11-200",
+      "effective_or_revision_date": "effective 7-21-14, revised 2-19-19"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-125.pdf",
+      "what": "CP&P policy: Placing Children with Kinship Caregivers (pre-placement checks, presumptive eligibility, live-scan timing)",
+      "citation": "CP&P-IV-B-2-125",
+      "effective_or_revision_date": "revised 8.31.2020"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-300.pdf",
+      "what": "CP&P policy: Waivers (criminal conviction and CARI waivers)",
+      "citation": "CP&P-IV-B-2-300",
+      "effective_or_revision_date": "revised 6.8.2020"
+    },
+    {
+      "url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-X-A-1-26.15.pdf",
+      "what": "CP&P Form 26-15 instructions (ORF Authorization for Non-medical Release of Information)",
+      "citation": "CP&P-X-A-1-26.15",
+      "effective_or_revision_date": "revised 10-6-2025"
+    },
+    {
+      "url": "https://www.nj.gov/humanservices/opia/providers/employment-controls/fingerprinting/index.shtml",
+      "what": "NJ DHS Office of Program Integrity & Accountability fingerprinting page (covers DHS and DCF program applicants; fee statement)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://pub.njleg.gov/bills/2000/al01/250_.HTM",
+      "what": "Starting address: P.L.2001, c.250 (kinship legal guardianship) - off topic for foster licensing background checks",
+      "citation": "P.L.2001, c.250",
+      "effective_or_revision_date": "approved October 11, 2001"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "The kinship licensing rule allows a name-based criminal history check to replace the fingerprint check in individual cases where prints cannot be taken because of a physical disability or because the person has no fingerprints or no fingers. No number of rejected submissions is required. The rule does not extend the alternative to people who lack ID or immigration documents.",
+      "quote": "A criminal history record name-based check can replace the CHRI background check in individual cases where fingerprints cannot be taken because of a physical disability which prevents fingerprinting or because the person has either no fingerprints or no fingers.",
+      "citation": "N.J.A.C. 3A:51A-5.4(a)4 (eff. January 20, 2026)",
+      "source_url": "https://www.nj.gov/dcf/documents/providers/licensing/laws/DCF-Kinship-Resource-Manual.pdf",
+      "notes": "The rule is silent on prints that are taken but rejected for poor quality; the IdentoGO FAQ says only that the agency 'may request you to be fingerprinted again'."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "amount": "",
+      "detail": "No DCF rule, CP&P policy or statute read states who pays the IdentoGO fee for a kinship resource family applicant or household member. N.J.A.C. 3A:51A-5.4 and N.J.S.A. 30:4C-26.8 are silent on cost. IdentoGO's NJ program supports agency-paid 'No Charge Authorization Coupon (NCAC)' accounts, and the DHS fingerprinting page (which describes applicants to DHS or DCF programs) says the Department usually pays, but neither text addresses DCF kinship caregivers specifically.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "DHS OPIA page text: 'In most cases, the Department of Human Services covers the fingerprinting fees.' Tried: N.J.A.C. 3A:51A, N.J.S.A. 30:4C-26.8 (P.L.2004 c.130 text), CP&P-IV-B-2-125, CP&P-IV-A-11-200, IdentoGO NJ FAQ and state page, site-restricted searches of dcfpolicy.nj.gov / nj.gov. The DCF fingerprint service-code form (which would show the price or NCAC) was not found online."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "State and federal CHRI (fingerprint) checks are required for each kinship provider/applicant and each household member at least 18, including new adult household members and members who turn 18. A young adult under 21 with an active DCF case is exempt.",
+      "quote": "Each new household member who is at least 18 years of age, and each household member who reaches 18 years of age shall complete a State and Federal CHRI background check.",
+      "citation": "N.J.A.C. 3A:51A-5.4(a)1-2",
+      "source_url": "https://www.nj.gov/dcf/documents/providers/licensing/laws/DCF-Kinship-Resource-Manual.pdf",
+      "notes": "Name-based / registry only: CP&P-IV-B-2-125 requires Child Abuse Record Information (CARI) checks and NJ SPIRIT searches on 'Adults and Children' in or frequenting the home before a kinship placement; these are not fingerprint checks."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Permanent bars beyond the federal list (N.J.S.A. 30:4C-26.8d; N.J.A.C. 3A:51A-5.4(a)7), by named offense rather than 'felony': stalking; kidnapping, criminal restraint, false imprisonment, interference with custody, criminal coercion; criminal sexual contact or lewdness; first-degree robbery; second-degree burglary; domestic violence; endangering an incompetent, elderly or disabled person; terroristic threats; arson; attempts/conspiracies; and, in the 2026 kinship rule only, 'Any other offense that calls into question' the ability to care for the child. Five-year bars measured from release from confinement/supervision (not conviction date): simple assault (a disorderly persons offense), fourth-degree aggravated assault, any Title 2C:35 drug crime, second-degree robbery, third-degree burglary. Substantiated child abuse/neglect is also a bar, with a limited exception.",
+      "waiver_for_kin": "No waiver for the permanent list or for five-year crimes still inside the five years: CP&P policy calls them 'Ineligible - automatic disqualifiers - no waivers', and the licensing rule makes CHRI a Level I requirement while waivers exist only for Level II (non-safety) requirements. A waiver can be considered only for a 26.8e crime after the five years have run. A CARI substantiation can be excused for a home where a child is already placed or recommended for placement, if not sexual abuse or serious harm (3A:51A-5.5(b)).",
+      "detail": "Governing documents treated: N.J.S.A. 30:4C-26.8 (d)-(e); N.J.A.C. 3A:51A-5.4(a)6-10 and 2.2(b); CP&P-IV-B-2-300.",
+      "quote": "Ineligible - automatic disqualifiers - no waivers: i. An Adoption and Safe Families Act (ASFA) crime outlined in N.J.S.A. 30:4C-26.8d. ii. An ASFA crime outlined in N.J.S.A. 30:4C-26.8e for which five (5) years has not passed since the applicant was terminated from probation or parole, or was released without probation or parole from a correctional facility",
+      "citation": "CP&P-IV-B-2-300 sec. C)1.a (rev. 6.8.2020); N.J.S.A. 30:4C-26.8d-e; N.J.A.C. 3A:51A-5.4(a)7-8",
+      "source_url": "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-300.pdf",
+      "notes": "The catch-all at 3A:51A-5.4(a)7xiv ('Any other offense that calls into question the kinship resource family provider or applicant's ability to care for the child and ensure their safety and well-being.') appears in the 2026 kinship rule but not in the statute text read (P.L.2004 c.130); the statute may have been amended since - current codified text was not read from an official source. The disqualification applies to convictions of 'any adult residing in that person's household', not only the caregiver."
+    }
+  },
+  "recent_or_pending_changes": "New Jersey adopted a separate kinship licensing chapter, N.J.A.C. 3A:51A (Manual of Requirements for Kinship Resource Family Providers), effective January 20, 2026. The general resource-family chapter N.J.A.C. 3A:51 was listed as expiring July 13, 2026 and its manual URL (the starting address) now returns 404; its current status was not confirmed. CP&P policies on kinship placement and waivers (2019-2020) predate the new chapter and still cite 3A:51.",
+  "confidence": "medium",
+  "open_questions": "Who pays the fingerprint fee for kin (is a No Charge Authorization Coupon issued?); the fingerprint consent / service-code form and whether it requires an SSN; whether N.J.S.A. 30:4C-26.8 was amended to add the 'any other offense' catch-all now in the kinship rule; whether CP&P policies have been reissued to match 3A:51A."
+}

@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Delaware",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://delcode.delaware.gov/title31/title31.pdf",
+      "what": "Delaware Code Title 31 - background checks for child-serving entities (covers foster/adoptive/respite applicants and adult household members); kinship care program",
+      "citation": "31 Del. C. § 309; § 356",
+      "effective_or_revision_date": "current online code PDF, read 2026-12-01"
+    },
+    {
+      "url": "https://archive.regulations.delaware.gov/AdminCode/title9/Division%20of%20Family%20Services%20Office%20of%20Child%20Care%20Licensing/300/301.shtml",
+      "what": "DELACARE regulation: Background Checks for Child-Serving Entities (archive copy of the Administrative Code; the new regulations.delaware.gov site is a JavaScript app and was not read)",
+      "citation": "9 DE Admin. Code 301, sections 3.0-8.0",
+      "effective_or_revision_date": "19 DE Reg. 1023 (05/01/16); page last updated 2018-12-12"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "what": "DFS Policy 1302 Approval of Foster Family Homes",
+      "citation": "DFS Policy 1302",
+      "effective_or_revision_date": "revised 3/20/24"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "what": "DFS Policy 308 Relative/Non-Relative Home Assessment (kin placement, including children in DFS custody)",
+      "citation": "DFS Policy 308",
+      "effective_or_revision_date": "revised 2/26/2026"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-DFS-ABC-information-waiver-5-28-24.docx",
+      "what": "Foster Parent Information Waiver (consent to DELJIS, court, agency checks)",
+      "citation": "DFS Policy 1302 form",
+      "effective_or_revision_date": "5/28/24"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-adult-household-member-information-waiver-6-7-24.docx",
+      "what": "Adult Household Member 18 and Over - Information Waiver",
+      "citation": "DFS Policy 1302 form",
+      "effective_or_revision_date": "6/7/24"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-foster-care-application-template-05-28-24.docx",
+      "what": "Foster Care Application template",
+      "citation": "DFS Policy 1302 form",
+      "effective_or_revision_date": "5/28/24"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/policies/dscyf/dsc313-initial-background-check-and-subsequent-arrest.pdf",
+      "what": "DSCYF Policy 313 Initial Background Checks and Subsequent Arrests (process: request form, IdentoGO service code)",
+      "citation": "DSCYF Policy 313",
+      "effective_or_revision_date": "effective 2023-12-01"
+    },
+    {
+      "url": "https://kids.delaware.gov/management-support-services/criminal-history-unit/",
+      "what": "DSCYF Criminal History Unit page (who is checked; Background Check Request Portal; IdentoGO)",
+      "citation": "DSCYF CHU web page",
+      "effective_or_revision_date": "undated; read 2026-12-01"
+    },
+    {
+      "url": "https://dsp.delaware.gov/obtaining-a-certified-criminal-history/",
+      "what": "Delaware State Police, State Bureau of Identification page: fees, IdentoGO partnership",
+      "citation": "DSP SBI web page",
+      "effective_or_revision_date": "undated; mentions change on 2026-10-05"
+    },
+    {
+      "url": "https://www.identogo.com/locations/delaware",
+      "what": "IdentoGO Delaware page and card-scan instructions (March 2026)",
+      "citation": "IdentoGO Delaware",
+      "effective_or_revision_date": "2026"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "31 Del. C. § 309, 9 DE Admin. Code 301, DFS Policies 1302 and 308 and DSCYF Policy 313 were read; none describes what happens when a person's fingerprints cannot be read. The statute makes fingerprinting a mandatory part of the procedure.",
+      "quote": "This procedure must include the fingerprinting of the individual subject to a criminal background check and the provision of such other information as may be necessary to obtain a report of the individual’s entire criminal history record from SBI",
+      "citation": "31 Del. C. § 309(c)(1)",
+      "source_url": "https://delcode.delaware.gov/title31/title31.pdf",
+      "notes": "The only name-based alternative in the regulation (section 4.7.2) is for youth camps that do not receive federal child-care funds. Separately, an unlicensed kin placement under Policy 308 is cleared with name-based DELJIS and registry checks and no fingerprints at all (see fingerprint_age notes)."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_or_household_members_pay",
+      "amount": "$85.00 (certified State of Delaware and Federal criminal history, per State Police page)",
+      "detail": "The statute puts background check costs on the applicant; 'employee' is defined to include foster applicants and their adult household members. One exception lets DSCYF pay for 'prospective or current employees', so DSCYF may choose to pay, but no DFS policy or page read says it pays for kin or foster applicants.",
+      "quote": "Costs associated with obtaining criminal history information and Child Protection Registry information are borne by the applicant, except as follows:",
+      "citation": "31 Del. C. § 309(c)(5); § 309(b)(9)",
+      "source_url": "https://delcode.delaware.gov/title31/title31.pdf",
+      "notes": "§ 309(c)(5)c: 'The Department of Education and DSCYF may pay for background check costs for prospective or current employees.' IdentoGO card-scan instructions note payment is not required 'If the Service is Auto-Billed to your Agency', so DSCYF could be billed directly; whether it is for foster/kin applicants is not published. Fee figure is the general SBI fee, not a foster-specific one."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "For approval/licensing as a foster (including kinship foster) home, fingerprinting covers the applicant and every household member 18 or older. For an unlicensed relative/non-relative (kin) placement under Policy 308, no fingerprints are taken at all: the caseworker runs name-based checks.",
+      "quote": "Fingerprinting is required for all household members 18 years and older in compliance with 31 Del. C. § 309, Adoption and Safe Families Act of 1997, and the Adam Walsh Child Protection Act of 2006.",
+      "citation": "DFS Policy 1302 B.16.g; 9 DE Admin. Code 301-4.3.1.5",
+      "source_url": "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "notes": "Name-based checks of minors: Policy 308 requires FOCUS, DELJIS criminal history screening and sex offender registry checks for household members over age 12 in kin homes; Policy 1302 says yearly DELJIS checks on household members aged 13 and older. Regulation 301-4.3.1.5 lets the Department, for cause, 'request consent from a parent/guardian for a background check on a household member under 18 years of age' (text does not say whether that check is fingerprint-based)."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Beyond the federal list, 31 Del. C. § 309(d) bars: felony physical or sexual assault against another adult for 10 years (federal look-back for assault is 5); any other violent felony under 11 Del. C. § 4201(c) for 7 years; listed misdemeanor convictions against children for 7 years; and prohibited Child Protection Registry substantiations for the time set by registry rules. DFS Policy 1302 adds felony 'driving under the influence' within 5 years.",
+      "waiver_for_kin": "None written for licensed/approved kin. Regulation 6.1 applies the prohibitions 'without consideration of other criteria'; the administrative review (section 8.0) is for inaccurate or incomplete records. Kin who take placement without approval under Policy 308 are not subject to an automatic list: caseworker and supervisor weigh the conviction or substantiation, time elapsed and rehabilitation.",
+      "detail": "Delaware treats foster applicants and adult household members as 'employees' of a child-serving entity, so the employment prohibitions in § 309(d) apply to anyone, kin included, seeking foster approval. Non-prohibited convictions go through a discretionary eligibility review (section 7.0).",
+      "quote": "People convicted of a prohibited offense or active on the child protection registry for a prohibited substantiation shall be prohibited from employment, volunteering, contracting, or residing in a licensed or license exempt family child care home, or providing foster care, respite care or adoption without consideration of other criteria.",
+      "citation": "9 DE Admin. Code 301-6.1; 31 Del. C. § 309(d)(1); DFS Policy 1302 B.16.g; DFS Policy 308 B.3",
+      "source_url": "https://archive.regulations.delaware.gov/AdminCode/title9/Division%20of%20Family%20Services%20Office%20of%20Child%20Care%20Licensing/300/301.shtml",
+      "notes": "Policy 1302 says 'Responses and exceptions, if approved, to the Criminal History Background Check will be documented in FOCUS', which implies some exceptions are granted, but the policy gives no criteria and the statute/regulation give none for prohibited offences. Regulation text is from the archive site (last updated 2018); the current version on regulations.delaware.gov was not readable."
+    }
+  },
+  "recent_or_pending_changes": "DFS Policy 308 (Relative/Non-Relative Home Assessment) was revised 2/26/2026 and now lists 'Certified or Licensed Kinship Care provider' as an option for kin with a child in DFS custody; no published standard for that certification was found. Fingerprinting moved from State Police troops to IdentoGO; SBI sites switch to IDEMIA kiosks from 2026-10-05. DSCYF background check requests moved to an online portal. The Administrative Code moved to a new regulations site in May 2025.",
+  "confidence": "medium",
+  "open_questions": "IdentoGO's accepted-ID list for DSCYF service codes. Whether DSCYF pays or is auto-billed for foster/kin applicants. The fields of the portal Background Check Request Form (SSN). Standards and background check rules for the 'Certified' kinship care option. Whether 9 DE Admin. Code 301 has been amended since 2016."
+}

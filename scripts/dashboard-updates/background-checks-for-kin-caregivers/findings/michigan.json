@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "Michigan",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "what": "MDHHS Children's Foster Care Manual, FOM 722-03B, Relative Engagement and Placement (governing policy for unlicensed relative caregivers: clearances, prohibited convictions, fingerprint process)",
+      "citation": "FOM 722-03B (FOB 2024-003)",
+      "effective_or_revision_date": "3-1-2024"
+    },
+    {
+      "url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/SR/Public/SRM/200.pdf",
+      "what": "MDHHS Services Requirements Manual, SRM 200, Fingerprints (who is fingerprinted, forms, reason codes, rejection of fingerprints by DCWL)",
+      "citation": "SRM 200 (SRB 2026-004)",
+      "effective_or_revision_date": "12-1-2026"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/MDHHS-5770.dotx?rev=50755518751f43c0bd6fd20c7673574c",
+      "what": "MDHHS-5770 Relative Placement Safety Screen form (the form each relative caregiver signs before fingerprinting)",
+      "citation": "MDHHS-5770",
+      "effective_or_revision_date": "not shown in extracted text"
+    },
+    {
+      "url": "https://www.michigan.gov/-/media/Project/Websites/mdhhs/Folder3/Folder95/Folder2/Folder195/Folder1/Folder295/DHS-3130-A.dotx?rev=ab77e455147a44f283a2a3cad58eb310",
+      "what": "DHS-3130-A Relative Placement Home Study form",
+      "citation": "DHS-3130-A",
+      "effective_or_revision_date": "Revised 10-22"
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/DHS-Pub-114.pdf?rev=22456c3229164192b8f68ad7b2378630",
+      "what": "DHS-Pub-114, Relative Caregiving: What You Need to Know (no fee or ID information found)",
+      "citation": "DHS-Pub-114",
+      "effective_or_revision_date": "Rev. 1-16"
+    },
+    {
+      "url": "https://mi.state.identogo.com/?LANG=en",
+      "what": "IdentoGO (IDEMIA) Michigan landing page; ID list and fees are only shown inside the registration flow, which was not started",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.michigan.gov/msp/divisions/bid/automated-print-identification-section/ten-print-faqs",
+      "what": "Michigan State Police ten-print FAQs (nothing on applicant ID lists or name-based fallback)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Governing documents treated: FOM 722-03B and SRM 200. Neither provides a name-based alternative for a relative caregiver whose prints cannot be read. The only flexibility is a time extension (director-approved exception memo, 14 days at a time). SRM 200 'Rejection of Fingerprints' covers only paperwork defects (unsigned or mis-dated forms), not unreadable prints. The IdentoGO Michigan page mentions a mail-in card option for people 'physically unable to be digitally printed' and a phone line for rejection retakes, but no name-check.",
+      "quote": "The relative caregiver(s) must be fingerprinted within 30 days of the placement, or an approved exception request must be in place.",
+      "citation": "FOM 722-03B, Fingerprints: Timeframe Exception (p. 28 of 32); SRM 200, Rejection of Fingerprints",
+      "source_url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "notes": "Other adult household members of an unlicensed relative home are not fingerprinted at all; they get a name-based state criminal history check. Michigan State Police internal procedure on FBI name checks after repeated rejections was not found."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "FOM 722-03B (fingerprint process for relatives) and SRM 200 say nothing about who pays the fingerprinting fee for relative caregivers. SRM 200 mentions cost only for chief administrators whose prints are rejected ('recaptured at the expense of the CCI or CPA').",
+      "citation": "FOM 722-03B, Fingerprints; SRM 200",
+      "source_url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "notes": "Relative prints use reason code AWA with requestor/agency ID 93991P, which may mean the fee is agency-billed, but no document read says so. Fee amounts are shown only inside vendor registration.",
+      "quote": ""
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18 (caregivers only)",
+      "detail": "For unlicensed relative placements only the relative caregiver(s) are fingerprinted, and a 'relative' must be at least 18. Other adult household members get a state name-based criminal history check, central registry check and sex offender registry check, not fingerprints. Minors are not fingerprinted.",
+      "quote": "All relative caregivers must be fingerprinted within 30 days of placement. In a two-caregiver household, both caregivers must be fingerprinted.",
+      "citation": "FOM 722-03B, Fingerprints (p. 24 of 32); definition of Relative (p. 1)",
+      "source_url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "notes": "This is narrower than 'every adult in the home'. For licensed foster homes SRM 200 requires fingerprints of license applicants; for guardianship assistance, 'all adults residing in the guardian's home'. Minor household members are not checked on the sex offender registry either, per FOM 722-03B."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "(1) An adult residing in the home who has been adjudicated or convicted of a sexual offense and is required to register as a sex offender (not limited to felonies). (2) The felony bar applies to 'anyone residing in the home'. (3) Emergency placement only: a caregiver or adult household member listed as a perpetrator on Central Registry.",
+      "waiver_for_kin": "Sex-offender-registrant bar and the felony list: no waiver stated. Central Registry listing: not a disqualifier for non-emergency placement; allowed after director approval and expunction. Good-moral-character convictions (CWL Pub 673) outside the prohibited felony list: allowed with director approval.",
+      "detail": "The prohibited felony list tracks the federal list. The addition is the registered-sex-offender bar. Everything else is assessed case by case with director approval.",
+      "quote": "Placement is prohibited if an adult residing in the home has been adjudicated or convicted of a sexual offense and is required to register as a sex offender.",
+      "citation": "FOM 722-03B, Criminal History: Prohibited Felony Convictions; Registered Sex Offender (pp. 12-14 of 32)",
+      "source_url": "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "notes": "A court may order placement against MDHHS' recommendation. For the five-year felonies 'the five years begins on the date the crime was committed', which differs from counting from conviction."
+    }
+  },
+  "recent_or_pending_changes": "SRM 200 Fingerprints carries a 12-1-2026 date (SRB 2026-004), i.e. reissued effective the day of this check. FOM 722-03B is dated 3-1-2024 (FOB 2024-003). Both URL variants of FOM 722-03B (EXF and ex) return the same 3-1-2024 item.",
+  "confidence": "medium",
+  "open_questions": "Which IDs IdentoGO accepts for Michigan AWA (relative) prints and whether the caregiver pays; whether the RI-030 requires an SSN; whether MSP/DCWL has an unwritten name-check path after two FBI rejections."
+}

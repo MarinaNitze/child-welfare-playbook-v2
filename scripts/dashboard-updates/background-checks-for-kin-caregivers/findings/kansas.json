@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Kansas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch65/065_005_0016.html",
+      "what": "Statute: restrictions on persons residing/working in a child care facility (incl. family foster homes); prohibitive offenses; fingerprinting",
+      "citation": "K.S.A. 65-516",
+      "effective_or_revision_date": "As amended through L. 2026, ch. 125 and ch. 155 (July 1, 2026)"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "what": "DCF abridged licensing regulations for relative and non-related kinship homes (background check rule, relative waiver rule)",
+      "citation": "K.A.R. 30-47-804, 30-47-805",
+      "effective_or_revision_date": "Effective June 7, 2024"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+      "what": "DCF Prevention and Protection Services Policy and Procedure Manual (PPM) - sections 0320, 5031, 5234, 5235, 5330, 5500",
+      "citation": "PPS PPM 0320, 5031, 5234, 5235, 5330",
+      "effective_or_revision_date": "October 1, 2026"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/Agency/Operations/Pages/Fingerprint--Srvices.aspx",
+      "what": "DCF Office of Background Investigations 'Fingerprint Services' page (DCF livescan sites, law enforcement sites, fee statement)",
+      "citation": "DCF OBI Fingerprint Services web page",
+      "effective_or_revision_date": "undated; read 2026-12-01"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/Agency/Operations/Documents/OBI/Fingerprint%20Information%20Sheet.pdf",
+      "what": "DCF 'Fingerprinting Information' sheet taken to the fingerprinting agency (ID requirement, fee billed to agency)",
+      "citation": "DCF OBI Fingerprinting Information sheet",
+      "effective_or_revision_date": "Updated 3/12/26"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/Agency/Operations/Documents/OBI/FP1020.docx",
+      "what": "FP-1020 Fingerprint Request Form (required fields incl. SSN; reason codes incl. Relative Placement/ICPC)",
+      "citation": "DCF FP-1020",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/Agency/Operations/Documents/OBI/Waiver%20and%20Privacy%20Agreement.pdf",
+      "what": "KBI Waiver Agreement and FBI Privacy Act Statement signed by each person fingerprinted",
+      "citation": "Waiver Agreement and FBI Privacy Act Statement",
+      "effective_or_revision_date": "Revised 03/2023"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL002%20Individual%20Background%20Check%209.26.pdf",
+      "what": "FCL 002 Authorization for Background Check (form for every individual needing a DCF Foster Care Licensing background check, incl. Relative/NRKIN homes)",
+      "citation": "DCF FCL 002",
+      "effective_or_revision_date": "Rev. 09/26"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20661%20%20Relative%20and%20Non-Related%20Kinship%20Application%209.26.pdf",
+      "what": "FCL 661 Relative and Non-Related Kinship license application",
+      "citation": "DCF FCL 661",
+      "effective_or_revision_date": "Rev. 09/26"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Section_5000_Forms/PPS5143%20Acc.pdf",
+      "what": "PPS 5143 Declaration of Criminal Offenses signed by non-licensed relative / kin household members",
+      "citation": "DCF PPS 5143-A",
+      "effective_or_revision_date": "REV February 2026"
+    },
+    {
+      "url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Appendices/Appendix_5C.docx",
+      "what": "PPM Appendix 5C relative placement assessment (the .pdf starting address returned 404; the .docx at the same path was read)",
+      "citation": "PPS PPM Appendix 5C",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "The kin placement sections of the PPM (5234 Relative Home/Placement, 5235 Non-Related Kinship Home Placements), the general background check section (5031) and the licensing rule K.A.R. 30-47-805 say nothing about what happens when fingerprints cannot be read. A written name-check fallback exists only in the adoption section (PPM 5330 D.3.b) and the SOUL Family Legal Permanency section, and only after the FBI has rejected the prints twice.",
+      "quote": "If the national criminal fingerprint check has been sent to the FBI two times and the fingerprints are not legible; a name check is acceptable.",
+      "citation": "PPS PPM 5330 D.3.b (Assessing the Adoptive Family), October 1, 2026 - adoption only; PPM 5234 and 5235 silent",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+      "notes": "The quote is from the adoption section and does not by its terms apply to a kin foster placement or licence. If the reader counts the adoption/SOUL rule as the state's practice, the status would be allowed_only_after_rejected_submissions. Internal DCF Foster Care Licensing procedures ('procedures of the department', K.A.R. 30-47-805(d)) were not found online."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "No fee stated at DCF livescan sites; KBI/FBI processing is 'Fee Billed to Agency'. Law enforcement livescan sites may charge their own rolling fee (amount not published), which DCF does not reimburse.",
+      "detail": "DCF operates free livescan locations for people applying for foster care licensing or relative placement (they must be associated with a child placing agency). The fingerprint submission sheet codes the processing fee as billed to the agency. A person who instead goes to a law enforcement livescan site may be charged by that site and is not reimbursed.",
+      "quote": "Law Enforcement Agencies across the state of Kansas offer Electronic Livescan Fingerprint Services. Unlike DCF locations, many of these locations require a fee. (At this time DCF does NOT reimburse for this fee).",
+      "citation": "DCF OBI Fingerprint Services web page; Fingerprinting Information sheet ('Processing Fee Code: Fee Billed to Agency'); K.A.R. 30-47-805(e)",
+      "source_url": "https://www.dcf.ks.gov/Agency/Operations/Pages/Fingerprint--Srvices.aspx",
+      "notes": "K.A.R. 30-47-805(e) says only: 'All fees associated with NCIC checks shall be handled in accordance with department policy.' K.S.A. 65-516(g) authorises the secretary to fix a fingerprinting fee by regulation, but no fee charged to relative/kin applicants was found. That DCF sites are free is stated only by contrast ('Unlike DCF locations'), not as an express no-fee rule."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint-based checks are required for household members 18 and older, for both non-licensed relative placements and licensed relative/kin homes.",
+      "quote": "Household members 18 and older shall be fingerprinted.",
+      "citation": "PPS PPM 5234 E.3 (October 1, 2026); K.A.R. 30-47-805(a)-(b)",
+      "source_url": "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+      "notes": "Minors are checked by name, not fingerprint: KBI name-based criminal history and DCF child abuse/neglect registry checks for every household member age 10 and older (K.A.R. 30-47-805: 'each individual at least 10 years of age'), and substitute caregivers age 14 and older. The FCL 002 form has a parent/guardian signature line for persons under 18."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Beyond the federal list, K.S.A. 65-516(a) bars a home if a person there: has ANY person felony conviction (no time limit); any felony drug conviction (no 5-year limit); any conviction (felony or misdemeanor) for an act in articles 54, 55 or 56 of chapter 21 (crimes against persons, sex offenses, crimes affecting family relationships and children) and listed other offenses, including attempts and conspiracies; a juvenile adjudication for a person felony or those acts; sex offender registration; a child abuse/neglect registry listing (unless corrective action plan completed or record expunged); a child removed by court order and not returned; termination of parental rights; a diversion agreement on a child abuse or sexual offense charge.",
+      "waiver_for_kin": "No general waiver. The relative waiver in K.A.R. 30-47-804(f) covers only a 'specific nonsafety regulation' and cannot 'violate statutory requirements'. The only statutory exception (K.S.A. 65-516(d)) is for a household resident who was himself/herself a child in DCF custody placed in that home (mandatory if under 26; discretionary if older or with later convictions).",
+      "detail": "The prohibitive-offense list is statutory, far longer than the federal list and has no time limits. It applies to licensed relative/kin homes directly, and non-licensed relative household members sign PPS 5143 declaring they have no K.S.A. 65-516 prohibitive convictions. The statute contains no kin-specific waiver.",
+      "quote": "A relative waiver may be granted if the secretary determines that the waiver is in the best interest of a child in foster care and the waiver does not violate statutory requirements.",
+      "citation": "K.S.A. 65-516(a), (d); K.A.R. 30-47-804(f)(1); PPS 5143",
+      "source_url": "https://www.ksrevisor.gov/statutes/chapters/ch65/065_005_0016.html",
+      "notes": "PPS 5143 text: 'I am declaring ... such check will reveal I have not been convicted of any crimes referenced in K.S.A. 65-516 as prohibitive offenses or the convictions of such criminal offenses have been expunged.' The PPM does not spell out, for a NON-licensed relative placement, whether a prohibitive offense is an absolute bar or reviewed case by case; PPM 3232 (Concurrent Case Planning) says that where there are 'prohibitive crimes' the assessment and checks go 'to the PPS Program Administrator, or designee, for review'. Expunged convictions are treated as not prohibitive per PPS 5143."
+    }
+  },
+  "recent_or_pending_changes": "K.S.A. 65-516 was amended in 2026 (L. 2026, ch. 125 § 5 and ch. 155 § 13, effective July 1, 2026); the revisor's text read reflects those amendments. Relative/kin licensing regulations K.A.R. 30-47-800 et seq. took effect June 7, 2024. DCF forms FCL 002 and FCL 661 were revised 09/26; PPM read is the October 1, 2026 edition.",
+  "confidence": "medium",
+  "open_questions": "(1) No itemised ID list is published; whether DCF livescan staff accept a foreign passport or consular ID as 'government issued photo ID' is not stated. (2) No written fallback for unreadable prints in the kin placement or licensing texts (only in adoption/SOUL sections). (3) Whether a prohibitive offense absolutely bars a NON-licensed relative placement, or is reviewed by the PPS Program Administrator, is not stated in PPM 5234. (4) Whether an SSN is strictly mandatory for a person who has none is not addressed on the forms."
+}

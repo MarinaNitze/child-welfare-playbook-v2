@@ -1,0 +1,89 @@
+{
+  "jurisdiction": "Massachusetts",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVII/Chapter119/Section26A",
+      "what": "Statute: fingerprint-based checks for foster/adoptive applicants and household members age 15+, who pays, mandatory rejections, factors for other convictions",
+      "citation": "M.G.L. c. 119, § 26A",
+      "effective_or_revision_date": "Current on malegislature.gov, read 2026-12-01"
+    },
+    {
+      "url": "https://www.mass.gov/doc/background-record-check-policy/download",
+      "what": "DCF Background Record Check Policy (consent, ID verification, who is checked, lifetime / 5-year / discretionary categories, Appendix A crime tables)",
+      "citation": "DCF Policy #23-03",
+      "effective_or_revision_date": "Effective 3/13/2023; revised 8/26/2024"
+    },
+    {
+      "url": "https://www.mass.gov/doc/licensing-of-foster-pre-adoptive-and-kinship-families/download",
+      "what": "DCF policy: Licensing of Foster, Pre-Adoptive, and Kinship Families",
+      "citation": "DCF Policy #23-01",
+      "effective_or_revision_date": "Effective 02/27/2023; revised 12/12/2025"
+    },
+    {
+      "url": "https://www.mass.gov/doc/110-cmr-7-services/download",
+      "what": "DCF regulations 110 CMR 7.00 Services (7.100 eligibility, 7.107 assessment incl. fingerprint check, 7.108 kinship or child-specific placements). mass.gov refused curl (HTTP 403); the PDF was downloaded with a headless browser as the brief allows.",
+      "citation": "110 CMR 7.100, 7.107, 7.108",
+      "effective_or_revision_date": "Mass. Register #1570, 03/27/2026"
+    },
+    {
+      "url": "https://www.mass.gov/doc/dcf-foster-careadoption-application/download",
+      "what": "DCF Foster Care / Adoption Application (contains the CORI/fingerprint notice and SSN fields)",
+      "citation": "DCF Foster Care - Adoption Application",
+      "effective_or_revision_date": "2018 (file name 'Final DCF Foster Care - Adoption Application 2018')"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/Acceptable-Forms-of-Identification_Feb2022.pdf",
+      "what": "Statewide Applicant Fingerprint Identification Services (SAFIS) / IdentoGO acceptable forms of identification for Massachusetts",
+      "citation": "SAFIS Acceptable Forms of Identification",
+      "effective_or_revision_date": "Revised February 2022 (list as of December 1, 2021)"
+    },
+    {
+      "url": "https://www.mass.gov/doc/110-cmr-18-criminal-offender-record-checks/download",
+      "what": "110 CMR 18.00 Criminal Offender Record Checks (read; it governs employment/volunteer CORI checks, not the foster/kin disqualifier lists)",
+      "citation": "110 CMR 18.00",
+      "effective_or_revision_date": "undated copy"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "M.G.L. c. 119 § 26A, 110 CMR 7.107-7.108, DCF Policy #23-03 and DCF Policy #23-01 require fingerprint-based checks and contain no provision for unreadable or rejected prints or for a name-based substitute. (Name-based CORI/SORI/DCF-history checks are always run in addition, and are the only checks needed before an emergency kinship placement.)",
+      "quote": "A BRC for foster families consists of a CORI, SORI, a DCF History Check, and fingerprint-based criminal history. Fingerprint-based checks are only required during the initial Caregiver Assessment and every two years thereafter.",
+      "citation": "DCF Policy #23-03, Request and Process a BRC, item 8",
+      "source_url": "https://www.mass.gov/doc/background-record-check-policy/download",
+      "notes": "DCJIS/SAFIS operating procedures for rejected prints were not located."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "No cost to the applicant or household members",
+      "detail": "By statute the Department pays all fees for the fingerprint-based check system (subject to appropriation), and the DCF application tells applicants there is no cost to them.",
+      "quote": "The department shall, subject to appropriation and the approval of the secretary of administration and finance, pay all fees required to operate and administer the fingerprint-based criminal background check system established in this section.",
+      "citation": "M.G.L. c. 119, § 26A(c); DCF Foster Care - Adoption Application ('There is no cost to you for fingerprinting.')",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVII/Chapter119/Section26A",
+      "notes": "The statute's commitment is 'subject to appropriation'. The application form read is dated 2018. Applicants schedule their own appointments (Policy #23-01)."
+    },
+    "fingerprint_age": {
+      "status": "under_18_fingerprinted",
+      "youngest_age_fingerprinted": "15",
+      "detail": "All household members age 15 or older of a foster, pre-adoptive or kinship applicant are fingerprinted (state and national check), at the initial Caregiver Assessment and every two years thereafter. This is statutory.",
+      "quote": "All household members age 15 or older of any applicants filing a request to become adoptive or foster parents shall be subject to a fingerprint-based check of the state and national criminal history databases as authorized by Public Law 92–544.",
+      "citation": "M.G.L. c. 119, § 26A(a); DCF Policy #23-01 ('fingerprint-based check of the national crime data base for all household members age 15 and older'); DCF Policy #23-03",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVII/Chapter119/Section26A",
+      "notes": "Name-based checks reach younger: for an emergency kinship placement 110 CMR 7.108(1)(a) requires 'background checks (CORI and Department history) on all household members 14 years and older, and on those younger about whom concerns exist'; Policy #23-03 requires BRCs for household AND frequent non-household members age 15 or older and allows them under 15 case by case. Fingerprints are not a precondition of an emergency kinship placement; they are part of the licensing assessment that follows. 110 CMR 7.107(2)(j) still describes the fingerprint check as being 'for each foster/pre-adoptive parent'; the statute and policies are broader."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Massachusetts uses enumerated crime tables rather than the federal categories. Beyond the federal rule: (1) a PENDING charge (not only a conviction) for a lifetime-category crime makes the person ineligible until a non-conviction disposition; (2) the lifetime list names felony human trafficking, incest, inducing a minor into prostitution and similar offenses explicitly; (3) the 5-year list includes motor vehicle homicide while under the influence of alcohol/drugs and civil-rights/intimidation assault offenses, and the 5 years run from the arraignment date; (4) the bars apply if ANY household member has the record. In other respects the enumerated lifetime list is narrower than the federal categories (e.g. manslaughter, kidnapping and armed robbery are not on it).",
+      "waiver_for_kin": "No waiver of lifetime or in-period 5-year disqualifications for anyone ('the department shall reject the request for foster care placement, adoption or kinship care'). Kin get one specific accommodation: an open or pending charge for a 5-year-category crime is discretionary and may be approved after an Enhanced Review only where the person has a pre-existing relationship with the child 'as kin' or as a prior/current foster or pre-adoptive parent or household member. Everything else is discretionary with listed factors and tiered approvals.",
+      "detail": "Mandatory rejections are statutory (§ 26A(f)-(g)) and implemented through Policy #23-03 Appendix A tables. Juvenile delinquency adjudications do not trigger either category. All other criminal history, and DCF child-welfare history, is discretionary.",
+      "quote": "When an individual’s BRC findings include a conviction or pending charge for the crime in the Lifetime Disqualification category, the individual will be informed that they are ineligible to care for a child in the Department’s care or custody.",
+      "citation": "DCF Policy #23-03, items 12-17 and Appendix A; M.G.L. c. 119, § 26A(f)-(h)",
+      "source_url": "https://www.mass.gov/doc/background-record-check-policy/download",
+      "notes": "§ 26A(g): 'If a record check pursuant to this section reveals a felony conviction ... for physical assault, battery or a drug-related offense and a court of competent jurisdiction has determined that the felony was committed in the past 5 years, the department shall reject the request for foster care placement, adoption or kinship care.' § 26A(h) requires, before approving anyone with another conviction, 'screening and a written opinion by a mental health or criminal justice professional that the individual does not pose a risk of harm to the child'. Coding is a judgment call: the additions are modest (pending charges, a few named offenses) and the list is partly narrower than the federal one; a reader could reasonably code this as close to federal_list_only."
+    }
+  },
+  "recent_or_pending_changes": "DCF Policy #23-01 (Licensing of Foster, Pre-Adoptive, and Kinship Families) was revised 2/27/2025 and 12/12/2025. DCF Policy #23-03 (Background Record Check) was last revised 8/26/2024. 110 CMR 7.00 on mass.gov carries Mass. Register #1570 dated 03/27/2026. The application form online is still the 2018 version.",
+  "confidence": "medium",
+  "open_questions": "(1) Whether an SSN is truly mandatory on the application / BRC consent for kin, and what a caregiver without one does. (2) No written procedure for unreadable fingerprints. (3) The DCF SAFIS registration guide (mass.gov) returned 404; DCF-specific ID or scheduling instructions could differ from the general SAFIS list. (4) Whether the 03/2026 amendments to 110 CMR 7.00 changed kinship licensing standards beyond what is cited here was not analysed."
+}

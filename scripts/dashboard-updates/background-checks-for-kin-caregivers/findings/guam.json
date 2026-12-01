@@ -1,0 +1,83 @@
+{
+  "jurisdiction": "Guam",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "what": "26 GAR Division 1 Chapter 1 (Welfare Division), Article 9 Family Foster Homes - 'Standards for Family Foster Homes' (qualification of applicants, consent for background check, relative applicants, denial/suspension/revocation of certificate)",
+      "citation": "26 GAR sections 1901-1907, esp. 1902.1 and 1902.5",
+      "effective_or_revision_date": "Compiler of Laws print dated 4/18/2022; Article 9 added by the act passed as Bill No. 135-35 (2019)"
+    },
+    {
+      "url": "https://archives.guamlegislature.gov/35th_Guam_Legislature/Voting_Records_35th/Bill%20No.%20135-35%20(COR)%20VR.PDF",
+      "what": "Guam Legislature Bill No. 135-35 (COR) as amended on the floor, adding Article 9 (Family Foster Homes) to 26 GAR; same text as the compiled rule",
+      "citation": "Bill No. 135-35 (COR)",
+      "effective_or_revision_date": "2019"
+    },
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/19gc013.pdf",
+      "what": "19 GCA Chapter 13, Child Protective Act (definition of criminal history record check; checks on alleged perpetrators). The Justia copy given as a starting address was also read.",
+      "citation": "19 GCA section 13101(i)",
+      "effective_or_revision_date": "Compiler of Laws current copy, read 2026-12-01"
+    },
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/10gc002.pdf",
+      "what": "10 GCA Chapter 2, Division of Public Welfare, Article 4 Child Welfare Services Act (child care facility definition includes foster family homes; licensing)",
+      "citation": "10 GCA sections 2401-2408",
+      "effective_or_revision_date": "Compiler of Laws print 2025-12-23"
+    },
+    {
+      "url": "https://statecodesfiles.justia.com/guam/2024/title-19/division-1/chapter-4/chapter-4.pdf?ts=1740758227",
+      "what": "19 GCA Chapter 4 Parent and Child (starting address; adoption provisions, not foster licensing) - skimmed, not relied on",
+      "citation": "19 GCA ch. 4",
+      "effective_or_revision_date": "2024 Justia copy (third party)"
+    },
+    {
+      "url": "https://www.guamchildcare.com/sites/default/files/relative_-_in-home_child_care_provider_faq.pdf",
+      "what": "DPHSS Bureau of Child Care Services Relative/In-Home Child Care Provider FAQ (starting address). It concerns CCDF child care providers, not foster or kin caregivers - off topic, not relied on",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "The published foster home standards do not mention fingerprints at all: applicants consent to a background check consisting of a police clearance, a National Crime Information Center clearance and other information. The Child Protective Act defines a criminal history record check as fingerprint analysis 'or name inquiry'. So nothing written addresses a person whose fingerprints cannot be read, and on the face of the rules the required clearances are not tied to fingerprints.",
+      "quote": "All applicants must provide the Bureau with a consent for a background check to include the following: (1) police clearance; (2) National Crime Information Center clearance;",
+      "citation": "26 GAR section 1902.1(d); 19 GCA section 13101(i)",
+      "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "notes": "19 GCA 13101(i): 'Criminal history record check means an examination of an individual's criminal history record through fingerprint analysis or name inquiry into territorial, state and national criminal history record files'. Any DPHSS internal procedure requiring FBI fingerprint checks of foster or kin caregivers was not found in published form."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "The Standards for Family Foster Homes and the statutes read say nothing about who pays for police clearance, NCIC clearance or fingerprinting. No DPHSS fee schedule for foster or kin applicants was found.",
+      "quote": "",
+      "citation": "26 GAR sections 1902-1902.5",
+      "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "notes": "The child care FAQ given as a starting address says local clearances are charged to child care providers, but that is a different program and is not evidence for foster or kin caregivers."
+    },
+    "fingerprint_age": {
+      "status": "silent",
+      "youngest_age_fingerprinted": "",
+      "detail": "The foster home standards require a background check consent only from 'applicants' (who must be 18 or older) and do not say which other household members are checked or fingerprinted. No age rule for fingerprinting household members was found in 26 GAR Article 9, 10 GCA ch. 2 or 19 GCA ch. 13.",
+      "quote": "",
+      "citation": "26 GAR section 1902.1(c)-(d)",
+      "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "notes": "A DPHSS 2024 foster brochure is reported by a search snippet to say local and federal background checks are conducted on every adult in the home, but the brochure itself could not be retrieved (404), so this is not verified."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "The federal list is not written into the published standards. Instead: (1) initial certification 'may' be denied (discretionary) for any felony conviction, or a crime involving violence, alcohol or drug abuse, sex offenses, moral turpitude, or any other offense indicating a threat to the child - no time limits and not confined to felonies; (2) an existing certificate 'will be revoked' (mandatory wording) if the foster parent has been convicted of a crime involving violence, alcohol, drug abuse, sex offense, moral turpitude, or any offense indicating a threat to the child.",
+      "waiver_for_kin": "No waiver or kin-specific exception is written. Denial is discretionary, the applicant may ask to meet the Director, 'No hearing is required' and the Director's decision is final. Revocation carries a right to a hearing before the Director. Relatives are covered by the same standards; non-relatives must apply for certification, and a certificate can be issued for a specific child already living in the home.",
+      "detail": "Classified as a longer list because the mandatory revocation ground reaches misdemeanors and alcohol offenses with no look-back limit, beyond the federal list; but for initial approval the text is discretionary ('may deny'), so in practice nothing in the written standards is an automatic bar at application other than what federal law imposes.",
+      "quote": "The Department may deny a Certificate when an applicant fails to meet the standards for issuance of a Certificate under these regulations, has been convicted of a felony, or a crime involving violence, alcohol or drug abuse, sex offenses, crimes involving moral turpitude, or any other offense which indicates that the applicant may pose a threat to the welfare of the foster child.",
+      "citation": "26 GAR section 1902.5(a) and (c)",
+      "source_url": "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "notes": "26 GAR 1902.5(c): 'A Certificate will be revoked if it is determined by the Bureau that the foster parent is in violation of any of the provisions of 10 GCA § 2408, or has been convicted of a crime involving violence, alcohol, drug abuse, sex offense, moral turpitude, or any offense which would indicate the foster parent presented a threat to the welfare of the foster child.' Low confidence in the status label; a reader could equally treat the standards as silent on automatic bars at approval. The oddly worded 1902.1(h) says 'Relative applicants (persons who are not related to the foster child by blood or through marriage) will be required to apply for foster parent certification.'"
+    }
+  },
+  "recent_or_pending_changes": "Article 9 (Family Foster Homes) was added to 26 GAR by 2019 legislation (Bill No. 135-35) mainly to allow more than six children per foster home with Bureau approval; the rest restates the 1997 standards (P.L. 23-143), including a reference to AFDC. Executive Order 2021-26 created the Division of Children's Wellness within DPHSS. 10 GCA 2402 was amended by P.L. 38-025 (June 17, 2025) regarding intergenerational day care centers, not foster homes.",
+  "confidence": "low",
+  "open_questions": "Whether and how DPHSS actually fingerprints kin and foster caregivers and household adults (FBI checks), under what written procedure, at whose cost, with what ID and what consent form - none of this is in the published standards or was found online. The starting addresses were off topic (child protective act, parent and child chapter, child care provider FAQ)."
+}

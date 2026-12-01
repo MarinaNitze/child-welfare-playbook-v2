@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Maryland",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://dsd.maryland.gov/regulations/Pages/07.02.09.03.aspx",
+      "what": "COMAR Kinship Resource Home Licensing chapter - regulation .03 (background clearance, disqualifiers, licensing), also .05 (denial), .06 (review), .09 (caregiver responsibilities)",
+      "citation": "COMAR 07.02.09.03, .05, .06, .09",
+      "effective_or_revision_date": "Current text on the Division of State Documents site, read 2026-12-01 (administrative history not captured)"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "what": "DHS Social Services Administration policy directive: Kinship Care Licensing Standards",
+      "citation": "SSA-CW #24-06",
+      "effective_or_revision_date": "Effective December 16, 2024"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2025-02%20CW%20Resource%20Home%20Licensing%20Standards.pdf",
+      "what": "DHS SSA policy directive: Resource Home Licensing Standards (non-kin resource homes; read for comparison)",
+      "citation": "SSA/CW #25-02",
+      "effective_or_revision_date": "Effective September 2, 2025"
+    },
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-551&enactments=false",
+      "what": "Statute: who must obtain a criminal history records check; who pays; reimbursement (official General Assembly text, replacing the 2005 Justia starting address)",
+      "citation": "Md. Code, Family Law §§ 5-550 to 5-554",
+      "effective_or_revision_date": "Current on mgaleg.maryland.gov, read 2026-12-01"
+    },
+    {
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "what": "Statute: kinship care program / kinship caregiver definition and approval",
+      "citation": "Md. Code, Family Law § 5-534",
+      "effective_or_revision_date": "Current on mgaleg.maryland.gov, read 2026-12-01"
+    },
+    {
+      "url": "https://dpscs.maryland.gov/publicservs/fingerprint.shtml",
+      "what": "DPSCS / CJIS Central Repository 'Fingerprinting Services' page (ID requirement, fee schedule, private providers)",
+      "citation": "DPSCS CJIS Fingerprinting Services web page",
+      "effective_or_revision_date": "undated; carries notice of FBI fee increase effective October 1, 2026"
+    },
+    {
+      "url": "https://dpscs.maryland.gov/publicservs/FAQcjis.shtml",
+      "what": "DPSCS CJIS FAQ (fingerprint rejection code D5)",
+      "citation": "DPSCS CJIS FAQs",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://dpscs.maryland.gov/publicservs/pdfs/ITCD-16%20-%20Livescan%20Pre-Registration%20App-%20June%202019%20-%20PDF%20Fillable%20(1).pdf",
+      "what": "CJIS Livescan Pre-Registration Application brought to the fingerprinting site",
+      "citation": "DPSCS form ITCD-16",
+      "effective_or_revision_date": "June 2019"
+    },
+    {
+      "url": "https://dhs.maryland.gov/documents/Foster%20Care/COMAR%2007.02.11%20-%20Out%20of%20Home%20Placement.pdf",
+      "what": "Starting address: DHS copy of COMAR 07.02.11 Out-of-Home Placement Program (only one passing reference to criminal background check; not the governing text)",
+      "citation": "COMAR 07.02.11",
+      "effective_or_revision_date": "undated copy"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "COMAR 07.02.09 and SSA-CW #24-06 require fingerprint-based clearances and do not provide a name-based substitute. The CJIS FAQ says a person whose prints are rejected for low quality must submit another set. (Name-based checks - Maryland Judiciary Case Search, sex offender registries, CPS records - are done in addition, before or at placement, but not as a substitute.)",
+      "quote": "This code means the quality of the fingerprint characteristics is too low to be used. You must send in another set of fingerprints to continue with the process of your background check",
+      "citation": "DPSCS CJIS FAQs (rejection code D5); COMAR 07.02.09.03A",
+      "source_url": "https://dpscs.maryland.gov/publicservs/FAQcjis.shtml",
+      "notes": "COMAR Title 12, Subtitle 15 (CJIS Central Repository rules) was not read; a name-search procedure after repeated rejections could exist there or in unpublished CJIS practice."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "No cost to the caregiver or other adults. (CJIS general schedule for reference: full State and FBI check for authorized agencies $53.00 in person / $33.00 mail-in, before an FBI fee increase of $3 effective October 1, 2026; private providers add their own service fee.)",
+      "detail": "The kinship licensing regulation requires the local department to send the caregiver and adult household members to fingerprinting 'at location(s) provided by the local department and at no cost to the caregiver or other adults in the home'. The older statute still frames it as the individual paying, with the local department required to reimburse adults residing in a foster care home.",
+      "quote": "Require the kinship caregiver and all household members 18 years old or older to apply within 5 business days for a State and federal fingerprint-based criminal background clearance at location(s) provided by the local department and at no cost to the caregiver or other adults in the home;",
+      "citation": "COMAR 07.02.09.03A(2); Md. Code, Family Law § 5-551(g)-(h)",
+      "source_url": "https://dsd.maryland.gov/regulations/Pages/07.02.09.03.aspx",
+      "notes": "Family Law § 5-551(g)(1): 'a person who is required to have a criminal history records check ... shall pay for' the FBI fee, administrative costs and State fee; § 5-551(h)(2): 'The local department shall reimburse: (i) an adult residing in a foster care home for the costs borne by the individual'. The regulation's no-cost language is more favourable to kin than the statute's reimburse model."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The kinship caregiver and all household members 18 or older are fingerprinted; clearances must be run when a household member turns 18 or a new adult joins (within 30 days per policy). The application must be made within 5 business days; placement may occur before results arrive.",
+      "quote": "Complete background clearances for all household members over the age of 18",
+      "citation": "SSA-CW #24-06 section 1.2(b), 1.3; COMAR 07.02.09.03A(2); Family Law § 5-551(b)(4)-(5), § 5-552(d)",
+      "source_url": "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "notes": "No check of minors in the home is required by COMAR 07.02.09 (the assessment only gathers demographic information on minor children). A kinship caregiver must be at least 18 (COMAR 07.02.09.03G(2); Family Law § 5-534(d))."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "One addition to the federal list: a felony conviction (at any time) for human trafficking. Otherwise the mandatory bars track the federal list, with 'crime involving violence' defined by reference to Criminal Law Article § 14-101. They apply to any adult in the household.",
+      "waiver_for_kin": "None for the listed felonies (including human trafficking): 'The local department may not license any home in which an adult in the household' has one. All other convictions and child abuse/neglect findings are discretionary for kin - individualized evaluation, and a secondary review is required before any denial.",
+      "detail": "Maryland's kin rule is close to federal-minimum. Notably, an indicated child abuse/neglect finding is NOT an automatic bar for kin (it is only a factor under .05G), whereas for non-kin resource homes SSA/CW #25-02 bars licensure unless the local director grants a written exception.",
+      "quote": "The local department may not license any home in which an adult in the household: (1) Has a felony conviction for: (a) Child abuse or neglect; (b) Spousal abuse; (c) A crime against a child or children, including child pornography; (d) A crime of violence as enumerated in Criminal Law Article, § 14-101, Annotated Code of Maryland, including rape, sexual assault, or homicide, but not including other physical assault or battery; or (e) Human trafficking;",
+      "citation": "COMAR 07.02.09.03B; COMAR 07.02.09.05E-H; SSA-CW #24-06 section 2.3.17",
+      "source_url": "https://dsd.maryland.gov/regulations/Pages/07.02.09.03.aspx",
+      "notes": "03B(2): 'Has had a felony conviction in the prior 5 years for: (a) Physical assault; (b) Battery; or (c) A drug-related offense.' .05F: the department 'may decline to license' if 'An evaluation of criminal convictions other than those identified in Regulation .03B of this chapter indicates behavior harmful to children, taking into consideration all relevant factors'. If the reader treats felony human trafficking as already inside the federal categories (crime against children / crime involving violence), the status would be federal_list_only. Whether Crim. Law § 14-101 sweeps in any offense outside the federal 'crime involving violence' category was not analysed."
+    }
+  },
+  "recent_or_pending_changes": "Maryland moved to kin-specific licensing: SSA-CW #24-06 (effective December 16, 2024) and the rewritten COMAR 07.02.09 'Kinship Resource Home Licensing' replace the former kinship placement policy (SSA-CW 21-11). SSA/CW #25-02 Resource Home Licensing Standards took effect September 2, 2025. DPSCS notes the FBI fingerprint fee rises from $12 to $15 effective October 1, 2026 (adds $3 to CJIS fees that include a federal check).",
+  "confidence": "medium",
+  "open_questions": "(1) No itemised ID list for CJIS/private-provider fingerprinting; acceptance of foreign passports or consular IDs is not stated. (2) No written fallback for people whose prints are repeatedly rejected (COMAR Title 12 Subtitle 15 not read). (3) Whether an SSN is in practice required to complete livescan registration. (4) Effective date/administrative history of the current COMAR 07.02.09 text was not captured. (5) How local departments deliver 'no cost' (voucher, agency billing, or reimbursement) is not described."
+}

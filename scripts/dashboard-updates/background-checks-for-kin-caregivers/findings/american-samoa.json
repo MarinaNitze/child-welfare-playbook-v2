@@ -1,0 +1,53 @@
+{
+  "jurisdiction": "American Samoa",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.childwelfare.gov/resources/background-checks-prospective-foster-adoptive-and-kinship-caregivers-american-samoa/",
+      "what": "Federal third-party summary of American Samoa background check statutes; read only to locate citations (not evidence)",
+      "citation": "Child Welfare Information Gateway, citing A.S. Code § 45.0414",
+      "effective_or_revision_date": "September 2018"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "unknown",
+      "detail": "No governing text could be found or read for American Samoa.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Tried: three web searches; the American Samoa Bar Association's online American Samoa Code Annotated (asbar.org, the usual public source for A.S.C.A. Title 45) returned 403 to curl and to a headless browser and was not circumvented; americansamoa.gov/dhss returned 404; dhss.as presented a self-signed certificate and was not read. The only description found is the federal Child Welfare Information Gateway summary (third party, September 2018), which says the process for records checks and grounds for disqualification are 'not addressed in the statutes reviewed'; that is not evidence under the brief."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "detail": "No governing text could be found or read for American Samoa.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Tried: three web searches; the American Samoa Bar Association's online American Samoa Code Annotated (asbar.org, the usual public source for A.S.C.A. Title 45) returned 403 to curl and to a headless browser and was not circumvented; americansamoa.gov/dhss returned 404; dhss.as presented a self-signed certificate and was not read. The only description found is the federal Child Welfare Information Gateway summary (third party, September 2018), which says the process for records checks and grounds for disqualification are 'not addressed in the statutes reviewed'; that is not evidence under the brief.",
+      "amount": ""
+    },
+    "fingerprint_age": {
+      "status": "unknown",
+      "detail": "No governing text could be found or read for American Samoa.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Tried: three web searches; the American Samoa Bar Association's online American Samoa Code Annotated (asbar.org, the usual public source for A.S.C.A. Title 45) returned 403 to curl and to a headless browser and was not circumvented; americansamoa.gov/dhss returned 404; dhss.as presented a self-signed certificate and was not read. The only description found is the federal Child Welfare Information Gateway summary (third party, September 2018), which says the process for records checks and grounds for disqualification are 'not addressed in the statutes reviewed'; that is not evidence under the brief.",
+      "youngest_age_fingerprinted": ""
+    },
+    "automatic_disqualifiers": {
+      "status": "unknown",
+      "detail": "No governing text could be found or read for American Samoa.",
+      "quote": "",
+      "citation": "",
+      "source_url": "",
+      "notes": "Tried: three web searches; the American Samoa Bar Association's online American Samoa Code Annotated (asbar.org, the usual public source for A.S.C.A. Title 45) returned 403 to curl and to a headless browser and was not circumvented; americansamoa.gov/dhss returned 404; dhss.as presented a self-signed certificate and was not read. The only description found is the federal Child Welfare Information Gateway summary (third party, September 2018), which says the process for records checks and grounds for disqualification are 'not addressed in the statutes reviewed'; that is not evidence under the brief.",
+      "added_disqualifiers": "",
+      "waiver_for_kin": ""
+    }
+  },
+  "recent_or_pending_changes": "None identified.",
+  "confidence": "low",
+  "open_questions": "Everything. Needed: A.S.C.A. Title 45 (juveniles; §§ 45.0403 and 45.0414 are the sections the federal summary cites, the latter apparently about adoption suitability reports rather than foster care), any American Samoa Administrative Code foster home licensing rules, DHSS Child Protective Services policy, and the Department of Public Safety's fingerprint / police clearance procedure and fee. Whether American Samoa fingerprints kin caregivers at all could not be established. Direct contact with DHSS or a readable copy of the code is required."
+}

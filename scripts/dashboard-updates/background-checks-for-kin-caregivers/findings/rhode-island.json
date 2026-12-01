@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "Rhode Island",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE14/14-1/14-1-34.htm",
+      "what": "Statute: criminal records checks of foster parents and household members; no charge; placement pending licensure",
+      "citation": "R.I. Gen. Laws § 14-1-34",
+      "effective_or_revision_date": "last amended P.L. 2016, ch. 147 and ch. 154"
+    },
+    {
+      "url": "https://rules.sos.ri.gov/Regulations/part/214-10-00-1",
+      "what": "DCYF regulation, General Administration and Management: §1.7 child abuse/neglect registry check and disqualifying findings, §1.8 criminal record background checks, §1.8.5 appeals, §1.8.6 Level 1 / Level 2 disqualifying offenses",
+      "citation": "214-RICR-10-00-1 §§ 1.7, 1.7.1, 1.8.1, 1.8.2, 1.8.5, 1.8.6",
+      "effective_or_revision_date": "effective 01/04/2022"
+    },
+    {
+      "url": "https://rules.sos.ri.gov/Regulations/part/214-40-00-3",
+      "what": "DCYF Foster Care and Adoption Regulations for Licensure (kinship care resource caregiver definition, background checks, variance/waiver, denial grounds)",
+      "citation": "214-RICR-40-00-3",
+      "effective_or_revision_date": "effective 07/02/2025"
+    },
+    {
+      "url": "https://datadcyf.ri.gov/policyregs/kinship_care.htm",
+      "what": "DCYF Policy 900.0025 Kinship Care (preliminary assessment, statewide BCI before placement, fingerprinting within 7 business days)",
+      "citation": "DCYF Policy 900.0025",
+      "effective_or_revision_date": "revised November 16, 2009 (version 5)"
+    },
+    {
+      "url": "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/licensing-child-care/documents/kinship-caregiver-guide-031017.pdf",
+      "what": "DCYF Kinship Caregiver Guide",
+      "citation": "Kinship Caregiver Guide, licensing steps table",
+      "effective_or_revision_date": "March 2017"
+    },
+    {
+      "url": "https://dcyf.ri.gov/documents/director-memos/directorsmemo-kinshipbackgroundchecks.pdf",
+      "what": "DCYF Executive Counsel memo: documentation of criminal background checks for kinship care",
+      "citation": "Memo of August 6, 2019",
+      "effective_or_revision_date": "2019-08-06"
+    },
+    {
+      "url": "https://riag.ri.gov/i-want/get-background-check",
+      "what": "RI Attorney General 'Get a background check' page (ID list for state checks, national fingerprint check instructions, $45 fee). Read through a headless browser; plain curl was refused (403).",
+      "citation": "sections 'State Background Checks' and 'National Background Checks'",
+      "effective_or_revision_date": "page last updated August 5, 2026"
+    },
+    {
+      "url": "https://dcyf.ri.gov/services/licensing/foster-care-licensing",
+      "what": "DCYF Foster Care Licensing page (lists Fingerprint Affidavit, DCYF Clearance Request, Authorization to Obtain Confidential Information). Page text read through a headless browser; the linked form files returned 403 and were not read.",
+      "citation": "",
+      "effective_or_revision_date": "page last updated May 14, 2026"
+    },
+    {
+      "url": "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/documents/records/dcyf-clearance-request-form.pdf",
+      "what": "DCYF Clearance Request/Results (Facility), child abuse/neglect records check authorization",
+      "citation": "DCYF #035A",
+      "effective_or_revision_date": "Version Date 1/31/2020"
+    },
+    {
+      "url": "https://www.johnstonpd.com/assets/pdfs/DCYF%20form.pdf",
+      "what": "Copy of the DCYF/DHS 'Fingerprint Affidavit for Individuals Required to be Licensed' hosted by the Johnston (RI) Police Department; used only because the DCYF-hosted copy could not be downloaded",
+      "citation": "Fingerprint Affidavit",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://www.DBR.ri.gov/sites/g/files/xkgbur696/files/2023-07/2023%20%20Fingerprint%20form%20eng%20esp_0.pdf",
+      "what": "Attorney General BCI 'Fingerprint Form for R.I. jobs requiring a NATIONAL background check' (2023 English/Spanish version hosted by the RI Dept. of Business Regulation; the 2024 version on the AG site returned 403)",
+      "citation": "BCI Fingerprint Form",
+      "effective_or_revision_date": "2023"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "R.I. Gen. Laws § 14-1-34 and 214-RICR-10-00-1 § 1.8 require a nationwide check that includes the taking of fingerprints and contain no provision for a person whose fingerprints cannot be read or are rejected. The kinship policy (900.0025) and the Attorney General's background check page are likewise silent. A statewide name-based BCI check is run before placement, but as a separate step, not as a substitute.",
+      "quote": "The check will conform to the applicable federal standards including the taking of fingerprints to identify the applicant.",
+      "citation": "R.I. Gen. Laws § 14-1-34(b); 214-RICR-10-00-1 § 1.8.2",
+      "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE14/14-1/14-1-34.htm",
+      "notes": "DCYF internal operating procedures are not all public; none found addressing rejected prints."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$0 to foster/kinship applicants (the Attorney General's general fee for a national check is $45.00)",
+      "detail": "Statute and regulation both say the criminal record check is conducted without charge to foster parents. Kinship caregivers must be licensed as foster parents in Rhode Island, so the no-charge rule covers them. The statute's wording names 'the foster parents'; the same subsection covers 'any household member age 18 and older' but does not separately say household members are free of charge.",
+      "quote": "The criminal record check shall be conducted without charge to the foster parents.",
+      "citation": "R.I. Gen. Laws § 14-1-34(b); also 214-RICR-10-00-1 § 1.8.2(D)(1)(b)",
+      "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE14/14-1/14-1-34.htm",
+      "notes": "Regulation: 'A criminal record background check is conducted without charge to prospective foster parents and/or adoptive parents.' A separate $10.00 fee appears on the DCYF #035A Clearance Request (Facility) form for child abuse/neglect record clearances requested by facilities; it is not a fingerprint fee and it is unclear whether it is ever charged for DCYF-licensed kinship homes."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Nationwide fingerprint checks cover prospective foster parents and household members age 18 and older. No fingerprinting of minors is provided for.",
+      "quote": "A criminal record check for all household members aged 18 and older in accordance with § 10-00-1.8 of this Title.",
+      "citation": "214-RICR-40-00-3 § 3.5(B)(1)(a); R.I. Gen. Laws § 14-1-34(b); 214-RICR-10-00-1 § 1.8.1(B)(1)(a)",
+      "source_url": "https://rules.sos.ri.gov/Regulations/part/214-40-00-3",
+      "notes": "The licensing regulation requires child abuse and neglect clearances 'for all household members' (no age floor), which is a registry check, not a fingerprint check. 214-RICR-10-00-1 § 1.8.2(A) says 'over age eighteen (18)' while § 1.8.1 says 'age eighteen (18) or over'. The section number 3.5 is inferred from the structure of the regulation text; verify the exact subsection."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Level 1 (appeal allowed only to show the person was not convicted): beyond the federal list these include Illegal Possession of a Firearm less than 5 years ago, Human Trafficking, and named offenses such as circulation of obscene publications, pandering, harboring, deriving support from prostitution, car-jacking, arson and mayhem. Level 2 (disqualifying, but appealable on a showing of long-standing excellence in child care or rehabilitation): felony assault or battery over 5 years ago, robbery, breaking and entering, burglary, illegal firearm possession over 5 years ago, misdemeanor domestic assault less than 5 years ago, 3rd degree sexual assault, felony drug offense over 5 years ago. Registry: an indicated DCYF finding for any of a listed set of allegations (e.g. death, sexual molestation, emotional abuse, medical neglect, bone fracture, cut/bruise/welt, excessive discipline) disqualifies a person from receiving a license; for a subset with no serious physical injury there 'may be an administrative determination' not to disqualify.",
+      "waiver_for_kin": "No kin-specific waiver of criminal or registry disqualifiers. Level 2 offenses can be overcome by anyone through the appeal in § 1.8.5(B); Level 1 offenses cannot (the appeal is limited to showing there was no such conviction). The licensing regulation's 'waiver' for child-specific homes covers only non-safety standards.",
+      "detail": "Rhode Island's list is longer than the federal list in both directions: extra Level 1 crimes that cannot be waived, a Level 2 tier with no time limit for old felony assault/battery/drug convictions and some misdemeanors, and child-abuse registry findings that bar licensure.",
+      "quote": "If an individual is disqualified for the conviction for any of the following offenses, that individual has a right to appeal for the purpose of demonstrating that he or she has not been convicted for such an offense.",
+      "citation": "214-RICR-10-00-1 § 1.8.6(A)(1) (Level 1); § 1.8.6(B) (Level 2); § 1.8.5 (appeals); § 1.7.1 (registry findings); 214-RICR-40-00-3 (denial for disqualifying information)",
+      "source_url": "https://rules.sos.ri.gov/Regulations/part/214-10-00-1",
+      "notes": "The regulation's internal cross-references are inconsistent (it cites '§ 1.9.6' and '§§ 1.8.1(B) and (C)' where the lists actually sit in § 1.8.6 and § 1.7.1). Kinship policy 900.0025 says 'A child will not be placed in a home where a caretaker or member of the household has a history of disqualifying criminal activity.'"
+    }
+  },
+  "recent_or_pending_changes": "The Foster Care and Adoption Regulations for Licensure (214-RICR-40-00-3) were re-promulgated effective 07/02/2025, adding a 'Kinship Care Resource Caregiver' definition (placement allowed up to 180 days before the license is finalized), removing some repeated background check procedure text, and moving applications online (beananchor.ri.gov). The background check regulation (214-RICR-10-00-1) dates from 01/04/2022. No pending change to the disqualifier list was found.",
+  "confidence": "medium",
+  "open_questions": "1) Which IDs DCYF's own fingerprinting office accepts, and whether the Attorney General accepts a foreign passport or consular ID as 'a valid identification' for a national check - nothing published. 2) Current DCYF-hosted Fingerprint Affidavit and the DCYF #036A Preliminary Assessment form could not be downloaded (403); confirm no SSN field. 3) Whether the no-charge rule is applied to adult household members as well as the caregivers. 4) Whether any written procedure exists for unreadable fingerprints."
+}

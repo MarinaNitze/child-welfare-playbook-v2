@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "New Hampshire",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-29.htm",
+      "what": "RSA 170-E:29 Registry and Criminal Records Check (foster family homes; kinship care homes treated as foster family homes). Read via WebFetch only (short quoted fragments + paraphrase).",
+      "citation": "RSA 170-E:29, II-a, III, IV, VI",
+      "effective_or_revision_date": "last amended 2022, 272:17, eff. June 24, 2022"
+    },
+    {
+      "url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+      "what": "N.H. Code of Administrative Rules, Chapter He-C 6400: Part He-C 6446 Foster Family Care Licensing Requirements (read in full via WebFetch, fragments + paraphrase) and Part He-C 6447 Kinship Care Home Licensing Standards (only 6447.01-6447.04(b)(7) readable; remainder truncated)",
+      "citation": "He-C 6446.04(e), 6446.06, 6446.07, 6446.08, 6446.27, 6446.28; He-C 6447.01-.04",
+      "effective_or_revision_date": "He-C 6446: #13056 eff 6-16-20, amended #13790 eff 10-21-23; He-C 6447: #14390 eff 9-24-25, expires 9-24-35"
+    },
+    {
+      "url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-29-a.htm",
+      "what": "RSA 170-E:29-a (child care institutions and agencies; expressly excludes foster family homes) - read for contrast only",
+      "citation": "RSA 170-E:29-a",
+      "effective_or_revision_date": "amended 2025"
+    },
+    {
+      "url": "https://www.identogo.com/locations/new-hampshire",
+      "what": "IdentoGO New Hampshire page - lists only TSA enrollment; no state foster care fingerprint service, ID list or fee",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "unknown",
+      "detail": "RSA 170-E:29 and the portions of He-C 6446 that could be read contain no provision on unreadable fingerprints for foster or kinship homes. The governing kinship rule (He-C 6447, effective 9-24-25) could not be read past 6447.04, and DCYF policy (dhhs.nh.gov) could not be read, so a written alternative may exist there.",
+      "quote": "",
+      "citation": "",
+      "source_url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-29.htm",
+      "notes": "By contrast RSA 170-E:29-a (child care institutions/agencies; foster family homes excluded) reportedly allows police clearances from prior localities when fingerprints are unreadable twice - not applicable to kin foster homes. Access limits: dhhs.nh.gov was not fetched (known to refuse automated readers); gc.nh.gov / gencourt.state.nh.us returned an empty reply to curl and a 403 'Web Page Blocked' page to a headless browser from this environment; nhsp.dos.nh.gov returned 403 Access Denied. The statute and rule were read only through the WebFetch tool, which reached gc.nh.gov but returns short verbatim fragments plus paraphrase, not full raw text, and truncated the rules page inside He-C 6447.04."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "unknown",
+      "amount": "",
+      "detail": "RSA 170-E:29 does not say who pays, and no fee provision appears in the readable part of He-C 6446. DCYF policy/forms and the State Police fee schedule could not be read.",
+      "quote": "",
+      "citation": "",
+      "source_url": "https://gc.nh.gov/rsa/html/XII/170-E/170-E-29.htm",
+      "notes": "The statute says the department submits the fingerprints to the State Police, which is consistent with (but does not establish) the department bearing the cost. Access limits: dhhs.nh.gov was not fetched (known to refuse automated readers); gc.nh.gov / gencourt.state.nh.us returned an empty reply to curl and a 403 'Web Page Blocked' page to a headless browser from this environment; nhsp.dos.nh.gov returned 403 Access Denied. The statute and rule were read only through the WebFetch tool, which reached gc.nh.gov but returns short verbatim fragments plus paraphrase, not full raw text, and truncated the rules page inside He-C 6447.04."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The foster licensing rule requires an FBI fingerprint record check of the applicant(s) and all household members 18 or older; the statute refers to 'the prospective foster parents and any other adults living in the home' and deems a kinship care home a foster family home for this purpose. Governing document treated: He-C 6446.07(b) and RSA 170-E:29, II-a, VI.",
+      "quote": "The applicant(s) and all household members 18 years old or older shall be subject to a Federal Bureau of Investigation fingerprint record check.",
+      "citation": "N.H. Admin. Rules He-C 6446.07(b) (#13056, eff 6-16-20); RSA 170-E:29, II-a and VI",
+      "source_url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+      "notes": "Name-based only: He-C 6446.07(d) applies the state sex offender registry check to household members 'regardless of age'. The kinship-specific rule He-C 6447 (eff. 9-24-25) may set its own threshold; its background check sections could not be read. Quote is as relayed verbatim by the fetch tool; not checked against raw page text."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Beyond the federal felony list (mirrored in He-C 6446.28(b)(1)-(2)), He-C 6446.28(b)(3) and RSA 170-E:29, III require denial for any conviction (not limited to felonies, no look-back) of 'a violent or sexually-related crime against a child' or of 'a crime which shows that the person might be reasonably expected to pose a threat to a child'. A founded abuse/neglect report also requires denial or revocation unless DCYF determines the person poses no present threat (6446.28(a)).",
+      "waiver_for_kin": "No waiver found. He-C 6446.27(b) says the department will not accept waiver requests of any provision of RSA 170-E, and the mandatory-denial grounds are in RSA 170-E:29, III. The statute itself frames denial as 'pending the development and implementation of a corrective action plan approved by the department', which may operate as a path to licensure; nothing kin-specific was readable.",
+      "detail": "Governing documents treated: RSA 170-E:29, III-IV and VI; He-C 6446.04(e), 6446.27, 6446.28. Other convictions and founded complaints are discretionary ('may deny') after an investigation of present threat.",
+      "quote": "The department shall not accept any request for a waiver of any of the provisions of RSA 170-E",
+      "citation": "N.H. Admin. Rules He-C 6446.27(b), 6446.28(b)(1)-(3) (#13056, eff 6-16-20); RSA 170-E:29, III, IV, VI",
+      "source_url": "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+      "notes": "Low confidence: (1) the kinship-specific licensing rule He-C 6447 (eff. 9-24-25) could not be read past 6447.04 and may contain a narrower list or kin waiver; (2) quotes are fragments relayed by the fetch tool, e.g. statute: 'convicted of a violent or sexually-related crime against a child'; 'A kinship care home shall be considered a foster family home for purposes of this section.' A search-result snippet (not read) of DCYF Policy 1717 suggests a waiver process for some felony convictions."
+    }
+  },
+  "recent_or_pending_changes": "A new Part He-C 6447, Kinship Care Home Licensing Standards, took effect 9-24-25 (document #14390, expires 9-24-35). Only its purpose, scope, definitions and the start of eligibility could be read; its background-check, disqualification and waiver sections are the most important unread text for this jurisdiction.",
+  "confidence": "low",
+  "open_questions": "Full text of He-C 6447 (kinship-specific fingerprint, disqualifier and waiver provisions); DCYF policy on who pays for fingerprints and on unreadable prints; NH State Police ID requirements and fee for applicant fingerprinting; whether Form 1717 / the State Police CHRI release / Form 2501 require an SSN. All require a reader that dhhs.nh.gov, gc.nh.gov and nhsp.dos.nh.gov will serve."
+}

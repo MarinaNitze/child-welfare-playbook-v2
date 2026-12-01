@@ -1,0 +1,65 @@
+{
+  "jurisdiction": "Mississippi",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "what": "MDCPS Policies & Procedures, Foster Care Licensure (background checks, criminal history, expedited relative licensure, waivers)",
+      "citation": "MDCPS Foster Care Licensure policy, Sections 4, 13, 14",
+      "effective_or_revision_date": "Final effective 3.5.2018, revised 1/27/20"
+    },
+    {
+      "url": "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy%20revised%201.30.2024.pdf",
+      "what": "MDCPS Policy Section D, Foster Care Policy (relative placement, emergency placement screens, waivers)",
+      "citation": "MDCPS Policy Section D",
+      "effective_or_revision_date": "Revised 1-30-2024"
+    },
+    {
+      "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000834c.pdf",
+      "what": "Miss. Admin. Code Title 18, Part 302 (MDCPS agency structure; its background check rule covers MDCPS employees, not foster parents)",
+      "citation": "18 Miss. Admin. Code Pt. 302",
+      "effective_or_revision_date": "not noted"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "A name-only records check can be requested only after fingerprint images have been submitted twice. For a person whose prints cannot physically be taken, the policy points to 'designated fingerprint procedures' that are not set out in the document.",
+      "quote": "The United States Department of Justice requires that fingerprint images must be submitted twice before a request can be made for the records to be checked using the applicant’s name only. If an applicant’s fingerprints cannot physically be obtained, follow the designated fingerprint procedures for that circumstance.",
+      "citation": "MDCPS Foster Care Licensure policy § 4.1, footnote 2",
+      "source_url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "notes": "The 'designated fingerprint procedures' for people who physically cannot be printed were not found."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "silent",
+      "amount": "",
+      "detail": "The licensure policy (governing text for foster and expedited relative licensure) describes fingerprinting by MDCPS staff and its Fingerprint Unit and states no fee for foster or relative applicants. The only cost statements concern other situations: ICPC parent home studies where prints 'must be done at the expense of the parent or other household member and not through our agencies Fingerprint Unit', and a $350 fee for court-ordered home studies.",
+      "citation": "MDCPS Foster Care Licensure policy §§ 4.1-4.2; ICPC and court-ordered study sections",
+      "source_url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "notes": "The contrast with the ICPC wording suggests the agency's Fingerprint Unit prints foster and relative applicants without charge, but the policy does not say so.",
+      "quote": ""
+    },
+    "fingerprint_age": {
+      "status": "under_18_fingerprinted",
+      "youngest_age_fingerprinted": "14",
+      "detail": "The applicant and every household member aged 14 or older are fingerprinted, for relative homes as for other foster homes (expedited relative licensure has the same content requirements). Local police and sheriff checks, MACWIS, central registry and sex offender registry checks also run from age 14.",
+      "quote": "Fingerprint the applicant and all household members age fourteen (14) and older;",
+      "citation": "MDCPS Foster Care Licensure policy § 4.1.B; § 13.1; Foster Care Policy Section D (Expedited Resource Licensure)",
+      "source_url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "notes": "In the source a footnote marker '2' follows the word 'applicant'. Section D (2024) confirms: 'Screens shall include criminal and child welfare background checks of all household members who are at least fourteen (14) years old.' Before an emergency relative placement only local city and county checks and a MACWIS check are required."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Beyond the listed must-deny offences (felony against a partner, felony against a child, sexual assault, rape, murder, felony assault/battery or felony drug offence within five years), the policy bars licensure for any conviction or pending indictment, misdemeanor or felony, 'that bears upon the individual's fitness to ensure the safety and well-being of a foster child', citing Miss. Code Ann. § 43-15-6. Pending indictments and misdemeanors therefore count. 'Sexual assault' and 'rape' are not limited to felonies in the list.",
+      "waiver_for_kin": "None for criminal history. Waivers are limited to non-safety standards; relative exceptions cover only the age and marital-status requirements. Convictions judged not to bear on fitness are staffed with a supervisor rather than barred.",
+      "detail": "The fitness clause is a judgement standard, but once a conviction or indictment is found to bear on fitness the policy says the person 'is not permitted to be licensed'.",
+      "quote": "If a foster parent applicant or person residing in the home has a criminal conviction or pending indictment- misdemeanor or felony- that bears upon the individual’s fitness to ensure the safety and well-being of a foster child, that person is not permitted to be licensed as a foster parent.",
+      "citation": "MDCPS Foster Care Licensure policy § 4.2.C-E; §§ 14.1-14.2; Miss. Code Ann. § 43-15-6 (cited in policy, official text not read)",
+      "source_url": "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "notes": "The official text of Miss. Code §§ 43-15-6 and 43-15-13 was not read (the starting address was a Justia copy; the state's official code is hosted on a LexisNexis viewer). A substantiated abuse/neglect finding is staffed with a supervisor, not an automatic bar (§ 4.3)."
+    }
+  },
+  "recent_or_pending_changes": "The licensure policy read is the 1/27/20 revision; MDCPS has been reissuing policies as numbered procedures (2024-2025 postings for congregate care and adoption), and a newer foster home licensure procedure may exist that could not be located. Foster Care Policy Section D was revised 1-30-2024.",
+  "confidence": "low",
+  "open_questions": "Whether a post-2020 licensure procedure changes the age-14 fingerprint rule or the name-check footnote; current official wording of Miss. Code § 43-15-6; ID documents MDCPS's Fingerprint Unit accepts; whether the permission form asks for an SSN; whether applicants are ever charged."
+}

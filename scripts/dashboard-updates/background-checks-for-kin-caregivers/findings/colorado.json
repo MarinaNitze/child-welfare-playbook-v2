@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "Colorado",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-19.pdf",
+      "what": "Colorado Revised Statutes Title 19 (2024 uncertified printout) - section 19-3-406, relatives or kin as placement providers: background checks and disqualifying convictions",
+      "citation": "C.R.S. 19-3-406",
+      "effective_or_revision_date": "2024 edition (2025/2026 official PDFs returned 404)"
+    },
+    {
+      "url": "https://leg.colorado.gov/laws/session-laws/HB26-1298/387/download",
+      "what": "Session Laws 2026 ch. 387 (HB 26-1298), amending C.R.S. 26-6-903, 26-6-905, 26-6-910, 26-6-912 - certification of foster and kinship foster care homes",
+      "citation": "HB 26-1298; C.R.S. 26-6-910(5)(f), (5.5), (6)(a), (8)(c); 26-6-912(1)(c)(I)",
+      "effective_or_revision_date": "effective 2026-06-04"
+    },
+    {
+      "url": "https://www.leg.colorado.gov/bill_files/117425/download",
+      "what": "Legislative Council final fiscal note for HB 26-1298",
+      "citation": "HB 26-1298 Final Fiscal Note",
+      "effective_or_revision_date": "2026-07-23"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+      "what": "CDHS Volume 7 child welfare rules - kinship care requirements (non-certified kin and kin placements)",
+      "citation": "12 CCR 2509-4, section 7.304.21 D-E",
+      "effective_or_revision_date": "current version listed as effective 07/01/2025"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=10873&fileName=12%20CCR%202509-6",
+      "what": "CDHS Volume 7 rules - county foster/kinship foster home certification (provisional certificates, SSN/ITIN verification)",
+      "citation": "12 CCR 2509-6, sections 7.500.2, 7.500.311, 7.500.312",
+      "effective_or_revision_date": "current version listed as effective 06/30/2023"
+    },
+    {
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "what": "CDHS Volume 7 rules - general licensing rules, criminal record check, kinship foster care home certification",
+      "citation": "12 CCR 2509-8, sections 7.701.33, 7.707, 7.708",
+      "effective_or_revision_date": "current version listed as effective 10/01/2026"
+    },
+    {
+      "url": "https://cbi.colorado.gov/sections/biometric-identification-and-records-unit/biometric-identification-and-records-unit-faqs",
+      "what": "Colorado Bureau of Investigation Biometric Identification and Records Unit FAQs (Primary Identity Documents; reprint after rejection)",
+      "citation": "CBI BIRU FAQs",
+      "effective_or_revision_date": "undated; read 2026-12-01"
+    },
+    {
+      "url": "https://cbi.colorado.gov/records-background-checks/employment-and-background-checks",
+      "what": "CBI Employment and Background Checks page (fees by reason fingerprinted, incl. Emergency Placement of Children CRS 19-3-406; Minors Photo ID Waiver)",
+      "citation": "CBI employment background checks",
+      "effective_or_revision_date": "undated; read 2026-12-01"
+    },
+    {
+      "url": "https://www.coloradofingerprinting.com/cabs/",
+      "what": "Colorado Fingerprinting (CBI-approved CABS vendor) ID requirements",
+      "citation": "Colorado Fingerprinting CABS page",
+      "effective_or_revision_date": "undated; read 2026-12-01"
+    },
+    {
+      "url": "https://www.identogo.com/uploads/general/CO_CABS_FAQ.pdf",
+      "what": "IdentoGO (IDEMIA) Colorado CABS FAQ - vendor fee, no-charge reprint",
+      "citation": "CO CABS FAQ",
+      "effective_or_revision_date": "2018"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "C.R.S. 19-3-406, 26-6-910 as amended in 2026, the kinship rule 7.304.21 and the CBI FAQs were read. None provides a name-based substitute for a person whose fingerprints cannot be read; the only written step is a free reprint with the same vendor. (The 'name-based judicial record check' in 26-6-910(5)(e) is for arrests without dispositions, not unreadable prints.)",
+      "quote": "once an applicant begins a fingerprint cycle with a method/vendor, they must be re-processed without charge by continuing to use that method/vendor.",
+      "citation": "CBI BIRU FAQs; C.R.S. 19-3-406; 12 CCR 2509-4 section 7.304.21",
+      "source_url": "https://cbi.colorado.gov/sections/biometric-identification-and-records-unit/biometric-identification-and-records-unit-faqs",
+      "notes": "Did not find a CBI or CDHS operational memo on FBI name checks after two rejections; one may exist unpublished."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_or_household_members_pay",
+      "amount": "$39.50 CBI/FBI fee plus vendor fee (IdentoGO FAQ: $10.00)",
+      "detail": "For kinship foster care home certification the statute makes the applicant pay unless the county department or child placement agency pays. The general licensing rule also puts the fee on the individual checked. No statewide kin exemption; whether a county pays is a county choice.",
+      "quote": "The applicant shall pay, unless otherwise paid by a county department OR A CHILD PLACEMENT AGENCY , the costs associated with the fingerprint-based criminal history record check to the Colorado bureau of investigation.",
+      "citation": "C.R.S. 26-6-910(5.5) as amended by HB 26-1298 (Session Laws 2026 ch. 387)",
+      "source_url": "https://leg.colorado.gov/laws/session-laws/HB26-1298/387/download",
+      "notes": "12 CCR 2509-8 section 7.701.33(A)(1): 'Payment of the fee for the criminal record check is the responsibility of the individual being checked'. CBI page lists 'Emergency Placement of Children ... FEE: $39.50' under reason 'Emergency Placement for Children CRS 19-3-406'. C.R.S. 19-3-406 itself (non-certified kin placement) does not say who pays ('Upon receipt of fingerprints and payment for the costs'). Capitalised words in the quote are the session law's marking of new text."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Statute and rule require fingerprint checks of the kin caregiver and each adult (18 and older) in the home.",
+      "quote": "Fingerprint-based criminal history record information checks from the Colorado Bureau of Investigation (CBI) and the Federal Bureau of Investigation (FBI) shall be conducted for each adult (18 years and older) living in the home.",
+      "citation": "12 CCR 2509-4 section 7.304.21(D)(5); C.R.S. 19-3-406(1)-(3); C.R.S. 26-6-912(1)(c)(I)",
+      "source_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+      "notes": "C.R.S. 26-6-912(1)(c)(I): 'each adult who is eighteen years old or older and who resides in the home'. No fingerprinting or name-based check of household minors found in the kin provisions read."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Beyond the federal list: any offense involving unlawful sexual behavior under 16-22-102(9) (not limited to felonies); a pattern of misdemeanor domestic-violence convictions in the past 5 years (rule: two or more); felony false imprisonment and kidnapping; registered sex offender status; a founded child abuse/neglect finding in the past 5 years determined to make the placement unsafe. Some items are narrower than the federal list (felony drug offence look-back 3 years; felony domestic violence and felony assault only within 5 years).",
+      "waiver_for_kin": "For PLACEMENT with kin: yes - 19-3-406(8) lets the county place or continue placement with an otherwise disqualified kin under state board rules (remediation plan, 7.304.21 E) or a court order affirming placement. For CERTIFICATION as a kinship foster care home: 26-6-910(6)(a) as amended in 2026 says the county 'shall not issue a certificate' if anyone in the home has a 19-3-406(5) conviction; no waiver was found in the statute.",
+      "detail": "Kin are measured against the 19-3-406(5) list rather than the longer non-kin foster list in 26-6-910(5)(a). Placement can be affirmed despite a listed conviction; certification cannot under the statute text read.",
+      "quote": "A county department may make a placement with or allow continued placement with a relative or kin who would otherwise be disqualified pursuant to subsection (7) of this section if such placement occurs according to the rules promulgated by the state board or if there is a court order affirming placement of the child or youth with the relative or kin.",
+      "citation": "C.R.S. 19-3-406(5), (7), (8); C.R.S. 26-6-910(5)(f), (6)(a) as amended by HB 26-1298",
+      "source_url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-19.pdf",
+      "notes": "19-3-406 text is from the 2024 printout; HB 26-1298 did not amend 19-3-406 but any 2025 amendments were not checked. Status chosen because the certification bar has no written waiver; if only placement matters, all listed items are waivable by court order or remediation plan."
+    }
+  },
+  "recent_or_pending_changes": "HB 26-1298 (Session Laws 2026 ch. 387), signed and effective 2026-06-04, made fingerprint checks an explicit condition of kinship foster care home certification, tied kinship certification bars to the 19-3-406(5) list, restricted FBI results to county/state departments, and funded CDHS to bring background-check processing in-house. CBI's page says fingerprints for foster/kinship certification currently go through the VECHS reason code while the statutes are updated. Rules (12 CCR 2509-8) were last revised effective 10/01/2026.",
+  "confidence": "medium",
+  "open_questions": "Current (2025/2026) official text of 19-3-406 not retrieved. Which counties pay the fee for kin. Whether CDHS has an unpublished procedure for unreadable fingerprints. No statewide consent form located. IdentoGO service-specific ID list not readable without starting enrollment."
+}

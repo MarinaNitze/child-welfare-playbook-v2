@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Wyoming",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://drive.google.com/file/d/1YtaPf1ucK5JOjv59QC5xyMxsUPljdo2t/view?usp=sharing",
+      "what": "DFS policy 'Family Foster Home-Background Checks' (linked from the DFS Protective and Juvenile Services policy manual page)",
+      "citation": "DFS Policy, Family Foster Home-Background Checks",
+      "effective_or_revision_date": "Effective July 1, 2022 (revisions 2/08, 9/16, 10/21, 7/22)"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1U1TZJ4qcqZtZxK9Zhx9HJuIcvlFqsKbE/view?usp=sharing",
+      "what": "DFS policy 'Emergency Placement in Non-Certified Relative/Kin Home'",
+      "citation": "DFS Policy, Emergency Placement in Non-Certified Relative/Kin Home",
+      "effective_or_revision_date": "Effective March 1, 2021"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1YDhy06GNfCG62TqunF5YExpyV_4qg2VW/view?usp=sharing",
+      "what": "DFS policy 'Relative/Kinship Placement'",
+      "citation": "DFS Policy, Relative/Kinship Placement",
+      "effective_or_revision_date": "7/22"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1vDW_p-F5r1atUm4irwUHacrVJJy4OP-d/view?usp=sharing",
+      "what": "DFS policy 'Family Foster Care Application and Certification' (application packet contents)",
+      "citation": "DFS Policy, Family Foster Care Application and Certification",
+      "effective_or_revision_date": "8/21, revised 1/22"
+    },
+    {
+      "url": "https://dfs.wyo.gov/about/policy-manuals/protective-and-juvenile-services-manual-2/",
+      "what": "DFS Protective and Juvenile Services policy manual index page (source of the policy links)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dfs.wyo.gov/about/central-registry",
+      "what": "DFS Central Registry page (fee, online application)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://health.wyo.gov/wp-content/uploads/2021/07/SS-26.pdf",
+      "what": "Form SS-26, Application for Child & Adult Abuse/Neglect Central Registry Screen (copy hosted by the Wyoming Department of Health)",
+      "citation": "SS-26",
+      "effective_or_revision_date": "7/1/2018"
+    },
+    {
+      "url": "https://rules.wyo.gov/Search.aspx?mode=7",
+      "what": "Wyoming Administrative Rules search portal (starting address; an interactive search application, the DFS foster home certification rules were not retrieved from it)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "The policy expressly rules out an alternative: if prints cannot be obtained because of disability, or are low quality because of age, occupation or otherwise, the home may not be certified.",
+      "quote": "If unable to obtain fingerprints due to a physical, mental or cognitive disability or obtain low quality fingerprints, as a result of age, occupation or otherwise the home may not be certified.",
+      "citation": "DFS Policy, Family Foster Home-Background Checks, 'State and National Fingerprint-Based Criminal Records Checks', C",
+      "source_url": "https://drive.google.com/file/d/1YtaPf1ucK5JOjv59QC5xyMxsUPljdo2t/view?usp=sharing",
+      "notes": "The policy adds: 'In most situations, if a fingerprint based background check is unable to be completed, the home can not be certified.' The words 'In most situations' leave an undefined exception, but no name-based procedure is written down."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$0 for fingerprinting",
+      "detail": "The policy states that the Department pays the costs of fingerprinting. It applies to every adult in a home considered for placement, including emergency relative/kin placements.",
+      "quote": "The Department shall pay the costs for fingerprinting.",
+      "citation": "DFS Policy, Family Foster Home-Background Checks, 'State and National Fingerprint-Based Criminal Records Checks', B.i",
+      "source_url": "https://drive.google.com/file/d/1YtaPf1ucK5JOjv59QC5xyMxsUPljdo2t/view?usp=sharing",
+      "notes": "Central Registry screens carry a separate $10 fee per screen (DFS Central Registry page); the page lists foster care among 'WY DFS Internal Requests', and I found no statement on whether a kin caregiver is ever charged that $10."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint checks are for 'every adult living in the home', and again when a household member turns 18 or an adult moves in.",
+      "quote": "State and National Fingerprint-based Criminal Records Checks are also required for all household members who turn 18 and for all adults who move into the household after the initial certification or approval.",
+      "citation": "DFS Policy, Family Foster Home-Background Checks, 'State and National Fingerprint-Based Criminal Records Checks', E",
+      "source_url": "https://drive.google.com/file/d/1YtaPf1ucK5JOjv59QC5xyMxsUPljdo2t/view?usp=sharing",
+      "notes": "The policy defines an adult household member as 'a person over the age of 18'. No checks of minors are described."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Any adult in the home appearing on any state's child or adult abuse/neglect central registry or on a sex offender registry; a deferred prosecution (not only a conviction) of the listed felonies; a felony 'alcohol/drug-related offense' within five years (federal law says drug-related); and 'any other reason that would lead someone to question whether the home can meet the safety and well-being needs of the child'. Misdemeanor assault, battery, domestic violence, public indecency or alcohol/drug offenses within five years, warrants and pending charges are discretionary, not automatic.",
+      "waiver_for_kin": "No waiver for certification or foster care payments. The Relative/Kinship Placement policy lets a relative home with a registry-listed adult still be used as an unpaid placement in limited circumstances with written District Manager approval or a court order, but it cannot be certified or paid. Emergency relative/kin 'non-safety waivers' do not cover background checks.",
+      "detail": "A person denied under the registry or permanent-felony grounds cannot reapply while the person remains in the home and on the registry or record.",
+      "quote": "Under no circumstances shall a home be certified as a foster home or approved to receive an adoption or guardianship subsidy or respite payment if any of the following applies: i. Any adult living in the home appears on any state’s child or adult abuse/neglect central registry, or equivalent, or on a sex offender registry.",
+      "citation": "DFS Policy, Family Foster Home-Background Checks, 'Action on Results from Background Checks', A; DFS Policy, Relative/Kinship Placement, H",
+      "source_url": "https://drive.google.com/file/d/1YtaPf1ucK5JOjv59QC5xyMxsUPljdo2t/view?usp=sharing",
+      "notes": "Relative/Kinship Placement policy: 'The household may not be certified as a foster home and the relative(s)/kin may not receive foster care maintenance payments as long as the adult household member(s) remains on the Central Registry and lives in the home.' The DFS certification rules on rules.wyo.gov and Wyo. Stat. § 7-19-201 were not read."
+    }
+  },
+  "recent_or_pending_changes": "No pending change found. The background check policy was last revised 7/22 and is due for review every two years. Central Registry applications have moved to an online portal.",
+  "confidence": "medium",
+  "open_questions": "What ID local law enforcement agencies and DCI require for applicant fingerprint cards. Text of the DFS foster home certification rules (rules.wyo.gov is an interactive search application; the Justia starting address is a third-party copy and was not used) and Wyo. Stat. § 7-19-201. Whether kin are charged the $10 Central Registry fee. Content of the DCI Waiver and Release form."
+}

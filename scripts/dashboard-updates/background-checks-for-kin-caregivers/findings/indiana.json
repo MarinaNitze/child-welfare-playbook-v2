@@ -1,0 +1,149 @@
+{
+  "jurisdiction": "Indiana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.in.gov/dcs/files/13.05.pdf",
+      "what": "DCS Child Welfare Policy 13.05 Conducting Checks - Non-Emergency Unlicensed Placements",
+      "citation": "DCS Policy 13.05, Version 12",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.06.pdf",
+      "what": "DCS Policy 13.06 Evaluating Checks - Nonemergency Unlicensed Placements",
+      "citation": "DCS Policy 13.06, Version 13",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.09.pdf",
+      "what": "DCS Policy 13.09 Conducting Checks - Foster Family Home Licensing",
+      "citation": "DCS Policy 13.09, Version 12",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.10.pdf",
+      "what": "DCS Policy 13.10 Evaluating Checks - Foster Licensing",
+      "citation": "DCS Policy 13.10, Version 12",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.11.pdf",
+      "what": "DCS Policy 13.11 Conducting Checks - Emergency Unlicensed Placements",
+      "citation": "DCS Policy 13.11, Version 5",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.12.pdf",
+      "what": "DCS Policy 13.12 Evaluating Checks - Emergency Unlicensed Placements",
+      "citation": "DCS Policy 13.12, Version 3",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.15.pdf",
+      "what": "DCS Policy 13.15 Fingerprint-Based Checks",
+      "citation": "DCS Policy 13.15, Version 4",
+      "effective_or_revision_date": "2026-01-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.15SOP.pdf",
+      "what": "DCS Practice SOP 13.15 Fingerprint-Based Checks (procedure, rejected prints, paying for adoption fingerprinting)",
+      "citation": "DCS Practice SOP 13.15, Version 1",
+      "effective_or_revision_date": "2026-01-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.16.pdf",
+      "what": "DCS Policy 13.16 Waivers (list of non-waivable felonies)",
+      "citation": "DCS Policy 13.16, Version 4",
+      "effective_or_revision_date": "2026-07-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/files/13.16SOP.pdf",
+      "what": "DCS Practice SOP 13.16 Waivers (Background Checks)",
+      "citation": "DCS Practice SOP 13.16, Version 1",
+      "effective_or_revision_date": "2026-01-01"
+    },
+    {
+      "url": "https://www.in.gov/dcs/overview/policies/practice-guidance/",
+      "what": "DCS Practice Guidance page: sections 'Exceptions to Fingerprinting', 'Home Bound Fingerprinting', 'Undocumented Individuals', 'Registering for Fingerprints'",
+      "citation": "DCS Practice Guidance (web page linked from SOP 13.15 'Additional Information')",
+      "effective_or_revision_date": "undated web page, read 2026-12-01"
+    },
+    {
+      "url": "https://www.in.gov/dA/0b5b19dca5/DCS-LCPA-Foster-Home-Licensing-Registration-Instructions-for-Fingerprinting-in-IN-eff.-5.7.26.docx?language_id=1",
+      "what": "DCS LCPA Foster Home Licensing Registration/Appointment Instructions for Fingerprinting (IdentoGO, service code 24Y65T) with Fingerprint-Based Background Check Notice",
+      "citation": "DCS fingerprint registration instructions eff. 5.7.26",
+      "effective_or_revision_date": "2026-05-07"
+    },
+    {
+      "url": "https://www.in.gov/dcs/providers-and-partners/background-checks/national-and-state-fingerprint-based-criminal-history-check",
+      "what": "DCS web page on the national and state fingerprint-based criminal history check (vendor, in-home printing)",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://secure.in.gov/dcs/files/57332-1.docx",
+      "what": "Combined Application for Criminal and Child Protection Services (CPS) History Searches",
+      "citation": "State Form 57332 (R2 / 4-24)",
+      "effective_or_revision_date": "2024-04"
+    },
+    {
+      "url": "https://secure.in.gov/dcs/files/Background-Checks-DCS-24-1.pdf",
+      "what": "DCS administrative letter DCS-24-1 introducing SF 57332 and SF 57315",
+      "citation": "DCS-24-1",
+      "effective_or_revision_date": "2024-04-01"
+    },
+    {
+      "url": "https://iga.in.gov/ic/2026/Title_31.pdf",
+      "what": "Indiana Code Title 31 (2026): IC 31-9-2.1-168 nonwaivable offense; IC 31-27-4-5 and 31-27-4-6 foster home license checks and denial grounds; IC 31-34-4-2 and 31-34-20-1.5 relative placement",
+      "citation": "IC 31-9-2.1-168; IC 31-27-4-5; IC 31-27-4-6; IC 31-34-4-2; IC 31-34-20-1.5",
+      "effective_or_revision_date": "Indiana Code 2026 (IC 31-9-2.1 effective 2026-07-01)"
+    },
+    {
+      "url": "https://iga.in.gov/ic/2026/Title_10.pdf",
+      "what": "Indiana Code Title 10 (2026): IC 10-13-3-27.5 emergency placement name-based check, fingerprints and who pays",
+      "citation": "IC 10-13-3-27.5",
+      "effective_or_revision_date": "Indiana Code 2026"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "Two written routes. (1) Physical-disability exception: COBCU may exempt a person from fingerprinting where it is impossible to obtain prints (no fingers, or a trained fingerprint taker or qualified medical practitioner documents a disabling condition) - no failed attempts required; the exception expressly does not cover people who can be printed but whose print quality is poor. (2) Poor-quality prints: the person must reprint each time a Reprint Notice issues; only after 'the necessary number of fingerprint rejections within a certain timeframe' does COBCU request a Non-Emergency Name-Based Check. The number and timeframe are not stated in the published SOP. Home-bound people can be printed at home by arrangement with COBCU.",
+      "quote": "The only exception to fingerprinting a subject of the check is if the individual has a physical disability that makes it impossible to obtain the subject's fingerprints. The exception does not apply to subjects of the checks who can be printed, but the quality of the fingerprints is poor. The exception may only be granted by the Central Office Background Check Unit (COBCU)",
+      "citation": "DCS Practice Guidance, 'Exceptions to Fingerprinting'; DCS Practice SOP 13.15, 'Rejected Prints and Reprint Notice'",
+      "source_url": "https://www.in.gov/dcs/overview/policies/practice-guidance/",
+      "notes": "Status chosen for the no-readable-fingerprints-because-of-disability case. For worn or poor-quality prints the rule is allowed_only_after_rejected_submissions: SOP 13.15 says 'Once the necessary number of fingerprint rejections within a certain timeframe has been met, the COBCU will request that a Non-Emergency Name-Based Check be processed.' The practice guidance does not say in the text I read what check replaces fingerprints under the disability exception."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "not published in the texts read",
+      "detail": "For kin placements arranged by DCS under the emergency (exigent circumstances) route, statute makes DCS pay the name-based check fee, arrange fingerprinting and pay fingerprinting costs. The published policy and SOP for non-emergency unlicensed placements do not mention any charge to the caregiver, and the only fee-hardship procedure in SOP 13.15 is for adoption fingerprinting. The licensed route is different on paper: IC 31-27-4-5(j) makes a foster family home license applicant responsible for criminal history check fees, and the LCPA (private agency) foster home instruction says the applicant pays unless the agency supplies a billing code.",
+      "quote": "The: (1) department of child services, for an out-of-home placement arranged by a caseworker or the department of child services; or (2) juvenile court, for an out-of-home placement ordered by the juvenile court; shall pay the fee described in subsection (e), arrange for fingerprinting, and pay the costs of fingerprinting, if any.",
+      "citation": "IC 10-13-3-27.5(f)",
+      "source_url": "https://iga.in.gov/ic/2026/Title_10.pdf",
+      "notes": "Medium confidence. The statute quoted covers emergency relative placements. Contrast IC 31-27-4-5(j): 'The applicant is responsible for any fees associated with a criminal history check.' and the LCPA instruction: 'If this is left blank the applicant will be responsible for the payment of these prints in another manner.' Whether DCS local offices give a billing code to kin who apply for a DCS foster license is in SharePoint-only instructions I could not read; archived 2007 DCS documents said 'DCS pays' for DCS foster parents including relative placements, but those are superseded. SOP 13.15 lists as an adoption hardship ground an 'Unlicensed relative who is not getting a court ordered or approved per diem and demonstrates financial need', which implies relatives adopting normally pay for adoption prints."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint-based checks are for household members 18 and older, for unlicensed placements and for foster home licensing. Policy says prints may not be taken before 18 and must be obtained within 30 days of the 18th birthday.",
+      "quote": "Note: Fingerprint-Based checks may not be completed prior to 18 years of age. Fingerprints must be obtained within 30 days of their 18th birthday.",
+      "citation": "DCS Policy 13.05 (v12, eff. July 1, 2026); same ages in Policies 13.09 and 13.11",
+      "source_url": "https://www.in.gov/dcs/files/13.05.pdf",
+      "notes": "Non-fingerprint checks of minors: CPS history check for everyone 6 and older; National Sex Offender Registry check for everyone 14 and older; local criminal court records at 18+. The consent form SF 57332 is required for all subjects 6 or older (parent signs for a minor). DCS does not run checks on children in DCS care."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Statutory 'nonwaivable offense' list (IC 31-9-2.1-168, formerly IC 31-9-2-84.8) includes felonies beyond the federal list, e.g. at any time: reckless homicide, involuntary manslaughter, causing/assisting suicide, feticide, incest, child selling, reckless supervision, offenses involving material harmful to minors/obscenity (IC 35-49-3), any felony related to the health or safety of a child or endangered adult; within 5 years: arson, criminal recklessness, criminal confinement, felony weapons offense, felony operating a vehicle or motorboat while intoxicated, nonsupport of a dependent child. Pending charges for these felonies are also treated as non-waivable in DCS Policy 13.16, as are attempts and out-of-state equivalents. Separately, any other felony, any misdemeanor related to the health and safety of a child, a juvenile adjudication for a nonwaivable offense, and any substantiated CPS report produce a 'Disqualified' result that bars placement or licensure unless DCS grants a waiver.",
+      "waiver_for_kin": "Nonwaivable-offense convictions cannot be waived for kin or anyone else (the 5-year items become waivable after 5 years). Everything else that disqualifies (other felonies, child-related misdemeanors, juvenile adjudications, substantiated CPS history) can be waived by the DCS Background Check Waiver Committee; the same rules apply to kin and non-kin, and the committee's decision cannot be appealed. For kin, the Kinship Navigator or FCM assembles the waiver packet (SF 57315).",
+      "detail": "Governing texts: IC 31-9-2.1-168; IC 31-34-4-2 and IC 31-34-20-1.5 (relative/out-of-home placement); IC 31-27-4-6 (foster license); DCS Policy 13.16.",
+      "quote": "However, a court or the department shall not make an out-of-home placement if the person has been convicted of a nonwaivable offense, as defined in IC 31-9-2-84.8 that is not specifically excluded under subdivision (1)(B).",
+      "citation": "IC 31-34-4-2(g) (version in the 2026 Code; definition relocated to IC 31-9-2.1-168 effective July 1, 2026); DCS Policy 13.16",
+      "source_url": "https://iga.in.gov/ic/2026/Title_31.pdf",
+      "notes": "DCS Policy 13.16: 'DCS will not grant a waiver for disqualifying criminal history if the person has been convicted of, or has pending charges for, any of the following felonies' (30 items). If a waiver is not granted for an unlicensed placement, 'DCS cannot support or recommend the placement, even if the court orders it over DCS objection.' A substantiated CPS report is a bar unless waived (IC 31-34-4-2(e)(1) and (g))."
+    }
+  },
+  "recent_or_pending_changes": "P.L.145-2026 relocated the Title 31 definitions to IC 31-9-2.1 effective July 1, 2026 (nonwaivable offense is now IC 31-9-2.1-168; some sections still printed in two versions). DCS reissued Chapter 13 policies effective January 1 and July 1, 2026 in a short format, moving procedure into 'Practice SOPs'; only SOPs 13.01, 13.03, 13.04, 13.15 and 13.16 are public, the SOPs for 13.05, 13.09 and 13.11 are on internal SharePoint. Fingerprint registration instructions were reissued effective May 7, 2026.",
+  "confidence": "medium",
+  "open_questions": "Exact number of rejections and timeframe before a name-based check; who pays for non-emergency kin placement prints and DCS-licensed kin foster home prints, and the current fee amount; the IdentoGO-published ID list for the DCS service code; what substitute check is run under the physical-disability exception."
+}

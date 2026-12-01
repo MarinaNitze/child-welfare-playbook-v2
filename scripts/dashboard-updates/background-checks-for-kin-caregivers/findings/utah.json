@@ -1,0 +1,107 @@
+{
+  "jurisdiction": "Utah",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+      "what": "DCFS Practice Guidelines Section 500, Kinship (70 pages): 502.3 background screening requirements, 502.3a unsupervised access, 504 kinship background screening process (IDs, SSN, fees, Live Scan, analysis of results)",
+      "citation": "DCFS Practice Guidelines 502.3, 502.3a, 504.1-504.8",
+      "effective_or_revision_date": "Updated July 2025"
+    },
+    {
+      "url": "https://le.utah.gov/xcode/Title26B/Chapter2/C26B-2-S120_2026050620260506.html",
+      "what": "Utah Code 26B-2-120, Background check - Direct access to children or vulnerable adults (current version)",
+      "citation": "Utah Code Ann. § 26B-2-120(1), (2), (5), (6), (7), (13)",
+      "effective_or_revision_date": "Effective 5/6/2026 (amended by Chapter 358, 2026 General Session); superseded 1/1/2027"
+    },
+    {
+      "url": "https://le.utah.gov/xcode/Title26B/Chapter2/C26B-2-S120_2026050620270101.html",
+      "what": "Utah Code 26B-2-120, future version",
+      "citation": "Utah Code Ann. § 26B-2-120 (eff. 1/1/2027)",
+      "effective_or_revision_date": "Effective 1/1/2027 (Chapter 445, 2026 General Session)"
+    },
+    {
+      "url": "https://adminrules.utah.gov/Rule/1186/51/8103/R501-14",
+      "what": "Utah Administrative Code R501-14, Human Service Program Background Screening (official text, read through a headless browser via the DLBC rules viewer at https://dlbc.utah.gov/dlbc-rules/?selection=R501-14)",
+      "citation": "Utah Admin. Code R501-14-2, -3, -5, -6",
+      "effective_or_revision_date": "Effective Date 11/16/2026"
+    },
+    {
+      "url": "https://dlbc.utah.gov/office-of-background-processing/foster-screenings/",
+      "what": "DHHS Division of Licensing and Background Checks, Office of Background Processing: Foster care screenings page (who is screened, application steps, fees)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://dlbc.utah.gov/wp-content/uploads/DACS-Information-Worksheet-Foster-Providers-_-August-2026.pdf",
+      "what": "DACS Information Worksheet - Foster Providers (the Office of Background Processing application/authorization used by foster parents and adults in the home)",
+      "citation": "DHHS/DLBC form, Feb 2026 (posted August 2026)",
+      "effective_or_revision_date": "Feb 2026"
+    },
+    {
+      "url": "https://dlbc.utah.gov/wp-content/uploads/Foster_Kinship-Respite-Providers-Background-Check-Application-_-August-2026.pdf",
+      "what": "Foster/Kinship Respite Providers Background Check Application",
+      "citation": "DLBC Office of Background Processing form",
+      "effective_or_revision_date": "August 2026"
+    },
+    {
+      "url": "https://dlbc.utah.gov/office-of-background-processing/applications-forms/",
+      "what": "Office of Background Processing forms page, including the Utah consent to background check and FBI privacy statement",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://public.powerdms.com/UTAHDHHS/documents/565000",
+      "what": "DCFS one-page chart 'Background Screening For Unsupervised Access to Children in Care'",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://dcfs.utah.gov/wp-content/uploads/SOUTHWESTERN-KINSHIP-PM-360.pdf",
+      "what": "DCFS kinship brochure (Southwestern region), PM-360",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Neither the kinship practice guidelines (section 504), the statute (26B-2-120) nor the background screening rule (R501-14) says what happens when a person's fingerprints are rejected or cannot be read. Name-based checks are used only as the first-stage screen before a preliminary placement (Utah criminal history through UCJIS, and for a 'friend' placed before the shelter hearing a federal name-based Interstate Identification Index check), always followed by fingerprints within 10 business days or 15 calendar days.",
+      "quote": "Live Scan fingerprint scanning must be completed or fingerprint cards submitted within 10 business days after placement of the child.",
+      "citation": "DCFS Practice Guidelines 502.3(C)(1), 502.3(D)-(E), 504.3; Utah Code Ann. § 26B-2-120(3)(a)(ii); R501-14-5",
+      "source_url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+      "notes": "Hard-copy ten-print cards are the only written alternative to Live Scan and are for people without access to a DCFS Live Scan site. For a 'friend' placed before shelter hearing, failure to complete Live Scan in time means 'the child shall immediately be removed from the home'."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_or_household_members_pay",
+      "amount": "$10 per person for Live Scan at a DCFS office; no application fee for DCFS foster providers or adults in the home",
+      "detail": "The kinship guideline puts the fingerprint scanning fee on the kinship caregiver and each adult in the home, payable by cashier's check or money order (some offices take cash). The Office of Background Processing confirms the amount is $10 and that there is no separate application fee for DCFS foster providers or adults living in the home. If hard cards are used instead, the person also pays the agency that rolls the prints and a transmitting fee. No waiver or reimbursement for kin is written.",
+      "quote": "The kinship caregiver or adults in the home are responsible to pay the fee for scanning the prints.",
+      "citation": "DCFS Practice Guidelines 504.3(B)(2)(a), 504.3(C)(3)(d); DLBC Office of Background Processing, Foster care screenings, 'Submit payment'",
+      "source_url": "https://public.powerdms.com/UTAHDHHS/documents/275057",
+      "notes": "OBP page: 'There is no application fee for DCFS foster providers or adults living in the foster home.' and 'The fee for livescan at a DCFS office is $10. ... As the applicant, you are responsible for providing this fee at the time of the live scan fingerprint appointment'. Guideline 502.3a describes a separate process 'when DCFS is paying for applicants' live scans (up two applicants per unlicensed home)' for respite/child-care providers to unlicensed kinship homes, where the '$10 fee applies' still; that is about respite providers, not the kin caregiver's own household."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18 (fingerprints may be taken up to 30 days before the 18th birthday)",
+      "detail": "Statute limits fingerprints to applicants 18 or older. Household members aged 12-17 get name-based checks only (child and adult abuse registries, juvenile court records). The rule has a youth who is about to turn 18 submit fingerprints within the 30 days before the birthday.",
+      "quote": "only for applicants who are 18 years old or older, fingerprints, in a form specified by the office; and",
+      "citation": "Utah Code Ann. § 26B-2-120(1)(k)(vii); DCFS Practice Guidelines 502.3(B)-(C); Utah Admin. Code R501-14-5(7)(d)",
+      "source_url": "https://le.utah.gov/xcode/Title26B/Chapter2/C26B-2-S120_2026050620260506.html",
+      "notes": "Guideline 502.3(B)(2): child abuse/neglect, adult abuse and juvenile criminal history name-based checks apply to 'all individuals aged 12-17 years living in the home'. R501-14-5(7)(d): 'A minor applicant who submits a youth application with no fingerprints and whose fingerprints are not already in the FBI Rap Back System shall submit fingerprints within 30 days before the minor applicant's 18th birthday.' The foster worksheet asks for full Social Security numbers of children 12 and over in the home."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Mandatory denial for any felony OR misdemeanor conviction within the last three years involving, among others: domestic violence, lewdness, voyeurism, battery, cruelty to animals; pornography or child sexual exploitation offenses; sexual solicitation or prostitution; a violent offense in the presence of a child; any offense in Title 76, Chapter 5, Parts 1-4 or 7 (assault, homicide, kidnapping/trafficking, sexual offenses); offenses against the family; protective order and stalking violations; aggravated arson, burglary or robbery; identity fraud; riot; threatening with a dangerous weapon. Also mandatory denial if a court order prohibits direct access to a child. For prospective foster homes and each adult in the home, lifetime denial for a felony from a named list that tracks the federal categories (child abuse, homicide, kidnapping, trafficking of a child, sexual offenses, incest, felony domestic violence) plus aggravated arson, aggravated burglary and aggravated robbery; and a five-year bar for felony aggravated assault, mayhem and drug offenses. Everything else (older convictions, other felonies within 10 years, sex offender registry listing, supported child-abuse findings within 15 years, juvenile adjudications) goes to a discretionary 'comprehensive review' rather than an automatic bar.",
+      "waiver_for_kin": "No kin waiver of the mandatory denials. The statute's only kin accommodation is timing: the out-of-state registry requirement does not block placement with a relative 'pending completion of the background check'. DCFS guidelines apply the same statutory mandatory-denial criteria to kinship preliminary placements. The exception to the three-year rule in subsection (5)(b) is limited to peer support and mental health professionals serving adults.",
+      "detail": "The additions beyond federal law are mainly the three-year bar that reaches misdemeanors (for example misdemeanor battery or domestic violence) and non-violent offenses such as identity fraud.",
+      "quote": "the office shall deny direct access qualified status to an applicant who, within three years from the date on which the office conducts the background check, was convicted of: (i) a felony or misdemeanor involving conduct that constitutes any of the following: (A) an offense identified as domestic violence, lewdness, voyeurism, battery, cruelty to animals, or bestiality;",
+      "citation": "Utah Code Ann. § 26B-2-120(5)(a), (5)(c), (6), (7), (13)(c)-(e); DCFS Practice Guidelines 504.6(B)",
+      "source_url": "https://le.utah.gov/xcode/Title26B/Chapter2/C26B-2-S120_2026050620260506.html",
+      "notes": "Guideline 504.6(B)(2): 'A child will not be placed in a Preliminary Placement if criminal history requires mandatory denial.' A denied applicant may request an administrative hearing (§ 26B-2-120(11)), which is an appeal, not a waiver. Utah Code §§ 80-2a-301, 80-3-302, 80-3-303 and 80-3-305 (kin placement statutes) were not read; any court authority to place despite a denial is not assessed here."
+    }
+  },
+  "recent_or_pending_changes": "Utah Code 26B-2-120 was amended in the 2026 General Session (Chapter 358, effective 5/6/2026). A further version takes effect 1/1/2027 (Chapter 445): it removes the carve-outs 'other than Section 76-5b-206' in subsection (5)(a)(i)(F) and 'other than Section 76-5-417, 76-5-418, or 76-5-419' in subsection (13)(d)(i)(T), slightly widening the sexual-offense bars. Rule R501-14 shows an effective date of 11/16/2026. The kinship practice guidelines were last updated July 2025 and may not yet reflect the 2026 statute and rule changes.",
+  "confidence": "medium",
+  "open_questions": "1) SAFE forms KBS00 and KBS01 are not public; whether the SSN field can be left blank and how the Office of Background Processing handles an applicant with no SSN. 2) Whether a consular ID is accepted in practice as 'photo identification issued by the government of another country'. 3) No written procedure for rejected or unreadable fingerprints. 4) Whether DCFS ever pays or waives the $10 Live Scan fee for kin caregivers. 5) Utah Code §§ 80-2a-301, 80-3-302, 80-3-303, 80-3-305 were not read."
+}

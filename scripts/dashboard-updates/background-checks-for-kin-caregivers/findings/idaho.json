@@ -1,0 +1,101 @@
+{
+  "jurisdiction": "Idaho",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://adminrules.idaho.gov/rules/current/16/160506.pdf",
+      "what": "IDAPA 16.05.06 Criminal History and Background Checks (fees, application, fingerprints, reprints, unconditional denial, disqualifying crimes)",
+      "citation": "IDAPA 16.05.06.050, .120, .140, .170, .200, .210",
+      "effective_or_revision_date": "sections dated 3-28-23; current version read 2026-12-01"
+    },
+    {
+      "url": "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+      "what": "IDAPA 16.06.02 Foster Care Licensing (kin-specific license, background checks of applicants and adult household members, emergency kin placement)",
+      "citation": "IDAPA 16.06.02.100.03, .202",
+      "effective_or_revision_date": "sections dated 7-1-25 and 7-1-26"
+    },
+    {
+      "url": "https://adminrules.idaho.gov/rules/current/16/160601.pdf",
+      "what": "IDAPA 16.06.01 Child and Family Services (section 009 refers background checks to 16.05.06)",
+      "citation": "IDAPA 16.06.01.009",
+      "effective_or_revision_date": "sections dated 3-15-22 and 7-1-25"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/bcu",
+      "what": "Idaho DHW Background Check Unit page (process, fees, payment code, unconditional denial FAQ)",
+      "citation": "",
+      "effective_or_revision_date": "undated web page"
+    },
+    {
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18188&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "what": "Background Check Unit brochure (what to bring, fees, disqualifying offense lists)",
+      "citation": "BCU brochure Rev 01/2026",
+      "effective_or_revision_date": "2026-01"
+    },
+    {
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18186&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "what": "Department of Health and Welfare Fingerprint Instructions (how to mail in background check materials; FD-258 completion)",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=27318&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "what": "Background Check System User Guide, agency audience (identity verification step, SSN person search)",
+      "citation": "",
+      "effective_or_revision_date": "undated"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families/child-and-family-services-and-foster-care/frequently-asked",
+      "what": "DHW foster care Frequently Asked Questions (background check fee waived for kinship and foster parents)",
+      "citation": "",
+      "effective_or_revision_date": "undated web page"
+    },
+    {
+      "url": "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care/apply",
+      "what": "DHW Apply to Become a Foster Parent page (Employer/Agency ID number for the background check)",
+      "citation": "",
+      "effective_or_revision_date": "undated web page"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "The rule requires ten rolled fingerprints and, if prints are unreadable, reprints within 15 calendar days of notice; failure to comply makes the applicant unavailable. Nothing in the rule or BCU materials provides a name-based substitute or an exemption for people whose prints cannot be read. (A name-based III check exists only as the first step of an emergency kin placement, followed by fingerprints within 10 days.)",
+      "quote": "If an individual's submitted fingerprints are deemed unreadable by the Department, Idaho State Police, or the FBI, the applicant must comply with a request for reprints from the Department within fifteen (15) calendar days from the date of the notice. Failure to comply with the request will result in the applicant being unavailable to provide services.",
+      "citation": "IDAPA 16.05.06.140.03",
+      "source_url": "https://adminrules.idaho.gov/rules/current/16/160506.pdf",
+      "notes": "Any internal BCU procedure for repeated rejections (e.g. FBI name search) is not in the published rule, brochure or mail-in instructions."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "Standard fee $70 (enhanced: $70 plus any other-state registry fees); waived for kinship and foster applicants",
+      "detail": "The rule makes the applicant responsible for a fee of up to $70 but lets the Department waive it for certain individuals. DHW's foster care FAQ says the fee is waived for prospective kinship or foster parents being licensed for children placed by Youth Safety and Permanency (YSP), by entering the 4-digit YSP employer/agency ID number on the application.",
+      "quote": "There is a fee for processing background checks through the Background Check. However, these fees are waived for prospective kinship or foster parents who are becoming licensed and approved to provide kinship, foster, or foster-to-adopt care for children placed by YSP.",
+      "citation": "DHW Child and Family Services and Foster Care FAQ; IDAPA 16.05.06.050",
+      "source_url": "https://healthandwelfare.idaho.gov/services-programs/children-families/child-and-family-services-and-foster-care/frequently-asked",
+      "notes": "The FAQ speaks of 'prospective kinship or foster parents'; it does not say in terms that other adult household members' fees are also waived, though they apply under the same agency ID. Mail-in applicants may pay a local law enforcement agency for rolling prints ('some fingerprinting agencies may charge additional fees'). IDAPA 16.05.06.050: 'The applicant is responsible for the cost of the background check. The Department may waive the fee for certain individuals.'"
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Foster care applicants and 'other adult members of the household' must have the fingerprint-based background check. There is an exception in the other direction: a foster parent's own child who turns 18 and lives continuously in the home need not be checked until age 21, and checks are optional for youth in extended foster care aged 18 to 20.",
+      "quote": "All applicants for a foster care license and other adult members of the household must comply with IDAPA 16.05.06 and the following:",
+      "citation": "IDAPA 16.06.02.202",
+      "source_url": "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+      "notes": "IDAPA 16.06.02.202.02: 'A foster parent's child who turns eighteen (18) and lives continuously in the home is not required to have a background check except as specified in this rule.' ... 'they must complete a background check within fifteen (15) days of turning twenty-one (21)'. The Department 'retains the authority to require a background check at any time on individuals who are residing in a foster home'. The BCU mail-in instructions mention ID rules for minors, but that relates to other programs covered by 16.05.06, not foster household members."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "IDAPA 16.05.06.210 unconditional denial list is far longer than the federal list. Permanent: includes arson, robbery, kidnapping, mayhem, poisoning, felony stalking, video voyeurism, incest, human trafficking, crimes against vulnerable adults, injury to a child (felony or misdemeanor), sexual abuse of an animal, any felony punishable by death or life imprisonment, attempts and conspiracies. Five-year: any other felony, plus misdemeanors (domestic violence, failure to report child abuse, forgery/financial transaction card fraud, identity theft, insurance fraud, public assistance fraud, second-degree stalking, misdemeanor vehicular manslaughter, sexual battery). Three-year: felony drug manufacture/delivery, felony paraphernalia, felony DUI. Registry bars (16.05.06.200): any child protection registry record for foster/adoptive applicants (enhanced clearance classes), sex offender registry record, Medicaid/LEIE exclusion, nurse aide registry record; a knowingly false statement on the application is a five-year bar. 'Conviction' includes withheld judgments and deferred adjudications.",
+      "waiver_for_kin": "None found. Denials under sections 200 and 210 are 'unconditional'; the only recourse is a written challenge within 28 days showing the denial is factually incorrect, then an administrative appeal. The rules read contain no exemption review, variance or kin-specific waiver; the kin-specific license requires a 'background check clearance in accordance with this chapter'.",
+      "detail": "Governing text: IDAPA 16.05.06.200 and .210, applied to foster and kin applicants and adult household members by IDAPA 16.06.02.202 and .100.03.",
+      "quote": "An individual who receives an unconditional denial is not available to provide services, have access, or be licensed or certified by the Department.",
+      "citation": "IDAPA 16.05.06.200; 16.05.06.210",
+      "source_url": "https://adminrules.idaho.gov/rules/current/16/160506.pdf",
+      "notes": "Oddity: felony controlled-substance offenses are listed as three-year crimes (16.05.06.210.03), shorter than the federal five-year bar for drug-related felonies; I did not find text reconciling this for IV-E foster homes. Separately, IDAPA 16.06.02 lets the Department revoke a license on underlying facts even where there was a withheld judgment, dismissal or sealed record, and 'A clearance from the background check unit does not preclude the revocation of a license'."
+    }
+  },
+  "recent_or_pending_changes": "IDAPA 16.06.02 was amended effective 7-1-26 to add a 'Kin-specific License' (separate, expedited path requiring a relationship with the child, a background check clearance, and an abbreviated kin caregiver assessment) and to revise emergency kin placement fingerprint timing (fingerprints to BCU within 10 calendar days of the name-based check). BCU brochure revised 01/2026.",
+  "confidence": "medium",
+  "open_questions": "Which photo IDs the BCU actually accepts (the list, if any, is inside the login-only Background Check System); whether the online application requires an SSN; whether fee waiver covers every adult household member; any internal procedure for people whose fingerprints are repeatedly rejected; how the three-year drug-felony rule is squared with the federal five-year bar."
+}

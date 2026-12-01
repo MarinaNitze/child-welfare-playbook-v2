@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "West Virginia",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://bss.wv.gov/media/21074/download?inline",
+      "what": "Bureau for Social Services Placement Certification Policy (formerly Homefinding Policy): Criminal Records Check, Disqualifying Offenses, Variances, protective services record check",
+      "citation": "Placement Certification Policy, section 2.3 'Criminal Records Check' (pp. 19-21)",
+      "effective_or_revision_date": "Revised July 2026"
+    },
+    {
+      "url": "https://bss.wv.gov/media/20515/download?inline",
+      "what": "Criminal and Protective Services Background Check Policy",
+      "citation": "BSS Criminal and Protective Services Background Check Policy, sections 2-3",
+      "effective_or_revision_date": "June 2023"
+    },
+    {
+      "url": "https://cares.dhhr.wv.gov/",
+      "what": "WV CARES portal landing page (public notices: fingerprint fee, forms, governing statute and rule)",
+      "citation": "",
+      "effective_or_revision_date": "notices dated through 11/23/2026"
+    },
+    {
+      "url": "https://oig.wv.gov/WVCARES",
+      "what": "Office of Inspector General WV CARES page, with 'Application Tips' and 'Variance Tips' sheets",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://bms.wv.gov/media/40975/download",
+      "what": "Bureau for Medical Services Provider Manual Chapter 700, WV CARES (written for Medicaid providers; describes WV CARES fingerprint process)",
+      "citation": "BMS Provider Manual, Chapter 700, section 700.2",
+      "effective_or_revision_date": "New 4/1/2018"
+    },
+    {
+      "url": "https://bss.wv.gov/media/21012/download",
+      "what": "Authorization and Release for Protective Services And Provider Record Checks for All Resource/Foster and Kinship/Relative Providers",
+      "citation": "Form BSS-PSRC-Adopt/Foster",
+      "effective_or_revision_date": "Revised 7/2025"
+    },
+    {
+      "url": "https://www.identogo.com/locations/west-virginia",
+      "what": "IdentoGO West Virginia page and its 2018 FAQ PDF (no ID list in either)",
+      "citation": "",
+      "effective_or_revision_date": "FAQ updated September 12, 2018"
+    },
+    {
+      "url": "https://bss.wv.gov/bss-services/child-welfare-policy",
+      "what": "BSS child welfare policy index (used to find current policies; the May 2022 Foster Care Policy starting address returns 404)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "The only written statement found is in the Medicaid provider manual chapter on WV CARES: WV CARES may ask for a name-based search after two federal or two state rejections. The foster care policies say nothing on rejected prints.",
+      "quote": "Note: WV CARES may request a name-based search when two federal or two state rejections have been received. Once the name-based search results are received they will enter a fitness determination.",
+      "citation": "BMS Provider Manual, Chapter 700 WV CARES, section 700.2 (New 4/1/2018)",
+      "source_url": "https://bms.wv.gov/media/40975/download",
+      "notes": "Source is written for Medicaid provider employees, not foster or kin caregivers, and dates from 2018; kin caregivers go through the same WV CARES unit. The WV CARES rule (now 71 CSR 11) could not be read: the Secretary of State and Legislature sites reset the connection."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$40.25 fingerprinting fee from 10/1/2026, covered by a coupon code for kin",
+      "detail": "The WV CARES Liaison gives the kinship/relative caregiver a coupon code to pay the fingerprinting fee. The policy also lists transportation costs for fingerprinting among costs that can be covered.",
+      "quote": "provide the caregiver(s) with a coupon code to pay the fee associated with fingerprinting. The caregiver(s) and all household members should be scheduled for fingerprinting within three business days after the required five-day, first encounter visit by the placement worker.",
+      "citation": "Placement Certification Policy (July 2026), 'Criminal Records Check', p. 19; WV CARES portal notice of 10/1/2026",
+      "source_url": "https://bss.wv.gov/media/21074/download?inline",
+      "notes": "The policy speaks of a coupon code for 'the caregiver(s)'; it does not say in so many words that each other adult household member also gets one, though the liaison schedules all adult household members. Fee amount from WV CARES portal: 'effective today the fee for fingerprinting has increased to $40.25'."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The policy has all applicants and other adults in the home complete the WV CARES self-disclosure form and has the liaison schedule 'all adult household members' for fingerprinting. The 2023 background check policy refers to household members over age 18.",
+      "quote": "The WV CARES Liaison will then contact the kinship/relative caregiver within three business days to discuss the process, scheduling an appointment for all adult household members to be fingerprinted",
+      "citation": "Placement Certification Policy (July 2026), 'Criminal Records Check', p. 19",
+      "source_url": "https://bss.wv.gov/media/21074/download?inline",
+      "notes": "Protective services record checks also apply to household members over 18. W. Va. Code § 49-2-114 itself could not be read (connection reset)."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "WV CARES rule categories far beyond the federal list, covering convictions or pending charges: benefit fraud (welfare, unemployment, workers' compensation, Social Security), health care fraud, all felony and misdemeanor drug crimes, felony property crimes, felony and misdemeanor crimes against the person, sexual offenses, felony crimes against public justice (for example failure to pay child support, perjury), felony and serious traffic offenses, money laundering, falsifying the self-disclosure form. Separately, the placement worker must deny the application for substantiated child or adult maltreatment, an abuse/neglect adjudication, or a termination of parental rights of any household member.",
+      "waiver_for_kin": "Criminal findings: the applicant may ask WV CARES (not the Bureau) for a variance within 30 days of the ineligible determination; there is no kin-specific standard, and the policy contemplates offenses where 'no variance is permitted'. Maltreatment findings: the policy says to deny and gives no waiver.",
+      "detail": "The policy list is described as examples; WV CARES makes the final decision.",
+      "quote": "West Virginia Clearance for Access: Registry and Employment Screening Legislative Rule, 64 C.S.R. 123, requires that certain crimes (convictions or pending charges) result in an automatic disqualification or a “not eligible” determination.",
+      "citation": "Placement Certification Policy (July 2026), 'Disqualifying Offenses', 'Variances', 'Child/Adult Protective Services Records Check', pp. 20-21",
+      "source_url": "https://bss.wv.gov/media/21074/download?inline",
+      "notes": "Which specific offenses can never receive a variance is set in the WV CARES rule, which I could not read. The policy cites it as 64 C.S.R. 123 and 69-10-7; the WV CARES portal says the rule is now at §71-11-1 et seq. and the statute at W. Va. Code §16B-15-1 et seq. (the policy still cites §16-49-5)."
+    }
+  },
+  "recent_or_pending_changes": "The Homefinding Policy was renamed Placement Certification Policy (March 2026) and revised again July 2026. WV CARES now operates under W. Va. Code §16B-15-1 et seq. and rule §71-11-1 et seq. (recodified from §16-49 and 69 CSR 10). New WV CARES self-disclosure and variance forms became mandatory July 1, 2026. The IdentoGO fingerprinting fee rose to $40.25 on October 1, 2026. WV CARES reported fingerprint-matching delays through mid-2026.",
+  "confidence": "medium",
+  "open_questions": "IdentoGO's ID list for West Virginia. Text of W. Va. Code §49-2-114, §16B-15 and the WV CARES rule (sites reset the connection for curl and for a headless browser), including which offenses are barred from variance and whether the name-based fallback is in the rule. Whether the coupon code covers every adult household member. Whether the WV CARES self-disclosure form requires the Social Security number."
+}

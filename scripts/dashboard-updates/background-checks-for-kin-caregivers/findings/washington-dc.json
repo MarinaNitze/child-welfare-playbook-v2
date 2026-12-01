@@ -1,0 +1,83 @@
+{
+  "jurisdiction": "Washington, D.C.",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-1305.02",
+      "what": "D.C. Official Code, Criminal Records Check part: who must be checked, application and timing, fees, processing, results, failure to apply",
+      "citation": "D.C. Code §§ 4-1305.02 to 4-1305.08",
+      "effective_or_revision_date": "§ 4-1305.02 last amended by D.C. Law 26-159, eff. 2026-08-14"
+    },
+    {
+      "url": "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=29-6008",
+      "what": "D.C. Municipal Regulations, foster homes chapter: criminal records check; child protection register check (29-6009); temporary license for kin (29-6027) (Word files downloaded from dcregs.dc.gov)",
+      "citation": "29 DCMR §§ 6008, 6009, 6027",
+      "effective_or_revision_date": "final rulemaking 71 DCR 002859, effective 2024-03-15"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Temporary%20Licensing%20of%20Foster%20Homes%20for%20Kin%20%28final%29%28H%29_2.pdf",
+      "what": "CFSA policy: Temporary Licensing of Foster Homes for Kin, with Attachment B (waivable requirements)",
+      "citation": "CFSA Program Policy, Temporary Licensing of Foster Homes for Kin",
+      "effective_or_revision_date": "effective 2011-09-20 (predates the 2024 rule changes)"
+    },
+    {
+      "url": "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/DC%20Emergency%20Kinship%20Packet%206.2018.pdf",
+      "what": "CFSA DC Emergency Kinship Packet: 'FBI and DC MPD Local Criminal Background Check Application - Kinship', Triple I request form, Child Protection Register application (scanned PDF, read by OCR)",
+      "citation": "CFSA DC Emergency Kinship Packet (6/2018); criminal background check application 'Revised 6/2018'",
+      "effective_or_revision_date": "June 2018"
+    },
+    {
+      "url": "https://cfsa.dc.gov/service/background-checks",
+      "what": "CFSA background checks, foster parent, kinship care and FAQ web pages (curl refused with 403; read in a browser session) - contain Child Protection Register information only, nothing on fingerprint ID, fees or unreadable prints",
+      "citation": "cfsa.dc.gov",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://code.dccouncil.gov/us/dc/council/laws/24-118",
+      "what": "Starting address: D.C. Law 24-118 (Grandparent and Close Relative Caregivers Program subsidy amendments) - not about background checks",
+      "citation": "D.C. Law 24-118",
+      "effective_or_revision_date": "2022"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "D.C. Code §§ 4-1305.03 and 4-1305.05, 29 DCMR § 6008 and the kin temporary licensing policy were read. The statute requires a 'complete set of legible fingerprints'; nothing provides a name-based substitute when prints cannot be read. The name-based Triple I (NCIC) check is only the pre-placement step for a temporary kin licence and must be followed by live scan.",
+      "quote": "A complete set of legible fingerprints taken on standard fingerprint cards by the Agency or the police;",
+      "citation": "D.C. Code § 4-1305.03(a)(1); 29 DCMR § 6027.1(c)-(d)",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-1305.03",
+      "notes": "CFSA kin policy (2011): 'A live scan will be conducted within 7 days after the receipt of an NCIC records check.'"
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_or_household_members_pay",
+      "amount": "not stated",
+      "detail": "The statute says the person who must be checked pays the FBI fee and the police and Agency administrative costs, but lets CFSA or a child-placing agency pay instead. No CFSA policy, form or web page read says whether CFSA charges kin; the kinship packet and live scan form mention no fee, and CFSA does the live scan in-house, so kin may in practice pay nothing, but that is not written.",
+      "quote": "A person who is required to have a criminal records check under this part shall pay for: (1) The mandatory processing fee required by the Federal Bureau of Investigation for conducting the national criminal records check;",
+      "citation": "D.C. Code § 4-1305.04(a)-(b); 29 DCMR § 6008.5",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-1305.04",
+      "notes": "§ 4-1305.04(b): 'The Agency or a licensed child-placing agency may pay for processing fees and costs.' 29 DCMR § 6008.5: 'Nothing in this section shall be read to preclude an agency other than CFSA from paying for all or part of the cost of the criminal records check.' Status reflects the statutory default only."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Criminal records checks (fingerprint-based FBI and MPD checks) cover the kinship applicant and every adult residing in the home; the 2024 rule also covers back-up and extended caregivers, adults in their homes, and adult frequent visitors.",
+      "quote": "An adult residing in the home of an individual described in paragraphs (1), (2), (3), or (4) of this section or, upon order of a judicial officer, an adult who resides in the home of an individual described in paragraph (5) of this section.",
+      "citation": "D.C. Code § 4-1305.02(6); 29 DCMR § 6008.4",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-1305.02",
+      "notes": "CFSA kinship form: 'Each kinship caregiver and adult (18 year and older) household member must complete a separate form'. No checks of household minors were found in the texts read."
+    },
+    "automatic_disqualifiers": {
+      "status": "federal_list_only",
+      "added_disqualifiers": "No added crimes: the statute and 29 DCMR § 6008.6 repeat the federal list (with 'intrafamily offense' for spousal abuse). Non-conviction bars in the 2024 rule: an applicant or resource parent 'may not be on probation or parole' (§ 6008.11), and a Child Protection Register finding, or being named as possible abuser in an inconclusive or unfounded report, bars licensure unless CFSA decides otherwise after review (§ 6009.3-6009.4).",
+      "waiver_for_kin": "Even the federal-list convictions can be overridden: D.C. Code § 4-1305.06(d) and 29 DCMR § 6008.7 let CFSA approve or license after a discretionary review of the conviction and current circumstances; if the convicted person is the applicant, foster care maintenance payments cannot come from Title IV-E funds. Register findings are reviewable under § 6009.4. No waiver is written for the probation/parole rule.",
+      "detail": "DC's conviction list is the federal list, and DC law treats it as a presumption that CFSA can overcome case by case (for kin and non-kin alike).",
+      "quote": "The individual has a felony conviction for any of the offenses listed in subsections (b) and (c) of this section and, after a discretionary agency review of the conviction and current circumstances, it is determined that an approval, licensure, or permission would be consistent with the health, safety, and welfare of children;",
+      "citation": "D.C. Code § 4-1305.06(b)-(d); 29 DCMR §§ 6008.6, 6008.7, 6008.11, 6009.3, 6009.4",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/4-1305.06",
+      "notes": "Coded federal_list_only because no crimes are added; the probation/parole bar on the applicant is an extra automatic bar that is not on the federal list and has no stated waiver. The 2011 CFSA kin policy lists an older version of § 6008 (felony fraud within 5 years, assault/battery at any time); the 2024 rule text no longer contains those. The published § 6008.6-6008.7 cross-references are off by one (they cite § 6008.6 and § 6008.5)."
+    }
+  },
+  "recent_or_pending_changes": "29 DCMR chapter 60 was rewritten effective 2024-03-15 (71 DCR 002859): criminal records checks now extend to back-up and extended caregivers and adult frequent visitors, and § 6008.11 bars applicants on probation or parole. D.C. Law 26-159 (effective 2026-08-14) amended § 4-1305.02 (its text now also covers SOUL caregivers). CFSA's kin temporary-licensing policy (2011) and the kinship packet (2018) have not been republished since.",
+  "confidence": "medium",
+  "open_questions": "Whether CFSA charges kin anything for fingerprinting. Whether the 2018 kinship fingerprint application is still the form in use and whether the SSN/USCIS field can be left blank. What CFSA does when prints are unreadable. Whether a consular ID would be accepted as 'government-issued photo ID'. Whether the probation/parole bar can be waived for kin."
+}

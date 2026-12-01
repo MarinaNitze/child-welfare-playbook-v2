@@ -1,0 +1,125 @@
+{
+  "jurisdiction": "Nevada",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.leg.state.nv.us/NRS/NRS-424.html",
+      "what": "Nevada Revised Statutes ch. 424 (foster homes): background investigation, fingerprints, list of crimes, removal of convicted residents",
+      "citation": "NRS 424.031, 424.033, 424.0335, 424.034",
+      "effective_or_revision_date": "as amended through 2025 session (history notes cite 2025 Statutes)"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/NRS/NRS-432B.html",
+      "what": "NRS ch. 432B: emergency placement name-based check followed by fingerprints",
+      "citation": "NRS 432B.391",
+      "effective_or_revision_date": "as amended 2023"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/NAC/NAC-432B.html",
+      "what": "Nevada Administrative Code: placement of child in unlicensed home of relative",
+      "citation": "NAC 432B.430, 432B.435",
+      "effective_or_revision_date": "eff. 7-23-2002 (R045-02)"
+    },
+    {
+      "url": "https://www.leg.state.nv.us/NAC/NAC-424.html",
+      "what": "Nevada Administrative Code ch. 424 foster home licensing (waiver/variance rule)",
+      "citation": "NAC 424.800",
+      "effective_or_revision_date": "amended 9-21-2017"
+    },
+    {
+      "url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "what": "DCFS statewide policy 1306 Kinship Licensing Standards (with transmittal letter)",
+      "citation": "DCFS Family Programs Office Policy 1306, MTL 1306-04012024",
+      "effective_or_revision_date": "effective 04/01/2024"
+    },
+    {
+      "url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1301-train-assess-license/1301-training-assessment-and-licensing_2026.pdf",
+      "what": "DCFS statewide policy 1301 Training, Assessment, and Licensing of Family Foster and Adoptive Homes (non-relative homes)",
+      "citation": "DCFS Policy 1301 sec. C",
+      "effective_or_revision_date": "effective October 1, 2026"
+    },
+    {
+      "url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1305-use-of-waivers---fc--adoption/1305_Use_of_Waivers_Foster_Care_Adoption.pdf",
+      "what": "DCFS policy 1305 Waivers - Foster Care and Adoption",
+      "citation": "DCFS Policy 1305, MTL 1305-02182022",
+      "effective_or_revision_date": "effective 2/18/2022"
+    },
+    {
+      "url": "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/1006%20Out%20of%20Home%20Placement.pdf",
+      "what": "DCFS statewide policy 1006 Out of Home Placement (emergency relative placement, Purpose Code X)",
+      "citation": "DCFS Policy 1006, MTL 1006-09272024",
+      "effective_or_revision_date": "effective 09/27/2024"
+    },
+    {
+      "url": "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/0515_CANSandNCIDRequirements(1).pdf",
+      "what": "DCFS policy 0515 CANS and NCID requirements (older text of the unreadable-fingerprint procedure)",
+      "citation": "DCFS Policy 0515.6.2, MTL 0515-10212011",
+      "effective_or_revision_date": "effective 10/28/2011"
+    },
+    {
+      "url": "https://rccd.nv.gov/FeesForms/z-Fingerprints/",
+      "what": "Nevada State Police Records, Communications and Compliance Division fingerprint / civil applicant page (index of forms and fee schedule)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://rccd.nv.gov/uploadedFiles/gsdnvgov/content/FeesForms/0506RCCD-001-072021rev__Fingerprint%20Request%20Form(30%20July%2021).pdf",
+      "what": "RCCD sample Fingerprint Request Form and cover notice to civil applicant account holders",
+      "citation": "Form 0506RCCD-001 (07/2021rev)",
+      "effective_or_revision_date": "July 30, 2021"
+    },
+    {
+      "url": "https://rccd.nv.gov/uploadedFiles/gsdnvgov/content/FeesForms/Fingerprint_Information_and_Forms/0505RCCD-003-082020__Background%20Waiver__fillable(30%20Mar%2021).pdf",
+      "what": "RCCD Fingerprint Background Waiver (applicant authorization / privacy notice)",
+      "citation": "Form 0505RCCD-003 (08/2020rev)",
+      "effective_or_revision_date": "08/2020"
+    },
+    {
+      "url": "https://rccd.nv.gov/uploadedFiles/gsd.nv.gov/content/FeesForms/Fingerprint_Fees_1_Feb_15/Fingerprint%20Fees(19%20Apr%2022).pdf",
+      "what": "RCCD Fingerprint Fee Structure",
+      "citation": "",
+      "effective_or_revision_date": "Effective January 1, 2019"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_without_failed_attempts",
+      "detail": "For kin specifically, DCFS Policy 1306 (2024) recommends that agencies run a name-based check in lieu of fingerprints for kin caregivers who lack immigration documentation or have no fingerprints (missing fingers, age, chemical exposure); the DCFS Administrator may grant an exception for a kinship license, the home is then not Title IV-E reimbursable, and the agency should pay the full maintenance rate from state or county funds. No prior rejected submissions are required in that text. For non-relative foster/adoptive applicants, Policy 1301 (eff. 10/1/2026) is stricter: prints must be rejected two times before a name check request, except that when prints are not legible because of a disabling condition the agency must use a name-based check or another comprehensive process.",
+      "quote": "It is recommended agencies conduct a name-based background check in lieu of fingerprint-based check for kin caregivers, especially for those who do not have documentation indicating immigration status or do not have fingerprints (such as those missing fingers, or no longer have fingerprints due to age, or exposure to chemicals, etc.).",
+      "citation": "DCFS Statewide Policy 1306 Kinship Licensing Standards, 'Funding Requirements for a Kinship License' para. 3(a) (eff. 04/01/2024)",
+      "source_url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "notes": "Policy 1301 sec. C.2.a (non-relative homes): 'Prints must be rejected two times before a name check request can be submitted.' Policy 1306 leaves the mechanics to 'internal agency procedure for more information regarding the need for a waiver and the alterative fingerprinting process'; those county/rural procedures were not found."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_or_household_members_pay",
+      "amount": "State/FBI processing fee $40.25 per fingerprint-based submission (State $27.00 + FBI $13.25) per the RCCD fee schedule effective January 1, 2019; the fingerprint site's own rolling fee is additional and not set by the state",
+      "detail": "Statute lets the licensing authority charge each person investigated for the reasonable cost of the investigation, with no exemption for relatives. DCFS Policy 1006 acknowledges that a relative or fictive kin 'incurs additional costs to have fingerprints submitted twice' when an emergency Purpose Code X check is followed by licensing fingerprints. No statewide text was found that waives or reimburses the fee for kin. Governing document treated: NRS 424.031(3), read with DCFS Policy 1006.",
+      "quote": "The licensing authority or its approved designee may charge each person investigated pursuant to this section for the reasonable cost of that investigation.",
+      "citation": "NRS 424.031(3)",
+      "source_url": "https://www.leg.state.nv.us/NRS/NRS-424.html",
+      "notes": "The statute is permissive ('may charge'); individual agencies (Clark County DFS, Washoe County HSA, DCFS rural region) may absorb the cost in practice, but no published text saying so was found. Policy 1006 quote: 'thus a relative or fictive kin incurs additional costs to have fingerprints submitted twice within just a few weeks' time.' Policy 1306 only says agencies should get fingerprints done 'while considering the caregiver's schedule and resources.' The 2019 fee schedule is the one still linked from the RCCD page on 2026-12-01."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprints are required of the applicant/licensee, employees, and residents of the foster home who are 18 or older (and adults who routinely supervise a child, if investigated). Participants in the Extended Young Adult Support Services Program are exempt. Same 18+ threshold for unlicensed relative placements (NAC 432B.430(2)) and in the kinship licensing policy.",
+      "quote": "For each relative or fictive kin caregiver seeking approval, and any other adult, 18 and over, living in their home: i. Conduct a fingerprint-based background check",
+      "citation": "DCFS Policy 1306, Standards/Procedures 1(a)(i); NRS 424.033(1); NAC 432B.430(2)",
+      "source_url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "notes": "No fingerprinting or name-based check of household members under 18 was found in the statute, rule or policies read."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "NRS 424.031(1) lists crimes far beyond the federal list, including: any controlled-substance violation (any time; marijuana possession only within 5 years); any sexually related crime; abuse/neglect/exploitation of older or vulnerable persons; contributory delinquency; and, within the preceding 7 years, fraud/theft/burglary/robbery offenses, misdemeanor domestic violence, misdemeanor prostitution/lewdness, Medicaid/Medicare offenses, DUI and alcohol-to-minor offenses, and attempts/conspiracies. Arrests and pending charges for these crimes are also investigated.",
+      "waiver_for_kin": "Partly. For the applicant/licensee the statutory list is discretionary (NRS 424.033(8): licensing authority 'may deny'), and the kinship licensing policy 1306 itself bars approval only for the federal felony list. But any OTHER adult resident (or adult who routinely supervises a child) convicted of an NRS 424.031 crime must be removed from the home (NRS 424.0335), and Policy 1305 says this cannot be waived because NRS chapter 424 is statute. The federal (ASFA) felonies are never waived by the DCFS Administrator. For unlicensed relative placements, NAC 432B.435 lets the Administrator approve placement despite the listed felonies or a crime involving harm to a child.",
+      "detail": "Three layers: (1) Policy 1306 kinship license: 'cannot be approved' only for the federal felony list. (2) NRS 424.031/424.033: longer list, permissive as to the applicant. (3) NRS 424.0335 + Policy 1305: mandatory, non-waivable removal of any other adult household member with a conviction on the longer list.",
+      "quote": "All other adults, to include, employees of the foster home, a resident (18 years of age or older) of a foster home, or any other person who is 18 years or older who routinely supervises a child in a foster home (non-primary), who has been convicted of a crime listed in NRS 424.031, are disqualified as participants for or within the foster home and must be terminated or removed if needed (see NRS 424.0335).",
+      "citation": "DCFS Policy 1305 Waivers - Foster Care and Adoption, para. 6 NOTE (eff. 2/18/2022); NRS 424.031(1), 424.033(8), 424.0335(1); DCFS Policy 1306 1(b)-(c)",
+      "source_url": "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1305-use-of-waivers---fc--adoption/1305_Use_of_Waivers_Foster_Care_Adoption.pdf",
+      "notes": "Preceding sentence in Policy 1305: 'Only the adult licensee applicants may be approved through the permissive language in NRS 424.033.' Policy 1305 also states: 'The Nevada Revised Statute (NRS) Chapter 424 cannot be waived due to it being state statute'. Central-registry (CANS) substantiations are waivable for relatives under Policy 1305 para. 5. Policy 1305 predates Policy 1306 and the 2023/2025 amendments to NRS 424.031; how the two are reconciled for a kin household member with, e.g., a 6-year-old misdemeanor theft conviction is not stated in Policy 1306."
+    }
+  },
+  "recent_or_pending_changes": "Policy 1306 Kinship Licensing Standards is new as of 04/01/2024 (adopted under the 2023 federal kin-specific licensing rule). Policy 1301 was revised with an effective date of October 1, 2026. NRS 424.031 was amended in 2023 and 2025.",
+  "confidence": "medium",
+  "open_questions": "Whether Clark County DFS, Washoe County HSA or DCFS rural offices actually charge kin for fingerprints or absorb the cost; what ID the agencies' own fingerprint staff or sites accept (no published list); the 'internal agency procedure' for the kin name-based alternative referenced in Policy 1306; how the NRS 424.0335 mandatory removal of adult residents interacts with the federal-list-only kinship standard in Policy 1306."
+}

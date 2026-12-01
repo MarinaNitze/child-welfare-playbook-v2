@@ -1,0 +1,83 @@
+{
+  "jurisdiction": "Nebraska",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "what": "Neb. Rev. Stat. 71-1903, foster care investigation and national criminal history record information check",
+      "citation": "Neb. Rev. Stat. § 71-1903",
+      "effective_or_revision_date": "last amended Laws 2013, LB265"
+    },
+    {
+      "url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "what": "395 NAC 3, Foster Care Licensure and Approval, Placement, and Home Studies (official text on the Secretary of State rules site, read in a browser)",
+      "citation": "395 NAC 3-003.08, 3-003.13, 3-004",
+      "effective_or_revision_date": "Effective 6/29/2022"
+    },
+    {
+      "url": "https://statepatrol.nebraska.gov/sites/default/files/id_verification_for_fingerprinting.pdf",
+      "what": "Nebraska State Patrol Fingerprint Identification Policy (ID needed to be fingerprinted at State Patrol sites)",
+      "citation": "",
+      "effective_or_revision_date": "PDF created March 2012; linked as current from the State Patrol fingerprinting page"
+    },
+    {
+      "url": "https://statepatrol.nebraska.gov/services/fingerprinting",
+      "what": "Nebraska State Patrol fingerprinting service page",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://nebraska.tfifamily.org/wp-content/uploads/2026/08/DHHS-Authorization-for-Background-Checks-1.pdf",
+      "what": "DHHS form CFS-123, Authorization for Background Checks (copy hosted by a contracted foster care agency, not dhhs.ne.gov)",
+      "citation": "CFS-123",
+      "effective_or_revision_date": "Rev. 8/2020"
+    },
+    {
+      "url": "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf",
+      "what": "Third-party extract of 395 NAC 3 kin provisions (starting address; checked against the official text)",
+      "citation": "",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Governing texts treated: Neb. Rev. Stat. § 71-1903 and 395 NAC 3. Both require a fingerprint-based national check for the foster parent and each household member 18 or older and say nothing about a name-based check when prints cannot be read. The statute anticipates rejection only by having two sets of prints submitted.",
+      "quote": "The department shall provide two sets of legible fingerprints for such persons to the Nebraska State Patrol for submission to the Federal Bureau of Investigation.",
+      "citation": "Neb. Rev. Stat. § 71-1903(3); 395 NAC 3-003.08(A)(iv), 3-004.02(A)",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "notes": "DHHS internal procedure (program guidance or work instructions) was searched for and not found; an unwritten or internal practice may exist."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "paid by DHHS to the State Patrol; amount not stated in statute",
+      "detail": "By statute the department pays the State Patrol's fee for the national criminal history check required before a foster placement, for the prospective foster parent and each adult household member. Relative and kinship homes are covered because the check is tied to placement by the department.",
+      "quote": "The department shall pay a fee to the Nebraska State Patrol for conducting such check.",
+      "citation": "Neb. Rev. Stat. § 71-1903(3)",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "notes": "Local agencies other than the State Patrol may charge a separate fee for taking prints (State Patrol materials for other programs say so); no foster-specific statement on that was found."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "The national fingerprint check covers the prospective foster parent and each household member 18 or older, for licensed homes and for approved relative and kinship homes. Foster children in the home are excluded.",
+      "quote": "Before the foster care placement of any child in Nebraska by the department, the department shall require a national criminal history record information check of the prospective foster parent of such child and each member of such prospective foster parent's household who is eighteen years of age or older.",
+      "citation": "Neb. Rev. Stat. § 71-1903(3); 395 NAC 3-003.08(A)(iv); 3-004.02(A)",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "notes": "Because the age of majority is 19, an 18-year-old's release must be signed by a parent or guardian (395 NAC 3-003.08(A)(iv); CFS-123). For emergency relative or kinship approval, registry and local law enforcement checks come first and the fingerprint check must be completed within 60 calendar days."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Being identified as a perpetrator on a child abuse and neglect Central Registry or equivalent in any state is an absolute bar, alongside the federal felony list. For relative and kinship home approval this applies to any household member.",
+      "waiver_for_kin": "No. The relative waiver provision covers only non-relative references, capacity, two ground-level exits, and training. Convictions outside the federal list are 'eligible at Department's discretion'.",
+      "detail": "The felony bars track the federal list (lifetime list plus five years for felony assault, battery or drug offences). The addition is the registry bar, which has no time limit and no waiver.",
+      "quote": "(b) The household member is identified as a perpetrator on a Central Registry or equivalent in any state.",
+      "citation": "395 NAC 3-004.02(B)(i)(b) (relative and kinship homes); 3-003.08(A)(v)(1)(b) (licensed homes); 3-003.13 (relative waivers)",
+      "source_url": "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "notes": "Heading of the provision: 'INELIGIBLE. The Relative or Kinship Home will not be approved if the background checks on any household member indicate either of the following'. A licensee who has appealed a registry entry is addressed separately in the disciplinary provisions."
+    }
+  },
+  "recent_or_pending_changes": "None found. 395 NAC 3 was last amended effective 6/29/2022; § 71-1903 last amended 2013.",
+  "confidence": "medium",
+  "open_questions": "Whether DHHS has an internal procedure for unreadable prints; whether CFS-123 Rev. 8/2020 is still the current form and whether SSN is mandatory in practice; whether local print sites charge kin a print-taking fee."
+}

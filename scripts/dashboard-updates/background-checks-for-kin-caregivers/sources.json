@@ -1,0 +1,805 @@
+[
+  {
+    "jurisdiction": "Alabama",
+    "findings_file": "findings/alabama.json",
+    "urls": [
+      "https://alison.legislature.state.al.us/code-of-alabama?section=38-12-3",
+      "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-3",
+      "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-4",
+      "https://alison.legislature.state.al.us/code-of-alabama?section=38-13-7",
+      "https://admincode.legislature.state.al.us/api/chapter/660-5-46",
+      "https://dhr.alabama.gov/wp-content/uploads/2024/03/Foster-Family-Home-Adoptive-Resource-Approval-Policy.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2024/03/Minimum-Standards-for-Foster-Family-Homes.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2026/03/Suitability-Criteria.pdf",
+      "https://dhr.alabama.gov/quick-links/community-provider-links/office-of-criminal-history/",
+      "https://fieldprintalabama.com/individuals"
+    ]
+  },
+  {
+    "jurisdiction": "Alaska",
+    "findings_file": "findings/alaska.json",
+    "urls": [
+      "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=47.14.100&secEnd=47.14.100",
+      "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=47.05.300&secEnd=47.05.390",
+      "https://www.akleg.gov/basis/aac.asp?media=print&secStart=7.10.900&secEnd=7.10.990",
+      "https://manuals.dfcs.alaska.gov/OCS/CPSManual/Policies/Chapter_3_Permanency_Planning_Introduction/5_Background_Checks/3.5.1.htm",
+      "https://manuals.dfcs.alaska.gov/OCS/ResFamManual/Chapters/LICENSING.htm",
+      "https://dfcs.alaska.gov/ocs/Pages/fostercare/ready.aspx",
+      "https://health.alaska.gov/media/auch3uen/release-of-information-12025.pdf",
+      "https://health.alaska.gov/media/d1qkxhpc/nabcs-provider-guide-202506.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "American Samoa",
+    "findings_file": "findings/american-samoa.json",
+    "urls": [
+      "https://www.childwelfare.gov/resources/background-checks-prospective-foster-adoptive-and-kinship-caregivers-american-samoa/"
+    ]
+  },
+  {
+    "jurisdiction": "Arizona",
+    "findings_file": "findings/arizona.json",
+    "urls": [
+      "https://www.azleg.gov/ars/8/00514-03.htm",
+      "https://www.azleg.gov/ars/8/00509.htm",
+      "https://www.azleg.gov/ars/41/01758-07.htm",
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Program%20Policy/04_Out_of_Home_Care/CH4_S03%20Kinship%20Care.htm",
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-16%20Fingerprint%20Clearance%20Card%20Unable%20to%20Print.pdf",
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2015/DCS%2015-07%20Kinship%20Waiver%20Policy.pdf",
+      "https://fieldprintarizona.com/individuals",
+      "https://www.azdps.gov/services/public/fingerprint",
+      "https://www.azdps.gov/sites/default/files/2026-01/NON%20IVP%20Fingerprint%20Verification%20Affidavit_1.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Arkansas",
+    "findings_file": "findings/arkansas.json",
+    "urls": [
+      "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9034&sectionID=60175",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9034&sectionID=60170",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=160&subChapterID=203&partID=744&subPartID=4784&sectionID=29999",
+      "https://codeofarrules.arkansas.gov/Rules/AppendixDocument?appendixID=166&partID=744",
+      "https://arkleg.state.ar.us/Home/FTPDocument?path=/BLR+Publications/Research+Service+Division%5CTask+Forces%5CLegislative+Task+Force+on+Abused+and+Neglected+Children%5CExhibits/Exhibit+11.pdf",
+      "https://cbc.ark.org/static/faqs.html",
+      "https://www.childwelfare.gov/resources/home-study-requirements-prospective-foster-parents-arkansas/"
+    ]
+  },
+  {
+    "jurisdiction": "California",
+    "findings_file": "findings/california.json",
+    "urls": [
+      "https://www.cdss.ca.gov/Portals/9/RFA/Written%20Directives%20V8.pdf?ver=2022-11-02-102947-957",
+      "https://www.cdss.ca.gov/Portals/9/CCR/RFA/RFA%20BAG.pdf",
+      "https://www.cdss.ca.gov/cdssweb/entres/forms/English/RFA01B.pdf",
+      "https://oag.ca.gov/fingerprints",
+      "https://www.oag.ca.gov/sites/all/files/agweb/pdfs/fingerprints/handbook.pdf",
+      "https://www.leginfo.ca.gov/pub/15-16/bill/sen/sb_0901-0950/sb_942_bill_20160801_amended_asm_v94.html",
+      "https://www.cdss.ca.gov/lettersnotices/entres/getinfo/acl05/pdf/05-13.pdf",
+      "https://policy.dcfs.lacounty.gov/wwwroot/elfinder/files/Attachments/007055910_att3.pdf",
+      "https://www.cdss.ca.gov/Portals/9/CCLD/Old/res/pdf/livescanfees.pdf",
+      "https://www.cdss.ca.gov/Portals/9/CCR/RFA/2020/Background%20Check%20FAQs.%207-16-20.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Colorado",
+    "findings_file": "findings/colorado.json",
+    "urls": [
+      "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-19.pdf",
+      "https://leg.colorado.gov/laws/session-laws/HB26-1298/387/download",
+      "https://www.leg.colorado.gov/bill_files/117425/download",
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12039&fileName=12%20CCR%202509-4",
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=10873&fileName=12%20CCR%202509-6",
+      "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8",
+      "https://cbi.colorado.gov/sections/biometric-identification-and-records-unit/biometric-identification-and-records-unit-faqs",
+      "https://cbi.colorado.gov/records-background-checks/employment-and-background-checks",
+      "https://www.coloradofingerprinting.com/cabs/",
+      "https://www.identogo.com/uploads/general/CO_CABS_FAQ.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "findings_file": "findings/connecticut.json",
+    "urls": [
+      "https://prdext2.cga.ct.gov/current/pub/chap_319a.htm",
+      "https://prdext2.cga.ct.gov/current/pub/chap_529.htm",
+      "https://eregulations.ct.gov/eRegsPortal/Browse/RCSA/Title_17aSubtitle_17a-145Section_17a-145-152/",
+      "https://portal.ct.gov/-/media/dcf/policy/chapters/24-1-1-fcd-policy.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/chapters/25-1-kinship-care.pdf",
+      "https://portal.ct.gov/-/media/dcf/policy/bpguides/24-1-pg-fostercare.pdf",
+      "https://portal.ct.gov/-/media/dcf/policy/chapters/2251-barriers-to-placement-new-8112021.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf-009-foster-care-licensing-waiver-rev-12-2021.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/forms/dcf2109pdf.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3033-authorization-for-fc-or-adoption-dcf-cps-bgc-rev-7-2022.pdf",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-2125-fillin-o.pdf",
+      "https://portal.ct.gov/-/media/dcf/policy/forms/universal-background-check-instructions-corrected-92425.pdf",
+      "https://portal.ct.gov/-/media/dcf/dataconnect/legislative-reports/2026/dcf-2025-foster-care-licensing-practice-report.pdf",
+      "https://portal.ct.gov/-/media/dcf/policy/bulletins/2026/policy-bulletin-2026-08.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "findings_file": "findings/delaware.json",
+    "urls": [
+      "https://delcode.delaware.gov/title31/title31.pdf",
+      "https://archive.regulations.delaware.gov/AdminCode/title9/Division%20of%20Family%20Services%20Office%20of%20Child%20Care%20Licensing/300/301.shtml",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-approval-of-foster-family-homes-3-20-24.pdf",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-DFS-ABC-information-waiver-5-28-24.docx",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-adult-household-member-information-waiver-6-7-24.docx",
+      "https://kidsfiles.delaware.gov/policies/dfs/policy-1302-foster-care-application-template-05-28-24.docx",
+      "https://kidsfiles.delaware.gov/policies/dscyf/dsc313-initial-background-check-and-subsequent-arrest.pdf",
+      "https://kids.delaware.gov/management-support-services/criminal-history-unit/",
+      "https://dsp.delaware.gov/obtaining-a-certified-criminal-history/",
+      "https://www.identogo.com/locations/delaware"
+    ]
+  },
+  {
+    "jurisdiction": "Washington, D.C.",
+    "findings_file": "findings/washington-dc.json",
+    "urls": [
+      "https://code.dccouncil.gov/us/dc/council/code/sections/4-1305.02",
+      "https://www.dcregs.dc.gov/Common/DCMR/SectionList.aspx?SectionNumber=29-6008",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/Program%20-%20Temporary%20Licensing%20of%20Foster%20Homes%20for%20Kin%20%28final%29%28H%29_2.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/DC%20Emergency%20Kinship%20Packet%206.2018.pdf",
+      "https://cfsa.dc.gov/service/background-checks",
+      "https://code.dccouncil.gov/us/dc/council/laws/24-118"
+    ]
+  },
+  {
+    "jurisdiction": "Florida",
+    "findings_file": "findings/florida.json",
+    "urls": [
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0039/Sections/0039.0138.html",
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0409/Sections/0409.175.html",
+      "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0435/Sections/0435.04.html",
+      "https://flrules.org/gateway/ruleNo.asp?id=65C-28.011",
+      "https://flrules.org/gateway/ruleno.asp?id=65C-28.020",
+      "https://flrules.org/gateway/RuleNo.asp?ID=65C-45.001",
+      "https://flrules.org/gateway/RuleNo.asp?ID=65C-45.005",
+      "https://www.flrules.org/Gateway/reference.asp?No=Ref-11814",
+      "https://www.flrules.org/Gateway/reference.asp?No=Ref-12404",
+      "https://myflfamilies.com/services/background-screening/frequently-asked-questions-general-topics"
+    ]
+  },
+  {
+    "jurisdiction": "Georgia",
+    "findings_file": "findings/georgia.json",
+    "urls": [
+      "https://pamms.dhs.ga.gov/dfcs/cws/19-08/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/19-09/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-03/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-04/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/22-06/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/14-01/",
+      "https://pamms.dhs.ga.gov/dfcs/cws/_attachments/appendix-c/live-scan-application-form.docx",
+      "https://pamms.dhs.ga.gov/dfcs/cws/_attachments/appendix-c/consent-for-state-criminal-records-check.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Guam",
+    "findings_file": "findings/guam.json",
+    "urls": [
+      "https://col.guamcourts.gov/sites/default/files/26GAR001-01.pdf",
+      "https://archives.guamlegislature.gov/35th_Guam_Legislature/Voting_Records_35th/Bill%20No.%20135-35%20(COR)%20VR.PDF",
+      "https://col.guamcourts.gov/sites/default/files/19gc013.pdf",
+      "https://col.guamcourts.gov/sites/default/files/10gc002.pdf",
+      "https://statecodesfiles.justia.com/guam/2024/title-19/division-1/chapter-4/chapter-4.pdf?ts=1740758227",
+      "https://www.guamchildcare.com/sites/default/files/relative_-_in-home_child_care_provider_faq.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Hawaii",
+    "findings_file": "findings/hawaii.json",
+    "urls": [
+      "https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0346/HRS_0346-0017.htm",
+      "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846/HRS_0846-0002_0007.htm",
+      "https://humanservices.hawaii.gov/wp-content/uploads/2013/01/17-1625-Final-12-9-10.pdf",
+      "https://ag.hawaii.gov/hcjdc/files/2017/11/CHRC-for-NCJ-Purposes-Policy-Manual-2019-08.pdf",
+      "https://rcg.hawaii.gov/wp-content/uploads/2022/11/Resource-Caregiver-Licensing-Checklist-FINAL-10-28-2022.pdf",
+      "https://humanservices.hawaii.gov/ssd/?p=93",
+      "https://cdn.prod.website-files.com/6ad9e7ae2f93a2fefff0f7a1/6ade76e2a74ce6d30ac94470_Becoming-a-Relative-Resource-Caregiver-Brochure-ENGLISH.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Idaho",
+    "findings_file": "findings/idaho.json",
+    "urls": [
+      "https://adminrules.idaho.gov/rules/current/16/160506.pdf",
+      "https://adminrules.idaho.gov/rules/current/16/160602.pdf",
+      "https://adminrules.idaho.gov/rules/current/16/160601.pdf",
+      "https://healthandwelfare.idaho.gov/bcu",
+      "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18188&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18186&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=27318&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "https://healthandwelfare.idaho.gov/services-programs/children-families/child-and-family-services-and-foster-care/frequently-asked",
+      "https://healthandwelfare.idaho.gov/services-programs/children-families-older-adults/child-and-family-services-and-foster-care/apply"
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "findings_file": "findings/illinois.json",
+    "urls": [
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/procedures/procedures-415.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-400/cfs-450-1-authorization-for-background-check-for-relative-home-certification.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-400/cfs-450-relative-caregiver-application-form-for-certification.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-385.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-301.pdf",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-402.pdf",
+      "https://dcfs.illinois.gov/for-providers/background-checks/background-checks-for-foster-parents-and-relative-caregivers.html"
+    ]
+  },
+  {
+    "jurisdiction": "Indiana",
+    "findings_file": "findings/indiana.json",
+    "urls": [
+      "https://www.in.gov/dcs/files/13.05.pdf",
+      "https://www.in.gov/dcs/files/13.06.pdf",
+      "https://www.in.gov/dcs/files/13.09.pdf",
+      "https://www.in.gov/dcs/files/13.10.pdf",
+      "https://www.in.gov/dcs/files/13.11.pdf",
+      "https://www.in.gov/dcs/files/13.12.pdf",
+      "https://www.in.gov/dcs/files/13.15.pdf",
+      "https://www.in.gov/dcs/files/13.15SOP.pdf",
+      "https://www.in.gov/dcs/files/13.16.pdf",
+      "https://www.in.gov/dcs/files/13.16SOP.pdf",
+      "https://www.in.gov/dcs/overview/policies/practice-guidance/",
+      "https://www.in.gov/dA/0b5b19dca5/DCS-LCPA-Foster-Home-Licensing-Registration-Instructions-for-Fingerprinting-in-IN-eff.-5.7.26.docx?language_id=1",
+      "https://www.in.gov/dcs/providers-and-partners/background-checks/national-and-state-fingerprint-based-criminal-history-check",
+      "https://secure.in.gov/dcs/files/57332-1.docx",
+      "https://secure.in.gov/dcs/files/Background-Checks-DCS-24-1.pdf",
+      "https://iga.in.gov/ic/2026/Title_31.pdf",
+      "https://iga.in.gov/ic/2026/Title_10.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "findings_file": "findings/iowa.json",
+    "urls": [
+      "https://hhs.iowa.gov/media/3923/download?inline",
+      "https://hhs.iowa.gov/media/19283/download",
+      "https://www.legis.iowa.gov/docs/code/237.8.pdf",
+      "https://www.legis.iowa.gov/docs/code/702.11.pdf",
+      "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf",
+      "https://hhs.iowa.gov/media/16684/download",
+      "https://dps.iowa.gov/media/152/download",
+      "https://dps.iowa.gov/divisions/criminal-investigation/criminal-history/record-check-forms",
+      "https://hhs.iowa.gov/media/19117/download"
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "findings_file": "findings/kansas.json",
+    "urls": [
+      "https://www.ksrevisor.gov/statutes/chapters/ch65/065_005_0016.html",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf",
+      "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/PDF%20Manuals/PPS%20PPM%20October%202026.pdf",
+      "https://www.dcf.ks.gov/Agency/Operations/Pages/Fingerprint--Srvices.aspx",
+      "https://www.dcf.ks.gov/Agency/Operations/Documents/OBI/Fingerprint%20Information%20Sheet.pdf",
+      "https://www.dcf.ks.gov/Agency/Operations/Documents/OBI/FP1020.docx",
+      "https://www.dcf.ks.gov/Agency/Operations/Documents/OBI/Waiver%20and%20Privacy%20Agreement.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL002%20Individual%20Background%20Check%209.26.pdf",
+      "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20661%20%20Relative%20and%20Non-Related%20Kinship%20Application%209.26.pdf",
+      "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Section_5000_Forms/PPS5143%20Acc.pdf",
+      "https://www.dcf.ks.gov/services/PPS/Documents/PPM_Forms/Appendices/Appendix_5C.docx"
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "findings_file": "findings/kentucky.json",
+    "urls": [
+      "https://apps.legislature.ky.gov/law/kar/titles/922/001/490/",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57451",
+      "https://apps.legislature.ky.gov/law/kar/titles/906/001/190/",
+      "https://manuals-sp-chfs.ky.gov/C8/Pages/C8-2.aspx",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-5-1.aspx",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-159%20Background%20Check%20Request%20for%20Relative%20and%20Fictive%20Kin%20Caregivers%20or%20Adolescent%20and%20Adult%20Household%20Members.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-162%20Kentucky%20National%20Background%20Check%20Program%20Applicant%20Waiver%20Agreement%20Statement.pdf.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/DPP-163%20Kentucky%20National%20Background%20Check%20Program%20(NBCP)%20Disclosures.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/KARES%20User%20Guide%20and%20Training%20Manual.pdf",
+      "https://manuals-sp-chfs.ky.gov/resources/Documents%20and%20Forms/Tip%20Sheet%20for%20Providers%20for%20the%20National%20Background%20Check%20Program%20(NBCP).pdf",
+      "https://wp.kentuckystatepolice.ky.gov/wp-content/uploads/2020/05/KentuckyAgencyAnnouncement_Locations_ID_Payment.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "findings_file": "findings/louisiana.json",
+    "urls": [
+      "https://public.powerdms.com/LADCFS/documents/405544",
+      "https://www.legis.la.gov/Legis/Law.aspx?d=100942",
+      "https://www.legis.la.gov/Legis/Law.aspx?d=79264",
+      "https://www.legis.la.gov/legis/Law.aspx?d=100817",
+      "https://www.legis.la.gov/legis/Law.aspx?d=100822",
+      "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "https://public.powerdms.com/LADCFS/documents/405471",
+      "https://public.powerdms.com/LADCFS/documents/405415",
+      "https://public.powerdms.com/LADCFS/documents/405335",
+      "https://public.powerdms.com/LADCFS/documents/401667",
+      "https://public.powerdms.com/LADCFS/documents/640137",
+      "https://lsp.org/media/x03h3s4h/authorization-form-master-revised-01225-1200-fbi-fee-5-tech-fee-fillable.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Maine",
+    "findings_file": "findings/maine.json",
+    "urls": [
+      "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/148c016-and-015.doc",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/inline-files/5.1%20Resource%20Licensing%20Policy.pdf",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/3.27%20Relative%20Placement%20and%20Kinship%20Care%20Including%20Fictive%20Kin.pdf",
+      "https://www.maine.gov/dhhs/sites/maine.gov.dhhs/files/documents/ocfs/policies/7.6%20Background%20Checks.pdf",
+      "https://legislature.maine.gov/statutes/22/title22sec4005-G.html",
+      "https://legislature.maine.gov/statutes/22/title22sec4005-H.html",
+      "https://legislature.maine.gov/statutes/22/title22sec7802.html",
+      "https://www.identogo.com/uploads/general/Acceptable-Identification_Maine.pdf",
+      "https://www.identogo.com/uploads/general/ME_Fingerprint_Scheduling_Instructions.pdf",
+      "https://www.maine.gov/dhhs/ocfs/support-for-families/fostering-adopting/how-to-become-a-foster-or-adoptive-parent",
+      "https://www.maine.gov/dhhs/ocfs/provider-resources/ocfs-background-check-unit"
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "findings_file": "findings/maryland.json",
+    "urls": [
+      "https://dsd.maryland.gov/regulations/Pages/07.02.09.03.aspx",
+      "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf",
+      "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2025-02%20CW%20Resource%20Home%20Licensing%20Standards.pdf",
+      "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-551&enactments=false",
+      "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false",
+      "https://dpscs.maryland.gov/publicservs/fingerprint.shtml",
+      "https://dpscs.maryland.gov/publicservs/FAQcjis.shtml",
+      "https://dpscs.maryland.gov/publicservs/pdfs/ITCD-16%20-%20Livescan%20Pre-Registration%20App-%20June%202019%20-%20PDF%20Fillable%20(1).pdf",
+      "https://dhs.maryland.gov/documents/Foster%20Care/COMAR%2007.02.11%20-%20Out%20of%20Home%20Placement.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "findings_file": "findings/massachusetts.json",
+    "urls": [
+      "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVII/Chapter119/Section26A",
+      "https://www.mass.gov/doc/background-record-check-policy/download",
+      "https://www.mass.gov/doc/licensing-of-foster-pre-adoptive-and-kinship-families/download",
+      "https://www.mass.gov/doc/110-cmr-7-services/download",
+      "https://www.mass.gov/doc/dcf-foster-careadoption-application/download",
+      "https://www.identogo.com/uploads/general/Acceptable-Forms-of-Identification_Feb2022.pdf",
+      "https://www.mass.gov/doc/110-cmr-18-criminal-offender-record-checks/download"
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "findings_file": "findings/michigan.json",
+    "urls": [
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/FO/Public/FOM/722-03B.pdf",
+      "https://mdhhs-pres-prod.michigan.gov/olmweb/EXF/SR/Public/SRM/200.pdf",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/MDHHS-5770.dotx?rev=50755518751f43c0bd6fd20c7673574c",
+      "https://www.michigan.gov/-/media/Project/Websites/mdhhs/Folder3/Folder95/Folder2/Folder195/Folder1/Folder295/DHS-3130-A.dotx?rev=ab77e455147a44f283a2a3cad58eb310",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Doing-Business-with-MDHHS/Contract-and-Subrecipient-Resources/Foster-Care-Forms/DHS-Pub-114.pdf?rev=22456c3229164192b8f68ad7b2378630",
+      "https://mi.state.identogo.com/?LANG=en",
+      "https://www.michigan.gov/msp/divisions/bid/automated-print-identification-section/ten-print-faqs"
+    ]
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "findings_file": "findings/minnesota.json",
+    "urls": [
+      "https://www.revisor.mn.gov/statutes/cite/245C.05",
+      "https://www.revisor.mn.gov/statutes/cite/245C.10",
+      "https://www.revisor.mn.gov/statutes/cite/245C.15",
+      "https://www.revisor.mn.gov/statutes/cite/245C.24",
+      "https://www.revisor.mn.gov/statutes/cite/245C.30",
+      "https://www.bentoncountymn.gov/DocumentCenter/View/8225/5-Acceptable-Forms-of-Identification-for-DHS-Fingerprinting?bidId=",
+      "https://edocs.mn.gov/forms/DHS-8173-ENG",
+      "https://www.lcc.mn.gov/inactive/hsbtf/Meetings/121021/bgs_taskforce_pres_12_10_2021.pdf",
+      "https://www.revisor.mn.gov/rules/2960/full"
+    ]
+  },
+  {
+    "jurisdiction": "Mississippi",
+    "findings_file": "findings/mississippi.json",
+    "urls": [
+      "https://www.mdcps.ms.gov/sites/default/files/about-us/policies-%26-procedures/Licensure-Policies-revised-1-27-20-2.pdf",
+      "https://www.mdcps.ms.gov/sites/default/files/Foster%20Care%20Policy%20revised%201.30.2024.pdf",
+      "https://www.sos.ms.gov/adminsearch/ACCode/00000834c.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Missouri",
+    "findings_file": "findings/missouri.json",
+    "urls": [
+      "https://revisor.mo.gov/main/OneSection.aspx?section=210.487",
+      "https://revisor.mo.gov/main/OneSection.aspx?section=210.565",
+      "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c35-60.pdf",
+      "https://dssmanuals.mo.gov/child-welfare-manual/section-6-chapter-19-background-checks-subsection-1-fingerprinting/",
+      "https://dssmanuals.mo.gov/section-6-chapter-19-background-checks-subsection-2-reviewing-criminal-history/",
+      "https://apps.mshp.dps.mo.gov/MSHPWeb/PatrolDivisions/CRID/documents/UEP_MOnotificationsingleidrequirement_20180724.pdf",
+      "https://dss.mo.gov/cd/fingerprint-registration-numbers",
+      "https://dssmanuals.mo.gov/wp-content/uploads/2026/07/CDP26-13-Missouri-Foster-Parent-Portal-Go-Live-Instructions.pdf",
+      "https://dssmanuals.mo.gov/child-welfare-manual/chapter-2-1-common-placement-types/"
+    ]
+  },
+  {
+    "jurisdiction": "Montana",
+    "findings_file": "findings/montana.json",
+    "urls": [
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/402-4.pdf",
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/802-3.pdf",
+      "https://dphhs.mt.gov/assets/cfsd/cfsdmanual/802-4.pdf",
+      "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/cfs-lic-018releaseofinformation.pdf",
+      "https://dphhs.mt.gov/cfsd/BackgroundChecks"
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "findings_file": "findings/nebraska.json",
+    "urls": [
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1903",
+      "https://rules.nebraska.gov/rules?agencyId=37&titleId=181",
+      "https://statepatrol.nebraska.gov/sites/default/files/id_verification_for_fingerprinting.pdf",
+      "https://statepatrol.nebraska.gov/services/fingerprinting",
+      "https://nebraska.tfifamily.org/wp-content/uploads/2026/08/DHHS-Authorization-for-Background-Checks-1.pdf",
+      "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "findings_file": "findings/nevada.json",
+    "urls": [
+      "https://www.leg.state.nv.us/NRS/NRS-424.html",
+      "https://www.leg.state.nv.us/NRS/NRS-432B.html",
+      "https://www.leg.state.nv.us/NAC/NAC-432B.html",
+      "https://www.leg.state.nv.us/NAC/NAC-424.html",
+      "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf",
+      "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1301-train-assess-license/1301-training-assessment-and-licensing_2026.pdf",
+      "https://dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1305-use-of-waivers---fc--adoption/1305_Use_of_Waivers_Foster_Care_Adoption.pdf",
+      "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/1006%20Out%20of%20Home%20Placement.pdf",
+      "https://dcfs.nv.gov/uploadedFiles/dcfsnvgov/content/Policies/CW/0515_CANSandNCIDRequirements(1).pdf",
+      "https://rccd.nv.gov/FeesForms/z-Fingerprints/",
+      "https://rccd.nv.gov/uploadedFiles/gsdnvgov/content/FeesForms/0506RCCD-001-072021rev__Fingerprint%20Request%20Form(30%20July%2021).pdf",
+      "https://rccd.nv.gov/uploadedFiles/gsdnvgov/content/FeesForms/Fingerprint_Information_and_Forms/0505RCCD-003-082020__Background%20Waiver__fillable(30%20Mar%2021).pdf",
+      "https://rccd.nv.gov/uploadedFiles/gsd.nv.gov/content/FeesForms/Fingerprint_Fees_1_Feb_15/Fingerprint%20Fees(19%20Apr%2022).pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Hampshire",
+    "findings_file": "findings/new-hampshire.json",
+    "urls": [
+      "https://gc.nh.gov/rsa/html/XII/170-E/170-E-29.htm",
+      "https://gc.nh.gov/rules/state_agencies/he-c6400.html",
+      "https://gc.nh.gov/rsa/html/XII/170-E/170-E-29-a.htm",
+      "https://www.identogo.com/locations/new-hampshire"
+    ]
+  },
+  {
+    "jurisdiction": "New Jersey",
+    "findings_file": "findings/new-jersey.json",
+    "urls": [
+      "https://www.nj.gov/dcf/documents/providers/licensing/laws/DCF-Kinship-Resource-Manual.pdf",
+      "https://pub.njleg.gov/bills/2004/PL04/130_.HTM",
+      "https://www.identogo.com/uploads/general/NJ_FAQ_UEP.pdf",
+      "https://www.identogo.com/locations/new-jersey",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-A-11-200.pdf",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-125.pdf",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-IV-B-2-300.pdf",
+      "https://dcfpolicy.nj.gov/api/policy/download/CPP-X-A-1-26.15.pdf",
+      "https://www.nj.gov/humanservices/opia/providers/employment-controls/fingerprinting/index.shtml",
+      "https://pub.njleg.gov/bills/2000/al01/250_.HTM"
+    ]
+  },
+  {
+    "jurisdiction": "New Mexico",
+    "findings_file": "findings/new-mexico.json",
+    "urls": [
+      "https://srca.nm.gov/parts/title08/08.026.0004.html",
+      "https://www.identogo.com/uploads/general/Acceptable-Identification_New-Mexico.pdf",
+      "https://www.identogo.com/locations/new-mexico",
+      "https://www.identogo.com/uploads/general/NM-ES-FAQs_20230424_final.pdf",
+      "https://www.cyfd.nm.gov/?p=1430",
+      "https://cyfd.nm.gov/wp-content/uploads/2024/01/CYFD_CRC_Application.pdf",
+      "https://srca.nm.gov/parts/title08/08.008.0003.html",
+      "https://www.cyfd.nm.gov/wp-content/uploads/2024/06/chapter-32a-children-s-code-2023.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New York",
+    "findings_file": "findings/new-york.json",
+    "urls": [
+      "https://www.nysenate.gov/legislation/laws/SOS/378-A",
+      "https://www.identogo.com/uploads/general/NY_Solicitud-de-servicios-de-toma-de-huellas-dactilares.pdf",
+      "https://www.identogo.com/locations/new-york",
+      "https://www.nysenate.gov/legislation/laws/SOS/A6T10",
+      "https://www.nysnavigator.org/legal-resources/legal-fact-sheets/"
+    ]
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "findings_file": "findings/north-carolina.json",
+    "urls": [
+      "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131D/GS_131D-10.3A.html",
+      "https://www.ncleg.net/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_131D/Article_1A.pdf",
+      "http://reports.oah.state.nc.us/ncac/title%2010a%20-%20health%20and%20human%20services/chapter%2070%20-%20children's%20services/subchapter%20e/10a%20ncac%2070e%20.1114.pdf",
+      "http://reports.oah.state.nc.us/ncac/title%2010a%20-%20health%20and%20human%20services/chapter%2070%20-%20children's%20services/subchapter%20e/10a%20ncac%2070e%20.1116.pdf",
+      "https://www.ncdhhs.gov/cws582025/open",
+      "https://www.ncdhhs.gov/cws222025a2/open",
+      "https://www.ncdhhs.gov/cws862024/open",
+      "https://www.ncdhhs.gov/cws082025a1/open",
+      "https://policies.ncdhhs.gov/wp-content/uploads/dss-5280.pdf",
+      "https://www.ncdhhs.gov/documents/files/dss/dcdl/childwelfareservices/cws-03-11/open",
+      "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_7b/gs_7b-505.html"
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "findings_file": "findings/north-dakota.json",
+    "urls": [
+      "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf",
+      "https://ndlegis.gov/cencode/t50c11.pdf",
+      "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_25.htm",
+      "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm",
+      "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_30.htm",
+      "https://www.hhs.nd.gov/providers/criminal-background-checks",
+      "https://www.hhs.nd.gov/providers/criminal-background-checks/foster-care",
+      "https://www.nd.gov/eforms/Doc/sfn00836.pdf",
+      "https://www.nd.gov/eforms/Doc/sfn00399.pdf",
+      "https://www.hhs.nd.gov/sites/default/files/documents/cbcu/process-user-guide.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Ohio",
+    "findings_file": "findings/ohio.json",
+    "urls": [
+      "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-42-18",
+      "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5101/2/42/5101$2-42-18_PH_FF_A_APP1_20210614_1207.pdf",
+      "https://codes.ohio.gov/ohio-administrative-code/rule-5180:2-5-09.1",
+      "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5180/2/5/5180$2-5-09$1_PH_FF_N_APP1_20261005_1529.pdf",
+      "https://codes.ohio.gov/assets/laws/administrative-code/pdfs/5180/2/5/5180$2-5-09$1_PH_FF_N_APP3_20261005_1529.pdf",
+      "https://codes.ohio.gov/ohio-revised-code/section-2151.86",
+      "https://www.ohioattorneygeneral.gov/Business/Services-for-Business/WebCheck",
+      "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/BCI-Civilian-Background-Check-Procedures-PDF.aspx",
+      "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/FBI-Background-Check-Procedures-PDF.aspx",
+      "https://www.ohioattorneygeneral.gov/Files/Forms/Forms-for-BCI-Criminal-Records-and-Background-Chec/Background-Check-Forms/2011-2-22_FBINameSearch_BCI-pdf.aspx",
+      "https://www.ohioattorneygeneral.gov/FAQ/Background-Check-FAQs.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "findings_file": "findings/oklahoma.json",
+    "urls": [
+      "https://oklahoma.gov/okdhs/services/cws/fingerprint.html",
+      "https://oklahoma.gov/content/dam/ok/en/okdhs/documents/searchcenter/okdhsformresults/04ad003e.pdf",
+      "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os10A.rtf",
+      "https://oklahoma.gov/okdhs/services/obi/digital.html",
+      "https://oklahoma.gov/okdhs/services/obi/priv_fc.html",
+      "https://oklahoma.gov/okdhs/library/policy/current/oac-340/chapter-75/subchapter-7/parts-2/kinship-placement-for-the-child-in-oklahoma-department-of-human-services-dhs-custody.html"
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "findings_file": "findings/oregon.json",
+    "urls": [
+      "https://www.oregon.gov/odhs/rules-policy/cwrules/413-120-en.pdf",
+      "https://www.oregon.gov/odhs/rules-policy/Documents/cw-procedure-manual.pdf",
+      "https://www.oregon.gov/odhs/background-checks/Pages/fingerprinting.aspx",
+      "https://www.oregon.gov/odhs/background-checks/Pages/faq.aspx",
+      "https://www.oregon.gov/delc/providers/CCLD_Library/CEN-0003-CBR-Livescan-Fingerprinting-Process-EN.pdf",
+      "https://oregon.public.law/rules/oar_413-200-0308",
+      "https://secure.sos.state.or.us/oard/view.action?ruleNumber=413-120-0440"
+    ]
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "findings_file": "findings/pennsylvania.json",
+    "urls": [
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.063..HTM",
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/67/00.075..HTM",
+      "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/fbi-fingerprinting.html",
+      "https://www.identogo.com/uploads/general/FAQs_03_6_26.pdf",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/professional-licensing/identification-documents-accepted-identogo.pdf",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/early-learning/certification/child-care-forms/cy113-form-english-accessible.pdf",
+      "https://www.identogo.com/locations/pennsylvania"
+    ]
+  },
+  {
+    "jurisdiction": "Puerto Rico",
+    "findings_file": "findings/puerto-rico.json",
+    "urls": [
+      "https://docs.pr.gov/files/Familia/Leyes/Ley%20N%C3%BAm%20173%20del%2012%20de%20agosto%20de%202016%20Ley%20para%20el%20Licenciamiento%20de%20Establecimientos%20de%20Cuidado,.pdf",
+      "https://docs.pr.gov/files/Familia/AvisosPublicos/Borrador%20Regla%20Prevenci%C3%B3n%20Maltrato%20Preservaci%C3%B3n%20de%20la%20Familia%20Protecci%C3%B3n%20de%20Menores.pdf",
+      "https://poderjudicial.pr/Documentos/JPN/2023/Ley-57-2023-responsabidades-del-estado.pdf",
+      "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/57-2023.pdf",
+      "https://law.justia.com/codes/puerto-rico/title-eight/"
+    ]
+  },
+  {
+    "jurisdiction": "Rhode Island",
+    "findings_file": "findings/rhode-island.json",
+    "urls": [
+      "https://webserver.rilegislature.gov/Statutes/TITLE14/14-1/14-1-34.htm",
+      "https://rules.sos.ri.gov/Regulations/part/214-10-00-1",
+      "https://rules.sos.ri.gov/Regulations/part/214-40-00-3",
+      "https://datadcyf.ri.gov/policyregs/kinship_care.htm",
+      "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/licensing-child-care/documents/kinship-caregiver-guide-031017.pdf",
+      "https://dcyf.ri.gov/documents/director-memos/directorsmemo-kinshipbackgroundchecks.pdf",
+      "https://riag.ri.gov/i-want/get-background-check",
+      "https://dcyf.ri.gov/services/licensing/foster-care-licensing",
+      "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/documents/records/dcyf-clearance-request-form.pdf",
+      "https://www.johnstonpd.com/assets/pdfs/DCYF%20form.pdf",
+      "https://www.DBR.ri.gov/sites/g/files/xkgbur696/files/2023-07/2023%20%20Fingerprint%20form%20eng%20esp_0.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "findings_file": "findings/south-carolina.json",
+    "urls": [
+      "https://www.scstatehouse.gov/code/t63c007.php",
+      "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf",
+      "https://dss.sc.gov/media/cd1bucqh/policy-1652-sled-and-fbi-fingerprint-based-background-checks.pdf",
+      "https://dss.sc.gov/media/whjj2nll/740-intake-background-checks.pdf",
+      "https://dss.sc.gov/media/lijk4uop/7411-licensure-of-kinship-foster-families.pdf",
+      "https://dss.sc.gov/media/22qeszro/51025-resource_kinship-care-protocol-for-licensing-kin-and-fictive-kin-final.pdf",
+      "https://dss.sc.gov/media/u51bo5ft/51025_placement-with-kinship-caregivers-policy.pdf",
+      "https://dss.sc.gov/media/ms0jowqx/7503-license-waivers.pdf",
+      "https://sc.state.identogo.com/",
+      "https://dss.sc.gov/media/xjbf1fb4/kc_booklet_031120.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "findings_file": "findings/south-dakota.json",
+    "urls": [
+      "https://sdlegislature.gov/api/Rules/67:42:18.html",
+      "https://sdlegislature.gov/api/Rules/67:42:01:05.01.html",
+      "https://sdlegislature.gov/api/Statutes/26-6-14.3.html",
+      "https://sdlegislature.gov/api/Statutes/26-7A-19.html",
+      "https://atg.sd.gov/LawEnforcement/Identification/backgroundcheckrequirements.aspx",
+      "https://atg.sd.gov/LawEnforcement/Identification/bgcheckmail.aspx",
+      "https://atg.sd.gov/docs/AuthReleaseForm.pdf",
+      "https://atg.sd.gov/LawEnforcement/Identification/bgcheckfaqs.aspx",
+      "https://dss.sd.gov/formsandpubs/docs/ADOPFOSTER/Foster_Care_Handbook.pdf",
+      "https://dss.sd.gov/docs/childprotection/2026.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "findings_file": "findings/tennessee.json",
+    "urls": [
+      "https://public.powerdms.com/TNDCS/documents/2099489",
+      "https://public.powerdms.com/TNDCS/documents/2102506",
+      "https://public.powerdms.com/TNDCS/documents/2103855",
+      "https://public.powerdms.com/TNDCS/documents/2099505",
+      "https://public.powerdms.com/TNDCS/documents/2099465",
+      "https://public.powerdms.com/TNDCS/documents/2071678",
+      "https://public.powerdms.com/TNDCS/documents/2072617",
+      "https://www.identogo.com/uploads/general/TN_7-Acceptable-Forms-of-Identification.pdf",
+      "https://www.identogo.com/uploads/general/TN_General_Fingerpring_Instructions-Service_Code_Update.pdf",
+      "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf",
+      "https://publications.tnsosfiles.com/rules_all/2018/0250-07-14.20230315.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "findings_file": "findings/texas.json",
+    "urls": [
+      "https://www.dfps.texas.gov/handbooks/cps/files/CPS_pg_6600.asp",
+      "https://www.dfps.texas.gov/handbooks/CPS/Files/CPS_pg_7000.asp",
+      "https://www.dfps.texas.gov/handbooks/CPS/Resource_Guides/FAD_Background_Check_Resource_Guide.pdf",
+      "https://www.sos.state.tx.us/texreg/archive/June52026/In%20Addition/202602198-3.pdf",
+      "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-fees",
+      "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/fingerprinting",
+      "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-faqs/fingerprinting",
+      "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-faqs/foster-adoptive-homes",
+      "https://www.dps.texas.gov/administration/crime_records/docs/ProveIdForFingerprinting.pdf",
+      "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-0399.docx",
+      "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-902-4054c.docx",
+      "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-6587.docx",
+      "https://www.sos.state.tx.us/texreg/archive/July172026/Adopted%20Rules/26.HEALTH%20AND%20HUMAN%20SERVICES.html",
+      "https://www.dfps.texas.gov/background_checks/fingerprinting.asp"
+    ]
+  },
+  {
+    "jurisdiction": "Utah",
+    "findings_file": "findings/utah.json",
+    "urls": [
+      "https://public.powerdms.com/UTAHDHHS/documents/275057",
+      "https://le.utah.gov/xcode/Title26B/Chapter2/C26B-2-S120_2026050620260506.html",
+      "https://le.utah.gov/xcode/Title26B/Chapter2/C26B-2-S120_2026050620270101.html",
+      "https://adminrules.utah.gov/Rule/1186/51/8103/R501-14",
+      "https://dlbc.utah.gov/office-of-background-processing/foster-screenings/",
+      "https://dlbc.utah.gov/wp-content/uploads/DACS-Information-Worksheet-Foster-Providers-_-August-2026.pdf",
+      "https://dlbc.utah.gov/wp-content/uploads/Foster_Kinship-Respite-Providers-Background-Check-Application-_-August-2026.pdf",
+      "https://dlbc.utah.gov/office-of-background-processing/applications-forms/",
+      "https://public.powerdms.com/UTAHDHHS/documents/565000",
+      "https://dcfs.utah.gov/wp-content/uploads/SOUTHWESTERN-KINSHIP-PM-360.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Vermont",
+    "findings_file": "findings/vermont.json",
+    "urls": [
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy221.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy91.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy84.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Policies/Policy94.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Foster-Care-Licensing-Rules.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Relatives-Friends-Brochure.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Care/PROVIDE-FOSTER-CARE.pdf",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/FSD/Publications/Kinship-Caregivers-Guide.pdf",
+      "https://legislature.vermont.gov/statutes/section/20/117/02062",
+      "https://legislature.vermont.gov/statutes/section/33/001/00152",
+      "https://vcic.vermont.gov/content/non-criminal-fingerprints",
+      "https://vcic.vermont.gov/sites/vcic/files/documents/Fingerprint%20Identification%20Centers_5.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Virginia",
+    "findings_file": "findings/virginia.json",
+    "urls": [
+      "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.1/",
+      "https://law.lis.virginia.gov/vacode/title63.2/chapter9/section63.2-901.2/",
+      "https://law.lis.virginia.gov/vacode/title19.2/chapter23/section19.2-392.02/",
+      "https://law.lis.virginia.gov/admincode/title22/agency40/chapter211/section30/",
+      "https://law.lis.virginia.gov/admincode/title22/agency40/chapter211/section90/",
+      "https://dss.virginia.gov/office-of-background-investigations/resources/fieldprint/",
+      "https://dss.virginia.gov/office-of-background-investigations/foster-care-providers/",
+      "https://www.dss.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/past-memos-and-notices/ARC2026_obi_fee_increase_notice.pdf",
+      "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/additional-resources/Request-to-Discontinue-Reprints.doc",
+      "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/forms-and-documents/Sworn-Statement-for-Parents-Household-Members.pdf",
+      "https://dss.es.virginia.gov/media/vdss/licensing/documents/licensed-child-placing-agencies/additional-resources/Request-for-Criminal-Background-Investigation.doc"
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "findings_file": "findings/washington.json",
+    "urls": [
+      "https://app.leg.wa.gov/WAC/default.aspx?cite=110-04&full=true",
+      "https://www.dcyf.wa.gov/6000-operations/6800-background-checks",
+      "https://www.dcyf.wa.gov/sites/default/files/pubs/ADM_0023.pdf",
+      "https://www.dcyf.wa.gov/sites/default/files/pdf/secretaryslist.pdf",
+      "https://dcyf.wa.gov/services/foster-parenting/kinship-caregivers/rules/background-checks",
+      "https://www.identogo.com/uploads/general/Acceptable-Identification_Washington.pdf",
+      "https://www.dshs.wa.gov/ffa/fingerprinting-faqs",
+      "https://www.dcyf.wa.gov/sites/default/files/forms/09-653.pdf",
+      "https://dcyf.wa.gov/dcyf-policies/3-20-01-applying-foster-parent-or-unlicensed-caregiver"
+    ]
+  },
+  {
+    "jurisdiction": "West Virginia",
+    "findings_file": "findings/west-virginia.json",
+    "urls": [
+      "https://bss.wv.gov/media/21074/download?inline",
+      "https://bss.wv.gov/media/20515/download?inline",
+      "https://cares.dhhr.wv.gov/",
+      "https://oig.wv.gov/WVCARES",
+      "https://bms.wv.gov/media/40975/download",
+      "https://bss.wv.gov/media/21012/download",
+      "https://www.identogo.com/locations/west-virginia",
+      "https://bss.wv.gov/bss-services/child-welfare-policy"
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "findings_file": "findings/wisconsin.json",
+    "urls": [
+      "https://dcf.wisconsin.gov/files/publications/pdf/0131.pdf",
+      "https://dcf.wisconsin.gov/files/publications/pdf/5407.pdf",
+      "https://dcf.wisconsin.gov/cwportal/fc/licensing",
+      "https://dcf.wisconsin.gov/files/forms/doc/2978.docx",
+      "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2025-25.pdf",
+      "https://dcf.wisconsin.gov/files/publications/pdf/5906.pdf",
+      "https://media.wcwpds.wisc.edu/related-training/fcc/m4/docs/FCC-m4-Background-Check-Handout.pdf",
+      "https://fieldprintwisconsin.com/individuals"
+    ]
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "findings_file": "findings/wyoming.json",
+    "urls": [
+      "https://drive.google.com/file/d/1YtaPf1ucK5JOjv59QC5xyMxsUPljdo2t/view?usp=sharing",
+      "https://drive.google.com/file/d/1U1TZJ4qcqZtZxK9Zhx9HJuIcvlFqsKbE/view?usp=sharing",
+      "https://drive.google.com/file/d/1YDhy06GNfCG62TqunF5YExpyV_4qg2VW/view?usp=sharing",
+      "https://drive.google.com/file/d/1vDW_p-F5r1atUm4irwUHacrVJJy4OP-d/view?usp=sharing",
+      "https://dfs.wyo.gov/about/policy-manuals/protective-and-juvenile-services-manual-2/",
+      "https://dfs.wyo.gov/about/central-registry",
+      "https://health.wyo.gov/wp-content/uploads/2021/07/SS-26.pdf",
+      "https://rules.wyo.gov/Search.aspx?mode=7"
+    ]
+  }
+]

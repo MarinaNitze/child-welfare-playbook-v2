@@ -1,0 +1,113 @@
+{
+  "jurisdiction": "North Carolina",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131D/GS_131D-10.3A.html",
+      "what": "G.S. 131D-10.3A Mandatory criminal checks (foster parents and adult household members)",
+      "citation": "N.C.G.S. 131D-10.3A(a)-(i)",
+      "effective_or_revision_date": "as amended through S.L. 2025-27, s. 5.3(b)"
+    },
+    {
+      "url": "https://www.ncleg.net/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_131D/Article_1A.pdf",
+      "what": "G.S. Chapter 131D Article 1A (Control over Child Placing and Child Care) - downloaded; section 10.3A read from the by-section page",
+      "citation": "N.C.G.S. ch. 131D art. 1A",
+      "effective_or_revision_date": ""
+    },
+    {
+      "url": "http://reports.oah.state.nc.us/ncac/title%2010a%20-%20health%20and%20human%20services/chapter%2070%20-%20children's%20services/subchapter%20e/10a%20ncac%2070e%20.1114.pdf",
+      "what": "10A NCAC 70E .1114 Criminal Histories",
+      "citation": "10A NCAC 70E .1114",
+      "effective_or_revision_date": "Eff. September 1, 2007; readopted without change Oct. 3, 2017"
+    },
+    {
+      "url": "http://reports.oah.state.nc.us/ncac/title%2010a%20-%20health%20and%20human%20services/chapter%2070%20-%20children's%20services/subchapter%20e/10a%20ncac%2070e%20.1116.pdf",
+      "what": "10A NCAC 70E .1116 Criminal History Checks",
+      "citation": "10A NCAC 70E .1116",
+      "effective_or_revision_date": "Amended Eff. August 1, 2017"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws582025/open",
+      "what": "NC DSS Dear County Director Letter CWS-58-2025, Foster Parent Fingerprinting Process Update",
+      "citation": "DCDL CWS-58-2025",
+      "effective_or_revision_date": "August 21, 2025"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws222025a2/open",
+      "what": "NC DSS Fingerprint Clearance Process for Potential Foster Parents - Frequently Asked Questions (attachment to CWS-22-2025)",
+      "citation": "CWS-22-2025 attachment 2",
+      "effective_or_revision_date": "April 2025"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws862024/open",
+      "what": "NC DSS Dear County Director Letter CWS-86-2024, Fingerprint Process",
+      "citation": "DCDL CWS-86-2024",
+      "effective_or_revision_date": "November 15, 2024"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws082025a1/open",
+      "what": "Starting address: DSS-5016A Kinship Home License Application",
+      "citation": "DSS-5016 A (7/24)",
+      "effective_or_revision_date": "7/24"
+    },
+    {
+      "url": "https://policies.ncdhhs.gov/wp-content/uploads/dss-5280.pdf",
+      "what": "DSS-5280 Notice - Foster Home Mandatory Criminal History Check (signed by applicant and each adult household member)",
+      "citation": "DSS-5280 (Rev. 09-01-07)",
+      "effective_or_revision_date": "Rev. 09-01-07"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/documents/files/dss/dcdl/childwelfareservices/cws-03-11/open",
+      "what": "NC DSS Dear County Director Letter CWS-03-11, Fingerprints (FBI audit; use of CHRI)",
+      "citation": "DCDL CWS-03-11",
+      "effective_or_revision_date": "March 4, 2011"
+    },
+    {
+      "url": "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_7b/gs_7b-505.html",
+      "what": "Starting address: G.S. 7B-505 placement while in nonsecure custody (relative preference) - no background check detail",
+      "citation": "N.C.G.S. 7B-505",
+      "effective_or_revision_date": ""
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "Written process: when prints are returned as unclassifiable the applicant must be re-printed; after the third returned attempt, DCDEE automatically resubmits to the SBI asking for a 'name search only'. There is no written route to a name-based check without failed attempts (e.g. for a person with no fingers or no accepted ID).",
+      "quote": "The applicant will need to complete another set of fingerprints. If after the third attempt of completing fingerprints are returned, the DCDEE automatically resubmits to the SBI asking for “name search only”.",
+      "citation": "NC DSS Dear County Director Letter CWS-58-2025 (Aug. 21, 2025), process step 5",
+      "source_url": "https://www.ncdhhs.gov/cws582025/open",
+      "notes": "Statute and rules (G.S. 131D-10.3A; 10A NCAC 70E .1116) are silent on unreadable prints; the letter is the governing text."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "No state charge to the applicant stated; SBI bills the Department for the national check",
+      "detail": "By statute the SBI charges the Department (not the applicant) a fee only for the national check, and the Division of Social Services bears the costs of implementing the criminal check section. This applies to all foster parent applicants and adult household members, including a relative or kin applying for a kinship home licence; there is no kin-specific provision. The texts read do not address (a) any 'rolling' fee a local sheriff or police department may charge to take prints, or (b) the cost to an applicant who gets a 'Record Found' letter and must, under the 2025 process, obtain their own FBI (and formerly SBI) criminal history to give to the agency.",
+      "quote": "The State Bureau of Investigation shall perform the State and national criminal history checks on individuals required by this section and shall charge the Department a reasonable fee only for conducting the checks of the national criminal history records authorized by this section. The Division of Social Services, Department of Health and Human Services, shall bear the costs of implementing this section.",
+      "citation": "N.C.G.S. 131D-10.3A(i)",
+      "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131D/GS_131D-10.3A.html",
+      "notes": "Medium confidence on what kin actually pay out of pocket: statute puts the check cost on the State, but local fingerprint-capture fees and right-to-review record fees are not covered by any text read. FAQ (April 2025): 'If the record is found, the applicant will need to get a copy of the criminal record from SBI and FBI.' CWS-58-2025 later changed this so DCDEE sends the SBI results directly to the applicant."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Criminal history (fingerprint) checks are required for foster parents, applicants and individuals 18 or older who reside in the family foster home; the rule requires two sets of fingerprints at initial licensure for applicants and any household member 18 or older. The kinship licence packet requires 'Fingerprint Clearance Letters for each applicant and household member 18 years old and up'.",
+      "quote": "NORTH CAROLINA LAW REQUIRES THAT A CRIMINAL HISTORY CHECK BE CONDUCTED ON ALL PERSONS 18 YEARS OF AGE OR OLDER WHO RESIDE IN A LICENSED FAMILY FOSTER HOME.",
+      "citation": "N.C.G.S. 131D-10.3A(a), (e); 10A NCAC 70E .1116(a); DSS-5016A item (8)",
+      "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131D/GS_131D-10.3A.html",
+      "notes": "No fingerprinting or name-based criminal check of household members under 18 found in the texts read."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "The statutory definition of disqualifying 'criminal history' is the federal felony list plus one addition: a PENDING FELONY INDICTMENT for any of the listed crimes (child abuse or neglect, spousal abuse, crime against a child, violent crime; and physical assault, battery or drug-related offense committed within the past five years) is treated the same as a conviction, and 'similar crimes under federal law or under the laws of other states' are included. No misdemeanors or longer look-back periods are automatic.",
+      "waiver_for_kin": "None. The statute says the Department 'shall prohibit' licensure where a covered person has a 'criminal history', and the 2025 state FAQ answers the kinship question directly: exceptions cannot be made. Other convictions (felony or misdemeanor) are discretionary and can be licensed with a written explanation and a letter of support from the agency director (10A NCAC 70E .1114(d)).",
+      "detail": "Governing documents treated: G.S. 131D-10.3A(c), (e); 10A NCAC 70E .1114; CWS-22-2025 FAQ. The bar applies to the applicant and to any household member 18 or older.",
+      "quote": "The Department shall prohibit an individual from providing foster care by denying or revoking the license to provide foster care if an individual required to submit to a criminal history check pursuant to subsection (a) of this section has a criminal history.",
+      "citation": "N.C.G.S. 131D-10.3A(c) and (e) (definition of 'criminal history'); 10A NCAC 70E .1114(b)-(d); CWS-22-2025 FAQ p. 3",
+      "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_131D/GS_131D-10.3A.html",
+      "notes": "FAQ text: Q 'What about kinship placements that have criminal history?' A 'Exceptions cannot be made for criminal histories that violate Foster Home licensing Admin Rule.' The addition to the federal list is narrow (pending felony indictments); a reader could reasonably code this as federal_list_only. Oddity: rule .1114(d) says convictions 'except those specified in Paragraph (b)' may be considered, which on its face leaves the five-year felonies in paragraph (c) open to consideration, but the statute's 'shall prohibit' covers them. This finding concerns licensed kinship homes; unlicensed relative placements under G.S. 7B-505 were not researched in depth."
+    }
+  },
+  "recent_or_pending_changes": "Foster parent fingerprint process changed effective 2/3/2025 (CWS-86-2024; CWS-22-2025 FAQ): DCDEE now issues only 'Record Found' / 'Record Not Found' letters to the applicant, said to be required for compliance with federal law. S.L. 2025-27 (House Bill 576, June 2025) amended G.S. 131D-10.3A(f) so the Department may give applicants their criminal history; CWS-58-2025 (Aug. 21, 2025) implements this by having DCDEE send SBI results directly to applicants. A separate Kinship Home License Application (DSS-5016A, 7/24) exists following 2023-24 kinship licensing changes.",
+  "confidence": "medium",
+  "open_questions": "Whether local law enforcement agencies charge kin a fingerprint-capture fee and what ID they require (no statewide text); whether the bubble sheet/SBI card requires an SSN; whether any written path exists to a name-based check for a person who cannot be printed at all; background check rules for unlicensed kinship placements."
+}

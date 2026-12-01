@@ -1,0 +1,119 @@
+{
+  "jurisdiction": "Louisiana",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405544",
+      "what": "DCFS Child Welfare policy 1-1000 Criminal Background Clearances (IdentoGO process, ID list, who pays, problems with fingerprinting)",
+      "citation": "DCFS CW Policy 1-1000",
+      "effective_or_revision_date": "Effective December 15, 2025"
+    },
+    {
+      "url": "https://www.legis.la.gov/Legis/Law.aspx?d=100942",
+      "what": "Statute: criminal history and central registry information; bars to approval of foster/adoptive parents and relative guardians",
+      "citation": "La. R.S. 46:51.2",
+      "effective_or_revision_date": "As amended through Acts 2026, No. 803"
+    },
+    {
+      "url": "https://www.legis.la.gov/Legis/Law.aspx?d=79264",
+      "what": "Statute: Child Protection Act - list of crimes (subsection C) and who bears the cost (subsection D)",
+      "citation": "La. R.S. 15:587.1",
+      "effective_or_revision_date": "As amended through Acts 2025, No. 409 (Acts 2025, No. 477 changes eff. Oct. 1, 2027)"
+    },
+    {
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=100817",
+      "what": "Statute: investigation of foster and adoptive parent applicants (fingerprints of applicant and adult family members)",
+      "citation": "La. R.S. 46:282",
+      "effective_or_revision_date": "current on legis.la.gov, read 2026-12-01"
+    },
+    {
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=100822",
+      "what": "Statute: Kinship Foster Care Program",
+      "citation": "La. R.S. 46:286.1",
+      "effective_or_revision_date": "current on legis.la.gov, read 2026-12-01"
+    },
+    {
+      "url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "what": "Louisiana Administrative Code Title 67 (Social Services) - Part V, Chapter 73 child placing agency standards, section 7315 foster and adoptive certification",
+      "citation": "LAC 67:V.7315.B and C",
+      "effective_or_revision_date": "Section last amended LR 47:1849 (December 2021); compilation downloaded 2026-12-01"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "what": "DCFS CW policy 9-400 Qualifications of the Foster and Adoptive Caregivers",
+      "citation": "DCFS CW Policy 9-400",
+      "effective_or_revision_date": "Effective June 1, 2025"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405415",
+      "what": "DCFS CW policy 9-410 Variances and Waivers of Minimum Requirements for Foster and Adoptive Homes",
+      "citation": "DCFS CW Policy 9-410",
+      "effective_or_revision_date": "Revised October 7, 2026"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/405335",
+      "what": "DCFS CW policy 9-537 Relative/Kin Certification",
+      "citation": "DCFS CW Policy 9-537",
+      "effective_or_revision_date": "Revised November 1, 2026"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/401667",
+      "what": "DCFS CW policy 6-430 Home Study for Noncertified Caretakers",
+      "citation": "DCFS CW Policy 6-430",
+      "effective_or_revision_date": "not captured"
+    },
+    {
+      "url": "https://public.powerdms.com/LADCFS/documents/640137",
+      "what": "DCFS CW policy 6-400 Placement of the Child with Relative/Kin Caregivers",
+      "citation": "DCFS CW Policy 6-400",
+      "effective_or_revision_date": "Revised October 2, 2026"
+    },
+    {
+      "url": "https://lsp.org/media/x03h3s4h/authorization-form-master-revised-01225-1200-fbi-fee-5-tech-fee-fillable.pdf",
+      "what": "Louisiana State Police general background check Authorization Form (has a 'DCFS FOSTER/ADOPTIVE' request type) - read for context only; not the DCFS CW form",
+      "citation": "LSP Authorization Form",
+      "effective_or_revision_date": "undated (file name indicates 2025 revision)"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "no_written_alternative",
+      "detail": "Policy 1-1000 section E ('Problems with fingerprint based clearances') addresses only people who cannot get to an IDEMIA site because of a disability or serious health condition: they submit an inked fingerprint card by mail, taken with help from local law enforcement. Nothing in the policy, R.S. 46:51.2, R.S. 46:282 or LAC 67:V.7315 provides a name-based check when prints are unreadable or rejected.",
+      "quote": "There are case specific circumstances that may prevent an applicant from being fingerprinted at an Idemia on-site location, such as a disability or serious health condition.",
+      "citation": "DCFS CW Policy 1-1000, II.E",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405544",
+      "notes": "The quote shows the only alternative written down (mail-in fingerprint card), which is still a fingerprint check. Policy 1-1020 (Disposition and Dissemination of Criminal History Record Information), cited by 1-1000, is not in the public PowerDMS listing and could not be read."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_pay_nothing",
+      "amount": "$59.50 at law enforcement agency sites; $54.50 at other IdentoGO satellite centers - billed to DCFS, not the caregiver",
+      "detail": "DCFS issues an IdentoGO service code so the fee is billed to DCFS Child Welfare State Office. The policy's payer table covers 'DCFS Foster Caregivers and household members, including potential relative/kin foster caregivers' and foster caregivers certified by child placing agencies that serve children in DCFS custody. State law also forbids charging the individual applicant.",
+      "quote": "Through the use of “Service Codes” that are issued by the Regional Designees, associated fees are billed directly to DCFS State Office. The fees are: $59.50 for CBC’s conducted at various Law Enforcement agencies; and $54.50 at other satellite centers.",
+      "citation": "DCFS CW Policy 1-1000, II.A and II.C; La. R.S. 15:587.1(D)(1)",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405544",
+      "notes": "R.S. 15:587.1(D)(1): 'Neither the individual applicant nor a judge exercising juvenile jurisdiction shall bear such costs.' For homes certified by private agencies that do NOT serve children in DCFS custody, and for adoptive parents certified by a child placing agency, the table says 'Direct Pay by the Child Placing Agency'."
+    },
+    "fingerprint_age": {
+      "status": "18_and_older_only",
+      "youngest_age_fingerprinted": "18",
+      "detail": "Fingerprint-based clearances are required of applicants and household members aged 18 and older (excluding youth in DCFS custody), for certified homes and for non-certified relative/kin caretakers. A household member must be submitted within 30 days of turning 18. Clearances are repeated every 3 years.",
+      "quote": "Prior to certification, provider shall submit a request to DCFS for a criminal background check through the Federal Bureau of Investigation (FBI) for any applicant(s) and any member of the applicant’s household aged 18 years and older in accordance with R.S. 46:51.2 for any crime enumerated under R.S. 15:587.1 and Public Law 105-89.",
+      "citation": "LAC 67:V.7315.B.1; DCFS CW Policy 9-400 item 7; DCFS CW Policy 6-430",
+      "source_url": "https://www.doa.la.gov/media/oq1j3hys/67.docx",
+      "notes": "Policy 6-430 (noncertified caretakers): the foster care worker shall 'complete the fingerprint based Criminal Record Clearance and the Agency Background Clearance on all adult household members'. State central registry clearances are likewise limited to household members 18 and older (LAC 67:V.7315.C.1). No name-based or registry check of minors was found."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "(1) Under the licensing rule and DCFS policy, ANY conviction or nolo contendere plea for a crime listed in R.S. 15:587.1(C) bars certification, with no time limit. That list goes well beyond the federal one: e.g. felony drug distribution/manufacture offenses under R.S. 40:966(A)-970(A) at any time (no 5-year limit), all 'crimes of violence' under R.S. 14:2(B), all sex offenses under R.S. 15:541, prostitution-related and obscenity offenses, contributing to delinquency, cruelty to juveniles, criminal neglect of family, and attempts/conspiracies. (2) A valid (justified) finding on the state central registry (or another state's registry) for anyone in the household 18 or older.",
+      "waiver_for_kin": "Not in rule or policy. Policy 9-400: no exceptions or waivers for the listed criminal behaviors; policy 9-410 limits relative waivers to 'non-safety minimum requirements'. The STATUTE is softer: R.S. 46:51.2(C)(1)(c) lets DCFS approve a prospective foster parent or relative guardian with a felony from the R.S. 15:587.1(C) list (other than the federal-list crimes) after an assessment finding the child would not be at risk - this applies to everyone, not only kin.",
+      "detail": "Three layers: the statute mirrors the federal list as absolute bars and makes other R.S. 15:587.1(C) felonies assessable; the child placing agency licensing rule makes every R.S. 15:587.1(C) crime a bar to certification; current DCFS policy says no exceptions or waivers. Non-certified relative/kin placements are governed by policy 6-430 and the statute rather than the certification rule.",
+      "quote": "No exceptions or waivers can be made to criminal behaviors outlined in the Louisiana Child Placing Agency Standards (LCPA).",
+      "citation": "DCFS CW Policy 9-400 item 7 (eff. June 1, 2025); LAC 67:V.7315.B.4 and C.1; La. R.S. 46:51.2(C); La. R.S. 15:587.1(C)",
+      "source_url": "https://public.powerdms.com/LADCFS/documents/405471",
+      "notes": "LAC 67:V.7315.B.4: 'No applicant ... shall be certified by the agency until such person has submitted his or her fingerprints to DCFS ... and it has been determined that such person has not been convicted of or pled nolo contendere to a crime listed in R.S. 15:587.1(C).' LAC 67:V.7315.C.1: 'No person whose name is recorded on the state central registry with a valid (justified) finding of abuse or neglect of a child shall reside in the home.' R.S. 46:51.2(C)(1)(c) reads: 'A felony conviction for a crime listed in R.S. 15:587.1(C), other than a crime listed in Subparagraph (a) or (b) of this Paragraph, unless an assessment of the circumstances of the crime and of the current situation ... has been conducted by the department and it has been determined that the child would not be at risk if placed in the home.' The rule text speaks of the applicant; how a 15:587.1(C) conviction of another adult household member is treated is not spelled out in the rule. Policy 9-537 says applicants denied certification 'may be considered for care setting as non-certified homes if appropriate'."
+    }
+  },
+  "recent_or_pending_changes": "DCFS CW Policy 1-1000 was reissued effective December 15, 2025 (moves fingerprinting from DCFS LIVE-SCAN machines to IdentoGO/IDEMIA with service codes billed to DCFS). Home Development policies were renumbered/revised June 1, 2025; 9-410 (waivers/variances) revised October 7, 2026; 6-400 revised October 2, 2026; 9-537 (relative/kin certification, 30-day certification target) revised November 1, 2026. R.S. 46:51.2 amended by Acts 2025 Nos. 261 and 409 and Acts 2026 No. 803. R.S. 15:587.1 has an amendment (Acts 2025, No. 477) effective Oct. 1, 2027.",
+  "confidence": "medium",
+  "open_questions": "(1) The DCFS CW Background Check Authorization Form is not public, so the SSN question is unanswered. (2) No written rule for unreadable/rejected fingerprints. (3) Tension between R.S. 46:51.2(C)(1)(c) (assessment allowed for non-federal-list felonies) and LAC 67:V.7315.B.4 / Policy 9-400 (no exceptions); unclear which DCFS applies to a non-certified relative placement. (4) Whether the kin-specific licensing standards permitted by the 2023 federal rule have been adopted in LAC was not determined; policy 9-537 was read but its procedures attachment was not."
+}

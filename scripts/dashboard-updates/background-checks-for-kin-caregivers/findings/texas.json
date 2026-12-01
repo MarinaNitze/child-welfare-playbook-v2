@@ -1,0 +1,131 @@
+{
+  "jurisdiction": "Texas",
+  "checked_on": "2026-12-01",
+  "documents_read": [
+    {
+      "url": "https://www.dfps.texas.gov/handbooks/cps/files/CPS_pg_6600.asp",
+      "what": "DFPS CPS Policy Handbook 6600, kinship caregiver assessment and background checks (unverified/unlicensed kinship placements)",
+      "citation": "CPS Handbook 6610, 6620, 6621-6621.8",
+      "effective_or_revision_date": "sections dated CPS September 2026"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/handbooks/CPS/Files/CPS_pg_7000.asp",
+      "what": "DFPS CPS Policy Handbook 7000 (Foster and Adoptive Home Development), background checks for verification as a foster home, including kin seeking verification",
+      "citation": "CPS Handbook 7411, 7412, 7413, 7422",
+      "effective_or_revision_date": "sections dated CPS September 2026"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/handbooks/CPS/Resource_Guides/FAD_Background_Check_Resource_Guide.pdf",
+      "what": "DFPS Foster and Adoptive Home Background Checks Resource Guide",
+      "citation": "FAD Background Check Resource Guide, Figure 1",
+      "effective_or_revision_date": "June 2024"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/texreg/archive/June52026/In%20Addition/202602198-3.pdf",
+      "what": "HHSC chart 'Foster or Adoptive Placements: Criminal History Requirements' as published in the Texas Register (separate columns for unrelated homes and for relative / longstanding-relationship homes)",
+      "citation": "Chart under 26 TAC §745.661, Revised June 2026 (43 pages)",
+      "effective_or_revision_date": "Revised June 2026; Texas Register June 5, 2026"
+    },
+    {
+      "url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-fees",
+      "what": "HHSC Child Care Regulation: Background Check Fees (read through a headless browser; curl returned 403)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/fingerprinting",
+      "what": "HHSC Child Care Regulation: Fingerprinting page (vendor, ID requirements link, homebound and out-of-state applicants)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-faqs/fingerprinting",
+      "what": "HHSC Child Care Regulation: Fingerprinting FAQ (who is fingerprinted, no-SSN scheduling, rejected fingerprints and name-based search)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-faqs/foster-adoptive-homes",
+      "what": "HHSC Child Care Regulation: Foster and Adoptive Homes background check FAQ",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    },
+    {
+      "url": "https://www.dps.texas.gov/administration/crime_records/docs/ProveIdForFingerprinting.pdf",
+      "what": "Texas DPS 'Documents to Prove Identity for Fingerprinting' (ID list for IdentoGO appointments), linked from https://www.dps.texas.gov/section/crime-records/fingerprinting-services",
+      "citation": "DPS Crime Records Division letter",
+      "effective_or_revision_date": "Effective February 16, 2024"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-0399.docx",
+      "what": "DFPS Form 0399, Kinship Release of Information and Acknowledgment (the starting address K-908-0399.pdf returns 'Form not found')",
+      "citation": "Form K-906-0399",
+      "effective_or_revision_date": "Revised March 2024"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-902-4054c.docx",
+      "what": "DFPS Form 4054c, Background Check Statement (foster/adoptive applicants and household members)",
+      "citation": "Form K-902-4054c",
+      "effective_or_revision_date": "Revised March 2026"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?Name=K-906-6587.docx",
+      "what": "DFPS Form 6587, Preliminary Kinship Caregiver Home Assessment",
+      "citation": "Form K-906-6587",
+      "effective_or_revision_date": "not noted"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/texreg/archive/July172026/Adopted%20Rules/26.HEALTH%20AND%20HUMAN%20SERVICES.html",
+      "what": "Texas Register, adopted amendments to 26 TAC Chapter 745 (background check definitions and procedures)",
+      "citation": "26 TAC §§745.21, 745.609, 745.615 and others; 51 TexReg (July 17, 2026)",
+      "effective_or_revision_date": "Effective August 31, 2026"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/background_checks/fingerprinting.asp",
+      "what": "DFPS FBI Fingerprinting Requirements page (mainly contractors and non-DFPS staff; scheduling steps)",
+      "citation": "",
+      "effective_or_revision_date": "read 2026-12-01"
+    }
+  ],
+  "practices": {
+    "name_based_check_when_fingerprints_fail": {
+      "status": "allowed_only_after_rejected_submissions",
+      "detail": "HHSC Child Care Regulation (which processes background checks for verified foster homes, including kin) states that after a first rejection the person is reprinted at no extra charge; if the second set is also rejected, the Centralized Background Check Unit can request a name-based search from the FBI, but only within 90 days of the second rejection and only if the reprint was done within one year. Homebound applicants have a separate in-home fingerprinting process (Form 2856), not a name-based substitute.",
+      "quote": "If the second set of fingerprints is also rejected and was completed within one year of the initial appointment, the CBCU can request a name-based search from the FBI. This search must be requested within 90 days of the second set of rejected fingerprints.",
+      "citation": "HHSC Child Care Regulation, Fingerprinting FAQ, 'How are rejected fingerprints handled...'",
+      "source_url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-faqs/fingerprinting",
+      "notes": "Same FAQ: 'If the CBCU is not notified of the second rejection within the 90-day timeframe, the name-based search cannot be initiated. You will require a new set of fingerprints, and will be required to pay a new fingerprinting fee.' For unverified kinship placements most household members get only a name-based Texas DPS check in the first place; an FBI fingerprint check is added when the person has not lived in Texas for the past two consecutive years (CPS Handbook 6621.2). No DFPS-specific rejected-print procedure for that kinship FBI check was found."
+    },
+    "fingerprint_fee_for_kin": {
+      "status": "kin_or_household_members_pay",
+      "amount": "$38.00 per person (unpaid roles: foster and adoptive parent applicants and household members); $15.00 DPS + $13.00 FBI + $10.00 vendor",
+      "detail": "HHSC's published fee page says the fingerprint fee is paid at the appointment by the applicant and expressly lists foster and adoptive parent applicants and household members in the $38.00 category. No exemption, waiver or reimbursement for kinship caregivers is stated. A child-placing agency may set up a direct-billing account with IdentoGO and pay for its applicants, but that is optional.",
+      "quote": "The cost for a fingerprint-based criminal history check for unpaid positions (foster and adoptive parent applicants, household members, volunteers, and any other individuals who are not paid for the role in which the background check is requested) is $38.00.",
+      "citation": "HHSC Child Care Regulation, Background Check Fees",
+      "source_url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-fees",
+      "notes": "Same page: 'The following fees are paid at the fingerprinting appointment by the background check applicant'. It also says 'Certain residential facilities and foster care settings may be exempt from background check fees', which refers to the separate $2 per-check fee operations pay to CCR. Whether DFPS itself pays IdentoGO for kin it is verifying through its own FAD program, or for the FBI check on an unverified kinship caregiver new to Texas, is not stated in any text read. The name-based DPS checks DFPS runs on unverified kinship households carry no charge to the family that was found."
+    },
+    "fingerprint_age": {
+      "status": "under_18_fingerprinted",
+      "youngest_age_fingerprinted": "14",
+      "detail": "For verified foster homes (including kin who become verified), HHSC lists fingerprint-based checks for each current or prospective foster parent and for each person 14 years of age or older who resides in the home. DPS publishes a separate ID rule for minors being fingerprinted. For unverified kinship placements, criminal checks also start at age 14 but are name-based unless the person has lived outside Texas in the past two years, in which case an FBI fingerprint check is required for household members 14 or older.",
+      "quote": "Each person 14 years of age or older who: Resides in the operation; or Will reside in a prospective adoptive home if the adoption is through a child-placing agency",
+      "citation": "HHSC Child Care Regulation, Fingerprinting FAQ, 'Who is required complete a fingerprint check?'; 26 TAC §§745.605, 745.611; CPS Handbook 6621.2",
+      "source_url": "https://www.hhs.texas.gov/providers/child-care-regulation/child-care-regulation-background-checks/background-check-faqs/fingerprinting",
+      "notes": "Foster/Adoptive FAQ: all foster or adoptive parents 'and all household members aged 14 years old or older' must have completed background checks before verification. CPS Handbook 6621.2: 'If the kinship caregiver, household member age 14 or older, or anyone who cares for the child has not lived in Texas for the past two consecutive years, DFPS or the SSCC must perform both of the following: A Texas criminal history check. An FBI fingerprint check.' Form 0399 tells kin an FBI report is needed 'If you have lived in Texas three years or less' (the form and handbook differ: three years vs two). The text of 26 TAC §745.605/§745.611 could not be read on the Secretary of State's new rules site; the age-14 rule is taken from HHSC's own FAQ."
+    },
+    "automatic_disqualifiers": {
+      "status": "longer_list_some_not_waivable",
+      "added_disqualifiers": "Texas uses a 43-page offense chart with columns for felonies and misdemeanors and separate columns for relative / longstanding-relationship homes. It adds many absolute bars beyond the federal list, with no risk evaluation and applying to relatives too, for example: criminal solicitation of a minor even as a misdemeanor, kidnapping, smuggling of persons, operation of a stash house, trafficking of persons, felony public lewdness and felony indecent exposure. Other offenses carry 5- or 10-year bars with risk evaluation afterwards, or require an approved risk evaluation (including misdemeanors). Abuse/neglect registry: a DFPS 'Reason to Believe' finding for sexual abuse is a permanent bar with no risk evaluation; a physical abuse finding bars an unrelated applicant and may bar a relative; a pending abuse/neglect investigation, or an accepted indictment/complaint for a listed felony, blocks verification.",
+      "waiver_for_kin": "Two tracks. (1) Verified (licensed) kinship foster homes: offenses marked 'Risk Evaluation' can be approved through an HHSC risk evaluation, and the relative columns of the chart are in places more lenient than the unrelated columns, but offenses marked 'Absolute Bar' cannot be waived for anyone. (2) Unverified kinship placements made by DFPS: all bars, including 'absolute' ones, can be overcome if the regional director (or SSCC equivalent) grants an exception after a Kinship Safety Evaluation; staff are told not to rule out kin solely on criminal history. A kin home approved that way is not guaranteed verification, kinship assistance or adoption approval.",
+      "detail": "So a kin caregiver with an absolute-bar conviction can receive placement of the child through the kinship exception process but cannot become a verified (paid, IV-E eligible) foster home.",
+      "quote": "Absolute Bar: A person convicted of the crime is permanently prohibited from being present at the operation while children are in care, and the person does not qualify for a risk evaluation.",
+      "citation": "HHSC chart 'Foster or Adoptive Placements: Criminal History Requirements' (Revised June 2026) under 26 TAC §745.661; CPS Handbook 6621.4-6621.7; Form 4054c 'Background Check Rules'",
+      "source_url": "https://www.sos.state.tx.us/texreg/archive/June52026/In%20Addition/202602198-3.pdf",
+      "notes": "CPS Handbook 6621.4 (kinship): 'Absolute bars, unless the regional director or SSCC equivalent grants an exception following a Kinship Safety Evaluation.' and 6621.5: 'Not automatically rule out a potential kinship caregiver solely based on criminal history.' 6621.4 also: 'Even if a kinship home is approved following a Kinship Safety Evaluation, if the home applies to become verified to foster or approved to adopt, Residential Child Care Regulation may reach a different conclusion about the safety of the home.' The chart was sampled (Penal Code Titles 4-5), not read row by row."
+    }
+  },
+  "recent_or_pending_changes": "CPS Handbook sections 6610-6621.8 and 7411-7422 carry a 'CPS September 2026' revision date. HHSC adopted amendments to 26 TAC Chapter 745 (definitions, §§745.609, 745.615 and others; repeal of §§745.601 and 745.607; new §745.675) effective August 31, 2026, mainly to add the multi-agency reportable conduct search (SEMARC) to every background check. The criminal history charts were revised June 2026. Form 4054c was revised March 2026. The Secretary of State moved the Texas Administrative Code to a new site (texas-sos.appianportalsgov.com), so older TAC links redirect to a landing page.",
+  "confidence": "medium",
+  "open_questions": "1) Official text of 26 TAC §§745.605, 745.611 and 745.615 (who must be fingerprinted) was not read directly; findings rely on HHSC's FAQ and the CPS handbook. 2) Whether DFPS pays the $38 fee for kin it verifies itself or for kin placed through SSCCs, and who pays for the FBI check on unverified kin new to Texas. 3) Whether kinship caregivers living in Texas more than two years are fingerprinted at all before placement (policy reads as name-based only until they seek verification). 4) CPS Handbook '7411.1 Required Background Check Tables' is referenced but its content was not present on the page. 5) Whether a consular ID satisfies IdentoGO in practice (not on the DPS list)."
+}
