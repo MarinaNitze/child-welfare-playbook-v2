@@ -1,0 +1,65 @@
+{
+  "jurisdiction": "Michigan",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/michigan_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Michigan-Title-IV-E-Prevention-Plan",
+    "title": "Michigan Title IV-E Prevention Plan (cover: '2021-2026 ... Amendment Submission March 2025')",
+    "plan_period": "ACF lists FY 2027-2031; the document's own cover says 2021-2026",
+    "version_or_approval_date": "Cover: 'Amendment Submission March 2025'; Appendix C reproduces MDHHS policy SRM 108 dated 10/01/2025; PDF created 2026-04-09",
+    "pages": 205,
+    "copy": "acf",
+    "amendments_read": "The posted document is itself the amended plan (March 2025 amendment submission) and includes the MOUD program attachments and Appendix C (Family First policy SRM 108, 10/01/2025). No separate amendment files posted."
+  },
+  "candidacy_definition_quote": "MDHHS defines 'candidate for foster care' as a child who is identified as being at imminent risk of entering foster care but who can remain safely in the home or with a relative if evidence-based services or programs to prevent the entry of the child into foster care are provided. All candidate definitions include siblings residing in the household or within partial care or custody of a parent to a child determined to be a candidate for foster care.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The candidate group 'abuse/neglect has not been confirmed but risk exists' includes children eligible for an evidence-based home visiting program and children in referrals screened out by Centralized Intake that carry prevention indicators. For these, a home visiting provider or community partner (e.g. Family Resource Centers, Community Action Agencies) is the primary provider and case manager, with an MDHHS analyst documenting candidacy and acting only as 'prevention monitor'; the plan says families using these services 'do not have an open child protective services case'. However the plan describes these routes as pilots: 'MDHHS is conducting pilots', 'a new pathway being piloted', hospital/Peer Service Navigator identification of substance-exposed infants 'will start as pilot programs'. Eligibility is still determined and recorded by MDHHS (a 'prevention record' in MiSACWIS).",
+      "quote": "MDHHS is conducting pilots with community partners and evidence-based home visiting providers to provide service navigation and title IV-E prevention services to those families that may need services to reduce the risk of a child entering foster care.",
+      "page": "p. 19",
+      "notes": "Also p. 47: 'Contracting with a community-based provider to serve a candidate for foster care is a new pathway being piloted.' p. 18: 'When a child meets program eligibility requirements for Heathy Families America, Parents as Teachers, Nurse Family Partnership, or Family Spirit, the child will be considered eligible for Title IV-E prevention services.' p. 12: an MDHHS position will 'support community-based work facilitating access to prevention services without formal engagement with the child protective services system.' The screen-out route still begins with a report to Centralized Intake. Judgement call between 'in effect' and 'piloted'; the present-tense eligibility rules in the plan and Appendix C policy would support 'in effect'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "None of the eight candidacy populations in Figure 4 is an informal-kinship or kinship-diversion group. Kin appear in three other ways: the definition's 'in the home or with a relative'; the prevention goal options 'live temporarily with a kin caregiver until reunification ... or live permanently with a kin caregiver'; and, inside the adoption/guardianship candidate type, a Kinship Care Navigator referral route.",
+      "quote": "",
+      "page": "",
+      "notes": "Closest text (p. 23): 'MDHHS is committed to building community pathways including the Kinship Care Navigator program or MDHHS direct assistance case manager may refer a family for prevention services assessments and eligibility to help maintain or stabilize kinship placements.' This sits under the adoption/guardianship candidate type and is phrased as a commitment; a reader could reasonably code it as a named kin pathway. Appendix C (p. 168) notes the kin-caregiver goal 'does not include children placed in a relative placement as a result of an out-of-home placement.'"
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are separate candidacy populations in Figure 4. Reunified children stay eligible for 12 months from the date the foster care case closed. For adoption/guardianship, initial focus is children adopted from foster care or in juvenile guardianships; other adoptions and EPIC guardianships are to be added later.",
+      "quote": "A child who was in a foster care placement and was returned to their parents or other relative. [...] A child whose adoption or guardianship arrangement is at risk of disruption or dissolution.",
+      "page": "p. 21 and p. 22 (section headings); same two groups appear as boxes in Figure 4, p. 17",
+      "notes": "Quote joins two section headings."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The plan names siblings of a CANDIDATE (residing in the household or in the partial care or custody of a parent), not siblings of a child in foster care who remain at home.",
+      "quote": "",
+      "page": "",
+      "notes": "p. 16: 'All candidate definitions include siblings residing in the household or within partial care or custody of a parent to a child determined to be a candidate for foster care.' Appendix C p. 169 lists 'A child residing at least partially with a sibling who is determined to be a candidate.' If the grading counts siblings-of-candidates, this would be 'named'."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan states twice that a child becomes a candidate only after birth, even where the home visiting model enrols prenatally. Expectant youth in foster care (including young adult voluntary foster care, and youth expecting a child with another person) are covered through the statutory category. A separate candidate group covers the CHILD of a parent who was in foster care, until the parent reaches 26.",
+      "quote": "A family is not IV-E eligible until there is a child born that meets eligibility criteria.",
+      "page": "p. 24",
+      "notes": "Also p. 40 (Family Spirit): 'For purposes of IV-E prevention, a child becomes an eligible candidate for foster care after birth.' Counter-signals: the screen-out pathway's criteria list (p. 11) includes 'Pregnant person in family' and 'In-utero Substance Use', and p. 23 says that when a former foster youth 'is identified as pregnant or parenting, the MYOI case manager will assess need and determine candidacy eligibility.'"
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child for whom abuse/neglect has been confirmed",
+    "A child for whom abuse/neglect has not been confirmed but risk for abuse/neglect exists (children assigned for an investigation; children eligible for an evidence-based home visiting program; children with screened out referrals from Centralized Intake with specified prevention indicators; children with an open MDHHS prevention case)",
+    "An infant born exposed to substances",
+    "A child with delinquent behaviors under the supervision of MDHHS",
+    "A child of a parent who had been in foster care until the parent reaches age 26",
+    "A child at imminent risk of entering foster care as otherwise determined by a Tribe",
+    "Siblings residing in the household or within partial care or custody of a parent to a child determined to be a candidate"
+  ],
+  "confidence": "medium",
+  "open_questions": "ACF lists the plan period as FY 2027-2031 but the posted document is labelled 2021-2026 (amended March 2025). Its service list matches ACF's list of programs in the current approved plan (including the three MOUD programs), so it appears to be the operative text, but a renewed FY 2027-2031 plan may exist that is not posted. Coding of the community pathway (piloted vs in effect), of kin (Kinship Care Navigator referral route) and of siblings (siblings of candidates, not of children in foster care) are judgement calls explained in the notes."
+}

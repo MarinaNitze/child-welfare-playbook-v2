@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Mississippi",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/mississippi-title-iv-e-prevention-plan_0.pdf",
+    "acf_url": "https://acf.gov/Mississippi-Title-IV-E-Prevention-Plan",
+    "title": "Pathways to Prevention: Mississippi Title IV-E Prevention Plan",
+    "plan_period": "FY 2025-2029 (as listed by ACF; the document states no period)",
+    "version_or_approval_date": "Undated; described in the text as Mississippi's 'initial Title IV-E Prevention Plan'; latest internal date reference is April 2024; PDF created 2026-04-09",
+    "pages": 68,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; none found."
+  },
+  "candidacy_definition_quote": "A child meets the criteria for foster care candidacy when they are determined to be at imminent risk of removal but able to remain safely in the home or kinship placement with the provision of evidence-based mental health, substance use, or parenting skills services (to the child/youth, parent, or kin caregiver) that mitigate the safety concern. [...] MDCPS will identify children as being at imminent risk of entering foster care if they are receiving voluntary services through the Community Response pathway or in-home services following investigation and the opening of a case and meet one or more specific imminent risk criteria diagramed in Figure 1 below.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "A child must be receiving either in-home services after an investigation and case opening, or voluntary services through the 'Community Response' pathway. Community Response is a track for screened-in (accepted) reports assessed as low risk at intake: the MDCPS Prevention Unit makes the candidacy determination, a Family Support Services case is opened, and a contracted community-based provider does assessment, services and case management. So a community provider serves the family without an investigation, but entry is still through an accepted maltreatment report and an agency determination. The pathway is also described as not yet implemented ('once available', 'when fully implemented').",
+      "quote": "At the point of intake, when an MCIA staff assesses a case as meeting statutory criteria for an accepted report but as low risk, the case can be referred to the MDCPS Prevention Unit for a community response.",
+      "page": "PDF p. 13 (printed p. 10)",
+      "notes": "PDF p. 23 (printed p. 20): 'Once the Community Response Pathway is implemented, screened-in cases (i.e., Level 2 and Level 3 cases) will be assigned to receive either a community response or a traditional investigation'. Screened-out reports get 'no further response from the agency' (PDF p. 27). If the grading treats a provider-run track for screened-in reports as a community pathway, the alternative coding would be 'community_pathway_planned_piloted_or_limited'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No informal-kinship or diversion group among the imminent-risk criteria. The definition repeats the statutory 'in the home or kinship placement' phrase, and the Kinship Navigator Program is described as a separate initiative, not a candidacy route.",
+      "quote": "",
+      "page": "",
+      "notes": "Statutory phrase at PDF p. 25 (printed p. 22); not treated as naming a kin candidate group."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are bullets under the 'Prior Child Welfare Experience' imminent-risk criterion in Figure 1. The narrative limits 'exited to some form of permanency' to exits within the past 12 months. The child must also be receiving Community Response or in-home services.",
+      "quote": "Prior Child Welfare Experience •Recently Reunified and At-Risk of Re-Entry Into Foster care •Adoption or Guardianship Arrangement At-Risk of Disruption",
+      "page": "PDF p. 25 (printed p. 22), Figure 1; narrative PDF p. 27 (printed p. 24)",
+      "notes": ""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Listed under the prior child welfare experience criterion (child must also be receiving Community Response or in-home services).",
+      "quote": "MDCPS has included families with a prior history of maltreatment (i.e., an intake within the past 12 months), children who have exited to some form of permanency (i.e., within the past 12 months), minors who leave care before turning 21, and siblings of children in foster care who reside at home as being at imminent risk of entering foster care.",
+      "page": "PDF p. 27 (printed p. 24)",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The eligibility section names only children/youth who are candidates and pregnant and parenting youth in foster care. The service section says Healthy Families America will serve 'pregnant women and new parents tracked to Community Response or In-Home Services', which implies pregnant women in open cases may receive the service, but the plan does not define an unborn child or expectant parent as a candidate.",
+      "quote": "Eligibility for Title IV-E prevention services in Mississippi will be extended to: (1) children and youth who are determined to be candidates for foster care; and (2) pregnant and parenting youth who are in foster care.",
+      "page": "PDF p. 24 (printed p. 21)",
+      "notes": "HFA sentence, PDF pp. 38-39 (printed pp. 35-36): 'In addition to pregnant women and new parents tracked to Community Response or In-Home Services, HFA also will be targeted to pregnant and parenting youth in foster care.'"
+    }
+  },
+  "other_candidate_groups_named": [
+    "Risk of Harm (families with identified risk of harm: inadequate housing/unsafe living conditions, domestic violence, inadequate supervision with a child age 5 and under)",
+    "Substance Use Disorder (families experiencing substance use disorder, including CARA cases involving substance-exposed newborns)",
+    "Complex Psychological and/or Behavioral Needs",
+    "families with a prior history of maltreatment (i.e., an intake within the past 12 months)",
+    "minors who leave care before turning 21"
+  ],
+  "confidence": "medium",
+  "open_questions": "The document is undated and states no plan period; it was matched to ACF's FY 2025-2029 listing only because it is the file behind ACF's link. Whether the Community Response pathway has been implemented, and whether it should count as a community pathway given that it starts from a screened-in report, cannot be settled from the plan text. The HFA sentence about 'pregnant women ... tracked to Community Response or In-Home Services' leaves unclear whether a pregnant woman with no other child can be served."
+}

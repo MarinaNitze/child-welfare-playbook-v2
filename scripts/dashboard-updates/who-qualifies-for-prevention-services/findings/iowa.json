@@ -1,0 +1,74 @@
+{
+  "jurisdiction": "Iowa",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/iowa_title_iv_e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Iowa-Title-IV-E-Prevention-Plan",
+    "title": "Attachment 1: Iowa's Title IV-E Prevention Services and Programs Five-Year Plan: FFY 2026-2030, Amendment 3",
+    "plan_period": "FFY 2026-2030",
+    "version_or_approval_date": "Amendment 3, February 2026. Plan states the original FFY 2020-2024 plan was effective October 1, 2020 and that the Five-Year Plan Renewal Assurance for FFY 2026-2030 was approved December 2, 2025. PDF created 2026-09-08.",
+    "pages": 143,
+    "copy": "acf",
+    "amendments_read": "The posted document is itself the consolidated plan as of Amendment 3 (February 2026); no separate amendment files are posted on the ACF page."
+  },
+  "candidacy_definition_quote": "Candidate for Foster Care: A child/youth, formally determined to be at imminent risk of entering out-of-home care, but who can remain safely in their home or in a kinship placement with evidence-based prevention services delivered by/through community-based service agencies, HHS, or a public or tribal services agency with whom HHS has an IV-E Agreement. HHS makes the candidacy determination, except for those with whom HHS has an IV-E Agreement. [...] A child/youth may be at imminent risk of entering out-of-home care based on alleged maltreatment and/or circumstances and characteristics of the family unit, individual parents, and/or children or the children's physical environment that poses a threat of maltreatment affecting the parents' ability to safely care for and nurture their child in their own home. (pp. 7-8 of PDF; printed pp. 6-7)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan sets out two pathways: a Community Pathway and a Child Protective Services pathway. Through the Community Pathway families can self-refer or be referred by schools, health providers, local organizations or a child protection worker, and receive Healthy Families America or Parents as Teachers home visiting from contracted community-based organizations with no child welfare case. Home visiting staff collect an 8-item eligibility scale at intake and record it in the DAISEY data system; HHS remains solely responsible for the eligibility determination. The community pathway is limited to the two home-visiting programs (HFA, PAT); the other services (Motivational Interviewing, SafeCare, START) run through the CPS pathway. The plan also treats \"non-HHS voluntary family-centered services\" cases (run by contractors after a CPS family assessment) as eligible.",
+      "quote": "The community pathway is an avenue in which children, youth and families can receive Healthy Families America (HFA) and Parents as Teachers (PAT), Iowa's evidence-based home visiting services, absent current formal child welfare involvement.",
+      "page": "PDF p. 9 (printed p. 8); see also PDF pp. 10, 25, 28-29, 55",
+      "notes": "Written in future tense (\"HHS will utilize two pathways\"; \"HHS will implement HFA through contracts with grantees throughout the state. HHS will examine the possibility of HFA expansion in subsequent years through a phased implementation approach\", PDF p. 28). I read this as the pathway being in the approved plan statewide through grantees, with expansion of capacity phased; it is not described as a pilot. Page numbers given are PDF page numbers; the printed page number is one lower."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No separate candidate group or pathway for informal or diversion kinship arrangements is named. However, the core candidacy definition itself (mirroring the federal statute) covers a child who \"can remain safely in their home or in a kinship placement\", the risk list refers to \"characteristics of the child, parent, or kin caregiver\", and the prevention plan strategy can be for the child to \"live temporarily with a kin caregiver, or live permanently with a kin caregiver\" (PDF p. 13). A reader who counts statutory-mirror language as naming kin arrangements could grade this as named.",
+      "quote": "",
+      "page": "",
+      "notes": "Relevant definition language (PDF p. 7): \"formally determined to be at imminent risk of entering out-of-home care, but who can remain safely in their home or in a kinship placement with evidence-based prevention services\". Searched: kin, kinship, relative, informal, diversion. \"Informal\" appears only for risk assessments, informal temporary care under a safety plan (PDF p. 52), and juvenile court informal probation."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The list of circumstances that could put children at imminent risk of entering out-of-home care ends with reunification, adoption or guardianship arrangements at risk of disruption.",
+      "quote": "Reunification, adoption or guardianship arrangements that are at risk of disruption",
+      "page": "PDF p. 8 (printed p. 7)",
+      "notes": "Reunified children are named only where the reunification arrangement is \"at risk of disruption\", not all reunified children."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "\"Sibling\" appears only in research citations for Functional Family Therapy in the juvenile justice part (PDF p. 126). Not a candidate group.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan lists \"Household has someone who is pregnant and under age 21\" among the circumstances that could put children at imminent risk, but this is a household risk characteristic for a child, not eligibility for an unborn child or expectant parent. The plan states that Community Pathway enrollment for HFA and PAT \"begins at birth\". Otherwise pregnancy appears only for pregnant or parenting youth in foster care.",
+      "quote": "Community Pathway enrollment begins at birth and typically continues up to three months after birth.",
+      "page": "PDF p. 20 (HFA row of Table A2); risk-factor list at PDF p. 8",
+      "notes": "Risk-list wording (PDF p. 8): \"Household has someone who is pregnant and under age 21\". HFA and PAT are described as programs for \"new and expectant\" families/parents, but IV-E community pathway enrollment is tied to birth."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Household income is at or below 200% of the Federal Poverty guidelines",
+    "Household has someone who is pregnant and under age 21",
+    "Household has a history of child abuse or neglect or has had interactions with child welfare services",
+    "Household has a history of substance use or addiction or there is a need for substance use treatment",
+    "Household has a history of mental illness or there is a need for mental health treatment",
+    "Someone in the household has attained low student achievement or has a child with low student achievement",
+    "Household has a child with developmental delays or disabilities",
+    "Household includes individuals who are serving or formerly served in the US armed forces",
+    "Substance exposed newborns",
+    "Children who are victims of trafficking",
+    "Open Child Abuse Assessment or Child in Need of Assistance (CINA) Assessment",
+    "Confirmed or Founded child maltreatment",
+    "Open HHS agency child welfare case",
+    "Open non-HHS voluntary family-centered services case",
+    "Juvenile justice (Part B): a child whose involvement with Juvenile Court Services is for the specific purpose of either removing the child from the home or providing prevention services, identified with the IV-E Candidacy for Foster Care Screening Tool",
+    "Pregnant or parenting youth in foster care"
+  ],
+  "confidence": "high",
+  "open_questions": "The 8-item community-pathway scale is described as \"a subset\" of the listed criteria but the eight items are not enumerated in the plan body (the first eight bullets of the list look like they correspond, but the plan does not say so). Whether the kinship language in the core definition should count as naming kin arrangements is a judgment call (graded not_named here because it is not a distinct group or pathway)."
+}

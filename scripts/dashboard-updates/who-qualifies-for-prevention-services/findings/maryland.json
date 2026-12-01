@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Maryland",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/maryland-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/Maryland-Title-IV-E-Prevention-Plan",
+    "title": "Maryland Department of Human Services, Social Services Administration - Family First Prevention Services Act Title IV-E Prevention Plan",
+    "plan_period": "ACF lists FY 2026-2030; the document ACF posts is the original plan (state site's ACF approval letter of Feb 4, 2020 describes it as the FY 2020-2024 plan)",
+    "version_or_approval_date": "Cover: 'Revision 12/12/2019' (PDF created 2019-12-14)",
+    "pages": 59,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. No FY 2026-2030 renewal text or amendment found on ACF or on the Maryland DHS 'federally approved Family First prevention plan' page (which serves the Feb 2020 approval letter plus the same 2019 plan)."
+  },
+  "candidacy_definition_quote": "Children at imminent risk of entering foster care will be defined as children who receive in-home services and who meet specific imminent risk criteria. Maryland chose not to include children who may have contact with the agency but do not receive in-home services at this time, regardless of their risk level.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidates must be receiving DHS/SSA in-home services and meet at least one of nine imminent-risk criteria; a caseworker and supervisor make the determination and record it in the Service Plan in MD CHESSIE. The plan says it may later expand to children not receiving in-home services. No community pathway is described.",
+      "quote": "Maryland chose not to include children who may have contact with the agency but do not receive in-home services at this time, regardless of their risk level.",
+      "page": "p. 7",
+      "notes": "p. 35 repeats that candidates 'will initially be limited to the population of children who receive In-Home Services and pregnant and parenting foster youth.'"
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "'Informal Kinship Living Arrangement' is one of the nine imminent-risk criteria in Figure 1. It operates only as a risk criterion for a child who is also receiving in-home services, not as a stand-alone pathway.",
+      "quote": "Informal kinship living arrangement. Kinship families who are not formally involved with the child welfare system may need additional support to ensure that children can thrive and remain with their families.",
+      "page": "p. 9 (Figure 1 on p. 8)",
+      "notes": "Tension in the text: the group is described as 'not formally involved with the child welfare system', yet candidacy overall requires receipt of in-home services."
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Under the 'Families with prior child welfare experience' criterion the plan lists 'children who have exited to some form of permanency' and cites re-entries within 12 months of reunification as the reason. Adoption or guardianship at risk of disruption/dissolution is not named in those words; the words adoption and guardianship do not appear in the eligibility section.",
+      "quote": "children who have exited to some form of permanency, minors who leave care before turning age 21, and siblings of children in foster care who reside at home, as all at elevated risk for entering foster care. In particular, reentries into foster care within 12 months from reunification are at 16.2%",
+      "page": "p. 9",
+      "notes": "'Exited to some form of permanency' is an umbrella phrase that could be read to cover adoption and guardianship too; I coded only reunification as named because it is the only exit type the plan mentions. Applies only to children also receiving in-home services."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Listed under the 'Families with prior child welfare experience' imminent-risk criterion (child must also be receiving in-home services).",
+      "quote": "siblings of children in foster care who reside at home, as all at elevated risk for entering foster care.",
+      "page": "p. 9",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnant population named as eligible is pregnant and parenting youth in foster care. Substance-exposed newborn notifications and 'Birth Match' cases appear as risk-of-harm situations, but both concern children already born. Prenatal enrolment is mentioned only as a feature of the HFA and NFP program models.",
+      "quote": "There are two child populations eligible for Family First preventive services: 1) children who are determined to be candidates for foster care; and, 2) pregnant and parenting youth who are in foster care.",
+      "page": "p. 7",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "Families with identified risk of harm (incl. substance-exposed newborn notifications, domestic violence involving a minor, known sexual offender in the home, caregiver impairment, prior child fatality or serious injury, prior CPS report with a child age 5 or younger, 'Birth Match' cases)",
+    "Families experiencing substance use disorder",
+    "Victims of trafficking",
+    "Families in unsafe living conditions",
+    "Families with complex medical needs",
+    "Families with complex psychological and/or behavioral needs",
+    "Families with prior child welfare experience (prior history of maltreatment; family preservation cases; minors who leave care before turning age 21)",
+    "Children and youth with current Department of Juvenile Services involvement"
+  ],
+  "confidence": "low",
+  "open_questions": "ACF lists Maryland's current plan as FY 2026-2030, but the PDF behind ACF's link is the original plan dated 'Revision 12/12/2019'. ACF's list of programs in the current approved plan includes Motivational Interviewing, which does not appear anywhere in this PDF, so a newer approved plan or amendment very likely exists that is not posted. Maryland DHS's own page also serves only the 2020 approval letter and 2019 plan. Findings describe the 2019 text and may not reflect the FY 2026-2030 plan; the renewal text should be requested from Maryland DHS/SSA or ACF."
+}

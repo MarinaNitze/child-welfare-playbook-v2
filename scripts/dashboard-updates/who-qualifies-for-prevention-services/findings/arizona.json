@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Arizona",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/arizona_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Arizona-Title-IV-E-Prevention-Plan",
+    "title": "Prevention Programs and Services Five Year Plan (Arizona Department of Child Safety)",
+    "plan_period": "Not stated in the document. ACF lists the current plan as FY 2027-2031.",
+    "version_or_approval_date": "Cover: \"Version 4 | June 2023\". PDF file created 2024-03-18; ACF page publication date April 20, 2026. No approval date in the document.",
+    "pages": 28,
+    "copy": "acf",
+    "amendments_read": "None posted separately on the ACF page. The document is itself a revised version (Version 4)."
+  },
+  "candidacy_definition_quote": "For each child receiving prevention services described in the Prevention Programs and Services Five Year Plan, the Department shall determine if the child is a reasonable candidate for foster care. For these children, a child is a reasonable candidate for foster care when the child and family is eligible for a program names in the Department’s current approved Prevention Programs and Services Five Year Plan and does not have a DCS case open for services. The determination that a child is a reasonable candidate will be made by the Department based on information provided to the Department by the agency or provider delivering services to the family.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan covers only three home visiting programs (Healthy Families, Parents as Teachers, Nurse-Family Partnership). A child is a candidate when the child and family are eligible for one of those programs and have no DCS case open for services. The home visiting provider does the family assessment and prevention plan and sends them to DCS, which makes the final eligibility determination. Referrals come from community partners or self-referral.",
+      "quote": "a child is a reasonable candidate for foster care when the child and family is eligible for a program names in the Department’s current approved Prevention Programs and Services Five Year Plan and does not have a DCS case open for services.",
+      "page": "PDF p.20 (printed p.19)",
+      "notes": "As worded, the candidacy sentence applies to children WITHOUT an open DCS case; the plan does not set out a separate candidacy test for children with an open DCS case, although the introduction (PDF p.2) says the programs also serve \"families involved with DCS\". Section 9 (PDF p.26) says \"Arizona is seeking to avoid additional surveillance by the Department of families involved in prevention services.\" NFP is available only in Maricopa and Pima Counties (PDF p.13)."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group or pathway for children living with kin outside foster care. The only uses of \"kin\" are the statutory phrase \"parents or kin caregivers\" in the Section 5 heading text.",
+      "quote": "",
+      "page": "",
+      "notes": "Searched full text for kin, kinship, relative, informal, diversion."
+    },
+    "children_who_left_foster_care": {
+      "status": "neither_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Neither group is named as a candidate group. Re-entry after reunification and after adoption or guardianship appear only as outcomes the Department will monitor (PDF p.3), not as eligibility categories.",
+      "quote": "",
+      "page": "",
+      "notes": "PDF p.3 lists as monitored outcomes reducing re-entry \"among children who exited out-of-home care to reunification\" and \"among youth who exited care to adoption or guardianship\"."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The home visiting programs enroll pregnant women, but the plan limits the title IV-E target population to pregnant and parenting youth in foster care and to families after the child is born. For other families, eligibility and claiming start no earlier than the date of birth.",
+      "quote": "Arizona’s target population under the Arizona Title IV-E Prevention Program is limited to pregnant and parenting youth in foster care and families after the birth of the child.",
+      "page": "PDF p.9 (printed p.8); repeated PDF pp.12 and 13",
+      "notes": "PDF p.20: \"If service enrollment and provision begin before the child is born, DCS will use the latter of the service/prevention plan start date or the date of birth as the start date for service eligibility and claiming.\""
+    }
+  },
+  "other_candidate_groups_named": [
+    "children age birth to five and eligible for enrollment in Healthy Families Arizona, Nurse-Family Partnership, or Parents as Teachers",
+    "substance exposed newborns",
+    "pregnant or parenting youth or young adults in foster care or extended foster care"
+  ],
+  "confidence": "medium",
+  "open_questions": "Version mismatch: ACF lists Arizona's current plan as FY 2027-2031, but the PDF ACF links is \"Version 4 | June 2023\" (file created March 2024) and states no plan period. It may be the older plan left in place on the ACF page; a renewed FY 2027-2031 plan, if one exists, was not posted there. Findings describe the document ACF posts."
+}

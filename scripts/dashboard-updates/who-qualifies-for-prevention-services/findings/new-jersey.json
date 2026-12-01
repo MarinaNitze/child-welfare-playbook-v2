@@ -1,0 +1,69 @@
+{
+  "jurisdiction": "New Jersey",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/new_jersey_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/New-Jersey-Title-IV-E-Prevention-Plan",
+    "title": "Safe, Healthy, and Connected: DCF's Five-Year IV-E Prevention Strategy (New Jersey Department of Children and Families)",
+    "plan_period": "Not stated in the document; ACF lists FY 2025-2029",
+    "version_or_approval_date": "Undated. PDF created May 23, 2025; cites 2024 data.",
+    "pages": 78,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page (one PDF only)."
+  },
+  "candidacy_definition_quote": "In New Jersey, a child is a “candidate for foster care” if the child is determined to be at imminent risk of entering foster care and is able to be remain safely in the child’s home with provision of evidence-based mental health, substance use disorder or in-home parenting skills prevention services. ... DCF determined that “candidates for foster care” includes both children who are involved with the child protection system (hereinafter “CP&P involved prevention candidates”) and children without child protection system involvement (hereinafter “community prevention candidates”).",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The definition itself includes 'community prevention candidates', children with no child protection involvement. Staff at contracted provider agencies assess the family, write the service plan containing the prevention plan and propose the candidacy category; DCF's Title IV-E eligibility review unit then determines eligibility from what the provider enters in a DCF data system. Eleven of the twelve imminent-risk categories (B-L) do not require a CP&P case.",
+      "quote": "DCF determined that “candidates for foster care” includes both children who are involved with the child protection system (hereinafter “CP&P involved prevention candidates”) and children without child protection system involvement (hereinafter “community prevention candidates”).",
+      "page": "51",
+      "notes": "PDF p.51 is printed page 50 (printed numbers run one behind). PDF p.59-60: 'DCF will be responsible for determination of each potential community prevention candidate’s candidacy'. The plan is written in the future tense but gives no phasing, pilot or county limits for the community pathway (the only 'two-phase' language concerns evaluation of START)."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No imminent-risk category for children in informal or diversion kinship care. Kin caregivers appear only in the statutory description of prevention plan contents and in background on kinship navigator programs. New Jersey's own definition speaks only of remaining 'in the child’s home'.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "One category, B, covers every child or youth who has exited out-of-home placement; the supporting text speaks of children who 're-entered care after exiting to permanency'. The plan does not separately name reunified children or adoptions/guardianships at risk; the adoption/guardianship disruption language appears only where the plan quotes the federal definition.",
+      "quote": "Children or youth who have exited out-of-home placement",
+      "page": "52",
+      "notes": "Judgement call: both groups fall inside category B but neither is named in its own words. A stricter reading would code adoption/guardianship at risk as not_named. PDF p.52 is printed page 51."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Not an imminent-risk category. 'Siblings' appears once, in a list of service gaps raised in stakeholder feedback (PDF p.9).",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Pregnancy appears only in the statutory category of pregnant or parenting youth in foster care. None of categories A-L covers expectant parents.",
+      "quote": "states may claim Title IV-E prevention services provided to candidates for foster care, children in foster care who are pregnant or parenting, and the caregivers of children in either of these categories.",
+      "page": "51",
+      "notes": "Category K, 'Substance-exposed infants, regardless of whether substance exposure has been identified as abuse or neglect', is a post-birth group."
+    }
+  },
+  "other_candidate_groups_named": [
+    "A. Children in families who have accepted services from CP&P, except those in out-of-home placement",
+    "C. Children who are chronically absent from school or preschool",
+    "D. Children of incarcerated parents",
+    "E. Trafficked youth",
+    "F. Children in families experiencing homelessness or housing instability",
+    "G. Children in families experiencing interpersonal violence",
+    "H. Youth involved with law enforcement or who have been charged with civil or criminal offenses",
+    "I. Children whose caregivers have a substance use disorder or mental health condition, medical condition or disability which affects parenting capacity",
+    "J. Children who experience substance use disorders and/or moderate to severe mental health conditions",
+    "K. Substance-exposed infants, regardless of whether substance exposure has been identified as abuse or neglect",
+    "L. Children in families impacted by physical violence or inappropriate sexual activity or contact"
+  ],
+  "confidence": "medium",
+  "open_questions": "How to code category B ('exited out-of-home placement') against the two post-foster-care groups. The document does not state its plan period or approval date; ACF's FY 2025-2029 listing is the only source for the period. Page numbers given are PDF pages; printed page numbers are one lower."
+}

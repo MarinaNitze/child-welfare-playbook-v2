@@ -1,0 +1,64 @@
+{
+  "jurisdiction": "Ohio",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/ohio_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Ohio-Title-IV-E-Prevention-Plan",
+    "title": "Ohio’s Title IV-E Prevention Services Plan",
+    "plan_period": "FY 2027-2031 (as listed by ACF; the document calls itself Ohio's 'new five-year Prevention Services plan' and states no years)",
+    "version_or_approval_date": "No date printed. PDF created and published on ACF's page November 5, 2026.",
+    "pages": 54,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page."
+  },
+  "candidacy_definition_quote": "Ohio defines candidacy as a child1 or young adult2 who is at imminent risk of entering or re-entering foster care but can remain safely at home or with a kinship caregiver with the support and provision of approved prevention services for the child, parent, or kinship caregiver3. Additionally, youth in foster care who are pregnant or parenting and a child with an adoption or guardianship arrangement at risk of disruption or dissolution are also candidates.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "Not available now. Candidates currently come only through the county public children services agency (PCSA) after a screened-in report and a safety and risk assessment, and the PCSA determines eligibility. The plan states that Ohio is not currently implementing a community pathway and expects to develop one, with an expanded candidacy definition, in its next phase.",
+      "quote": "Ohio expects to develop a pathway to serve families outside of the child welfare system, but at imminent risk of placement, in our next phase of implementation.",
+      "page": "6",
+      "notes": "Current rule, p.14: 'Eligible candidates for services are currently received through the PCSA via a screened in report and after an assessment of safety and risk.' p.5: 'Although Ohio is not currently implementing a community path for Family First, this prevention framework allows us to develop a continuum to support a community pathway in our next phase.' If the grading treats a stated future intention with no timetable as not yet planned, the right status would be requires_agency_case_or_report."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "The core definition covers children who can remain 'with a kinship caregiver', and the first imminent-risk criterion names children on an out-of-home safety plan with kinship. An open in-home children services case is still required.",
+      "quote": "This includes the following types of open in-home cases: court ordered protective supervision, voluntary cases, children with an in or out of home (including with kinship) safety plan, and children who are involved in multiple systems",
+      "page": "10",
+      "notes": "Footnote 3 defines kinship caregiver broadly (relatives, stepparents, legal guardian or custodian, and nonrelative adults with a long-standing bond)."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Children discharged from PCSA custody to permanency (including with a relative) within the last 12 months where the parent/caregiver agrees to services; children adopted within the last 12 months with assessed safety and risk concerns; children at risk of dissolution of an adoption; and, in the core definition, a child with an adoption or guardianship arrangement at risk of disruption or dissolution.",
+      "quote": "Children who have been discharged from Public Children Services Agency (PCSA) custody and achieved permanency, including with a relative, within the last 12 months and the parent/caregiver agrees to ongoing services.",
+      "page": "11",
+      "notes": "The criterion says 'achieved permanency' rather than 'reunified'; p.6 describes tertiary prevention as covering 'families who have obtained permanency through reunification, legal custody or adoption'. Adoption quote, p.11: 'Children who are at risk of experiencing a dissolution of an adoption.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Named, with two conditions: living with the parent the foster child was removed from, and an open case with a reunification goal.",
+      "quote": "Siblings and other children in the home of a child in foster care who are: (1) living with the parent who the child in foster care was removed from and (2) there is an open case with a goal of reunification for the child who is in foster care with the removal parent.",
+      "page": "10",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only pregnant and parenting youth or young adults in foster care (including extended foster care) are named. Infants with an inadequate plan of safe care are named, but that is after birth.",
+      "quote": "Pregnant and parenting youth or young adult in foster care, including those who are in extended foster care.",
+      "page": "11",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "A child who has an open in-home children’s services case and is receiving services (court ordered protective supervision, voluntary cases, safety plans, children involved in multiple systems including juvenile justice, behavioral health, and developmental disabilities)",
+    "Infants with an inadequate plan of safe care in accordance with CARA who have been screened-in at the hotline",
+    "Siblings and other children in the home of a child who has experienced a screened in fatality with a substantiated or indicated report disposition",
+    "Siblings and / or the child and siblings of a child who has experienced a screened in near-fatality",
+    "Children who have been adopted within the last 12 months and an assessment of safety and risk has indicated concerns",
+    "Young adults over 18 with a Title IV-E adoption assistance or guardianship assistance agreement effective after age 16, or who meet Bridges program eligibility (footnote 2)"
+  ],
+  "confidence": "high",
+  "open_questions": "The document carries no dates or plan period; the FY 2027-2031 period is taken from ACF's listing. p.52 says candidates 'will initially be limited to the population of children who receive In-Home Services and pregnant and parenting foster youth', which is narrower than the list of criteria on pp.10-11; the plan does not explain the difference."
+}

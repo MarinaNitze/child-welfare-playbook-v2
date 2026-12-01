@@ -1,0 +1,64 @@
+{
+  "jurisdiction": "West Virginia",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/west_virginia_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/west_virginia-Title-IV-E-Prevention-Plan",
+    "title": "West Virginia's FFPSA Five-Year Prevention Plan (cover page is an image with no extractable text; title taken from section headings)",
+    "plan_period": "ACF lists FY 2025-2029, but the document's own content dates from 2020 (banner '2020-2024' on p.37; references to events through September 2020; agency named as DHHR Bureau for Children and Families)",
+    "version_or_approval_date": "No date printed in extractable text; internal references run to mid/late 2020. PDF file created April 16, 2026; ACF page publication date April 20, 2026",
+    "pages": 42,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. Attachments A-L and I-V listed in the table of contents (including Attachment K utilization management guidelines and Attachment L draft CPS policy) are not included in the posted PDF"
+  },
+  "candidacy_definition_quote": "A foster care candidate is a child, under the age of 21, who is at imminent risk of foster care entry or re-entry, and who: Has not been removed from their home and placed in foster care; or Is not under the placement and care of the Title IV-E agency and is residing with a relative or an individual with whom the child has an emotionally significant relationship characteristic of a family relationship (fictive kin); or Has returned home on a trial home visit; or Has returned from a foster care placement and is residing with their parent or a non-paid kinship relative caregiver; or Has been adopted or is in a legal guardianship arrangement.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "No community pathway is described ('community pathway' does not appear). Referrals to prevention services are made by CPS and Youth Services workers; home visiting eligibility requires an active CPS case; prevention caseloads are DHHR CPS and Youth Services cases.",
+      "quote": "The first phase is to create a utilization management process for CPS and Youth Services workers to make referrals to DHHR's Office of Maternal, Child and Family Health (OMCFH) for foster care candidates and their families who meet the service population and would benefit from these programs.",
+      "page": "14 (also 22, 36)",
+      "notes": "p.14: HFA families must 'have an active Child Protective Services case'. p.36: 'The assessments, safety planning, on-going safety evaluation, prevention and case planning activities are all responsibilities of DHHR's CPS workers.' The candidacy definition itself does not state an open-case requirement; the requirement comes from the service target populations and the casework sections."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "The candidate definition expressly includes a child not under the placement and care of the IV-E agency who is living with a relative or fictive kin, and a child who has returned from foster care and lives with 'a non-paid kinship relative caregiver'.",
+      "quote": "Is not under the placement and care of the Title IV-E agency and is residing with a relative or an individual with whom the child has an emotionally significant relationship characteristic of a family relationship (fictive kin)",
+      "page": "10",
+      "notes": "The child must also be at imminent risk under one of the listed conditions on p.11."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The definition covers children on a trial home visit, children who have returned from a foster care placement to a parent or non-paid kinship caregiver, and children who have been adopted or are in a legal guardianship; the imminent-risk conditions include an adoption or guardianship at risk of disruption.",
+      "quote": "Has returned from a foster care placement and is residing with their parent or a non-paid kinship relative caregiver; or [...] Has been adopted or is in a legal guardianship arrangement.",
+      "page": "10 (also 11, 36-37)",
+      "notes": "p.11 imminent-risk condition: 'Is an adopted child or in a legal guardianship arrangement at risk of disruption.' pp.36-37: CPS prevention cases include 'children who are returning home from a court-ordered placement; and children who were adopted through the child welfare system and are experiencing risk to the stability of the adoptive relationship.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": "Full-text search returned no hits for 'sibling'."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The candidacy definition's only pregnancy-based condition is a child who 'Is, or will be born to, a youth residing in foster care'. Separately, the home-visiting target populations cover families with an active CPS case where 'at least one parent is pregnant' (HFA) and 'families expecting a new infant' with an active CPS case who meet the candidate criteria (PAT), but these are service target populations, not a candidate group, and HFA coverage is stated to run 'from newborn'.",
+      "quote": "Is, or will be born to, a youth residing in foster care;",
+      "page": "11 (also 14)",
+      "notes": "Borderline. p.14: 'have an active Child Protective Services case; and at least one parent is pregnant, and/or is parenting a newborn. [...] The service will cover the child from newborn up to age 24 months.' p.14: 'Parents as Teachers will be implemented for families expecting a new infant [...] and have an active child protective services case, and meet the criteria to be defined as a foster care candidate.' A reader could grade this 'named' for expectant parents within an active CPS case; graded conservatively because no unborn child or expectant parent outside foster care is in the candidate definition."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Has been abused or neglected or has been identified as unsafe and, without intervention, is likely to be removed",
+    "Suffers a serious emotional, behavioral or mental disturbance and without intervention will be unable to reside in their home",
+    "Has committed a prosecutable offense in which the state has filed, or is considering filing, a juvenile petition and the planned out-of-home living arrangement is a foster care setting",
+    "Is a runaway or homeless youth",
+    "Is, or will be born to, a youth residing in foster care",
+    "Has returned home on a trial home visit"
+  ],
+  "confidence": "medium",
+  "open_questions": "The document ACF posts as West Virginia's current plan (listed as FY 2025-2029) reads as the original plan written in 2020 (banner '2020-2024', DHHR as agency, events dated through fall 2020). Either ACF's link still serves the earlier plan or the state renewed without a new text; a FY 2025-2029 plan text, if one exists, was not found at the ACF link and no state-site copy was read. Attachment K (utilization management guidelines with eligibility detail) is referenced but not included in the posted PDF."
+}

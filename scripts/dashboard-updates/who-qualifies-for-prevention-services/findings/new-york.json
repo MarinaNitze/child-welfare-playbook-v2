@@ -1,0 +1,64 @@
+{
+  "jurisdiction": "New York",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/new_york_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/New-York-Title-IV-E-Prevention-Plan",
+    "title": "New York State Family First Prevention Services Act Prevention Plan",
+    "plan_period": "FY 2022-2026 (as listed by ACF; the document itself states no period)",
+    "version_or_approval_date": "Document dated July 29, 2022; no approval date printed in the document. ACF page shows publication date April 20, 2026.",
+    "pages": 107,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. The plan says a future amendment will add the Wave 2 Community Prevention track; no such amendment is in the ACF copy."
+  },
+  "candidacy_definition_quote": "To be considered a “candidate for foster care”, a child must be under 18, at imminent risk of foster care placement or re-entry, and be able to be safely retained in the home of their parents or caregivers with provision of mental health, substance abuse disorder, or in-home parenting skills evidence-based services.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "Two Wave 1 tracks. The Child Welfare Services track requires an open preventive services case with the local department of social services (LDSS). The Healthy Families New York (HFNY) track makes children enrolled in that one home-visiting program categorically candidates even with no open preventive services case; OCFS state staff confirm eligibility from the HFNY screen. The broader Community Prevention track (families identified and case-managed by sister agencies or community providers with no LDSS case) is Wave 2, still under development, and requires a plan amendment before it starts.",
+      "quote": "This pathway to candidacy remains under development, and New York State will submit an amendment to its Title IV-E Prevention Plan when plans are finalized.",
+      "page": "30",
+      "notes": "Classification is a judgment call: a no-open-case route IS in effect, but only for one named program (HFNY). Supporting quote, p.31: 'For children served solely by HFNY, with no open preventive services case, the HFNY MIS will serve as the system of record.' Also p.31: 'Plans for Wave 2 candidacy are still in progress, and OCFS will submit a plan amendment prior to implementing this track.'"
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Named inside the Child Welfare Services track (so an open preventive services case is still required).",
+      "quote": "This includes children who come to the attention of child welfare services who are living with kin outside of the formal foster care system (e.g., 1017 direct placements made by Family Court)",
+      "page": "29",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Children recently discharged from foster care are candidates when family court contact, unplanned discharge, or recurrence of the reason for placement is present. Adoption or guardianship at risk of disruption/dissolution is not mentioned anywhere in the plan.",
+      "quote": "For children recently discharged from foster care, imminent risk of re-entry is considered to exist if any of the following case circumstances are present:",
+      "page": "29",
+      "notes": "The plan says 'discharged from foster care', not 'reunified'; I counted this as the reunified group because the test is risk of re-entry after discharge home. The words adoption/guardianship appear only in unrelated contexts (funding, advisory board)."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "Pregnancy is one of the listed case circumstances for opening a preventive services case, and every child in an open preventive services case is a Child Welfare track candidate. In the HFNY track, by contrast, families may enrol prenatally but title IV-E eligibility starts only at the child's birth.",
+      "quote": "Pregnancy- Mother is pregnant or has given birth and is unable to adequately provide care for unborn or infant child.",
+      "page": "29",
+      "notes": "Mixed picture, medium confidence on this item. HFNY, p.30: 'If the family enters prenatally, the targeted child/family will be considered eligible for Title IV-E at the time of the candidate child’s birth.' The plan does not say in so many words that an unborn child is a candidate."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children with an open preventive services case (Child Welfare Services track): risk to health and safety of the child; parental refusal; parent unavailability; parental service need; child service need",
+    "children with active family court cases related to delinquency or person-in-need of supervision cases",
+    "children served on the state’s differential response track following an SCR report",
+    "children whose caregivers voluntarily seek assistance from a LDSS",
+    "Children who meet the criteria for enrollment in Healthy Families New York (categorically approved; birth to 3 months Signature Protocol, birth to under 24 months Child Welfare Protocol)",
+    "Wave 2 (planned): children identified directly by sister state agencies and/or contracted community-based provider agencies that do not have an active preventive services case"
+  ],
+  "confidence": "medium",
+  "open_questions": "ACF lists the plan period as FY 2022-2026, which ended September 30, 2026; ACF still shows this as the current plan as of the check date. Whether a Wave 2 Community Prevention amendment was ever approved cannot be told from the ACF copy (none is posted). The families-without-open-case status could reasonably be read as 'in effect' because of the HFNY track."
+}

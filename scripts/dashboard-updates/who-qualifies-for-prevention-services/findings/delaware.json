@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "Delaware",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/delaware_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Delaware-Title%20IV-E-Prevention-Plan",
+    "title": "Delaware Title IV-E Prevention Plan 2025-2029 (Delaware Department of Services for Children, Youth, and their Families)",
+    "plan_period": "2025-2029 (cover); ACF lists FY 2025-2029",
+    "version_or_approval_date": "Cover dated 12/13/2024. PDF file created 2026-04-09; ACF page publication date April 20, 2026. No approval date in the document.",
+    "pages": 62,
+    "copy": "acf",
+    "amendments_read": "None posted separately."
+  },
+  "candidacy_definition_quote": "For the provision of FFPSA prevention services, a foster care candidate is further defined as a child, under the age of 18, in an active case with the Division, who is at imminent risk of foster care entry or re-entry",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "A candidate must be in an active case with the Division of Family Services (DFS-managed or contracted treatment, FAIR or permanency case). The plan says outright that families served through its community referral program, Pathway 1, are not eligible because they have no active DFS case.",
+      "quote": "A family is eligible for prevention planning when a child or children in the family meet the candidacy conditions, has an active DFS or contracted Treatment/FAIR case and the family is matched with an approved evidence-based prevention service.",
+      "page": "PDF p.23 (printed p.22)",
+      "notes": "PDF p.20: \"Currently, families engaged through Pathway 1 do not have an active case with DFS, which excludes them from eligibility under the current Prevention Plan framework.\" The plan says Pathway 1 data may be used for \"reassessing the potential to certify candidates for Prevention Plan eligibility in the future.\" FAIR is Delaware's contracted differential response track."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Three listed candidacy conditions cover kin arrangements outside foster care: a child temporarily living with a family member by family arrangement and not in state custody; a child not in agency custody residing with a relative or fictive kin; and a child returned from foster care living with a non-paid kinship relative caregiver. All still require an active case with the Division.",
+      "quote": "Is temporarily living with a family member to support safety as arranged by the family, not in state custody",
+      "page": "PDF p.22 (printed p.21)",
+      "notes": "Also PDF p.22: \"Is not under the placement and care (custody) of the Title IV-E agency and residing with a relative or an individual with whom the child has an emotionally significant relationship characteristic of a family relationship (fictive kin)\". PDF p.23: \"the term family includes kinship caregivers (regardless of custody status) and other guardians.\""
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are listed candidacy conditions: children returned home on a trial home visit or returned from a foster care placement and living with a parent or non-paid kinship caregiver; and adopted children or children in legal guardianship at risk of disruption.",
+      "quote": "Has returned from a foster care placement and is residing with their parent or a non-paid kinship relative caregiver; or ▪ Is an adopted child or in a legal guardianship arrangement at risk of disruption",
+      "page": "PDF p.22 (printed p.21)",
+      "notes": "Both require an active case with the Division. PDF p.22 also lists \"Has returned home on a trial home visit\". PDF p.42 says Intercept serves \"youth who have been adopted or are in the care of a guardian and at risk of entry into foster care, as well as reunified family situations.\""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": "A sibling at home could fall under the general condition \"Has not been removed from their home and placed in foster care\" if in an active case, but siblings are not named."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only before-birth eligibility is for a child who will be born to a youth living in foster care. The related condition for substance-exposed infants starts at the plan of safe care referral after birth.",
+      "quote": "Is, or will be born to, a youth residing in foster care.",
+      "page": "PDF p.23 (printed p.22)",
+      "notes": "PDF p.24: \"Pregnant/parenting youth are eligible for services to support development of effective parenting practices and prevent the foster youth’s child from entering DFS custody.\""
+    }
+  },
+  "other_candidate_groups_named": [
+    "Has not been removed from their home and placed in foster care",
+    "Has returned home on a trial home visit",
+    "Has been abused or neglected (a substantiated case) or has been identified as unsafe (SDM safety assessment) and, without intervention, is likely to be removed",
+    "Parents are deceased or incarcerated",
+    "Is a substance exposed infant referred to the division for a plan of safe care",
+    "Suffers a serious emotional, behavioral or mental disturbance and without intervention will be unable to reside in their home",
+    "Has committed a prosecutable offense in which the state has filed, or is considering filing, a juvenile petition and the planned out-of-home living arrangement is a foster care setting",
+    "Is a runaway or homeless youth",
+    "Is, or will be born to, a youth residing in foster care",
+    "All children involved in an intact family treatment case (state or contracted)"
+  ],
+  "confidence": "high",
+  "open_questions": "None on eligibility. The plan cites a state \"Policy 420 - Prevention Planning Eligibility\" for procedures, which was not read (not a countable source)."
+}

@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Minnesota",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/minnesota_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Minnesota-Title-IV-E-Prevention-Plan",
+    "title": "Minnesota’s Family First Prevention Services Act Title IV-E Five-year Prevention Plan",
+    "plan_period": "FY 2022-2026 (as listed by ACF)",
+    "version_or_approval_date": "September 2022, 'Submission 1.1'",
+    "pages": 56,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; none found."
+  },
+  "candidacy_definition_quote": "The population of children with screened in allegations of maltreatment will be included in Minnesota’s prevention services candidacy definition. [...] Children must have one of the following additional indicators of imminent risk of removal to be considered prevention services candidates: • Have an identified need for child protective services at case closure of a child protection investigation or assessment • Previous out-of-home placement, especially one less than 90 days, or a voluntary placement agreement • Was an alleged victim in a previous maltreatment report that closed within the previous 12 months • Have allegations involving caregiver substance abuse or other documented indicators of substance abuse • Have child behavioral or mental health concerns, or • Is pregnant or parenting and in foster care",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Every candidate must be an alleged victim in a screened-in child protection report and have one further indicator. Eligibility is determined by county or tribal child protection or family preservation workers. The plan expressly leaves out families served through voluntary child welfare services (e.g. the Parent Support Outreach Program), saying they may be considered in future iterations.",
+      "quote": "The department is not including children and families being served through voluntary child welfare services in the initial foster care candidacy definition due to concerns related to unintended consequences of risk and safety assessments, case plan, and data reporting requirements in FFPSA",
+      "page": "p. 21",
+      "notes": "p. 23: 'The remaining eligible candidates will be drawn from the population of children who are alleged victims in screened in child protection reports.' p. 53: candidates 'will initially be limited to the population of children who currently receive in-home services and pregnant and parenting youth'."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No informal-kinship or diversion group among the candidacy indicators. Kin caregivers appear only as possible service recipients for a candidate, and kinship navigator programs are discussed as a service not yet in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "'Previous out-of-home placement' is one of Minnesota's imminent-risk indicators, but only for a child who also has a current screened-in child protection report; the logic model describes the highest-risk group as children who exited a short stay to a parent, guardian or relative. Adoption or guardianship at risk of disruption appears only in the plan's recital of federal guidance, not in Minnesota's own indicators.",
+      "quote": "Previous out-of-home care episode: Any child with a screened in child protection report who had a prior out-of-home care placement, will be considered at imminent risk of removal.",
+      "page": "p. 24",
+      "notes": "Reunification is not named in those words; I coded the previous-placement indicator as covering reunified children. Federal-guidance recital (p. 20): 'This term also includes children whose adoption or guardianship arrangements are at risk of disruption or dissolution.' Appendix A logic model (p. 56): 'Any child with a previous out-of-home placement. Children at especially high risk are those who exited a short stay placement to either a biological/adoptive parent, guardian or kinship/relative'."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Minnesota widens the statutory category to expectant and parenting youth of any gender in foster care, but it stays inside foster care. Pregnancy outside foster care appears only as an eligibility rule for the non-IV-E Parent Support Outreach Program.",
+      "quote": "the definition for pregnant and parenting foster youth will include expectant and parenting youth, regardless of gender, in foster care.",
+      "page": "p. 22",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "Have an identified need for child protective services at case closure of a child protection investigation or assessment",
+    "Was an alleged victim in a previous maltreatment report that closed within the previous 12 months",
+    "Have allegations involving caregiver substance abuse or other documented indicators of substance abuse",
+    "Have child behavioral or mental health concerns",
+    "Previous out-of-home placement, especially one less than 90 days, or a voluntary placement agreement"
+  ],
+  "confidence": "high",
+  "open_questions": "ACF lists the plan period as FY 2022-2026, which ended 30 September 2026; no renewed plan is posted, so this may no longer be the operative plan as of the check date. Whether the 'previous out-of-home placement' indicator should count as naming reunified children is a judgement call."
+}

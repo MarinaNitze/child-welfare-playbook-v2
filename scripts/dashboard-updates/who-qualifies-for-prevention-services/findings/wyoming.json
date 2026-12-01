@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Wyoming",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/wyoming_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Wyoming-Title-IV-E-Prevention-Plan",
+    "title": "Title IV-E Prevention Plan, State of Wyoming, 2022-2026 (Wyoming Department of Family Services)",
+    "plan_period": "2022-2026 (cover); ACF lists FY 2022-2026",
+    "version_or_approval_date": "December 2022 (cover and footers); PDF metadata title 'Wyoming's Title IV-E Prevention Plan - Submission 4 with markup'; no approval date printed",
+    "pages": 50,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. The plan includes Attachment 1 (Candidate for Foster Care Policy), which was read as part of the plan"
+  },
+  "candidacy_definition_quote": "Candidate for Foster Care - A child who is identified as being at imminent risk of entering foster care but who can remain safely in the family home as long as services or programs are provided that are necessary to prevent the entry of the child into foster care, in accordance with section 471 codified at 42 U.S.C. 671(e)(4)(A). A child may not be considered a Candidate for Foster Care solely because the Department is involved with the child and their family. To be considered a Candidate for Foster Care, the Department's involvement with the child and family must be for the specific purpose of satisfying the reasonable efforts requirement with regard to preventing removal.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Eligibility is built on 'existing populations served by the Department' and on outcomes of formal Department assessments after an accepted intake; caseworkers screen every child in an open case who is not placed out of home. No community pathway is described.",
+      "quote": "The Caseworker will conduct a screening on every child that is not placed out-of-the home and is involved in an open case via the Department's SACWIS data system, WYCAPS",
+      "page": "14 (also 12, 31)",
+      "notes": "p.12: 'Eligibility criteria for Candidate for Foster Care is based on identifying existing populations served by the Department that meet the \"imminent risk of removal\" criteria'. p.11: the Department's own 'Prevention Track' 'is not equivalent to a Candidate for Foster Care'. The only named service is Motivational Interviewing delivered by Department caseworkers."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "The attached Candidate for Foster Care Policy provides IV-E prevention services to a candidate who 'Can remain in a privately arranged relative or kinship placement'. The seven eligibility criteria in Table 1 do not list kin arrangements as a separate criterion.",
+      "quote": "Can remain in a privately arranged relative or kinship placement; OR",
+      "page": "30 (Attachment 1, Candidate for Foster Care Policy p.5)",
+      "notes": "Named as a living arrangement in which a candidate may receive services, not as one of the seven eligibility criteria; the child must still meet one criterion and be in an open case. p.15: services go to 'children, parents, and kinship caregivers'."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are eligibility criteria in Table 1: recent reunifications / trial home placements / parent placements where a case remains open, and a child whose adoption or guardianship is at risk of disruption or dissolution (the latter treated as categorically eligible).",
+      "quote": "Recent reunifications/Trial Home Placements1/Parent Placements2 and a case remains open [...] A child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement.",
+      "page": "12-13 (also 14, 31)",
+      "notes": "The digits after 'Placements' are footnote markers in the original. p.14: 'Categorical eligibility for all pregnant and parenting foster youth, as well as children whose adoptions or guardianships are at risk of disruption.' Reunification criterion requires that 'a case remains open'."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "An eligibility criterion in Table 1, with the caveat that being a sibling does not automatically constitute risk of removal and each case is assessed on its merits.",
+      "quote": "Siblings living in the same household of origin/removal as a youth currently in DFS custody AND in an out-of-home placement",
+      "page": "12 (also 13, 31)",
+      "notes": "p.13: 'being the siblings of a child in foster care does not automatically constitute a risk of removal.'"
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Only pregnant and parenting foster youth are named; no expectant-parent or prenatal eligibility outside foster care.",
+      "quote": "Pregnant and parenting foster youth are eligible for Title IV-E Prevention Services, regardless of placement type. This criterion applies to foster youth that are pregnant or are parenting.",
+      "page": "13 (also 32)",
+      "notes": "No hits for expectant, prenatal or unborn."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Child Protective Services (CPS) formal Risk Assessment score of Moderate or higher",
+    "Juvenile Services (JS) formal Juvenile Risk Assessment score of a Moderate or higher",
+    "Children marked Conditionally Safe or Unsafe on the Safety Assessment",
+    "Children that are the subject of three or more (3+) prior accepted intakes"
+  ],
+  "confidence": "high",
+  "open_questions": "The posted file's metadata calls it 'Submission 4 with markup' (December 2022); no approval letter or later amendment is posted. Figure 4 (timeline) is an image and was not machine-readable. The plan refers to a separate 'Candidate for Foster Care Procedure' with sibling examples, which is not part of the plan and was not read."
+}

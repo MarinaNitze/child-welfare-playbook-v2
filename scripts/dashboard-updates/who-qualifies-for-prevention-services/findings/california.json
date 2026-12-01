@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "California",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/california_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/california_title_iv-e_prevention_plan",
+    "title": "California’s Five-Year State Prevention Plan: Implementing the Title IV-E Prevention Program Established by the Family First Prevention Services Act (California Department of Social Services, Renewal 2026)",
+    "plan_period": "Cover says \"Renewal 2026\"; fiscal years are not stated in the text. ACF lists FY 2027-2031.",
+    "version_or_approval_date": "Renewal 2026. PDF file created 2026-07-27; ACF page publication date July 27, 2026. No approval date in the document.",
+    "pages": 85,
+    "copy": "acf",
+    "amendments_read": "None posted separately."
+  },
+  "candidacy_definition_quote": "The FFPSA defines a candidate for foster care as a child who is identified in a prevention plan as being at imminent risk of entering foster care, but who can remain safely in the child’s home or in a kinship placement if eligible prevention services that are necessary to prevent the entry of the child into foster care are provided.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan has a Community Pathway alongside the Title IV-E agency pathway. Families self-refer or are referred by a school, health provider or other organization to a community-based organization, family resource center or behavioral health agency contracted by the local Title IV-E agency. That provider does the intake assessment, recommends candidacy, writes the prevention plan and monitors safety; the local Title IV-E agency (or a Tribe with a IV-E agreement) makes the candidacy determination. Children with a substantiated or inconclusive allegation and no case opened are also sent to this pathway.",
+      "quote": "Through the Community Pathway, families can self-refer or be referred to by a public or private entity such as a school, healthcare provider, or local organization.",
+      "page": "PDF p.26; see also pp.12, 21, 27-30 and Appendix B (p.69)",
+      "notes": "Title IV-E prevention services are a county/tribal opt-in program in California (Part 5, PDF p.37), so whether a community pathway actually operates depends on each local agency's Comprehensive Prevention Plan. The plan does not name or limit counties. PDF p.12: \"California’s vision for prevention includes a community pathway for families to access services prior to a call being made to the child abuse hotline\"."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "Children in informal or diversion kinship arrangements are not listed among the categories of potential candidates. Kin appears in the federal definition (\"in a kinship placement\") and in one ICWA sentence about services needed for an Indian child to remain \"in their home, including the non-foster care home of an Indian custodian or kin caregiver\" (PDF p.21).",
+      "quote": "",
+      "page": "",
+      "notes": "Searched for kin, kinship, relative, informal, diversion. The PDF p.21 sentence describes where services may be delivered for Indian children, not a candidate group."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Adoption/guardianship at risk of disruption is a listed category. Reunified children are covered through Family Maintenance cases, which the plan says may be provided after reunification to prevent re-entry.",
+      "quote": "Children whose guardianship or adoption arrangement is at-risk of disruption will be able to receive Title IV-E prevention services. [...] These services are the traditional pathway to prevent entry into foster care and may also be provided after reunification to prevent reentry.",
+      "page": "PDF p.18 (both sentences)",
+      "notes": "Reunified children are named only inside the Family Maintenance category (an open voluntary or court-ordered case), not as a stand-alone group. PDF p.23 adds that IV-E funding increases \"the ability of Family Reunification Social Workers to connect families that recently reunified to services\"."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Listed as a category of potential candidates, subject to an individual determination of imminent risk.",
+      "quote": "Children who have siblings in foster care are eligible to receive Title IV-E prevention services.",
+      "page": "PDF p.19",
+      "notes": "PDF p.19 continues: \"When the circumstances that necessitate one child entering care also impact on the child that remains at home, Title IV-E prevention services could be provided to prevent additional children in the family from entering care.\""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Expectant parents are eligible only as expectant or parenting foster youth (the plan notes this includes fathers and nonminor dependents). The candidate categories begin at birth (for example substance-exposed newborns).",
+      "quote": "California law defines a pregnant and parenting foster youth as a child or nonminor dependent in foster care who is a parent, or an expectant parent of an unborn child, including fathers.",
+      "page": "PDF p.22",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children in voluntary or court-ordered Family Maintenance services cases",
+    "Probation minors subject to a petition under section 602 of the Welfare and Institutions Code",
+    "Children with a \"substantiated\" or \"inconclusive\" disposition of a child abuse or neglect allegation, without a case being opened",
+    "Homeless youth (homelessness category)",
+    "Substance-exposed newborns",
+    "Trafficked children",
+    "Children exposed to domestic violence",
+    "Children whose caretakers experience a substance use disorder",
+    "Children or youth experiencing other risk factors that when combined with family instability or safety threats are assessed to be at imminent risk of foster care",
+    "Pregnant and parenting youth in foster care (expectant or parenting foster youth)"
+  ],
+  "confidence": "high",
+  "open_questions": "The document does not state fiscal years; \"Renewal 2026\" and the July 2026 posting date are consistent with ACF's FY 2027-2031 listing."
+}

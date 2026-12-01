@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Texas",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/texas_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Texas-Title%20IV-E-Prevention-Plan",
+    "title": "Family First Prevention Services Act Texas Prevention Plan (Texas Title IV-E Prevention Program Plan FFY2026-2030)",
+    "plan_period": "FFY 2026 through FFY 2030 (plan text and page headers); ACF lists FY 2026-2030",
+    "version_or_approval_date": "December 22, 2025 (cover); PDF created March 2, 2026; ACF page publication date April 20, 2026; no approval date printed",
+    "pages": 71,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page. The pre-print checklist and attachments at the end of the PDF (PDF pp.53-71) are scanned pages and were read and searched through their OCR text layer"
+  },
+  "candidacy_definition_quote": "\"A child who is a candidate for foster care means a child who is at imminent risk of being removed from the child's home and placed into the conservatorship of the department because of a continuing danger to the child's physical health or safety caused by an act or failure to act of a person entitled to possession of the child but for whom a court of competent jurisdiction has issued an order allowing the child to remain safely in the child's home or in a kinship placement with the provision of family preservation services.\"",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy exists only within the Texas Family First (TFF) Pilot Program: Child Protective Investigations staff identify the child during an open investigation or Family-Based Safety Services case, DFPS petitions the court, and a court order for family preservation services is required. No community pathway is described. TFF is also geographically limited (100 counties across six DFPS regions).",
+      "quote": "A child is determined by Child Protective Investigations (CPI) staff to be a candidate for TFF if they meet any of the following criteria:",
+      "page": "PDF p.48 (printed p.40); criteria continue PDF p.49 (printed p.41); also PDF pp.6-7, 9",
+      "notes": "PDF p.9: services are offered 'when a court has determined the child is at risk of entering foster care without TFF interventions'. PDF p.6: 'time-limited, court-ordered family preservation services'. PDF p.7: 'The 100 counties where TFF is available are depicted in Image 1 below.'"
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No informal or diversion kinship group or pathway is named. The statutory definition the plan adopts does cover a child whom a court allows to remain 'in a kinship placement' with family preservation services, and services may go to a 'kinship caregiver', but all four operational criteria concern children at home with a parent or legal guardian or in an open investigation/FBSS case.",
+      "quote": "",
+      "page": "",
+      "notes": "Borderline: the core definition (PDF pp.6, 48) includes the words 'in the child's home or in a kinship placement', and PDF p.9 says providers serve 'a child and/or [...] the child's parent or kinship caregiver'. Graded not_named because this mirrors the federal statutory phrase and no kin candidate group or pathway is set out; a reader applying a looser test could grade it named. 'Parental child safety placement (PCSP)' is mentioned only in the safety-assessment section (PDF p.38), not as an eligibility group."
+    },
+    "children_who_left_foster_care": {
+      "status": "neither_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Neither reunified children nor adoptions/guardianships at risk of disruption are named as candidate groups. 'Reunification' and 'dissolution' appear only in descriptions of the evidence-based programs' target populations.",
+      "quote": "",
+      "page": "",
+      "notes": "One criterion covers a child just removed whom the judge returns home with TFF at the 14-day adversary hearing (PDF p.49); that is a removal reversed at the first hearing, not a reunification group."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": "Full-text search returned no hits for 'sibling'."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "No expectant-parent eligibility outside the statutory category. For Parents as Teachers the plan says claiming begins no earlier than the child's date of birth. Pregnant or parenting foster youth appear only in the federal pre-print checklist; Section 9 of the narrative does not discuss them.",
+      "quote": "New and expectant parents, starting prenatally, and continuing until the child reaches kindergarten. Title IV-E claiming will begin no earlier than the child's date of birth and after a candidacy determination has been completed.",
+      "page": "PDF p.14 (printed p.6)",
+      "notes": "Pre-print checklist, PDF p.60: 'A child in foster care who is pregnant or parenting foster youth.'"
+    }
+  },
+  "other_candidate_groups_named": [
+    "Child Protection Investigation with a danger indicator with any risk level and a supervision safety plan in place, keeping the child safely in the home with a parent or legal guardian",
+    "Child Protection Investigation with no danger indicator (no safety plan) with a risk level of High or Very High on the Risk Assessment",
+    "A family is currently involved with Family-Based Safety Services (FBSS) and a new circumstance occurs leading to a possible removal, but a safety plan is implemented to address dangers",
+    "CPI conducts a new removal, the investigation stage remains open, and the judge orders TFF at the 14-day adversary hearing after finding the child can remain safely in the home"
+  ],
+  "confidence": "high",
+  "open_questions": "Kin grading is a judgment call (see notes): the definition's 'kinship placement' wording could be read as naming court-ordered kin arrangements outside conservatorship. Images 1-3 (regional map and process flow charts) are images and were not machine-readable."
+}

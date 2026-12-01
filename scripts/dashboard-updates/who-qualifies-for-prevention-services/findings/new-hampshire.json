@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "New Hampshire",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/new_hampshire_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/New-Hampshire-Title-IV-E-Prevention-Plan",
+    "title": "New Hampshire Family First Title IV-E Prevention Plan (New Hampshire DCYF)",
+    "plan_period": "ACF lists FY 2027-2031; the document ACF posts is dated June 2, 2021 and calls itself 'this initial five-year Prevention Plan'",
+    "version_or_approval_date": "Title page: June 2, 2021. PDF metadata title: 'Resubmission August 2022 - Changes highlighted in green' (created August 10, 2022). No approval date in the document.",
+    "pages": 78,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page (one PDF only)."
+  },
+  "candidacy_definition_quote": "Children of families at investigation with no court involvement | Children born to mothers with a positive toxicology screening | Children in recently reunified families | Children in recently adopted families | Children remaining in the home with at least one sibling in placement | Pregnant and Parenting Youth in Foster Care",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Every candidacy group starts with DCYF or juvenile justice involvement. The nearest thing to a community pathway is Community-Based Voluntary Services (CBVS): after a DCYF investigation closes with an SDM result of safe and high or very-high risk, the family is referred to a contracted vendor, which develops and maintains the prevention plan with no DCYF case open. Eligibility is determined by the DCYF Assessment CPSW using SDM tools. Families cannot enter without an investigation.",
+      "quote": "The CBVS referrals occur when the family’s investigation is completed and determined that legal action is not being taken by DCYF.",
+      "page": "14",
+      "notes": "p.14: families in CBVS 'are no longer provided support or services from DCYF itself but rather an outside entity, the CBVS vendor'. Table 4 (p.28): eligibility for this group determined by 'DCYF Assessment CPSW'; plan developed by 'CBVS Caseworker'. The phrase 'community pathway' does not appear in the plan."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "Not a candidacy group. Children 'residing with a relative caregiver' are mentioned only as a topic of staff focus groups (pp.16-17), and kinship navigator programs are described as background.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Two of the candidacy groups in Table 1 are children in recently reunified families and children in recently adopted families.",
+      "quote": "Children in recently reunified families | Children in recently adopted families",
+      "page": "13",
+      "notes": "The adoption group is framed as 'recently adopted' families served by post-adoption workers; the plan does not mention guardianship and does not use 'disruption' or 'dissolution'. p.17: services 'will be considered for any child who has recently been reunified for whom services to the family will mitigate identified risks'."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "A candidacy group in Table 1, with its own narrative on p.18 and a row in Table 4.",
+      "quote": "Children remaining in the home with at least one sibling in placement",
+      "page": "13",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based eligibility group is pregnant and parenting youth in foster care. The Healthy Families America service description says the program is targeted to 'pregnant women and new parents', but expectant parents are not a candidacy group and the plan says HFA is 'to support the proposed candidate subgroups'.",
+      "quote": "FFPSA allows for prevention services for pregnant or parenting foster youth.",
+      "page": "18",
+      "notes": "p.20: 'HFA will be targeted to pregnant and parenting youth in care, aged 13-21, and pregnant women and new parents of children who are up to 24 months of age at enrollment.' 'Children born to mothers with a positive toxicology screening' is a post-birth group."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children of families at investigation with no court involvement: SDM safe score; high or very-high risk score",
+    "Children of families at investigation with no court involvement: SDM safe score; moderate risk score",
+    "Children of families served in-home with an open DCYF case, either voluntary or court involved",
+    "Children born to mothers with a positive toxicology screening",
+    "Children served with an open in-home juvenile justice case, either voluntary or court-involved"
+  ],
+  "confidence": "medium",
+  "open_questions": "Plan period mismatch: ACF lists New Hampshire's current plan as FY 2027-2031, but the PDF at ACF's link is the first plan (dated June 2, 2021; August 2022 resubmission). If a renewed 2027-2031 plan exists, ACF has not posted it at this link; findings describe the text ACF posts. The New Hampshire DHHS Family First page returned HTTP 403 to an automated request, so no state copy was checked. The plan has no narrative candidacy definition; the definition quoted is the row labels of Table 1 (two rows that break across lines are listed under other groups instead)."
+}

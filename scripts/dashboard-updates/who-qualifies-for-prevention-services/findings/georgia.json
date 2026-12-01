@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Georgia",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/georgia-title-iv-e-prevention-plan_0.pdf",
+    "acf_url": "https://acf.gov/Georgia-Title-IV-E-Prevention-Plan",
+    "title": "Georgia Title IV-E Prevention Plan (Georgia Division of Family and Children Services; the PDF has no cover page and opens at the table of contents)",
+    "plan_period": "ACF lists FY 2023-2027; the document itself does not print a plan period",
+    "version_or_approval_date": "No date or approval date printed. Text refers to a January 2025 decision to add a sixth program (Intercept); PDF created 2025-07-10; ACF page publication date April 20, 2026.",
+    "pages": 62,
+    "copy": "acf",
+    "amendments_read": "The single document ACF posts, which incorporates the 2025 change adding Intercept. No separate amendment documents are linked on the ACF page."
+  },
+  "candidacy_definition_quote": "A child meets the criteria for foster care candidacy when they are determined to be at imminent risk of removal but can safely remain in the home or kinship placement with the provision of preventative services to mitigate the identified present or impending danger safety threat. Children identified as candidates will meet one of the following criteria: 1. Children receiving Family Preservation Services, 2. Children recently reunified with their families following an out of home placement who are at risk of re-entry into foster care, 3. Children whose adoption or guardianship arrangement is at risk of disruption",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is built on an open Family Preservation Services case with the Division: families assessed in a CPS investigation where safety threats are controlled by a safety plan, families with children identified as Children in Need of Services, and families with court-ordered services. Imminent risk is determined by CPS investigators using the Family Functioning Assessment and approved by the investigative supervisor. Reunified children qualify through a court order for ongoing services. No community pathway is described; families in the differential response (Family Support) track are not candidates.",
+      "quote": "At the center of Georgia's candidacy definition are children who receive Family Preservation Services. Eligibility for Family Preservation Services aligns with criteria for imminent risk",
+      "page": "p. 9 (PDF and printed); criteria continue on p. 10",
+      "notes": "Also p. 10: 'To determine imminent risk, CPS investigators, in consultation with their supervisors, will utilize the Family Functioning Assessment (FFA) during the investigation stage.' The plan says the Division 'may expand criteria as appropriate in future iterations of this plan' (p. 9). 'Community pathway' does not appear in the plan."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Children placed with kin under a voluntary kinship arrangement (an 'out-of-home safety plan' made during a CPS investigation, without foster care) are expressly included: they meet imminent risk criteria and are served in Family Preservation. This is agency-arranged diversion to kin inside an open CPS case, not a pathway for kin families unknown to the agency.",
+      "quote": "Any family with a safety determination of unsafe (in-home safety plan), or unsafe (out-of-home safety plan) where the child is in a voluntary kinship arrangement will meet imminent risk criteria and be eligible to be served in Family Preservation and for IV-E services after the investigative supervisor's approval of the FFA.",
+      "page": "p. 10",
+      "notes": "Footnote 3 (p. 10): 'Out-of-home safety plans are used for voluntary kinship arrangements'."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both are numbered candidate criteria. Reunified children: imminent risk is set by a court order for ongoing services at discharge, and the family is served in a Family Preservation case. Adoption/guardianship: named, but for now served only if they also meet the Family Preservation Services and imminent risk criteria; the agency says it is looking to expand through post-adoptive case management.",
+      "quote": "2. Children recently reunified with their families following an out of home placement who are at risk of re-entry into foster care, 3. Children whose adoption or guardianship arrangement is at risk of disruption",
+      "page": "p. 7; detail on pp. 10-11",
+      "notes": "Limiting quote (p. 11): 'At this time, the Division will serve this population if they meet the previously stated criteria for Family Preservation Services and imminent risk.' Reunified (pp. 10-11): 'Imminent risk for this population will be determined by a court order for ongoing services at the time of the child's discharge from foster care.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "Siblings of children in foster care are not named anywhere in the plan; the word 'sibling' does not appear.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The second eligible population is 'expectant and parenting youth who are in foster care'. Georgia uses 'expectant' instead of 'pregnant' so that young men in foster care who are expecting a child are included, but the group is still limited to youth in foster care. The plan also states the Division cannot enroll children into services prenatally.",
+      "quote": "Two populations will be eligible for Family First prevention services in Georgia: 1) children who are determined to be candidates for foster care; and 2) expectant and parenting youth who are in foster care.",
+      "page": "p. 7",
+      "notes": "Footnote 2 (p. 7): 'Georgia uses the term \"expectant\" rather than \"pregnant\" to be inclusive of young men who are expecting children.' p. 34: 'The Division is unable to enroll children into services prenatally.' The footnote marker '2' after 'expectant' is omitted from the quote."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children receiving Family Preservation Services",
+    "Families assessed during a CPS investigation where present danger and impending danger safety threats have been controlled by an in-home or out-of-home safety plan (case disposition 'substantiated' or 'unsubstantiated-open')",
+    "Families with children/youth identified as Children in Need of Services (CHINS)",
+    "Families with court-ordered services"
+  ],
+  "confidence": "high",
+  "open_questions": "The document prints neither a plan period nor an approval date; FY 2023-2027 is taken from ACF's listing. Adoption/guardianship is named as a candidate criterion but in practice limited to families who already meet Family Preservation Services criteria."
+}

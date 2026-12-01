@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "Nebraska",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/nebraska-title-iv-e-prevention-plan.pdf",
+    "acf_url": "https://acf.gov/Nebraska-Title-IV-E-Prevention-Plan",
+    "title": "Nebraska's Five-Year Title IV-E Prevention Program Plan 2025-2029, State Plan",
+    "plan_period": "2025-2029 on the title page; ACF lists FY 2025-2029",
+    "version_or_approval_date": "No approval date in the document. Text refers to events of February 2026 (LB 668); PDF created April 16, 2026; ACF publication date April 20, 2026.",
+    "pages": 101,
+    "copy": "acf",
+    "amendments_read": "None posted separately. The posted PDF is 101 pages and ends inside Attachment D; Attachments E-J listed in the table of contents (SDM tools, FFPSA tip sheet, referral flowcharts, statutes) are not in the file."
+  },
+  "candidacy_definition_quote": "To be eligible for an FFPSA service, the child (tribal or non-tribal) must be a“candidate for foster care” or be a “pregnant/parenting foster youth”. This definition aligns with the federal definition in section 475(13) of the Act: “…a child who is identified in a prevention plan under section 471(e)(4)(A) as being at imminent risk of entering foster care ... but who can remain safely in the child's home or in a kinship placement as long as services or programs specified in section 471(e)(1) that are necessary to prevent the entry of the child into foster care are provided. The term includes a child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement.”",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan defines three pathways: Community, Secondary Prevention and Tertiary Prevention. The Community Pathway is for families with an intake that does not meet the statutory definition of abuse/neglect or who have not touched the system, reached through a Warmline (contract with United Way of the Midlands executed late 2025). It is described as still being built: the enabling state law takes effect July 2026, Nebraska 'is currently building capacity' for the Warmline, and 'The Community Pathways have yet to be fully incorporated into Nebraska's structures'. Contracted providers recommend eligibility; CFS makes the final determination. The Tertiary pathway (already operating as the 'prevention track') lets families keep receiving a service after their CPS case closes.",
+      "quote": "CFS’s planning over the next five years includes the addition of community and tertiary pathways without a child welfare case being opened and/or re-opened.",
+      "page": "47",
+      "notes": "p.22: 'In February 2026, the Nebraska Legislature passed LB668 ... This will go into effect in July 2026.' p.34: 'the provider will utilize their evidence-informed tools to make recommendations of FFPSA eligibility to CFS; CFS will review the recommendation, make the final determination of eligibility'. Per-program pathways are headed 'Proposed Pathway with Target Population'. Attachment C (an older procedure, p.60) still ties candidacy to an accepted Hotline intake and SDM safety assessment."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Named in both the Community Pathway and the Secondary Prevention Pathway target populations for several programs (Familias Unidas, Family Centered Treatment, Healthy Families America, Parents as Teachers and tribal programs).",
+      "quote": "A child residing in their home or informally with kin caregivers with support of approved Title IV-E prevention services to prevent the child’s entry into child welfare and/or foster care.",
+      "page": "23",
+      "notes": "Secondary pathway wording (p.23): 'A child in an informal living arrangement with support of approved Title IV-E prevention services that is necessary to prevent the child’s entry into foster care.' Attachment C (p.60) refers to an 'Approved Informal Living Arrangement'."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Reunified children are listed under the Secondary Prevention Pathway; children whose adoption or guardianship is at risk are listed under the Community and Tertiary pathways and in the core definition. Family Check-Up is used specifically as a post-adoption/guardianship service.",
+      "quote": "Child who has reunified with their caregiver following a formal out-of-home placement. | A child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in foster care placement.",
+      "page": "23",
+      "notes": "Also p.12 (Family Check-Up as post-adoption/guardianship service) and p.49 (definition)."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the posted plan text.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "The Community Pathway target population for Healthy Families America, Parents as Teachers and the tribal home-visiting programs includes families engaged in a Prenatal Plan of Safe Care, with no foster care requirement. Because it sits in the Community Pathway, it is subject to that pathway's planned status (state law effective July 2026).",
+      "quote": "A family engaged in a Prenatal Plan of Safe Care.",
+      "page": "25",
+      "notes": "Repeated on pp.26, 27 and 28. Separately, the Tertiary pathway lists 'A young adult who is pregnant and/or parenting, age 19-21, in the Bridge to Independence Program (extended foster care)' (pp.25-26)."
+    }
+  },
+  "other_candidate_groups_named": [
+    "A family referred to [the program] after a call to the Warmline",
+    "Youth who has had a touch point with Juvenile Justice (ex. diversion) and/or is under court-ordered supervision by Juvenile Probation and is living in the parental/caregiver home",
+    "A family with an Initial Assessment (IA) determined as Safe and can close and is referred to community resources (Traditional Response and Alternative Response)",
+    "Child(ren) assessed as unsafe and can remain in the home with an in-home safety plan",
+    "Caregiver determined to have at least one diminished protective capacity",
+    "Child involved in an open child welfare court case and placed in home",
+    "An infant living in the parental/caregiver home, and caregiver with a screened in intake, who has a Plan of Safe Care",
+    "Child/family who voluntarily continue to participate in [the program] upon their CPS case closing",
+    "A young adult who is pregnant and/or parenting, age 19-21, in the Bridge to Independence Program (extended foster care)",
+    "Candidate for Foster Care with Tribal Enrollment (tribal pathways)"
+  ],
+  "confidence": "high",
+  "open_questions": "The plan describes the Community Pathway as proposed and dependent on a state law effective July 2026 and on a Warmline still being built; whether it is operating as of December 2026 cannot be told from the plan. The posted PDF is truncated relative to its table of contents (Attachments E-J missing)."
+}

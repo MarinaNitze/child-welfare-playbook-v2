@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Puerto Rico",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/puerto_rico_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Puerto-Rico-Title-IV-E-Prevention-Plan",
+    "title": "Puerto Rico Family First Prevention Plan (inside: \"The Families First Puerto Rico Title IV-E Prevention Plan 2021-2024\")",
+    "plan_period": "ACF lists FY 2022-2026. The document itself is dated September 2021 and titles itself \"Title IV-E Prevention Plan 2021-2024\"; it does not state a federal-fiscal-year period.",
+    "version_or_approval_date": "Cover date September 2021 (PDF created 2024-05-22, modified 2024-07-12; ACF page publication date April 20, 2026). No ACF approval date is stated in the document.",
+    "pages": 127,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; the single PDF was read. The table of contents lists Appendices A-L but the posted PDF contains only Appendix A (in Spanish, the provider request-for-application report) and Appendix B (Life Cycle of a Case)."
+  },
+  "candidacy_definition_quote": "Candidate for foster care: Is Defined as a child who is identified in a service plan as being at imminent risk of entering foster care, but who can remain safely in their child’s home or in a kinship placement as long as the Title IV-E prevention services that are necessary to prevent the entry of the child into foster care are provided. This may also include, as well, children whose adoption or guardianship arrangement is at risk of a disruption or dissolution by a Court, such that it might result in a foster care placement.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is determined only by ADFAN (the child welfare agency), through its own safety and risk assessment or evidence of a court proceeding, and the first eligibility criterion is minors \"referred to Preservation Services\" (ADFAN's in-home case service). The case flow described starts with a hotline referral, an ADFAN investigation and assignment to an ADFAN social worker. The plan describes no community pathway; the phrase does not appear.",
+      "quote": "Determinations for foster care candidacy and Family First eligibility in relation to the Title IV-E Prevention Plan will be carried out by the ADFAN. Minors and families will be assessed for candidacy through ADFAN’s safety and risk assessment or evidence of a court proceeding.",
+      "page": "PDF p.21 (printed p.17)",
+      "notes": "Case flow at PDF p.23 (printed p.19): \"After the initial assessment, if a safety threat is found, the minor and their family are assigned to a Social Worker for preservation or foster care services\". External providers deliver the evidence-based programs but do not determine eligibility."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "The four eligibility criteria (a-d) do not name children in informal or diversion kinship arrangements. Kin appears in the candidacy definition only in the statutory phrase that a candidate can remain \"in their child’s home or in a kinship placement\". A theory-of-change table lists, as a target population of preservation services, minors placed with a relative or kinship caregiver after removal whose permanency plan is not reunification, but it does not say whether those children are outside foster care and it is not one of the stated eligibility criteria.",
+      "quote": "",
+      "page": "",
+      "notes": "Table 3 text, PDF p.47 (printed p.43): \"Minors whose placement after being removed from their home is with a family relative or kinship caregiver, and their permanency plan is not reunification.\" The plan also includes a kinship navigator program (Ohio's Kinship Supports Intervention/ProtectOHIO, to run as ProtectPUERTORICO), described at PDF p.35 as targeting \"kinship caregivers of children involved in the child welfare system, regardless of custody status or supervision orders\"; that is a navigator program description, not a candidacy group. A reader could reasonably score this differently; see open_questions."
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Adoption or guardianship at risk of disruption or dissolution is named in the candidacy definition and again as eligibility criterion (d). Children who have reunified are not among the eligibility criteria. The plan does say the preservation administration seeks to provide prevention services to families that regained custody, and the theory-of-change table lists \"Minors and families with a reunification plan\", but neither is stated as a candidacy group.",
+      "quote": "Minor at imminent risk of re-entering the Substitute Care system after the adoption and/or guardianship plan has been achieved.",
+      "page": "PDF p.21 (printed p.17), eligibility criterion d",
+      "notes": "Reunification-related text outside the eligibility criteria: PDF p.22 (printed p.18), describing ADFAN's Assistant Administration for Preservation: \"they seek to provide prevention services for families that regained the custody of minors to prevent recurrence of abuse and neglect.\" PDF p.47 (printed p.43) Table 3 target population: \"families with minors at risk of entering or re-entering Foster Care\" including \"Minors and families with a reunification plan.\" Scored not_named because the plan's explicit eligibility list (a-d) omits reunified children; flagged in open_questions."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" (and Spanish \"hermano/a\") does not appear in the plan in connection with eligibility; no sibling group is named.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Pregnancy-based eligibility is limited to youth in foster care (criteria b and c). No expectant parents outside foster care are named.",
+      "quote": "b. Youth in Foster Care who are pregnant. c. Youth in Foster Care who are raising their children to avoid entering the system.",
+      "page": "PDF p.21 (printed p.17)",
+      "notes": "Table 3 (PDF p.47) narrows this further in its wording: \"Minors in foster care who are pregnant and their permanency plan is not reunification.\""
+    }
+  },
+  "other_candidate_groups_named": [
+    "\"Minors referred to Preservation Services between the ages of 0-17 years, to prevent their entry into Substitute Care services under the following typologies: Negligence, Emotional Neglect, Medical negligence, Educational Negligence, Physical Abuse\"",
+    "\"Youth in Foster Care who are pregnant\"",
+    "\"Youth in Foster Care who are raising their children to avoid entering the system\"",
+    "\"Minor at imminent risk of re-entering the Substitute Care system after the adoption and/or guardianship plan has been achieved\""
+  ],
+  "confidence": "medium",
+  "open_questions": "1) Language: the plan body, including the whole eligibility section, is written in English, so quotes are in the original English; only Appendix A is in Spanish and it concerns provider selection, not eligibility. 2) The PDF's text layer drops the fi/ff ligatures (e.g. \"De ned\", \"identi ed\", \"reuni cation\"); quotes here restore those letters and are otherwise word for word. 3) Period mismatch: ACF lists FY 2022-2026 but the document calls itself the 2021-2024 plan, dated September 2021; it is the only plan ACF posts, and FY 2026 ended 30 September 2026 with no successor posted as of the check date. 4) Two scoring calls rest on judgment: the Table 3 target populations (PDF p.47) mention families with a reunification plan and minors placed with relatives after removal, and PDF p.22 mentions prevention services for families that regained custody, but the explicit eligibility criteria (a-d) on PDF p.21 name neither group. I scored from the eligibility criteria. 5) Appendices C-L are not in the posted PDF, so they could not be searched."
+}

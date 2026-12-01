@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Washington, D.C.",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/washington_dc_title_iv_e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Washington-DC-Title%20IV-E-Prevention-Plan",
+    "title": "DC CFSA | Keeping DC Families Together (District of Columbia Child and Family Services Agency title IV-E prevention program five-year plan)",
+    "plan_period": "ACF lists FY 2025-2029; the document itself does not print a plan period",
+    "version_or_approval_date": "Page footers read 'July 2025'; text calls itself a 'plan amendment'; PDF created 2025-12-31; ACF page publication date April 20, 2026. No approval date printed in the document.",
+    "pages": 78,
+    "copy": "acf",
+    "amendments_read": "The single document ACF posts as the current plan, which already incorporates the amendment adding the 'Front Yard' DHS homeless-services community pathway. No separate amendment documents are linked on the ACF page."
+  },
+  "candidacy_definition_quote": "CFSA's target population for prevention services under Family First comprises sub-populations of children at risk of entry into foster care and their caregivers. [...] These sub-populations will be discussed as two distinct cohorts: A) Front Yard – \"Community Pathways\" (Not Known to CFSA) and B) Front Porch and Front Door (Known to CFSA). [...] an eligibility screen has been designed in STAAND, CFSA's new system of record, [...] to confirm the child's membership in one of the above-noted subgroups, which reflect imminent risk of entering foster care.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan creates one community pathway ('Front Yard'): children and families determined eligible for homeless services by the Department of Human Services' Virginia Williams Family Resource Center, who are 'not known to CFSA'. The homeless-services eligibility determination is treated as CFSA's determination of imminent risk; DHS staff or its community-based providers manage the prevention plan, while only CFSA staff (a CFSA Prevention Specialist / DHS Liaison) determine child-specific eligibility. It is limited to this one agency and intake center, and the plan describes it as not yet formally launched (MOU drafted for FY26, MOA 'in development', 'once the process is implemented'). All other candidate groups are 'Known to CFSA' through a hotline call, investigation or open case.",
+      "quote": "CFSA has created a community pathway to serve a distinct \"Front Yard\" population: Children and their families who have been determined eligible for homeless services (currently experiencing homelessness or at risk of homelessness) by the Department of Human Services' (DHS) Virginia Williams Family Resource Center (VWFRC).",
+      "page": "PDF p. 8 (printed p. 7); launch status at PDF pp. 6, 13, 16 (printed 5, 12, 15)",
+      "notes": "Supporting quotes: 'At the time of this plan amendment, CFSA intends to make Family First prevention plan services available to children and their families experiencing homelessness or at risk of homelessness in the \"Front Yard\"' (printed p. 5); 'the VWFRC's assessment and subsequent determination of eligibility for homeless services equates to CFSA's determination of imminent risk for foster care entry' (printed pp. 11-12); 'As CFSA and DHS prepare to formally launch this initiate' (printed p. 12); 'the MOA is in development and is expected to be finalized before FY26' (printed p. 12)."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No candidate group or pathway for children in informal or diversion kinship arrangements. 'Kin caregivers' appears only in a heading about assessing 'Children and Their Parents or Kin Caregivers'; 'informal' appears only in 'informal risk assessment'; 'diversion' and 'kinship' do not appear.",
+      "quote": "",
+      "page": "",
+      "notes": "Full text searched for kin, kinship, relative, informal, diversion."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Candidate sub-population (3) under 'Front Porch (Known to CFSA)' covers all three exits. A footnote says eligibility can be determined immediately upon permanency or later when the family returns to CFSA's attention. The plan words the risk as 'at risk of re-entry' rather than 'disruption or dissolution'.",
+      "quote": "(3) Children who have exited foster care through reunification, guardianship, or adoptions and may be at risk of re-entry.",
+      "page": "PDF p. 11 (printed p. 10), Table 1",
+      "notes": "Footnote 28: 'Children in this subgroup can be determined eligible for services via a Prevention Plan at various times relative to their child welfare involvement, e.g., immediately upon permanency or later when the family returns to CFSA's attention.'"
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "Candidate sub-population (7) under 'Front Door (Known to CFSA)'. Qualified by 'assessed safety concerns'.",
+      "quote": "(7) Siblings of children in foster care who reside at home and have assessed safety concerns.",
+      "page": "PDF p. 11 (printed p. 10), Table 1",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "named",
+      "detail": "NARROW EXTENSION ONLY. The plan does not make expectant parents in the general population, or infants before birth, eligible. It does extend the pregnant-or-parenting-youth category beyond the statute to youth who have 'recently exited' foster care (eligible to age 21), and makes their children candidates for five years after exit. Coded 'named' only because a pregnant youth who has left foster care is outside the statutory category of youth in foster care; a reader counting states that serve expectant parents generally should treat DC as not doing so. Separately, group (4) 'Children born to mothers with a positive toxicology screening' is a post-birth group.",
+      "quote": "(8) Pregnant or parenting youth in/recently exited foster care with eligibility for services ending at age 21.",
+      "page": "PDF p. 11 (printed p. 10), Table 1",
+      "notes": "Also: '(6) Children of pregnant or parenting youth in/recently exited foster care (non-ward children) with eligibility for services ending five years after exiting foster care.' The words expectant, prenatal and unborn do not appear in the plan."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Children and their families who have been determined eligible for homeless services (currently experiencing homelessness or at risk of homelessness) by DHS's Virginia Williams Family Resource Center (Front Yard community pathway)",
+    "Children served through the Healthy Families/Thriving Communities Collaboratives following a CPS investigation",
+    "Children born to mothers with a positive toxicology screening",
+    "Children served through CFSA's In-Home Services program",
+    "Children of pregnant or parenting youth in/recently exited foster care (non-ward children), eligibility ending five years after exiting foster care"
+  ],
+  "confidence": "high",
+  "open_questions": "The document does not print its plan period or ACF approval date; FY 2025-2029 is taken from ACF's listing. The plan describes the homeless-services community pathway as awaiting an executed MOU/MOA and formal launch as of July 2025; whether it has since launched cannot be told from the plan. The 'expectant parents' item is coded 'named' on a narrow reading (pregnant youth who recently exited foster care); recode if the intended test is expectant parents in the general population."
+}

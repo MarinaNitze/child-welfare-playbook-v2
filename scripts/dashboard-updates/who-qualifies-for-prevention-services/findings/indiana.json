@@ -1,0 +1,62 @@
+{
+  "jurisdiction": "Indiana",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/indiana_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Indiana-Title-IV-E-Prevention-Plan",
+    "title": "Safely Home, Families First: Indiana Department of Child Services Title IV-E Prevention Plan",
+    "plan_period": "FY 2022-2026 (per ACF listing); cover states \"Implementation Date September 29, 2021\"",
+    "version_or_approval_date": "Cover: Implementation Date September 29, 2021. No approval date or amendment date printed in the document. PDF file created 2026-04-16.",
+    "pages": 112,
+    "copy": "acf",
+    "amendments_read": "None posted separately on the ACF page; the single PDF linked there was read. Internal text refers to data through Dec 2021, so the posted file appears to be a revised/amended version of the original plan, but no amendment is labelled."
+  },
+  "candidacy_definition_quote": "Indiana defines Title IV-E Candidacy as any child that is actually removed or any child at imminent risk of removal. [...] \"The following are examples of criteria, based on federal guidance, for a child who is at imminent risk of removal and therefore a candidate for out-of-home placement: 1. Substantiated assessment of abuse or neglect; 2. Open IA or In-Home CHINS; and 3. Child and/or family will receive or is currently receiving services to prevent the need for removal while the child is living in his or her home.\" Families receiving HFI are incidentally considered eligible for Title IV-E services because by definition they are receiving services to prevent the need for removal. (pp. 11-12)",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_in_effect",
+      "detail": "The plan names three target populations; the first is \"families served outside of DCS by HFI [Healthy Families Indiana] providers\". These families have no DCS case: they can self-refer or be referred by others, and HFI screens them (eight-item screen, then the FROG scale). DCS contracts administrative activities (prevention plan, safety monitoring) to HFI providers under Child Welfare Policy Manual 8.6C but DCS keeps the final candidacy determination. The plan does not use the phrase \"community pathway\". The pathway is limited to one program (Healthy Families America/Indiana home visiting), so only families referred before or shortly after the birth of the target child can use it.",
+      "quote": "In Indiana, prevention services are delivered to the following target populations: families served outside of DCS by HFI providers, families engaged with DCS via either an informal adjustment or child in need of services (CHINS) in-home services case, and pregnant and parenting youth in foster care.",
+      "page": "12 (see also 13, 18-19, 33)",
+      "notes": "p.18: \"many families access prevention services without ever being involved with DCS, because of our long-standing partnership with Healthy Families America/Indiana.\" p.13: \"DCS will continue to be responsible for the final IV-E prevention eligibility determination for HFI-involved families.\" The non-DCS pathway exists only through HFI; all other services (INFPS) require an Informal Adjustment or In-Home CHINS case."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "Kin/kinship appears only in generic statutory language about services for \"parents or kinship caregivers\" (pp. 25, 30) and in a staff title. No candidate group or pathway for informal/diversion kinship arrangements is named. \"Informal\" appears only as \"informal adjustment\" (a court-approved DCS case type) and informal safety assessments.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "children_who_left_foster_care": {
+      "status": "neither_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "not_named",
+      "detail": "Reunification appears once, as an outcome measure (p.66 \"entry into foster care or return after reunification\"). Adoption, guardianship, disruption (in the placement sense), dissolution and post-permanency do not appear as candidate groups.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear in the plan text.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "Healthy Families Indiana enrols families prenatally, but the plan states twice that title IV-E eligibility and claiming begin only once the child is born (eligibility date is the latest of plan completion, the child's date of birth, and completed assessments). Before birth, only pregnant/parenting foster youth are IV-E eligible.",
+      "quote": "DCS is aware that Title IV-E prevention funding and claiming is available only to children who have been born or to current foster youth who are pregnant/parenting. As such, DCS will claim Title IV-E funding only for those children who have been born or for current foster youth who are pregnant/parenting",
+      "page": "33 (footnote 2); see also 13 (footnote 1)",
+      "notes": "Service delivery can begin before birth through HFI (p.33: \"families must be referred either before or shortly after the birth of the target child\"), but this is not IV-E candidacy before birth."
+    }
+  },
+  "other_candidate_groups_named": [
+    "Families served outside of DCS by HFI (Healthy Families Indiana) providers",
+    "Families engaged with DCS via an informal adjustment (IA)",
+    "Families served through child in need of services (CHINS) cases in which the child or children are not removed (In-Home CHINS)",
+    "Pregnant and parenting youth in foster care"
+  ],
+  "confidence": "high",
+  "open_questions": "The ACF-posted PDF has no approval or amendment date; table of contents shows broken bookmarks for attachments. Appendices cited in the text (e.g., DCS Policy 7.1, 15.10, HFI eight-item screen) are referenced but mostly not included in the 112-page file."
+}

@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Virginia",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/sites/default/files/documents/cb/virginia_title_iv_e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/Virginia-Title-IV-E-Prevention-Plan",
+    "title": "Title IV-E Prevention Services Plan, Virginia Department of Social Services, 2026-2031",
+    "plan_period": "ACF lists FY 2026-2030; the plan cover reads '2026-2031'",
+    "version_or_approval_date": "No submission or approval date printed; PDF created and published on ACF September 17, 2026",
+    "pages": 66,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page"
+  },
+  "candidacy_definition_quote": "A \"candidate for foster care\" includes: A child identified in a prevention plan as being at imminent risk of entering foster care, but who can remain safely in the child's home or in a kinship placement while receiving an EBP identified in the Prevention Services Plan to prevention entry into foster care. A child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan sets out a 'Community Pathways' track alongside LDSS In-Home Services: a family completes an assessment with a contracted EBP provider, which submits it to VDSS for candidacy review and approval. But the plan states that currently an open In-Home Services case is required and that community pathways are to be implemented within the next five years; contracts, guidance and tools are described in the future tense.",
+      "quote": "Currently, families must have an open In-Home services case to have access to title IV-E prevention services. Within the next five years VDSS hopes to increase access to prevention services through implementing community pathways.",
+      "page": "PDF p.21 (printed p.20); pathway described PDF pp.11-14 (printed 10-13)",
+      "notes": "PDF p.11: 'To be considered eligible for title IV-E prevention services the family would be required to complete an assessment with an EBP provider'. PDF p.12: 'VDSS or LDSS are responsible for making all final candidacy determinations and redeterminations.' PDF p.17: 'VDSS will establish guidance and contractual agreements for EBP providers'. Referral routes (PDF p.10) include parent/caregiver self-referrals and referrals from courts, schools or community-based organizations."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "'Children placed with informal kinship/fictive kin caregivers' is listed among the child and family needs and risk factors that can support candidacy in the Community Pathways column. The core definition also covers a child who can remain 'in a kinship placement', and referrals are for 'children and their parents or kin caregivers'.",
+      "quote": "Children placed with informal kinship/fictive kin caregivers",
+      "page": "PDF p.12 (printed p.11)",
+      "notes": "Listed as a risk factor that 'may include but [is] not limited to' under the Community Pathways eligibility column, which the plan says is not yet implemented (see families_without_open_case). PDF p.13: prevention plans 'Identify the foster care prevention strategy so that the child may remain safely in the home or live temporarily or permanently with a kin caregiver'."
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Adoption/guardianship at risk of disruption or dissolution is the second limb of the candidate definition. Reunified children are not named as a group; the Community Pathways risk-factor list mentions 'former youth in foster care' and 'adoption' under child welfare involvement, without referring to reunification.",
+      "quote": "A child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement.",
+      "page": "PDF p.10 (printed p.9)",
+      "notes": "PDF p.11 risk-factor list: 'Child welfare involvement (history of maltreatment, involvement with In-Home services, Family Support or Child Protective Services (CPS), former youth in foster care, CPS Hotline referral, adoption)'. 'Reunif-' appears only in EBP descriptions (e.g. Homebuilders), not in eligibility text."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "named",
+      "detail": "'Children with a sibling in foster care' is listed among the needs and risk factors that can support candidacy in the Community Pathways column.",
+      "quote": "Children with a sibling in foster care",
+      "page": "PDF p.11 (printed p.10)",
+      "notes": "Appears only in the Community Pathways column, which the plan says is not yet implemented."
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The plan names only pregnant and parenting youth in foster care as eligible besides candidates, and states for NFP and PAT that services during pregnancy do not meet the candidate definition and are not IV-E eligible.",
+      "quote": "Only services provided to the mother and child after birth qualify for IV-E reimbursement. Services provided during pregnancy do not meet the definition of a foster care candidate and are not IV-E eligible.",
+      "page": "PDF p.53 (printed p.52); same statement for PAT at PDF p.56",
+      "notes": "PDF p.10: 'Both candidates for foster care and pregnant and parenting youth in foster care are eligible for title IV-E funded prevention services.'"
+    }
+  },
+  "other_candidate_groups_named": [
+    "CPS family assessment or investigation with 'high' or 'very high risk' of future abuse or neglect",
+    "Parent or caregiver self-referrals",
+    "Referrals from courts, schools, or other community-based organizations",
+    "Developmental delays; physical or intellectual disability; mental health diagnosis",
+    "Substance use disorder/addiction (including substance exposed infants)",
+    "Domestic violence",
+    "Trafficked Youth",
+    "Child welfare involvement (history of maltreatment, In-Home services, Family Support or CPS, former youth in foster care, CPS Hotline referral, adoption)",
+    "Children who are chronically absent from school/preschool or truant",
+    "Youth referred to or involved in the juvenile justice system",
+    "Children age birth to five and eligible for enrollment in Healthy Families, Nurse Family Partnership or Parents as Teachers",
+    "Referral to the Children's Services Act or currently involved in two or more community services agencies",
+    "Child with a Child in Need of Services petition"
+  ],
+  "confidence": "high",
+  "open_questions": "LDSS In-Home Services candidacy criteria are not set out in the plan; it defers to the VDSS Child and Family Services Manual, Chapter B, Section 2.6.6.5 (a policy manual, not read). The informal-kin and sibling groups appear only in the Community Pathways column, which the plan itself says is not yet available ('Currently, families must have an open In-Home services case'). The plan gives no start date for community pathways. Cover period (2026-2031) differs from ACF's listing (FY 2026-2030)."
+}

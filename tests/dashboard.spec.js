@@ -3,6 +3,7 @@ import { test, expect } from "./fixtures.js";
 const dashboards = [
   "/dashboards/abuse-neglect-checks/",
   "/dashboards/definitions-of-relative-in-kin-licensing/",
+  "/dashboards/who-qualifies-for-prevention-services/",
 ];
 
 for (const url of dashboards) {

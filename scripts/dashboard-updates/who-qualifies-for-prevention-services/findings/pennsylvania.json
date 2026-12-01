@@ -1,0 +1,63 @@
+{
+  "jurisdiction": "Pennsylvania",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/pennsylvania_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/pennsylvania-Title-IV-E-Prevention-Plan",
+    "title": "PA Title IV-E Prevention Services Plan (cover: \"v3 June 2023\"; PDF title \"Family First Prevention Plan Version 3 - ACF - Signed\")",
+    "plan_period": "Federal fiscal years 2022-2026 (plan text, PDF p.3: \"covering federal fiscal years 2022 - 2026\"); matches ACF listing FY 2022-2026",
+    "version_or_approval_date": "Version 3, June 2023 (PDF created 2023-07-05; ACF page publication date April 20, 2026). No ACF approval date is stated in the document.",
+    "pages": 188,
+    "copy": "acf",
+    "amendments_read": "The single PDF ACF posts is Version 3 (June 2023), which incorporates earlier revisions; it includes Attachment IX, the PA 5-Year Plan Change Log of responses to ACF comments. No separate amendment documents are posted on the ACF page."
+  },
+  "candidacy_definition_quote": "Pennsylvania has defined a Candidate for Foster Care as a child that is determined to be at significant risk of entering foster care but can remain safely in the child’s home or in an agreed upon informal kinship placement with prevention services. This includes children who are at risk of a Permanent Legal Custodianship or adoption disruption and children placed in an informal kinship care. The CCYA will be responsible for making the determination of candidacy based on information gathered during general case practice as outlined and governed by state laws, regulations, and policies",
+  "practices": {
+    "families_without_open_case": {
+      "status": "community_pathway_planned_piloted_or_limited",
+      "detail": "The plan describes community pathways for a child who has no open case with the child welfare agency, including families referred straight to a contracted community provider (by schools, health system, other programs, or the family itself) without being known to the county agency. But the pathway is county-optional: it exists only in counties that choose to develop a model, and each county model must be approved by OCYF regional staff and the Bureau of Budget and Fiscal Support. Even in a pathway county, the provider only gathers the assessment; the County Children and Youth Agency (CCYA) still makes the candidacy determination and approves the prevention plan.",
+      "quote": "These community pathways will support the delivery and planning for evidence-based prevention services for a child who does not have an open case with the child welfare agency and does not require immediate child welfare intervention but meets Pennsylvania’s definition of Candidate for Foster Care.",
+      "page": "PDF p.18 (printed p.16), lines 561-564",
+      "notes": "County-optional language, PDF p.21 (printed p.19), lines 669-671: \"Participation in the community pathways model is optional for counties and CCYA’s will have the ability to participate in the future at a time of their choosing following the approval of Pennsylvania’s Title IV-E Prevention Services 5 Year Plan.\" CCYA role, PDF p.20 (printed p.18), lines 624-628: \"In circumstances where a county develops a community pathway and a family seeks prevention services absent a report to the county agency, the provider agency will complete the assessment and make the referral to the county agency to determine candidacy and eligibility\". The plan does not list which counties participate. Classified as limited rather than in effect because it is optional by county and each county model needs state approval; the pathway design itself does not require an open case or a report."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "named",
+      "detail": "Children in informal kinship care are named inside the core candidacy definition, both as a place the child can remain (\"an agreed upon informal kinship placement\") and as an included group (\"children placed in an informal kinship care\").",
+      "quote": "This includes children who are at risk of a Permanent Legal Custodianship or adoption disruption and children placed in an informal kinship care.",
+      "page": "PDF p.15 (printed p.13), lines 418-419",
+      "notes": "\"Informal kinship\" is not further defined in the plan. The licensing checklist in Attachment VIII (PDF p.160) says the prevention plan must describe strategies for the child to \"live temporarily with kin until reunification can be safely achieved, or live permanently with a kin caregiver that prevents CCYA from assuming custody\"."
+    },
+    "children_who_left_foster_care": {
+      "status": "one_named",
+      "reunified": "not_named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "The candidacy definition names children at risk of a Permanent Legal Custodianship (Pennsylvania's guardianship) or adoption disruption. Children who have reunified with their family are not named as a candidate group anywhere in the plan; the word reunification appears only in service-outcome descriptions, references, and the prevention-plan checklist.",
+      "quote": "This includes children who are at risk of a Permanent Legal Custodianship or adoption disruption and children placed in an informal kinship care.",
+      "page": "PDF p.15 (printed p.13), lines 418-419",
+      "notes": "The plan says \"disruption\"; it does not use the word dissolution in the candidacy definition. The full text was searched for reunif, return home, aftercare and post-permanency with no candidacy hit."
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word \"sibling\" does not appear anywhere in the 188-page plan text.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnancy-based eligibility is the statutory category: a pregnant, expecting, or parenting youth in foster care. Eligible populations are (1) children under 18 determined to be a Candidate for Foster Care by a CCYA and (2) pregnant, expecting or parenting youth in foster care. Prenatal enrollment in HFA, NFP and PAT is described only for pregnant youth in foster care.",
+      "quote": "A pregnant, expecting, or parenting youth in foster care, including a child of a youth in foster care, will automatically be eligible to receive Title IV-E prevention services and will not require an additional determination by a CCYA caseworker.",
+      "page": "PDF p.18 (printed p.16), lines 538-540",
+      "notes": "Youth aged 18-20 in this category must also meet the education/employment criteria of the Juvenile Act definition of \"child\" (same page). Eligible population 1 is limited to children \"who have not attained the age of 18\"."
+    }
+  },
+  "other_candidate_groups_named": [
+    "child \"determined to be at significant risk of entering foster care but can remain safely in the child’s home or in an agreed upon informal kinship placement with prevention services\" (the general definition; not dependent on a substantiated abuse or neglect finding)",
+    "children with \"an abuse investigation determined as unfounded or a general protective services assessment determined as invalid\" who \"may still face significant threats in their home\"",
+    "community pathway population 1: \"children and families who are referred directly to the community-based provider without being known to the CCYA\"",
+    "community pathway population 2: referral to the CCYA where \"the investigation shows immediate child welfare intervention is not required for the child’s safety, but prevention services are needed\"",
+    "pregnant, expecting, or parenting youth in foster care, \"including a child of a youth in foster care\""
+  ],
+  "confidence": "high",
+  "open_questions": "The plan does not say which counties (if any) have an approved community pathway model, so how widely the no-open-case route actually operates cannot be told from the plan. The document carries no ACF approval letter or approval date; ACF's page lists it as the current plan for FY 2022-2026, a period that ended 30 September 2026, and no successor plan is posted there as of the check date."
+}

@@ -1,0 +1,59 @@
+{
+  "jurisdiction": "Massachusetts",
+  "checked_on": "2026-12-01",
+  "plan": {
+    "url_read": "https://acf.gov/system/files/documents/massachusetts_title_iv-e_prevention_plan.pdf",
+    "acf_url": "https://acf.gov/massachusetts-Title-IV-E-Prevention-Plan",
+    "title": "Massachusetts Department of Children and Families Five-Year Prevention Plan",
+    "plan_period": "FY 2023-2027 (as listed by ACF; the document itself states no fiscal-year period)",
+    "version_or_approval_date": "Cover: 'Initial submission February 2022, resubmitted November 2022'",
+    "pages": 78,
+    "copy": "acf",
+    "amendments_read": "None posted on the ACF page; none found."
+  },
+  "candidacy_definition_quote": "The Department defines a “foster care prevention candidate” as a child in either of the following situations who can remain safe, without the need for entry or re-entry into foster care, as long as prevention services are provided: • a child who is identified in a prevention plan documented in the family’s Action Plan as being at imminent risk of entering foster care, which could include a child who has transitioned out of foster care to reunification, or • a child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement.",
+  "practices": {
+    "families_without_open_case": {
+      "status": "requires_agency_case_or_report",
+      "detail": "Candidacy is identified in the prevention plan inside the family's Action Plan, which the Department completes for ongoing case assignments; the plan's comparison table lists 'Open case with Department' as the eligibility condition for Title IV-E evidence-based practices. Family Resource Centers and the Massachusetts Home Visiting Initiative are called a 'community pathway', but only as IV-B/other-funded primary and secondary prevention, not as a route to IV-E candidacy.",
+      "quote": "Open case with Department • Child identified in a prevention plan as a candidate for foster care • Pregnant/parenting youth in foster care",
+      "page": "PDF p. 24 (printed p. 20), Title IV-E column of the eligibility table; definition at PDF p. 8 (printed p. 4)",
+      "notes": "Quote is the content of one table cell (bullets read down the Title IV-E column). 'For each on-going case assignment, the Department completes a Family Assessment and Action Plan' (PDF p. 8)."
+    },
+    "children_with_kin_outside_foster_care": {
+      "status": "not_named",
+      "detail": "No informal-kinship or kinship-diversion candidate group is named. The plan only repeats the statutory phrase that a candidate is a child 'able to remain safely at home or in a kinship placement', and says services may go to relative caregivers of a candidate.",
+      "quote": "",
+      "page": "",
+      "notes": "The statutory 'kinship placement' wording is at PDF p. 8 (printed p. 4); I did not treat that boilerplate as naming a kin candidate group. A reader applying a looser test could."
+    },
+    "children_who_left_foster_care": {
+      "status": "both_named",
+      "reunified": "named",
+      "adoption_or_guardianship_at_risk": "named",
+      "detail": "Both groups are written into the candidate definition itself.",
+      "quote": "which could include a child who has transitioned out of foster care to reunification, or • a child whose adoption or guardianship arrangement is at risk of a disruption or dissolution that would result in a foster care placement.",
+      "page": "PDF p. 8 (printed p. 4)",
+      "notes": ""
+    },
+    "siblings_of_children_in_foster_care": {
+      "status": "not_named",
+      "detail": "The word 'sibling' does not appear anywhere in the plan.",
+      "quote": "",
+      "page": "",
+      "notes": ""
+    },
+    "expectant_parents_before_birth": {
+      "status": "only_pregnant_or_parenting_youth_in_foster_care",
+      "detail": "The only pregnant population eligible is a foster child who is pregnant or parenting. Other mentions of pregnancy are descriptions of non-IV-E home visiting programs.",
+      "quote": "The Department defines an eligible child, up to age 18, as either (a) a candidate for foster care, who is able to remain safely at home or in a kinship placement with receipt of services specified in this plan; or (b) a foster child who is pregnant or parenting.",
+      "page": "PDF p. 8 (printed p. 4)",
+      "notes": ""
+    }
+  },
+  "other_candidate_groups_named": [
+    "a child who is identified in a prevention plan documented in the family’s Action Plan as being at imminent risk of entering foster care"
+  ],
+  "confidence": "high",
+  "open_questions": "Eligible child is capped at 'up to age 18'. Whether 'kinship placement' in the eligible-child sentence is meant to reach children living informally with kin is not explained in the plan."
+}
