@@ -48,13 +48,13 @@ It uses [Sveltia CMS](https://sveltiacms.app/) for the admin UI at `/admin/`. Sv
 
 ## File structure
 
-- `/_data/` contains text for various static pages throughout the app, most of which admins can edit within DecapCMS.
+- `/_data/` contains text for various static pages throughout the app, most of which admins can edit within the CMS.
 - `/_includes/css/` contains all CSS for the project. It is then bundled and minifed within `/theme.njk`.
 - `/_macros/` contains Nunjucks macros for most of the components we use throughout the site.
 - `/admin/` contains the admin UI for this project.
-  - `/admin/config.yml` stores all [DecapCMS settings](https://decapcms.org/docs/configuration-options/), including the fields for each content type.
-  - `/admin/index.html` references DecapCMS itself, as well as the [preview templates](https://decapcms.org/docs/customization/#registerpreviewtemplate) for each page type.
-- `/fonts/` contains CWP's brand typefaces: Libre Franklin and Space Mono. The site hosts fonts locally instead of using the Google Fonts CDN, which keeps page loads fast.
+  - `/admin/config.yml` stores all CMS settings, including the fields for each content type.
+  - `/admin/index.html` loads Sveltia CMS, as well as the preview templates for each page type.
+- `/fonts/` contains CWP's brand typefaces: Libre Franklin and Space Mono. The site hosts fonts locally instead of using the Google Fonts CDN, which keeps page loads fast and avoids a third-party request.
 - `/icons/` contains the [Phosphor Icons](https://phosphoricons.com/) we use on the site. We then [bundle these icons into an SVG sprite](https://github.com/patrickxchong/eleventy-plugin-svg-sprite) which we embed in our default layout (`_includes/layouts/default.njk`).
 
 - Most CWP content is stored in Markdown in their respective folders:
