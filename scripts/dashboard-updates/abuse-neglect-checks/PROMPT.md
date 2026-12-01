@@ -133,8 +133,9 @@ General rules:
 - If the jurisdiction does not run a registry check for these requests at all
   (Oklahoma today), every column is "Fully implemented": it places no burden
   on the requesting agency.
-- If public agencies get the better treatment and private partner agencies do
-  not (or the reverse), the cell is "Partially implemented".
+- Grade by the worst case among requesters. If public agencies get the better
+  treatment but private partner agencies still face the burden (a fee, a
+  signed release), the burden still exists and the cell is "Not implemented".
 - If a fact is unknown, the cell gets no grade from this run (see Part 3).
 
 Column by column:
@@ -164,15 +165,17 @@ Column by column:
    - Not: requests must go to a named individual, or no route is published.
 
 4. **No fee**
-   - Fully: no fee is charged to out-of-state child welfare agencies, or no
-     fee is mentioned anywhere in the process.
-   - Partially: public agencies are exempt but private partner agencies pay.
-   - Not: a fee is charged.
+   - Fully: no fee is charged to anyone making these requests, or no fee is
+     mentioned anywhere in the process.
+   - Not: anyone pays a fee, even if government agencies are exempt.
 
 5. **No notarized or witnessed signature**
-   - Fully: neither is required, or notarization is only one of several
-     options (for example, notary OR a copy of photo ID).
-   - Not: a notarized or witnessed signature is required.
+   - Fully: an agency request never needs a notarized or witnessed signature
+     (for example, the agency may verify identity itself, or a copy of photo
+     ID is accepted instead).
+   - Not: a notarized or witnessed signature is required, or can still end up
+     being required for an agency request (for example, as the fallback when
+     an online identity check fails).
 
 ## Part 3: Deciding what changes
 
