@@ -213,6 +213,39 @@ export default async function(eleventyConfig) {
       collection.getFilteredByGlob("meetings/*.md")
   );
 
+  // Old addresses that should forward to a page's current address.
+  // Each page lists its old addresses in redirectFrom. Netlify reads them from
+  // _redirects (see redirects.njk). GitHub Pages can't redirect on the server,
+  // so redirect-pages.njk also builds a small forwarding page at each one.
+  eleventyConfig.addCollection("redirects", (collectionsApi) => {
+    // Same order as _redirects, so that when two pages claim the same old
+    // address, the same one wins here as on Netlify (the first listed)
+    const pages = collectionsApi.getAllSorted().filter((item) => item.url);
+    const normalize = (urlPath) => urlPath.replace(/\/+$/, "") || "/";
+    const taken = new Set(pages.map((item) => normalize(item.url)));
+    const redirects = [];
+
+    for (const item of pages) {
+      const sources = [].concat(item.data.redirectFrom || []);
+
+      for (const source of sources) {
+        if (typeof source !== "string") continue;
+
+        // Old addresses are written either as a path or as a full URL
+        const from = normalize(source.trim().replace(/^https?:\/\/[^/]+/i, ""));
+
+        // Skip anything that isn't a plain path, already has a page,
+        // or has already been claimed by an earlier redirect
+        if (!/^\/[\w\-./~%]+$/.test(from) || taken.has(from)) continue;
+
+        taken.add(from);
+        redirects.push({ from, to: item.url });
+      }
+    }
+
+    return redirects;
+  });
+
   // "Find" filter
   eleventyConfig.addFilter("find", function find(collection = [], title = "") {
     return collection.find(item => item.data.title === title);

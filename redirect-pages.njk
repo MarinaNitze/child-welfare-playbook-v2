@@ -1,0 +1,29 @@
+---
+pagination:
+  data: collections.redirects
+  size: 1
+  alias: redirect
+permalink: "{{ redirect.from }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{#- A forwarding page for one old address. GitHub Pages can't redirect on the
+    server, so the browser is sent on from here. Search engines follow the
+    canonical link and the instant refresh. -#}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Page moved | Child Welfare Playbook</title>
+    <link rel="canonical" href="https://childwelfareplaybook.com{{ redirect.to }}">
+    <meta http-equiv="refresh" content="0; url={{ redirect.to }}">
+    <script>window.location.replace({{ redirect.to | dump | safe }} + window.location.search + window.location.hash);</script>
+  </head>
+  <body>
+    <main>
+      <h1>This page has moved</h1>
+      <p><a href="{{ redirect.to }}">Go to the page’s new address</a></p>
+    </main>
+  </body>
+</html>
