@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Alaska",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dfcs.alaska.gov/office-of-childrens-services/adam-walsh/",
+      "what": "OCS \"Adam Walsh Child Protection and Safety Act of 2006\" page with Central Registry Inquiry contacts and instructions (the starting URL redirects here)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dfcs.alaska.gov/media/l4ad0pvd/06-9437-adam-walsh-request.pdf",
+      "what": "Request form: Adam Walsh Child Protection and Safety Act Central Registry Inquiry",
+      "form_number_and_revision_date": "06-9437 (number from the file name; no revision date printed on the form; PDF created 2024-12-30, modified 2025-01-17)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "unknown (the form collects the requesting agency's mailing address, email, phone and fax; the page does not say which is used)",
+    "notes": "Dedicated Adam Walsh process for out-of-state agencies. Page says to email the completed form to the unit inbox and also that \"The form may be scanned, faxed, or mailed to any member of the unit.\" No fax number for the APSIN unit is printed on the page."
+  },
+  "where_requests_go": {
+    "destination": "fcs.ocsanccpchecks@alaska.gov ; mail: State of Alaska, Office of Children's Services, APSIN Unit (Adam Walsh checks), 4501 Business Park Blvd #26, Anchorage, AK 99503",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit inbox; no named individual is listed."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee is mentioned on the Adam Walsh page or on the request form (so probably free, but no source says so explicitly)."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Only an applicant signature and date line appear on the form; no notary block or witness line.",
+    "evidence_quote": "I certify that the contents of this form and information provided with it are true, accurate, and complete. Applicant Signature: Date:"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Should include agencies cover letter or Photo ID of Applicant. Must be signed and include DOB, SSN, and all known aliases. Please allow up to 30 days."
+  },
+  "other_requirements": "Agency cover letter OR photo ID of the applicant must accompany the form (an agency can therefore avoid the photo ID by sending a cover letter). One form per person. 10-year residence history (longer than the federal 5 years). SSN, DOB, all aliases, place of birth, driver licence number and state requested.",
+  "stated_response_time": "\"Please allow up to 30 days.\"",
+  "confidence": "high",
+  "open_questions": "Fee not addressed by any official source found. How results are returned is not stated. Fax number for the Adam Walsh unit is not published on the page (the 907-465-3397 fax on the page is for CPS-investigation inquiries to the Juneau state office). Whether an electronic signature is acceptable is not stated."
+}

@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Hawaii",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://humanservices.hawaii.gov/ssd/backgroundcheck/",
+      "what": "DHS Social Services Division page 'Child Abuse Protective Services Central Registry Forms and Instructions' (links the form and instructions; no other text)",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/ssd/files/2014/04/Protective-Service-Central-Registry-Consent-4-14.pdf",
+      "what": "Consent to Release Information from the Child Protective Services System Central Registry (the request form)",
+      "form_number_and_revision_date": "Child Protective Services System Central Registry Clearance Form (4/14)"
+    },
+    {
+      "url": "https://humanservices.hawaii.gov/ssd/files/2014/04/Instructions-for-Protective-Services-Central-Registry-Consent-form-4.14.pdf",
+      "what": "Instruction sheet for the consent form (scanned image; read visually)",
+      "form_number_and_revision_date": "Clearance Form-Experimental (2/06)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "yes",
+    "original_or_wet_ink_document_required": "yes",
+    "how_results_are_returned": "unknown (form collects only a name, postal address and phone number for the recipient, so presumably postal mail)",
+    "notes": "Hawaii publishes one general consent form for all requesters; there is no separate published process for out-of-state foster/adoptive (Adam Walsh) requests. Instruction sheet: 'ORIGINAL REQUESTS MUST BE MAILED. FAXES WILL NOT BE ACCEPTED.' Email is not offered anywhere; the form has no email field."
+  },
+  "where_requests_go": {
+    "destination": "Department of Human Services, Child Welfare Services Branch, Oahu Child Welfare Services Section 3, Attn: CAN Clearances, 420 Waiakamilo Road, Suite 300A, Honolulu, Hawaii 96817",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Address taken from the form itself (4/14). The older instruction sheet (2/06) names 'Statewide Child Welfare Services Section' at the same street address and suite."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "none stated",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee or payment is mentioned on the form, the instruction sheet or the web page."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Form has only the subject's signature and date lines; no notary block or witness line.",
+    "evidence_quote": "Be sure to sign and date the form and mail the original form to:"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I, ____ hereby give my consent to have the Department of Human Services (DHS) conduct a child welfare services Child Protective Services System Central Registry check On me and to release the information to:"
+  },
+  "other_requirements": "Form is completed and signed by the subject and names the individual/organization to receive results (name, relationship, address, phone). Asks for subject's date of birth, Social Security number and all aliases/former/maiden names. Consent expires one year after signature. Print clearly or type; unclear requests may be returned. Only confirmed incidents (date and type of abuse) are released.",
+  "stated_response_time": "unknown (none stated)",
+  "confidence": "medium",
+  "open_questions": "The official site shows only the 2014 general consent form; it does not mention out-of-state agencies or Adam Walsh at all, so whether DHS uses a different foster/adoptive version or accepts email from other state agencies could not be confirmed (other states host what appear to be Hawaii foster/adopt-specific copies, not verifiable as current). Fee and how results are returned are not stated. Forms are old (2014 form, 2006 instructions) though still posted in 2026."
+}

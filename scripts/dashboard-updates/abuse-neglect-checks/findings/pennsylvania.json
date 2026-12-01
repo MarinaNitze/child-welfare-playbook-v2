@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Pennsylvania",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/out-of-state-clearances",
+      "what": "PA DHS 'Out of State Clearances' page: 'How do I obtain Pennsylvania clearances for use in another state?' points to the standard PA Child Abuse History Clearance; emergency placement clearances by phone to ChildLine",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/pa-child-abuse-history-clearance",
+      "what": "PA DHS 'Child Abuse History Certification (CY113)' page: cost, online and paper submission, results",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/early-learning/certification/child-care-forms/cy113-form-english-accessible.pdf",
+      "what": "Paper application 'Pennsylvania Child Abuse History Certification' with instructions",
+      "form_number_and_revision_date": "CY 113 12/15"
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/for-providers/documents/child-care-forms/cy999-consent-release-of-information-authorization-form.pdf",
+      "what": "Consent/Release of Information Authorization Form (lets ChildLine mail the paper result to an agency)",
+      "form_number_and_revision_date": "CY 999 5/26 (Revised 05-05-26)"
+    },
+    {
+      "url": "https://www.compass.dhs.pa.gov/cwis/#/public/faq",
+      "what": "Child Welfare Portal (CWIS) FAQs, including the out-of-state fee question",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.compass.dhs.pa.gov/cwis",
+      "what": "Child Welfare Information Solution (CWIS) self-service portal landing page (Clearance Applicant and Organization Business Partner logins)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "unknown",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "Online: the applicant is notified and views/prints the certificate in the portal; an organization that supplied a prepaid payment code can see the result in its Business Partner account. Paper: result is mailed to the applicant's address, or to the agency only if a CY 999 release signed by both applicant and agency is attached.",
+    "notes": "Pennsylvania has NO separate process for out-of-state child welfare agencies. It uses its general Child Abuse History Certification (CY113), which the applicant personally completes (purpose box 'Foster parent' / 'Prospective adoptive parent' / adult household member). The out-of-state agency's role is at most to (a) register an Organization Business Partner account, buy payment codes and view results online, or (b) co-sign the CY 999 so a mailed result goes to the agency. Paper is accepted 'for anyone who may not have access to the internet'. NOTE from the DHS page: results applied for online cannot be sent to anyone but the applicant, except via the organization payment-code route. Emergency placements: 'Only children and youth agencies from other states can make an emergency request for placement clearances' by calling ChildLine 1-800-932-0313. The starting address epatch.pa.gov is the State Police criminal history system, not the child abuse registry."
+  },
+  "where_requests_go": {
+    "destination": "Online: https://www.compass.dhs.pa.gov/cwis . Paper: ChildLine and Abuse Registry, Pennsylvania Department of Human Services, PO Box 8170, Harrisburg, PA 17105-8170. Questions: ChildLine Verification Unit 717-783-6211 or 1-877-371-5422. Emergency placement clearances: ChildLine 1-800-932-0313.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "ra-pwchildlineoos@pa.gov and 'ChildLine Verification Unit, ATTN: Out of State Background Checks, P.O. Box 8053' on the Out of State page are for the opposite direction (Pennsylvania asking other states), not for incoming requests."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$13.00 per application",
+    "who_is_exempt": "Only volunteers (free once every 57 months). No exemption for out-of-state residents or agencies, public or private.",
+    "evidence_quote": "Do I have to pay for a clearance if I'm from another state or affiliated with another state's agency? Yes. The Child Protective Services law does not provide exemptions for out of state residents or agencies."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Applicant's own signature and date on CY 113 (affirmation under penalty of law). CY 999, if used, needs the applicant's signature and the agency representative's signature. No notary or witness blocks.",
+    "evidence_quote": "Applications MUST be signed and dated. Applications that are not signed and dated will be rejected and returned to the applicant."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Both the applicant and organization must sign the form and the form must be attached to a paper Child Abuse History Certification application submitted via mail in order for the results to be released to the organization."
+  },
+  "other_requirements": "The subject is the applicant: online, the subject creates their own Child Welfare Account (Keystone ID) and applies personally. Required history goes back to 1975: all previous names since 1975, all addresses since 1975 (partial acceptable), and everyone the applicant has lived with since 1975 including parents/guardians (paper forms missing this are rejected). SSN voluntary but speeds processing. Paper payment by money order or check (personal, agency or business) payable to Pennsylvania Department of Human Services, or an organization payment authorization code; no cash; do not send return envelopes. Online payment by credit/debit card or authorization code. Paper form says 'Type or print clearly in ink'. Older CY 999 versions without an organization signature line are not accepted.",
+  "stated_response_time": "Within 14 days from the date the application is received by the ChildLine Verification Unit (plus mailing time).",
+  "confidence": "high",
+  "open_questions": "Whether a paper CY 113 must bear an original ink signature (versus a copy) is not stated. Whether an out-of-state agency can be approved for an Organization Business Partner account was not confirmed (the FAQ describes it for 'organizations that require employees or volunteers' to get clearances). No official page describes a dedicated Adam Walsh request channel for other states; the only agency-to-agency route found is the emergency placement phone request to ChildLine. Fax is not mentioned."
+}

@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "New Mexico",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.cyfd.nm.gov/program-support/forms-and-documents/",
+      "what": "CYFD Forms and Documents page, section 'Adam Walsh Abuse and Neglect Checks' - tells out-of-state foster/adoption requesters which form to use and where to email it",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.cyfd.nm.gov/wp-content/uploads/2024/01/NM_Abuse_and_Neglect_Check_Form.pdf",
+      "what": "New Mexico Child Abuse & Neglect Check form (2 pages; page 2 is the CYFD results page). Read in full and viewed as an image. The 2022/12 starting URL redirects here.",
+      "form_number_and_revision_date": "No form number; 'updated 09.27.22'"
+    },
+    {
+      "url": "https://cyfd.nm.gov/wp-content/uploads/2025/02/NM-Abuse-and-Neglect-Check-Form-Spanish.pdf",
+      "what": "Spanish version of the same form",
+      "form_number_and_revision_date": "'actualizado el 02.21.2024'"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Not stated explicitly. Page 2 of the form is a CYFD-completed results page and the form collects the requesting agency's mailing address and e-mail, so results appear to go back to the agency; method unknown.",
+    "notes": "Forms page: 'For Out of State Foster and Adoption and CASA Volunteer Purposes, use NM Abuse and Neglect Form and please email the CRC Unit at CYFD.PSCriminalReco@cyfd.nm.gov.' The form footer also carries the CRC Unit postal address (Room 225, PO Drawer 5160, Santa Fe, NM 87502) but does not say requests may be mailed. Form is a fillable PDF that must be typed."
+  },
+  "where_requests_go": {
+    "destination": "CYFD.PSCriminalReco@cyfd.nm.gov (CYFD Protective Services Criminal Records Check Unit)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox. Phone (505) 827-8400. Postal address on form footer: CYFD Protective Services - CRC Unit Room 225 - PO Drawer 5160 - Santa Fe, NM 87502."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee is mentioned anywhere on the form or in the Adam Walsh section of the forms page (no quote available)."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "The form has no notary block, no witness line and no signature line at all; its only signing instruction is for extra pages: 'Please have applicant sign and date additional page(s).'"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I hereby authorize the NM Children Youth & Families Department (CYFD) to check for allegations of child abuse and neglect made against my name(s) and to check records for prior applications to become a Resource Parent."
+  },
+  "other_requirements": "Form must be typed and every starred field filled ('Form shall by typed. Form will be rejected if information is missing.'). Requires full SSN, DOB, place of birth, all aliases, current spouse/significant other's name, DOB and SSN, previous spouses, names and DOBs of all children who have lived in the home, and all addresses for the past 5 years. Agency name, type, contact, phone and mailing address required. Use N/A / NMN rather than blanks.",
+  "stated_response_time": "unknown (none stated)",
+  "confidence": "medium",
+  "open_questions": "The form contains first-person authorization wording but no signature field for the subject (only added pages are to be signed and dated by the applicant); whether CYFD expects a signature anyway could not be confirmed. Fee not mentioned anywhere - likely none but unconfirmed. How results are returned and response time not stated. The English form is dated 09.27.22 while the Spanish is 02.21.2024. A separate CYFD records-custodian page mentions mailing a 'notarized release form', but that is for public-records requests, not this check."
+}

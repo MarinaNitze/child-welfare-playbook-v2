@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Texas",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.dfps.texas.gov/Background_Checks/Central_Registry_Checks.asp",
+      "what": "DFPS 'Texas Central Registry Background Checks' page - Central Registry Portal via MyDAP; note for out-of-state child welfare agency representatives about organization accounts",
+      "form_number_and_revision_date": "n/a (web page)"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Background_Checks/FAQ/faq_abuse_registry.asp",
+      "what": "DFPS Central Registry Background Checks FAQ (how to request, fee, turnaround, who may request)",
+      "form_number_and_revision_date": "n/a (web page)"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/handbooks/Background_Checks/Files/BC_pg_6000.asp",
+      "what": "DFPS Background Checks Handbook section 6000 'Central Registry Checks for the Public', incl. 6110 (Partner Organization accounts) and 6120 (prospective foster/adoptive parents in another state - Adam Walsh)",
+      "form_number_and_revision_date": "Background Checks November 2026"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?NAME=F-500-2970.pdf",
+      "what": "Paper form 'Request for Texas Child Abuse and Neglect Central Registry' (still downloadable at the starting address)",
+      "form_number_and_revision_date": "Form F-500-2970, Revised December 2023"
+    },
+    {
+      "url": "https://www.dfps.texas.gov/Background_Checks/documents/Central_Registry_Portal_external_training.pdf",
+      "what": "Texas Central Registry Portal Guide for External Users (single-user/self-request instructions only)",
+      "form_number_and_revision_date": "undated; PDF created Sept 2024"
+    },
+    {
+      "url": "https://dfpsportal.dfps.texas.gov/",
+      "what": "MyDAP (My DFPS Application Passport) sign-in page for the Central Registry Portal",
+      "form_number_and_revision_date": "n/a (portal)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Portal: email notification, then results viewed/downloaded as a PDF in the portal account. Form 2970: results sent to the subject by email or mail if requested; cleared results to the designee named in Section 5; for Adam Walsh requests a designee who represents another state's agency can also receive match results.",
+    "notes": "Two documented routes. (1) Texas Central Registry Portal via MyDAP: individuals create an account and request a check on themselves; out-of-state child welfare agencies (government agencies needing checks for child placement; child placing agencies for adoption/foster care) are eligible for a 'Partner Organization'/organization account, set up by contacting the TX Abuse/Neglect BGC mailbox. (2) Paper Form F-500-2970 (Dec 2023): completed and signed by the subject before a notary, then sent by mail, email or fax; an agency representative can be listed as designee. DFPS web pages now steer requesters to the portal; the form remains posted."
+  },
+  "where_requests_go": {
+    "destination": "Portal: https://dfpsportal.dfps.texas.gov (MyDAP > Central Registry Portal). Form 2970: Email TXAbuseNeglectBGC@dfps.texas.gov; Fax 512-339-5829; Mail DFPS Background Checks M/C 4111, P.O. Box 149030, Austin, TX 78714-9030. Organization-account setup/help: TXAbuseNeglectBGC@dfps.texas.gov.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Do not confuse with out-of-state agency requests for case history on an open investigation, which are faxed on agency letterhead to Statewide Intake (800-647-7410 or 512-339-5900)."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none",
+    "who_is_exempt": "n/a - no fee for anyone",
+    "evidence_quote": "Is there a fee? There is not a fee."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "no",
+    "alternatives": "Notarization applies to the paper Form 2970 route (the form expressly says out-of-state public child welfare/child placing agencies are not exempt from the subject's signature and notarization). The portal guide for individual self-requests shows no notary step; requirements for agency organization-account requests are not published.",
+    "evidence_quote": "This section of the form must be signed by the subject of the background check and not the designee. This form must be signed in the presence of the Notary Public."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "If applicable, I grant permission for the results of my cleared Child Abuse or Neglect Central Registry check to be transmitted to the designee I listed in Section 5."
+  },
+  "other_requirements": "Form 2970: subject completes Sections 1-5; full middle name (no initials); all other name combinations; SSN, DOB, sex, ethnicity, race; other Texas cities lived in; designee contact name, title, phone, email, agency. Incomplete or illegible forms are not processed. Portal: one email address per account; name, SSN and email cannot be changed after account creation; a submitted request cannot be changed for 7 calendar days; first login requires accepting the DFPS Acceptable Use Agreement.",
+  "stated_response_time": "FAQ: 'each request takes approximately 85-90 days to be processed'",
+  "confidence": "medium",
+  "open_questions": "DFPS publishes no guide for the out-of-state agency organization (Partner Organization) account - how it is set up, whether the subject's consent/signature must be uploaded, whether the agency attests, and whether notarization applies on that route are all unknown without contacting the BGC mailbox (not done; reader-only). Whether DFPS still accepts paper Form 2970 now that pages push the portal is not stated; the form is still posted and the FAQ still refers to it. Notary and consent answers above are therefore based on the Form 2970 route. Photo ID is mentioned on the form only for child custody/adoption evaluators."
+}

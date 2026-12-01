@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Nevada",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.dcfs.nv.gov/Programs/CWS/Nevada_Central_Registry/",
+      "what": "DCFS Nevada Central Registry page (page last updated 09/04/2026); links the single current CANS request form and states processing time",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1600/1607/CANS_Request_Form_07.2026.pdf",
+      "what": "Request for Child Abuse and Neglect Central Registry Screening (3 pages: instructions, request/consent, notary block). Read in full.",
+      "form_number_and_revision_date": "CANS Request Form, 'Updated 07/1/2026' (replaces the old 1607B; the starting URL now returns 404)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "unknown (not stated; form has a 'For DCFS Family Programs Office Use Only' results section on page 3 and asks for the representative's email, so presumably the completed form is emailed back)",
+    "notes": "Form instructions give email as the only submission route: 'Each request must include all documentation and must be saved in PDF format.' and 'Email completed forms and photo ID to the confidential email: DCFS-CANS@dcfs.nv.gov.' No mailing address or fax number for requests appears on the current form or page. The notary block says 'Signature must be blue ink', but the packet is still submitted as a PDF by email. One form per individual living in the home."
+  },
+  "where_requests_go": {
+    "destination": "DCFS-CANS@dcfs.nv.gov",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox of the DCFS Family Programs Office. Questions: same mailbox or (775) 684-7941."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none",
+    "who_is_exempt": "everyone (no fee for any requester)",
+    "evidence_quote": "There is no fee for this service."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "For child placement requests from child welfare / licensed child-placing agencies: subject's signature accompanied by a copy of photo ID, OR subject's signature notarized. Notary is only mandatory for self-requests.",
+    "evidence_quote": "For the purpose of child placement also include: Signed by agency's representative AND Signed by subject and accompanied by a copy of a Photo ID; OR Signed by subject and notarized"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "Child Safety Requests (child welfare agencies or licensed child-placing agencies): The form must be: Signed by agency's representative AND Include a copy of representative's work badge Complete 1 form per individual living in the home"
+  },
+  "other_requirements": "Must use the current form (updated July 1, 2026; outdated forms not accepted as of August 1, 2026). Agency representative must sign and include a copy of their work badge. Subject photo ID copy (or notarization instead). Subject's full name with AKAs/maiden names, DOB and SSN required. One form per individual in the home. Saved as PDF. Not accepted: agency letterhead in lieu of the form, white-out, alterations, illegible copies. Check covers Central Registry substantiations only; CPS history must be requested separately from Clark County, Washoe County or DCFS rural.",
+  "stated_response_time": "Conflicting: the form says 'Please allow 30 business days for the processing of your request'; the web page says 'Current processing time for CANS requests is 2 months' and to follow up if no response within 60 days.",
+  "confidence": "high",
+  "open_questions": "How results are returned is not stated. Whether mail or fax is still accepted is not stated (current form only gives email). Photo ID is 'yes' unless the subject's signature is notarized instead. The form's general list says 'Child Safety Requests' need only the representative's signature and badge, with the subject signature added 'for the purpose of child placement' - foster/adoptive licensing is treated here as child placement."
+}

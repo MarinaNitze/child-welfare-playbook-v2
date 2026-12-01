@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Indiana",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.in.gov/dcs/providers-and-partners/background-checks/additional-information-for-out-of-state-child-welfare-agencies-requesting-information-related-to-ongoing-investigationsassessments-in-their-state/",
+      "what": "DCS page 'Out-of-State Child Welfare Agency Requests' (portal-only rule, registration, ICPC carve-out)",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://www.in.gov/dcs/providers-and-partners/background-checks/child-protective-index-checkschild-protection-service-history-checkscansadam-walsh-checksout-of-state-child-welfare-agency",
+      "what": "DCS page 'Child Protective Index Checks/Child Protection Service History Checks/CANS/Adam Walsh Checks/Out of State Child Welfare Agency' (all COBCU submissions moved to the online portal)",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://www.in.gov/dA/37642539bb/CPI_CPS_Portal_FAQs.pdf?language_id=1",
+      "what": "CPI/CPS Portal FAQs (no fee, processing time, applicant e-consent flow, organization registration)",
+      "form_number_and_revision_date": "Revised 09/18/2023"
+    },
+    {
+      "url": "https://magik.dcs.in.gov/BackgroundCheck/External/Forms/VendorRegistration",
+      "what": "CPI/CPS Portal Registration page (first screen viewed only; organization name, FEIN/EIN/SSN, address, user details)",
+      "form_number_and_revision_date": "n/a"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Portal: the requesting agency gets an automated email (from KidTraks@dcs.in.gov) and logs back into the portal to view/print results",
+    "notes": "'Requests must be submitted through the CPI/CPS Portal only. Email, fax, or other submission methods are no longer accepted.' The agency registers once as an Organization (first user becomes User Admin; each worker is then added as an individual user) and logs in via the DCS MaGIK Gateway. In the standard organization-initiated flow the agency enters the applicant's name, SSN, DOB, phone and email; the applicant gets two emails (link + password), completes the request and consents online."
+  },
+  "where_requests_go": {
+    "destination": "CPI/CPS Portal: register at https://magik.dcs.in.gov/BackgroundCheck/External/Forms/VendorRegistration ; returning users log in at https://magik.dcs.in.gov/Portal/Home/Login (processed by DCS Central Office Background Check Unit, COBCU)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Questions: CPI-CPS.portalquestion@dcs.in.gov. Technical support: DCSHelpdesk@dcs.in.gov, 1-800-225-9173. Requests tied to placing a child in Indiana go through ICPC instead, not the portal."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "$0",
+    "who_is_exempt": "Everyone (no fee for any requester)",
+    "evidence_quote": "DCS “CPI/CPS History Check” requests at this time have no cost or fees associated with conducting a CPI or CPS search."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Applicant consents electronically inside the portal (checkbox) after logging in with emailed link, password and last four digits of SSN.",
+    "evidence_quote": "The DCS Central Office Background Check Unit (COBCU) will no longer accept requests for CPI or CPS search through paper submission via e-mail, fax, hand-delivery or US Postal Service."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "Once the Requesting Organization has initiated the request, the Applicant or Parent/Legal Guardian (if applicable) will receive two (2) emails from KidTraks@dcs.in.gov. One email will contain password information and the other email will contain the link to securely access the “CPI/CPS Portal.”"
+  },
+  "other_requirements": "Organization registration asks for legal organization name, FEIN/EIN/SSN, mailing address and a user's name/phone/email. Applicant must have a working email address and their SSN (disclosure is mandatory; last four digits are used to log in). Applicant must list all name variations and all addresses back to 1988 or date of birth, whichever is more recent. Applicant has 20 calendar days to complete and consent or the request expires. Portal not supported on phones/tablets; Firefox preferred. COBCU may ask for additional documentation by email. DCS will not run criminal history for out-of-state agencies.",
+  "stated_response_time": "10 working days (excluding state holidays); up to 17 state working days during seasonal peaks",
+  "confidence": "medium",
+  "open_questions": "The 'Out-of-State Child Welfare Agency Requests' page is worded for open assessments/investigations and open child welfare cases; it does not name foster/adoptive licensing (Adam Walsh) checks explicitly. The parent page's title includes 'Adam Walsh Checks' and the FAQ lists 'Out-of-State Government Entities' as Organizations that initiate CPI/CPS History Check requests, so the same portal is the only channel, but whether an out-of-state licensing request follows the applicant e-consent flow (assumed here) or the agency-only out-of-state request type could not be seen without logging in. Whether private licensed agencies in other states may register is not stated. Photo ID is not mentioned. FAQ dates from 2023."
+}

@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Connecticut",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://portal.ct.gov/dcf/background-checks/home",
+      "what": "DCF 'DCF background checks' knowledge-base article dated January 29, 2025 (Adam Walsh directions, results, timeframes)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://portal.dcf.ct.gov/Portal/Main/#AboutBGC",
+      "what": "'About CPS Background Check' page inside the DCF portal (Adam Walsh directions; still lists fax and email)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://portal.dcf.ct.gov/Portal/Main/#ProviderToken",
+      "what": "Portal sign-in screen: agency name plus token code",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://portal.dcf.ct.gov/Apps/ExtjsApp/idme/documents/Background%20Check%20Portal%20User%20Guide%20for%20Providers-June,%202021%20Final.docx",
+      "what": "Background Check Portal User Guide for Agencies",
+      "form_number_and_revision_date": "June 2021"
+    },
+    {
+      "url": "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3033-authorization-for-fc-or-adoption-dcf-cps-bgc-rev-7-2022.pdf?rev=288eaa5b3d9a4903937b495be9634bd9&hash=3C73CC653D4C44C6E85325B0AD54382E",
+      "what": "Authorization for Foster Care or Adoption DCF CPS Background Check (the in-state foster/adoption release; Adam Walsh requests are told to use agency letterhead instead)",
+      "form_number_and_revision_date": "DCF-3033, 7/2022 (Rev.)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Email to the requesting agency's shared mailbox on file with DCF; submission status shows on the agency's portal dashboard.",
+    "notes": "Official sources conflict on email/fax. The January 2025 DCF article says Adam Walsh information 'should be submitted through the CPS Background Check Portal'. The portal's own About page still says 'Completed letters should be faxed to: 860-560-7071, or emailed: BGC.Verification@ct.gov.' Portal access needs (1) the agency to be enrolled with the DCF Background Check Unit and given a token code (request by email to bgc.verification@ct.gov) and (2) each user to create an ID.me account with text/call authentication code. The portal request type list includes 'Adam Walsh'."
+  },
+  "where_requests_go": {
+    "destination": "https://portal.dcf.ct.gov/Portal/Main/#dashboard (CPS Background Check Portal). Enrollment/token and questions: bgc.verification@ct.gov; phone 1-800-842-2288 option 4. Fax listed on portal About page: 860-560-7071.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The 2021 user guide names three individual staff only for extra technical support, not for sending requests."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "Directions for Adam Walsh requests: Must be on the Agencies' Letterhead; Must contain the individuals demographic information. (e.g. date of birth, names of children, etc …); Information should be submitted through the CPS Background Check Portal for processing"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "unknown",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "You will select that you affirm that the subject of the record has signed written authorization, time-limited, for the release of the Department of Children and Families information. And Select Confirm to submit your request."
+  },
+  "other_requirements": "Adam Walsh request must be on agency letterhead and contain the person's demographic information (date of birth, names of children, etc.). Portal entry fields: name, date of birth, Social Security number, other names, current address with start date, addresses in the last 5 years, children in the home. Individuals cannot request an Adam Walsh check. No fee is mentioned anywhere in the sources. The DCF-3033 release (if used) expires 180 days after signature and has no notary or witness block.",
+  "stated_response_time": "Adam Walsh background checks are usually completed within 48 hrs; other checks average under 2 weeks (no statutory timeframe).",
+  "confidence": "medium",
+  "open_questions": "(1) Whether email/fax of the letterhead request is still accepted - the portal About page says yes, the newer January 2025 article says use the portal. (2) Whether a signed release from the subject must be sent for Adam Walsh requests: the Adam Walsh directions list only a letterhead request, and the portal has the requester affirm a signed authorization exists; but the general FAQ says 'The form should be submitted to the Department following successful submission of a request via the CPS Background Check Portal.' I could not see inside the portal (login required) to check for an upload step. (3) Fee: not stated anywhere. (4) How an out-of-state agency obtains a token (appears to be by emailing bgc.verification@ct.gov)."
+}

@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Rhode Island",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dcyf.ri.gov/records-requests/confidential-recordsclearances",
+      "what": "DCYF 'Confidential Records/Clearances' page; section 'Adam Walsh Child Abuse Registry' gives the process for agencies outside Rhode Island (page blocks curl; read with a browser)",
+      "form_number_and_revision_date": "n/a (web page; no state form for out-of-state agencies - agency sends its own release)"
+    },
+    {
+      "url": "https://www.ri.gov/DCYF/clearancerequest/",
+      "what": "DCYF online Clearance Request service (welcome page and first screen of the request form at /clearance/new, which has an 'Adam Walsh Request' request type)",
+      "form_number_and_revision_date": "n/a (online service)"
+    },
+    {
+      "url": "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/documents/records/dcyf-clearance-request-form.pdf",
+      "what": "Paper 'DCYF Clearance Request/Results (Facility)' form - the in-state facility form, read for comparison; the Adam Walsh section does not tell out-of-state agencies to use it",
+      "form_number_and_revision_date": "DCYF#035A, Version Date 1/31/2020"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Email: a result letter is sent to the agency email address/contact supplied with the request (online service also says results are emailed).",
+    "notes": "Three routes described. (1) Mail the signed releases, identifying details and a $10 agency check/money order to the Records Center. (2) Pay on the ri.gov online Clearance Request service (no login; has an 'Adam Walsh Request' type; credit card) and scan/email the signed releases to a named staff member. (3) State agencies outside Rhode Island can simply email the request (no fee). The online service by itself does not take an upload of the release; it has a checkbox attesting the subject was given the release and authorized the request."
+  },
+  "where_requests_go": {
+    "destination": "Email: natasha.house@dcyf.ri.gov. Mail: The Department of Children, Youth and Families, Attn: Natasha House/Records Center, 101 Friendship Street, Providence, RI 02903. Online payment/request: https://www.ri.gov/DCYF/clearancerequest/",
+    "kind": "both",
+    "notes": "The Adam Walsh section routes both email and mail to a named individual (mail is 'Attn: Natasha House/Records Center'). The online service welcome page separately lists a role mailbox for questions, DCYF.Clearances@dcyf.ri.gov, but the Adam Walsh instructions do not say to send requests there. Phone for Adam Walsh questions: (401) 528-3843."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$10.00 per request (agency check or money order payable to 'General Treasurer State of Rhode Island'; no cash or personal checks); $10.00 plus $1.50 service charge if paid by card on the online service",
+    "who_is_exempt": "State agencies (outside Rhode Island) are not required to pay; non-state requesters such as private agencies pay",
+    "evidence_quote": "Agency check or money order in the amount of $10.00 [...] You can also submit payment on our website at https://www.ri.gov/DCYF/clearancerequest/ for an additional $1.50 service charge [...] State agencies are not required to pay a fee."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "No notary or witness is mentioned. What is required is a release signed by the individual and also signed by staff of the requesting agency (agency letterhead or the agency's own release form).",
+    "evidence_quote": "A signed release from both the individual and the staff from the agency requesting the clearance. You may send this release on agency letterhead or your release forms."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "A signed release from both the individual and the staff from the agency requesting the clearance. [...] scan/email signed releases to natasha.house@dcyf.ri.gov."
+  },
+  "other_requirements": "Include first, last, maiden or AKA names; date of birth; previous Rhode Island address(es) if known; agency email address/contact for the result letter. Release may be on agency letterhead or the agency's own release form. Online service asks for facility name, mailing address, email, phone and subject name/DOB/address, and states no refunds.",
+  "stated_response_time": "Online service page: 'Please allow 3-5 business days for clearances to be processed and results emailed.' (stated for the online clearance service generally; nothing specific in the Adam Walsh section)",
+  "confidence": "high",
+  "open_questions": "Whether fax is accepted is not stated. Whether the fee exemption for 'State agencies' extends to county/local public agencies is not stated. The online form's consent checkbox is an attestation, but the Adam Walsh section still says to email the signed releases, so I recorded that the signed release must be sent. The DCYF page oddly describes the Adam Walsh registry as 'the Sex Offender Registration and Notification Registry' though the process is plainly the DCYF clearance."
+}

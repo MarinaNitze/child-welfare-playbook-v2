@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Michigan",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/abuse-neglect/accordion/forms/central-registry-clearance-requests",
+      "what": "MDHHS 'Central Registry Clearance Requests' page; section 'Out-of-State Adoption and Foster Home Screening'",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Adult-and-Childrens-Services/Abuse-and-Neglect/Central-Registry/DHS-1929.pdf?rev=66d9b6e1337f404ca0adb49146a356b4&hash=09EED9A78B8566B00FC274165F04C90B",
+      "what": "Central Registry Clearance Request form with instructions (read as page images; the PDF text layer is garbled)",
+      "form_number_and_revision_date": "DHS-1929 (Rev. 5-23)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Not on registry: DHS-1910 response letter by standard mail, fax, or encrypted email to the agency lead named in Section 2 of the form. On registry: letter mailed to the individual by certified/restricted mail, or encrypted email to the requester if authorized to receive it.",
+    "notes": "For out-of-state adoption/foster home screening the page and the form instructions give only an email address (Division of Child Welfare Licensing). Mail and fax are offered for the other out-of-state request types (employers, self-requests), which go to a different mailbox; the form's general footnote says to mail or fax if email encryption is not available, but no mail/fax address is given for the DCWL foster/adoption channel. Request = agency letter on letterhead + completed DHS-1929 + copy of applicant's ID."
+  },
+  "where_requests_go": {
+    "destination": "MDHHS-DCWL-OSCR@michigan.gov (Division of Child Welfare Licensing)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Do not confuse with MDHHS-Outofstate-Central-Registry@michigan.gov (P.O. Box 30037, Lansing, MI 48909; fax 517-763-0280), which is for out-of-state employers, volunteer agencies and self-requests; the page explicitly sends foster/adoption agencies to the DCWL mailbox instead."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Copy of the applicant's legal photo ID (page says valid driver's license) is required instead of notarization.",
+    "evidence_quote": "All submitted requests must include a completed form with signature and a copy of the individual of the inquiry's legal photo ID."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "The individual being cleared must complete the DHS-1929, Central Registry Clearance Request form that provides authorization for MDHHS to complete the requested clearance. All submissions must include the applicant's legal photo ID."
+  },
+  "other_requirements": "Request must come from the child placing agency working with the applicant, in writing on the requester's letterhead, stating the reason (foster home licensing, adoptive placement), with name and title of requester, contact information, and names of individuals to be cleared. One DHS-1929 per individual (Section 1 signed by the person; Section 2 box 'Out-of-State Adoption/Foster Care Home Screening'). MDHHS asks that emails be encrypted. Form collects SSN, DOB, aliases, current address; no multi-year address history requested.",
+  "stated_response_time": "Within ten (10) business days (per DHS-1929 instructions).",
+  "confidence": "high",
+  "open_questions": "Fee: No fee is mentioned anywhere on the web page or on the 4-page DHS-1929 form and instructions (both read in full); there is no explicit 'no fee' statement to quote. Whether DCWL accepts foster/adoption requests by mail or fax (no mail/fax address published for that channel). Web page says 'valid driver's license' while the form says 'legal photo ID'. Since 11/1/2022 the registry only lists serious confirmed cases; the clearance will not show other CPS history."
+}

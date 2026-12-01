@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "North Carolina",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.ncdhhs.gov/divisions/social-services/child-welfare-services/requests-information",
+      "what": "NCDHHS 'Requests For Information' page, section 'Adam Walsh Clearances'",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://policies.ncdhhs.gov/wp-content/uploads/DSS-5268.pdf",
+      "what": "DSS-5268 Responsible Individuals List (RIL) Information Request (1 page), read in full. Linked from https://policies.ncdhhs.gov/document/dss-5268-responsible-individuals-list-ril-information-request/ (the starting URL is dead).",
+      "form_number_and_revision_date": "DSS-5268 (REVISED 01/2025)"
+    },
+    {
+      "url": "https://www.ncdhhs.gov/cws022025/open",
+      "what": "Dear County Director Letter CWS-02-2025 (January 9, 2025) announcing the updated DSS-5268 and submission instructions",
+      "form_number_and_revision_date": "CWS-02-2025"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Not stated. The form has a 'DHHS or NC County DSS Office Use Only' box (name IS / is NOT on the RIL as of a date) completed by state staff, and collects the agency's email, so the completed form presumably returns by email; unconfirmed.",
+    "notes": "Web page: 'Once completed, the DSS-5268-ia may be sent by an encrypted emailed to NC.CW.RILchecks@dhhs.nc.gov. Or call for information at 828-232-3160'. Form: 'Requests for information may be submitted via secure email to: NC.CW.RILCHECKS@DHHS.NC.GOV'. No fax number or mailing address is given for these requests. The form has a specific checkbox 'Adam Walsh/out of state'."
+  },
+  "where_requests_go": {
+    "destination": "NC.CW.RILchecks@dhhs.nc.gov (NCDSS Regulatory & Licensing Office)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox; encrypted/secure email requested. Phone 828-232-3160."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee is mentioned on the form, the Requests For Information page or the January 2025 letter (no quote available)."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "No notary or witness block on the form. The requesting agency representative signs a certification that they verified the applicant's name, DOB and SSN.",
+    "evidence_quote": "FORMS MUST CONTAIN SIGNATURES OF AGENCY REPRESENTATIVE AND APPLICANT"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "All sections of this form must be completed by the requesting agency, signed and dated by the requesting agency and the prospective applicant."
+  },
+  "other_requirements": "All information must be typed ('Incomplete forms that are not TYPED cannot be processed'); form is returned if not typed or incomplete. Full SSN, DOB and all names used (maiden, nickname, former married names) required. Requesting agency must verify the applicant's identifying information and sign the Agency Certification with typed name and title. Use the most current version of the form. One form per applicant. Checks only the Responsible Individuals List; CPS case history uses a different form (DSS-5277).",
+  "stated_response_time": "unknown (none stated)",
+  "confidence": "high",
+  "open_questions": "Fee not mentioned (likely none, unconfirmed). Response time and return method not stated. Whether fax or postal mail would be accepted is not stated. The web page still calls the form 'DSS-5268-ia' though the current file is DSS-5268 (rev. 01/2025)."
+}

@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Oklahoma",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "no",
+  "sources": [
+    {
+      "url": "https://oklahoma.gov/okdhs/services/cps/outofstaterequestsforoklahomacpshistory.html",
+      "what": "Oklahoma Human Services page 'Out of State Requests for Oklahoma Child Protective Services History' (states that foster care/placement requests get a response letter and that Oklahoma has no CAN registry for this purpose)",
+      "form_number_and_revision_date": "no form; letterhead request"
+    },
+    {
+      "url": "https://oklahoma.gov/okdhs/services/obi/background_oklahoma.html",
+      "what": "OKDHS Office of Background Investigations page: separate child-care-employment process (Interstate Restricted Registry Review Request, form 07LC032E, no fee). Not the foster/adoptive route.",
+      "form_number_and_revision_date": "07LC032E (child care only)"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Reply to the return email address or fax number given in the request. For foster care/placement purposes the reply is a response letter stating that the information cannot be released / no CAN registry is maintained.",
+    "notes": "Email is the 'preferred and most expeditious method'; fax (405) 669-9252 is the 'other accepted method'. Postal addresses are shown for the two processing contacts but mail is not listed as a method of transmission."
+  },
+  "where_requests_go": {
+    "destination": "caniscps@okdhs.org (preferred); fax (405) 669-9252. Postal contact shown: Oklahoma Human Services, CANIS Child Welfare Services - Statewide Hotline, LOC # 100-B, PO Box 25352, Oklahoma City, OK 73125",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Page also names two request-processing contacts with their own emails and phones (Robin Peckham, (405) 325-1524; Laurie Morris, (405) 325-2481) and a supervisor, but the stated submission address is the shared caniscps@okdhs.org mailbox."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "No form at all; request on agency letterhead.",
+    "evidence_quote": "Signed Release Required: No"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Requests must be made on agency letterhead and should include the purpose of the request, names/identifying information of family members for which history is being requested, and a return email address or fax number."
+  },
+  "other_requirements": "Agency letterhead; state the purpose; names/identifying information of the people; return email or fax. KEY POINT: Oklahoma says it does not have a public child abuse registry and releases CPS history only for a current child abuse/neglect investigation by a CPS agency, district attorney or law enforcement, or under an Oklahoma court order. Quote: 'Requests for history for any other purpose, including foster care and placement will be sent a response letter stating the above information.' The page adds that under 42 U.S.C. 671 a requesting state need not keep asking a state that does not maintain a CAN registry.",
+  "stated_response_time": "Requests may take up to four weeks to process; a faster response must be justified in the request.",
+  "confidence": "high",
+  "open_questions": "No fee is mentioned anywhere on the page; not confirmed as free. The page does not say whether a one-time letter confirming 'no registry' can be kept on file by the requesting state in place of per-person requests (it cites the federal rule that repeated requests are not required). Named contacts may change."
+}

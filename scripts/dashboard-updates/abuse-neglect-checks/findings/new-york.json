@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "New York",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://ocfs.ny.gov/main/Forms/cps/OCFS-7067.dot",
+      "what": "Adam Walsh Child Protective and Safety Act of 2006 Request for Information form (NOT opened - site returned a bot-challenge page / empty reply; content known only from search excerpts)",
+      "form_number_and_revision_date": "OCFS-7067 (12/2017), 3 pages"
+    },
+    {
+      "url": "https://ocfs.ny.gov/programs/cps/manual/2023/2023-CPS-Manual-Ch04-2023Oct.pdf",
+      "what": "NYS CPS Manual Chapter 4 (October 2023) - says local CPS should not provide information directly to other states for this purpose (NOT opened; search excerpt only)",
+      "form_number_and_revision_date": "October 2023"
+    },
+    {
+      "url": "https://ocfs.ny.gov/forms/index.php?offset=100&page=92",
+      "what": "OCFS Form Search listing for OCFS-7067 and translations (NOT opened)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "unknown",
+    "portal_requires_account_registration": "unknown",
+    "email": "unknown",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "unknown",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "unknown",
+    "notes": "Per search excerpts of OCFS-7067: the completed, notarized form is returned (mailed) to the NYS OCFS Statewide Central Register in Albany, and the form says 'DO NOT FAX THIS FORM BACK TO US'. Page 1 is for applicants who lived in NY in the last five years; page 2 is a version for people currently living outside NY; page 3 has the applicant signature and notary block. A separate form is completed for each adult in the home. Mail-only is likely but could not be confirmed."
+  },
+  "where_requests_go": {
+    "destination": "NYS Office of Children and Family Services, Statewide Central Register, P.O. Box 4480, Albany, New York 12204-0480 (per search excerpt of the form)",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Office P.O. box. Address not verified against the form itself."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none",
+    "who_is_exempt": "everyone (per form excerpt)",
+    "evidence_quote": "there is no fee for this service"
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "unknown",
+    "alternatives": "unknown",
+    "evidence_quote": "(Applications will NOT be processed if not notarized)"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "Any person applying to be a foster or adoptive parent who has lived in New York State in the last five years must fill out the attached Adam Walsh Child Protective and Safety Act of 2006 Request for Information form."
+  },
+  "other_requirements": "Per search excerpts: one form per adult (18+) in the household; form is in Word template (.dot) format; translations exist (Spanish, Korean, Haitian Creole, Bengali).",
+  "stated_response_time": "unknown",
+  "confidence": "low",
+  "open_questions": "COULD NOT OPEN THE OFFICIAL SOURCES DIRECTLY: this session's network is refused by the site (ocfs.ny.gov serves an anti-bot JavaScript challenge / empty reply to both curl and a headless browser), and no workaround was attempted. Everything here comes from search-engine excerpts of the official pages/forms listed in sources; quotes are as the search tool reported them and were not checked against the documents. A person should open the listed URLs in a normal browser to confirm. Specifically unconfirmed: whether the 12/2017 revision is still current; the notarization requirement (two search passes reported a notary block and 'return notarized', one pass found no mention; the quoted sentence could not be re-found); whether a state child welfare agency may instead send a written request without a signed release (a third-party list says so - not evidence); whether email is accepted; who receives results and how; response time."
+}

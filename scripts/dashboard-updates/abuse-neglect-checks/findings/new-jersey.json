@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "New Jersey",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.njportal.com/DCF/CARI/Application/Facility",
+      "what": "NJ DCF Child Abuse Record Information (CARI) online application, first public screen ('Requesting Agency Name and Information') for out-of-state submissions. Only this first screen was read; nothing was entered or submitted.",
+      "form_number_and_revision_date": "Online portal, no form number"
+    },
+    {
+      "url": "https://www.njportal.com/DCF/CARI/",
+      "what": "CARI portal home page: 'Out of State CARI Check' instructions, account rules, 'What you will need' list",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.njportal.com/DCF/CARI/Support/Faq",
+      "what": "CARI portal FAQ: fees, payment, status, what is needed",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "The requesting agency named in the application is notified (agency email is a required field); exact channel not stated. FAQ: 'The facility, agency, or program under which the CARI application was submitted will be notified when your CARI check has been completed. CARI check status will not be given out upon request.'",
+    "notes": "The APPLICANT (not the agency) completes the online CARI application and enters the requesting agency's name, contact, email, phone and address so results can go to the agency. Portal steps shown: Consent Form, Personal Info, Child Info, Previous Addresses, Review Details. The site has a Login link, but this first screen loaded without logging in; whether an account is needed to finish was not tested. A copy of the agency's license may be uploaded in the last step or emailed by the agency to outofstate.cari@dcf.nj.gov. Home page: 'If you are only filling out an application, you do not need to login or create an account.' (Accounts are for facilities/agencies/programs that administer applicants' CARIs.) No paper, email or fax route for the request itself is described on the portal."
+  },
+  "where_requests_go": {
+    "destination": "https://www.njportal.com/DCF/CARI/Application/Facility (CARI portal); agency license copies to outofstate.cari@dcf.nj.gov; postal address shown in footer: Department of Children and Families, Office of Legal Affairs - CARI Unit, P.O. Box 717 - 4th Floor, Trenton, NJ 08625-0717",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Portal plus a unit mailbox. Requests for case information (not registry checks) go instead to the Records Inquiry Program on letterhead, fax 609-292-3931 or dcfask.records@dcf.nj.gov."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "unknown (not published on the public pages)",
+    "who_is_exempt": "unknown. FAQ says the regulatory fee applies to Child Care Center and Adoption CARI applications, which suggests foster care checks may be free and adoption checks may carry a fee plus an online service fee; payment by credit card only, no refunds.",
+    "evidence_quote": "The regulatory fee for a CARI application is the fee the Department of Children and Families charges for Child Care Center and Adoption CARI applications, according to New Jersey agency regulations."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "",
+    "evidence_quote": "Nothing about notarization or witnesses appears on the first screen; the 'Consent Form' step could not be viewed without entering data."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "If you want a CARI check (child abuse and neglect background check) for a foster parent, adoptive parent(s) or household member of a foster/adoptive parent(s), then the applicant must complete this form."
+  },
+  "other_requirements": "The applicant fills in the application personally and must enter the requesting agency's information: 'For out of state CARI submissions, it is required that the user input the requesting agency name and information in order to submit the CARI'. Agencies are told to 'direct your client(s) to this page and advise them to select \"No\"' to the governmental-agency / CPS-agency questions. For foster/adoptive applicants 'a copy of the agency's license maybe be required from the state where the agency is located'. Previous addresses and child information are collected. Home page 'What you will need': 'Address History dating back to 1980', names and dates of birth of all children (FAQ: 'whether living with you or not'), 'Related Law and/or Statute (if filing an Out-of-State CARI Check)', and the program or facility the CARI is submitted under. 'CARI checks will not be performed for informational purposes only.' Session is lost after 30 minutes of inactivity; application cannot be saved part-way.",
+  "stated_response_time": "unknown (none stated on the first screen)",
+  "confidence": "medium",
+  "open_questions": "Only the public home page, FAQ and first application screen were read (reader-only rule), so the 'Consent Form' step, any e-signature mechanics, ID uploads and notarization are unconfirmed. Subject's consent is recorded as 'yes' because the applicant personally completes the application, which begins with a 'Consent Form' step; whether that is a click-through or a signed upload is unknown. Fee amount, and whether it applies to out-of-state adoption or foster requests, is not published on the public pages. Response time not stated. CARI Unit phone for confirmation: 855-744-4913."
+}

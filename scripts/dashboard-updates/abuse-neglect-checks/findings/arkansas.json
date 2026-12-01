@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Arkansas",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://ardhs.formstack.com/forms/dcfs_central_registry_request_v2",
+      "what": "Official DHS online \"Arkansas Child Maltreatment Central Registry Form Generator\" (v2). Read the public first screen and the field definitions embedded in the page; nothing was entered or submitted.",
+      "form_number_and_revision_date": "Arkansas DHS Child Maltreatment Request Form - v2 (no form number shown)"
+    },
+    {
+      "url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9039&sectionID=60285",
+      "what": "Code of Arkansas Rules, 9 CAR 40-1301 Child Maltreatment Central Registry (fee ceiling and exemptions; all requests go through the Central Registry Unit)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://humanservices.arkansas.gov/divisions-shared-services/children-family-services/request-a-child-maltreatment-check/",
+      "what": "DHS \"Request a Child Maltreatment Check\" page that explains the three stages (form generator, upload, online payment). COULD NOT BE READ: humanservices.arkansas.gov returns HTTP 403 to curl and Playwright from this environment. Details attributed to it below come from search-engine summaries and are not verified word for word.",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "unknown from sources I could read (older third-party instructions say results go by encrypted email to the entity named to receive them).",
+    "notes": "No separate out-of-state process: the general web form is used and its first question offers the choice \"You are an out of state individual, provider, school, or state agency.\" The public Formstack form generates the request and emails it to the applicant for electronic signature; the signed copy is emailed to the applicant and an optional second email address. No login is needed to open the generator. Per search summaries of the blocked DHS page (unverified): the signed form is then uploaded through a separate \"Central Registry Form Uploader\" (a multi-submission option takes up to 10), followed by online payment. The form generator has no agency-letterhead or upload step of its own."
+  },
+  "where_requests_go": {
+    "destination": "https://ardhs.formstack.com/forms/dcfs_central_registry_request_v2 (stage 1, form generator), reached from https://humanservices.arkansas.gov/divisions-shared-services/children-family-services/request-a-child-maltreatment-check/ ; the stage 2 uploader link is on that DHS page, which I could not open",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Rule 9 CAR 40-1301(c): all requests are made through the Child Maltreatment Central Registry Unit in the DCFS Central Office. Unverified contact details from search results: Central Registry Unit, P.O. Box 1437, Slot S566, Little Rock, AR 72203; 501-682-0405; centralregistry@dhs.arkansas.gov."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "$10.00 per request is the standard fee and the legal maximum (search summaries of the DHS page add a $1.00 online processing fee)",
+    "who_is_exempt": "By rule: nonprofit or volunteer agencies and indigent persons. Search summaries of the blocked DHS page say the fee is also not charged to other states' child services agencies, attorneys ad litem, law enforcement and prosecutors - if accurate, public out-of-state agencies pay nothing and private agencies pay unless non-profit. Not verified.",
+    "evidence_quote": "The division may charge a reasonable fee, not to exceed ten dollars ($10.00) for research, copying, and mailing records of the investigative files of child maltreatment cases and Child Maltreatment Central Registry information."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "The v2 form generator now collects the applicant's signature electronically, which points to a notary no longer being required; search summaries of DHS documents say recent Arkansas acts allow requests to be \"either notarized or signed electronically\". Older (2022) instructions required printing and notarizing. I could not read the generated form itself to confirm there is no notary block.",
+    "evidence_quote": "This form has been upgraded to use electronic signatures. When the form is submitted, a copy will be emailed to the Applicant for digital signature."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "When the form is submitted, a copy will be emailed to the Applicant for digital signature. A final, signed copy will be sent to the Applicant's email address as well as the optional 2nd Email Address."
+  },
+  "other_requirements": "The applicant must have a working email address to sign. Web form asks for: organization requesting the report, representative name, mailing address, phone, email; applicant name, SSN, maiden/other names, race, age, DOB, phone, email; present address plus up to four previous addresses with time at each (\"Address Total must be 5 years or more\"); and all children (related or not) who live or have lived in the home plus all biological children, with DOB, relationship and SSN.",
+  "stated_response_time": "unknown",
+  "confidence": "medium",
+  "open_questions": "The DHS instruction page (stages 2 and 3, fee table, fee exemptions, results delivery, turnaround) could not be opened because the DHS site refuses automated access, so the fee exemption for other states' child welfare agencies and the notary question rest on search-engine summaries, not on text I read. Someone should open the DHS page in a browser to confirm: (1) that other states' child services agencies are not charged, (2) that notarization is no longer needed, (3) the uploader link and whether mail/email submission is still accepted, (4) how results are returned."
+}

@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Minnesota",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://mn.gov/dhs/background-studies/for-entities/adoption-process/process-adoption.jsp",
+      "what": "DHS Background Studies adoption page (page shows Updated 2026-10-02); 'Forms' section announces MMCS for all incoming CANR requests. Same sentence on https://mn.gov/dhs/background-studies/for-entities/child-foster-care/ (Updated 2026-06-26)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://mnmaltx.dhs.state.mn.us/Applicant",
+      "what": "Minnesota Maltreatment Check (MMCS) Applicant Portal login/registration screen (public first screen only)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-7125-ENG",
+      "what": "eDocs entry for the old paper consent form: now returns 'Obsolete - DHS-7125 is no longer available. Contact dhs.netstudy2@state.mn.us'",
+      "form_number_and_revision_date": "DHS-7125-ENG (last known revision 3-19), obsolete"
+    },
+    {
+      "url": "https://mn.gov/dhs/background-studies/for-entities/",
+      "what": "DHS 'Entities initiating studies' page (Updated 2026-07-06), section 'Abuse registry check is required for some' - still describes the old DHS-7125 paper process ($20, notary) for out-of-state entities",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://mn.gov/dhs/background-studies/faqs/child-care-provider-faq/",
+      "what": "DHS child care FAQ - describes old mailed process to DHS Office of Inspector General, $20, about a week",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dss.sd.gov/docs/childcare/background_screening/Minnesota_Central_Registry_Check_form.pdf",
+      "what": "NOT an official MN-hosted copy: South Dakota's copy of the DHS 'Applicant Data Entry Portal Instructions' that MMCS generates for an out-of-state requesting entity; used only to understand the MMCS workflow",
+      "form_number_and_revision_date": "Applicant Data Entry Portal Instructions, Version 20190917"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Electronically to the requesting entity ('provider') through MMCS; the applicant is also notified. (Per the DHS instruction sheet; old paper process answered by mail.)",
+    "notes": "DHS says MMCS, an electronic system, replaced the paper CANR request process for ALL incoming requests effective 2025-10-01, and the paper form DHS-7125 is marked obsolete. Workflow per the DHS instruction sheet: the requesting entity has an MMCS provider number and gives the applicant an 'Applicant Initiated Instruction' form; the applicant registers an account in the Applicant Portal, creates an application under that provider number and enters their own data; the entity reviews and submits the request to DHS. email/fax/mail marked 'no' on the strength of the 'replaces the original paper CANR request process' statement, but one DHS page (for-entities) has not been updated and still describes the paper/mail route."
+  },
+  "where_requests_go": {
+    "destination": "Minnesota Maltreatment Check System (MMCS): applicant portal https://mnmaltx.dhs.state.mn.us/Applicant ; questions and (apparently) entity onboarding via DHS Background Studies Division, dhs.netstudy2@state.mn.us, subject line 'Minnesota Maltreatment Check'; phone (651) 431-6620",
+    "kind": "general_mailbox_or_portal",
+    "notes": "No public page explains how an out-of-state child welfare agency obtains its MMCS provider number/entity account; the obsolete-form notice and the portal both point to dhs.netstudy2@state.mn.us."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "$20 per check under the superseded paper process; current MMCS fee not published",
+    "who_is_exempt": "unknown",
+    "evidence_quote": "Out-of-state entity or in-state entity that does not have access to NETStudy 2.0: Complete the \"Consent for release of information from Minnesota state-wide database of substantiated abuse/neglect\" DHS-7125 (PDF) form and remit payment of $20 to the Minnesota Department of Human Services."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "Old paper process required a notary. The MMCS instruction sheet describes no notary step (applicant self-registers online and the requesting entity reviews/verifies the information), but no current official text states whether notarization was dropped.",
+    "evidence_quote": "The study subject's signature must be witnessed by a notary."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "unknown",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "In the Applicant Portal, you will enter your personal information for a Minnesota maltreatment check application. Please refer to the Applicant Initiated Instruction form given to you by the entity requesting your maltreatment check."
+  },
+  "other_requirements": "In MMCS the subject personally creates a portal account (name, DOB, email, phone) and enters their own demographic data, including all names ever used and current address, under the requesting entity's provider number; the entity then reviews and submits. Whether an electronic signature/consent screen is part of that data entry could not be seen without creating an account.",
+  "stated_response_time": "Not stated for MMCS. Old paper process: 'DHS processes most maltreatment record requests in about a week, not including mail time.'",
+  "confidence": "low",
+  "open_questions": "DHS pages conflict: adoption and child-foster-care pages say MMCS replaced paper for all incoming CANR requests from 2025-10-01 and DHS-7125 is obsolete, but the for-entities page (updated 2026-07-06) and the child care FAQ still tell out-of-state entities to send notarized DHS-7125 with $20. Not confirmed: how an out-of-state agency enrolls in MMCS, the MMCS fee, whether a notary or signed consent is still needed, ID requirements. mn.gov sits behind a bot wall and loaded only intermittently in a headless browser; the MMCS user documentation is not public. Recommend confirming with dhs.netstudy2@state.mn.us."
+}

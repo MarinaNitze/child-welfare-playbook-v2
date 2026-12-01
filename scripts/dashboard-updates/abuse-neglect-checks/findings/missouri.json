@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "Missouri",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://health.mo.gov/providers/family-care-safety-registry",
+      "what": "DHSS Family Care Safety Registry (FCSR) main page: FCSR links to the Children's Division child abuse/neglect (CA/N) database; fee notice; processing dates",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://health.mo.gov/providers/family-care-safety-registry/citizens",
+      "what": "FCSR 'Citizens' page/FAQ: registration methods, fee, who is exempt (says foster parents and family members in other states pay)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://health.mo.gov/sites/health/files/media/pdf/2026/10/worker-registration-form.pdf",
+      "what": "FCSR Worker Registration form (signed by the person to be screened; has Foster Parent/Family Member category)",
+      "form_number_and_revision_date": "MO 580-2421 (10-2026), DHSS-DRL-116"
+    },
+    {
+      "url": "https://dss.mo.gov/sites/mydss/files/media/pdf/2025/10/inquiry.pdf",
+      "what": "FCSR Employer Background Screening Request (signed by the requesting agency), listed on https://dss.mo.gov/employer-background-screening-request-form",
+      "form_number_and_revision_date": "MO 580-2422 (Rev. 08/17)"
+    },
+    {
+      "url": "https://healthapps.dhss.mo.gov/BSEES/Main.aspx",
+      "what": "FCSR Background Screening and Employment Eligibility System (BSEES): online registration for individuals; login only for approved users",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://health.mo.gov/providers/family-care-safety-registry/how-register-family-care-safety-registry",
+      "what": "Step-by-step online registration instructions (mentions registering to be screened as an adoptive parent)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/wp-content/uploads/2022/11/adam-walsh.pdf",
+      "what": "Third-party 'Adam Walsh State Contacts' list (updated 7/28/2021) hosted on the Missouri DSS manuals site; its Missouri entry names the FCSR as the Adam Walsh contact. Lead only, not Missouri's own statement",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dssmanuals.mo.gov/child-welfare-manual/section-5-chapter-3-record-access-subsection-1-ca-n-investigations-and-family-assessments/",
+      "what": "Children's Division Child Welfare Manual 5.3.1: 'Interstate Requests' and Background Screening and Investigation Unit (BSIU) paragraphs - no procedure for out-of-state licensing checks",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "In writing to the requester, by encrypted email where an email address is given (some result letters go by mail); results are also read out if the requester phones the toll-free line. The registrant gets a copy of what was reported each time.",
+    "notes": "Missouri publishes no dedicated out-of-state foster/adoptive procedure. The route available is the general Family Care Safety Registry (DHSS), which checks the Children's Division CA/N database among seven Missouri sources. Two steps: (1) the person registers once - online in BSEES (web form, card payment, no user account) or by mailing the signed Worker Registration form with a photocopy of their Social Security card and payment; (2) the requesting agency sends a signed Employer Background Screening Request (MO 580-2422) by mail, fax or email, or phones 866-422-6872. Online screening accounts in BSEES are only for organizations licensed by or contracted with a Missouri state agency. The request form says it 'Must be signed in blue or black ink' but may be faxed or emailed."
+  },
+  "where_requests_go": {
+    "destination": "Missouri Department of Health and Senior Services, Family Care Safety Registry, PO Box 570, Jefferson City, MO 65102-0570; fax 573-522-6981; fcsr@health.mo.gov; toll-free 866-422-6872 (9:00 am-3:00 pm CT weekdays). Online registration: https://healthapps.dhss.mo.gov/BSEES/Main.aspx . Mailed registrations with payment go to 'Fee Receipts' at the same PO Box.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "The CA/N registry itself belongs to DSS Children's Division (Background Screening and Investigation Unit, P.O. Box 88, Jefferson City; general CD phone 573-522-8024), but no public CD channel for out-of-state Adam Walsh requests was found."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$16.00 one-time registration fee per person (plus $0.57 processing fee if paid online); the screening request itself is free",
+    "who_is_exempt": "Only people residing in a Missouri foster family/group home and employees of Missouri child placing agencies or licensed children's residential facilities; out-of-state foster parents and family members pay. No exemption for government agencies stated. The person or the requesting agency may pay.",
+    "evidence_quote": "All other care workers must pay the registration fee, including foster parents and their family members in other states."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Identity is tied to the Social Security number: a photocopy of the Social Security card must accompany a mailed registration.",
+    "evidence_quote": "Complete and sign a Worker Registration form. Mail the signed form with a copy of your Social Security card and a check or money order for $16.00."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "You as the employee must complete the Worker Registration form and provide a copy of your Social Security card, but your employer may submit the form and pay the fee."
+  },
+  "other_requirements": "The person must be registered (or the registration submitted together) before a screening can be run; name, SSN and DOB on the request must match the registration. Registration signature date must be within six months of submission. Online registration is done by the person themself, who clicks 'Agree' to the Registration Agreement (not via an emailed link). Requester signs a certification that the request is for 'employment purposes', which the form defines to include screening by 'persons contemplating the placement of an individual in a child-care' setting. Results cover Missouri records only.",
+  "stated_response_time": "Not stated as a standard. FCSR main page posts current processing dates (on 2026-11-30 it was processing online registrations and online screenings submitted the same day); mailed forms are worked in the order received.",
+  "confidence": "low",
+  "open_questions": "No official Missouri page was found that tells out-of-state child welfare agencies how to request an Adam Walsh CA/N check. The FCSR route is inferred from FCSR's own statements (foster parents in other states register and pay; request form lists 'Child Placement Service (Adoptive/Foster Care)' and 'State or Local Government Agency' provider types) and from a third-party contact list hosted on dssmanuals.mo.gov. Unconfirmed: whether Children's Division BSIU accepts direct free requests from other states' agencies (old form SHP-159, now marked Obsolete on dss.mo.gov, had a no-charge CD-only search mailed to BSIU, P.O. Box 88); whether an out-of-state agency can get BSEES online access; whether a scanned ink signature is always accepted. FCSR reports CA/N findings through its own interface, not a Children's Division letter."
+}

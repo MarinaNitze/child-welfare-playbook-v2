@@ -1,0 +1,56 @@
+{
+  "jurisdiction": "Oregon",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://sharedsystems.dhsoha.state.or.us/DHSForms/Served/me2702.pdf",
+      "what": "Request form: Background Check Unit 'Abuse or Neglect Registry Information Request Form' (first purpose box is foster/adoptive under the Adam Walsh Act). Word version at .../me2702.docx",
+      "form_number_and_revision_date": "MSC 2702 (7/2024)"
+    },
+    {
+      "url": "https://www.oregon.gov/odhs/background-checks/pages/child-protective-services-checks.aspx",
+      "what": "Oregon DHS Background Check Unit page 'Child Protective Services (CPS) Checks': who can request, who can be checked, how to request",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Secure email to the agency email address written on the form",
+    "notes": "Email is the only submission method given on both the form and the web page; no fax number or mailing address is offered. Web page: 'The form must be typed (not hand written) and signed. The PDF version allows electronic signatures.'"
+  },
+  "where_requests_go": {
+    "destination": "adam-walsh.oregon@odhsoha.oregon.gov (ODHS/OHA Shared Services, Background Check Unit). Phone 503-378-5470 or 888-272-5545",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Two signatures only: the requesting agency representative and the applicant (or applicant's legal representative). No notary or witness block on the form.",
+    "evidence_quote": "This form must be type-written and signed by the requestor and subject of the child abuse/neglect check (the “applicant”)."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I, the subject of the child abuse registry check, do hereby authorize the Oregon Department of Human Services to research its records to determine if I am on the central registry of persons responsible for child abuse and neglect."
+  },
+  "other_requirements": "Form must be typed, not handwritten. One form per applicant. Must use the current form version ('Don't use any previous versions of this form'). Requester representative prints name, signs and dates, and must give an agency email that can receive secure email. Applicant lists all Oregon counties of residence with month/year began and ended, other names used, gender, date of birth, position title; SSN is voluntary. Checks are only done for foster parents, adoptive parents and adult household members who lived in Oregon in the past five years from the request date. Requests may come from government agencies or private foster care/adoption agencies; results are not given to individuals.",
+  "stated_response_time": "unknown (none stated)",
+  "confidence": "high",
+  "open_questions": "No fee is mentioned on the form or the web page; not confirmed as free. No response time stated. Whether fax or mail would be accepted is not stated (only email is offered). Note: the form server (sharedsystems.dhsoha.state.or.us) serves an incomplete TLS certificate chain, so some automated clients fail to download the form."
+}

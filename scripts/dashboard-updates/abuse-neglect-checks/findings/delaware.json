@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "Delaware",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://childprotectionregistry.delaware.gov/s/login/",
+      "what": "Delaware Child Protection Registry Request Web Portal home page (welcome text, registration options, consent form link, legal authorities including Adam Walsh)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://childprotectionregistry.delaware.gov/resource/1760163556000/AgencyProcedures",
+      "what": "Agency Procedures - Delaware Child Protection Registry (CPR) Request Web Portal",
+      "form_number_and_revision_date": "no form number; dated 1-10-2025"
+    },
+    {
+      "url": "https://childprotectionregistry.delaware.gov/resource/1760163632000/IndividualProcedures",
+      "what": "Individual Procedures - Delaware CPR Request Web Portal",
+      "form_number_and_revision_date": "no form number; dated 1-10-2025"
+    },
+    {
+      "url": "https://kidsfiles.delaware.gov/docs/cpr-consent-form-web-portal.docx",
+      "what": "Delaware Child Protection Registry Consent Form - Web Portal (linked from kids.delaware.gov/information as the alternate download)",
+      "form_number_and_revision_date": "no form number or date shown"
+    },
+    {
+      "url": "https://kids.delaware.gov/management-support-services/criminal-history-unit/",
+      "what": "DSCYF Criminal History Unit page (lists out-of-state foster and adoptive parents among registry-only checks)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Portal download: an email notice says results are ready; the results letter is downloaded from the 'Completed Requests' tab and stays available for six months.",
+    "notes": "Portal is stated to be for 'in-state and out-of-state agencies and individuals'. The agency registers (approval email with Agency ID and username can take up to five business days), then each contact person registers. For each request the agency uploads a scanned signed consent form. Alternative: the individual registers, pays, and shares results with the agency by entering the agency's ID and contact ID. The procedures say checks 'must be requested through' the portal; no email, fax or mail route is offered."
+  },
+  "where_requests_go": {
+    "destination": "https://childprotectionregistry.delaware.gov/ (Child Protection Registry Request Web Portal). Questions: DSCYF.CHU.Portal@delaware.gov; Criminal History Unit 302-892-4525.",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "unknown (no dollar amount published in the sources I could read)",
+    "who_is_exempt": "Unclear. The procedures exempt Health Care agencies from payment; the payment heading names Child Care, Education and Youth Camps; foster/adoption agencies are not named.",
+    "evidence_quote": "For Health Care Agencies, the request is now under “Submitted Requests.” For all other Agency types, request is now under the “Contingent Payment Requests.” Payment is required to submit."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "For each CPR request, a completed “Delaware Child Protection Registry Consent Form” must be uploaded before contact person submits the request."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Click here to download the consent form - A signed consent is required for each CPR portal Request."
+  },
+  "other_requirements": "Consent form: agency completes Part II (requester), individual completes Part I (name, other names, SSN, date of birth, gender, race, ethnicity, address, self-disclosure question) and signs; 'Request must be within 90 days of signature date in order to be processed'. The consent form has only signature and date lines (no notary or witness block). No photo ID is asked for in the procedures. Portal works in Chrome or Safari only. Users accept a condition that all information is submitted with the applicant's full knowledge and consent.",
+  "stated_response_time": "Allow 10 business days for the email notice that results are available on the portal.",
+  "confidence": "medium",
+  "open_questions": "Fee for out-of-state foster/adoption requests: the amount is not published and the procedures are inconsistent about which agency types pay. The agency registration form's 'Agency Type' dropdown showed only Youth Camp / Education / Health Care / Child Care, so it is unclear which type an out-of-state child welfare agency should choose. I did not register or log in, so the request screen itself was not seen."
+}

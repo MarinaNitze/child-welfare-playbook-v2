@@ -1,0 +1,86 @@
+{
+  "jurisdiction": "West Virginia",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://bss.wv.gov/bss-background-checks",
+      "what": "Bureau for Social Services 'Background Checks' page: APS/CPS background checks, who needs one (incl. 'Other states and agencies as required by the Adam Walsh Child Protection and Safety Act of 2006'), WV VeriCheck phased roll-out schedule, paper forms, mailing address",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://bss.wv.gov/media/21077/download?inline",
+      "what": "Paper form linked from the Background Checks page: Authorization and Release for Protective Services And Provider Record Checks for All Resource/Foster and Kinship/Relative Providers",
+      "form_number_and_revision_date": "BSS-PSRC-Adopt/Foster, 'Revised 9/2027' (as printed on the form; evidently a typo)"
+    },
+    {
+      "url": "https://bss.wv.gov/media/21012/download?inline",
+      "what": "Same foster/kinship form as linked from the Provider Forms page (https://bss.wv.gov/provider-forms)",
+      "form_number_and_revision_date": "BSS-PSRC-Adopt/Foster, Revised 7/2025"
+    },
+    {
+      "url": "https://bss.wv.gov/media/21079/download?inline",
+      "what": "VeriCheck Screen Desk Guide (agency registration and Agency Portal)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://bss.wv.gov/media/21080/download?inline",
+      "what": "VeriCheck Applicant Desk Guide (how the background check request form is completed using the Agency ID)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://agency.wvvericheck.wv.gov/",
+      "what": "WV VeriCheck Agency Portal sign-in page (AgencyID + email + password; 'New Agency Registration' link; support 304-352-4429, bsswvvericheckhelp@wv.gov)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://forms.wvvericheck.wv.gov/agency",
+      "what": "First screen of the public New Agency Registration form (agency-type list includes 'Family Service Agency, as required by State Law, Adam Walsh Child Protection and Safety Act or DoHS'; state list includes all states)",
+      "form_number_and_revision_date": "VeriCheck Version 1.0.0"
+    },
+    {
+      "url": "https://forms.wvvericheck.wv.gov/applicant",
+      "what": "VeriCheck applicant sign-in page (address given on the BSS page; described in the Applicant Desk Guide)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "yes",
+    "how_results_are_returned": "Paper route: the processed form is returned to the requesting agency named on the form (method not stated; form carries a DoHS stamp/signature block). VeriCheck route: eligibility result appears in the agency's 'Applicant Eligibility' list in the Agency Portal.",
+    "notes": "IN TRANSITION ON THE CHECK DATE. West Virginia is phasing in a new online system, WV VeriCheck; the published roll-out date for 'Out-of-State Providers, Organizations, Social Service Agencies, etc.' is December 7, 2026 (six days after this check). Until an agency has VeriCheck access, the paper Authorization and Release form is still used and the ORIGINAL is mailed to the APS/CPS Background Check Unit (that is what 'original required = yes' and 'postal mail = yes' refer to). The page says the paper forms 'will no longer be accepted as of January 1, 2026' - the year is evidently a typo (probably 2027). VeriCheck: the agency registers online (legal name, FEIN, agency type, contact, address, acknowledgement) and waits for supervisor approval, then receives an Agency ID; the applicant (or a third party entering on the applicant's behalf) completes the request at forms.wvvericheck.wv.gov/applicant using that Agency ID, with no login needed for the applicant; agency staff log in to the Agency Portal to see results. There is no process specific to out-of-state child welfare agencies beyond the general one."
+  },
+  "where_requests_go": {
+    "destination": "From 7 Dec 2026: WV VeriCheck - agency registration https://agency.wvvericheck.wv.gov/ , applicant form https://forms.wvvericheck.wv.gov/applicant . Until then (paper): APS/CPS Background Check Unit, 350 Capitol Street, Room B-18, Charleston, WV 25301. Questions: 1-304-352-4429; VeriCheck support bsswvvericheckhelp@wv.gov",
+    "kind": "general_mailbox_or_portal",
+    "notes": ""
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none stated",
+    "who_is_exempt": "No fee is mentioned for any requester on the Background Checks page, the paper form, or either VeriCheck desk guide (no payment step is described).",
+    "evidence_quote": "Completed forms will be processed by the Bureau and returned to the employing agency as soon as possible."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "Please complete and sign below. The form must be legible, and all fields must be filled out completely."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "yes",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I authorize the DoHS to inform the person or agency named on the front of this form of the results of the background check, including any history I have had with Social Services."
+  },
+  "other_requirements": "Paper form: full names (no initials), DOB, SSN, current address with county, all previous addresses or counties/states of residence, maiden name and all aliases, receiving agency name/address/contact and agency type; includes a certification of no abuse/neglect history and the signed authorization. If the person has an open CPS/APS investigation the check is not completed. VeriCheck applicant form: application type (Employment, Foster/Adoptive, or Inquiry), name, DOB, SSN, sex assigned at birth, race, name history, complete residential history with start/end years and no gaps, a question on sealed-record petitions, an on-screen acknowledgement checkbox with the applicant's typed name (must match exactly), and - for Employment or Foster/Adopt applications - the 'Third Party Name' of the person entering the application for the applicant. Agency registration needs the organization's FEIN. In VeriCheck the 'electronic signing' is a typed-name acknowledgement on a public form reached with the Agency ID, not a personalised emailed link.",
+  "stated_response_time": "\"as soon as possible\" (no number of days stated)",
+  "confidence": "medium",
+  "open_questions": "The system changes on/around 7 Dec 2026 for out-of-state agencies; re-verify after that date that VeriCheck is live for them and that paper forms are no longer taken. The paper-form cut-off date is misprinted ('January 1, 2026'). Not confirmed: whether an out-of-state public agency without a FEIN-style identifier can register; whether the agency itself may enter the applicant's request and acknowledgement in VeriCheck (the guide mentions a 'Third Party Name' for the person entering the application, which suggests yes, but it does not say what proof of consent is needed); how VeriCheck results are notified (email or portal only). No fee is mentioned anywhere, but no source says explicitly that the check is free."
+}

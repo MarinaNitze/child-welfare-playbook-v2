@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Colorado",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://cdec.colorado.gov/background-checks",
+      "what": "Colorado Department of Early Childhood (CDEC) Background Investigation Unit page; 'Other Applicants' section covers out-of-state foster care or adoptions (Trails child abuse and neglect requests), fee, payment and mailing address",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://drive.google.com/file/d/1gUE8Ahr18Lp4tHZoVyPiNxXGWGmxFtjP/view?usp=sharing",
+      "what": "CDEC BIU how-to guide 'Submit an Individual Colorado Child Abuse and Neglect request' (linked from the 'Other Applicants' section); shows the online form screens",
+      "form_number_and_revision_date": "no form number; PDF created 2025-07-28, modified 2026-05-28"
+    },
+    {
+      "url": "https://decl.my.site.com/providerhub/s/licensing-pre-biu",
+      "what": "'Public Child Abuse and Neglect link' - entry page to the public online request form (Provider Hub). Could not be rendered in my environment; described from the how-to guide.",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://decl.my.site.com/providerhub/s/dynamic-form-public?fid=BIU_Public",
+      "what": "Starting URL (the public BIU form itself). Returned HTTP 200 but page scripts would not load in my environment, so content was not read directly.",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "no",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Email to the person named in the 'Release of Information Details' section of the online form (the form says the email entered 'is used for emailing results').",
+    "notes": "There is no separate process for out-of-state child welfare agencies. Out-of-state foster care/adoption checks fall under 'Other Applicants', and the applicant (the person being checked) must personally submit and sign the public online form in a single session; the requesting agency is entered as the third party to receive results. No login appears to be needed for the public form (guide shows 'Get Started', no sign-in step), but I could not load the form itself. Only the payment (check/money order) may be mailed; the request itself is online."
+  },
+  "where_requests_go": {
+    "destination": "https://decl.my.site.com/providerhub/s/licensing-pre-biu (public online form). Mailed payments only: Colorado Department of Early Childhood, Attn: Trails Background Investigation Unit, 710 South Ash Street, Denver, CO 80246. Questions: cdec_backgroundinvestigation@state.co.us, 303-866-2266.",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Run by CDEC's Background Investigation Unit, not the child welfare agency (CDHS)."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$30 per applicant (non-refundable); credit card or e-check online, or mailed check/money order payable to CDEC BIU",
+    "who_is_exempt": "No exemption stated for out-of-state government or private agencies.",
+    "evidence_quote": "After submitting the online request, there are two online payment options: credit card or e-check. A mail-in check or money order option is also available. The fee is $30 per applicant."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Identity is verified by uploading a copy of an approved identity document instead.",
+    "evidence_quote": "You do not need to complete or upload the paper authorization form. You will have the option to download a pdf of the online application at the end."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "yes",
+    "evidence_quote": "The applicant (person to be checked) must sign the online application. If the applicant is under 18 years of age, a parent/guardian must sign the application."
+  },
+  "other_requirements": "The subject signs by ticking 'I certify' boxes in the online form itself (no emailed signing link). The form screen also says each person checked must print and sign a downloadable authorization form and keep it for their own records (not sent to the state). Upload one identity document: Driver's License, Passport, State-Issued Identification Card, Military Identification Card, Social Security Card, or Birth Certificate. 5 years of address history, aliases, spouse and children names. Reason for request must be chosen (Adoption / Employment / Foster Care / Volunteer). Must be completed in one session; not usable on mobile devices; Chrome preferred. Application not processed until payment is received.",
+  "stated_response_time": "unknown (none stated on the page or guide for these requests)",
+  "confidence": "medium",
+  "open_questions": "I could not open the live online form (its scripts fail to load through my network), so form details come from the official how-to guide screenshots. Not confirmed: whether an out-of-state agency employee may submit on the applicant's behalf (the guide says the applicant must submit and sign), whether any fee waiver exists for public agencies, and the processing time."
+}

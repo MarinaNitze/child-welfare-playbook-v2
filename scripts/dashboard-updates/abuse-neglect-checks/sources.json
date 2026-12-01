@@ -1,0 +1,548 @@
+[
+  {
+    "jurisdiction": "Alabama",
+    "findings_file": "findings/alabama.json",
+    "urls": [
+      "https://dhr.alabama.gov/child-protective-services/central-registry-clearance/",
+      "https://dhr.alabama.gov/wp-content/uploads/2019/07/form1598.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2026/10/Form-1598-Instructions-for-Central-Registry-Form.pdf",
+      "https://dhr.alabama.gov/wp-content/uploads/2026/10/Form-1598-B-Instructions.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Alaska",
+    "findings_file": "findings/alaska.json",
+    "urls": [
+      "https://dfcs.alaska.gov/office-of-childrens-services/adam-walsh/",
+      "https://dfcs.alaska.gov/media/l4ad0pvd/06-9437-adam-walsh-request.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "American Samoa",
+    "findings_file": "findings/american-samoa.json",
+    "urls": [
+      "https://childcareta.acf.hhs.gov/interstate-child-care-background-check-contact-list",
+      "https://www.childwelfare.gov/resources/establishment-and-maintenance-central-registries-child-abuse-or-neglect-reports-american/",
+      "http://dhss.as/index.html"
+    ]
+  },
+  {
+    "jurisdiction": "Arizona",
+    "findings_file": "findings/arizona.json",
+    "urls": [
+      "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2018/DCS%2018-02%20Central%20Registry%20and%20FP%20Clearance%20Card%20Checks.pdf",
+      "https://dcs.az.gov/sites/default/files/DCS-Forms/CSO-1058A.pdf",
+      "https://dcs.az.gov/resources/request-dcs-information",
+      "https://www.chfs.ky.gov/agencies/dcbs/AWStateReqs/Arizona.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Arkansas",
+    "findings_file": "findings/arkansas.json",
+    "urls": [
+      "https://ardhs.formstack.com/forms/dcfs_central_registry_request_v2",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9039&sectionID=60285",
+      "https://humanservices.arkansas.gov/divisions-shared-services/children-family-services/request-a-child-maltreatment-check/"
+    ]
+  },
+  {
+    "jurisdiction": "California",
+    "findings_file": "findings/california.json",
+    "urls": [
+      "https://oag.ca.gov/childabuse/outofstatefosteradoption",
+      "https://oag.ca.gov/system/files/media/bcia-4057.pdf",
+      "https://oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/bcia4057.pdf",
+      "https://www.oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/bcia4057_instructions.pdf",
+      "https://oag.ca.gov/childabuse/forms"
+    ]
+  },
+  {
+    "jurisdiction": "Colorado",
+    "findings_file": "findings/colorado.json",
+    "urls": [
+      "https://cdec.colorado.gov/background-checks",
+      "https://drive.google.com/file/d/1gUE8Ahr18Lp4tHZoVyPiNxXGWGmxFtjP/view?usp=sharing",
+      "https://decl.my.site.com/providerhub/s/licensing-pre-biu",
+      "https://decl.my.site.com/providerhub/s/dynamic-form-public?fid=BIU_Public"
+    ]
+  },
+  {
+    "jurisdiction": "Connecticut",
+    "findings_file": "findings/connecticut.json",
+    "urls": [
+      "https://portal.ct.gov/dcf/background-checks/home",
+      "https://portal.dcf.ct.gov/Portal/Main/#AboutBGC",
+      "https://portal.dcf.ct.gov/Portal/Main/#ProviderToken",
+      "https://portal.dcf.ct.gov/Apps/ExtjsApp/idme/documents/Background%20Check%20Portal%20User%20Guide%20for%20Providers-June,%202021%20Final.docx",
+      "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3033-authorization-for-fc-or-adoption-dcf-cps-bgc-rev-7-2022.pdf?rev=288eaa5b3d9a4903937b495be9634bd9&hash=3C73CC653D4C44C6E85325B0AD54382E"
+    ]
+  },
+  {
+    "jurisdiction": "Delaware",
+    "findings_file": "findings/delaware.json",
+    "urls": [
+      "https://childprotectionregistry.delaware.gov/s/login/",
+      "https://childprotectionregistry.delaware.gov/resource/1760163556000/AgencyProcedures",
+      "https://childprotectionregistry.delaware.gov/resource/1760163632000/IndividualProcedures",
+      "https://kidsfiles.delaware.gov/docs/cpr-consent-form-web-portal.docx",
+      "https://kids.delaware.gov/management-support-services/criminal-history-unit/"
+    ]
+  },
+  {
+    "jurisdiction": "Washington, D.C.",
+    "findings_file": "findings/washington-dc.json",
+    "urls": [
+      "https://cfsa.dc.gov/service/child-protection-register-cpr",
+      "https://octo.quickbase.com/nav/app/btuystm5d/action/appoverview",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR-Application-Tutorial-Oct-2024.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR-Tipsheet-Photo-IDs-2022.pdf",
+      "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR_Check_Application_FINAL_030818_English_fillable.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Florida",
+    "findings_file": "findings/florida.json",
+    "urls": [
+      "https://www.myflfamilies.com/public-records/",
+      "https://www.myflfamilies.com/documents/26356.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Georgia",
+    "findings_file": "findings/georgia.json",
+    "urls": [
+      "https://dfcs.georgia.gov/services/child-abuse-neglect/georgia-adam-walsh",
+      "https://dfcs.georgia.gov/document/document/cps-history-request-form-and-instructionspdf/download"
+    ]
+  },
+  {
+    "jurisdiction": "Guam",
+    "findings_file": "findings/guam.json",
+    "urls": [
+      "https://col.guamcourts.gov/sites/default/files/19gc013.pdf",
+      "https://dphss.guam.gov/useful-dphss-info/contacts-directory",
+      "https://dphss.guam.gov/bureau-social-services-administration-bossa",
+      "https://dphss.guam.gov/forms"
+    ]
+  },
+  {
+    "jurisdiction": "Hawaii",
+    "findings_file": "findings/hawaii.json",
+    "urls": [
+      "https://humanservices.hawaii.gov/ssd/backgroundcheck/",
+      "https://humanservices.hawaii.gov/ssd/files/2014/04/Protective-Service-Central-Registry-Consent-4-14.pdf",
+      "https://humanservices.hawaii.gov/ssd/files/2014/04/Instructions-for-Protective-Services-Central-Registry-Consent-form-4.14.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Idaho",
+    "findings_file": "findings/idaho.json",
+    "urls": [
+      "https://healthandwelfare.idaho.gov/bcu",
+      "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18184&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=11696&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18617&dbid=0&repo=PUBLIC-DOCUMENTS",
+      "https://adminrules.idaho.gov/rules/current/16/160506.pdf",
+      "https://healthandwelfare.idaho.gov/services-programs/children-families/child-protection-and-foster-care/about-idaho-child-protection"
+    ]
+  },
+  {
+    "jurisdiction": "Illinois",
+    "findings_file": "findings/illinois.json",
+    "urls": [
+      "https://dcfs.illinois.gov/for-providers/background-checks/background-checks-for-staff-and-contractors-not-licensed-by-dcfs.html",
+      "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-600/cfs-689-authorization-for-background-check-for-programs-not-licensed-by-dcfs-fillable.pdf",
+      "https://dcfs.illinois.gov/for-providers/background-checks.html"
+    ]
+  },
+  {
+    "jurisdiction": "Indiana",
+    "findings_file": "findings/indiana.json",
+    "urls": [
+      "https://www.in.gov/dcs/providers-and-partners/background-checks/additional-information-for-out-of-state-child-welfare-agencies-requesting-information-related-to-ongoing-investigationsassessments-in-their-state/",
+      "https://www.in.gov/dcs/providers-and-partners/background-checks/child-protective-index-checkschild-protection-service-history-checkscansadam-walsh-checksout-of-state-child-welfare-agency",
+      "https://www.in.gov/dA/37642539bb/CPI_CPS_Portal_FAQs.pdf?language_id=1",
+      "https://magik.dcs.in.gov/BackgroundCheck/External/Forms/VendorRegistration"
+    ]
+  },
+  {
+    "jurisdiction": "Iowa",
+    "findings_file": "findings/iowa.json",
+    "urls": [
+      "https://hhs.iowa.gov/family-community/abuse-registry",
+      "https://hhs.iowa.gov/media/4596/download",
+      "https://hhs.iowa.gov/media/5037/download",
+      "https://www.legis.iowa.gov/docs/code/235A.15.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Kansas",
+    "findings_file": "findings/kansas.json",
+    "urls": [
+      "https://www.dcf.ks.gov/services/PPS/Pages/Adam-Walsh-Legislation.aspx",
+      "https://www.dcf.ks.gov/services/PPS/Documents/OBI_1011_CAN_ROI.pdf",
+      "https://wkrp.dcf.ks.gov/WKRP_Public_Portal/"
+    ]
+  },
+  {
+    "jurisdiction": "Kentucky",
+    "findings_file": "findings/kentucky.json",
+    "urls": [
+      "https://www.chfs.ky.gov/agencies/dcbs/Pages/walsh.aspx",
+      "https://kog.chfs.ky.gov/home/",
+      "https://www.chfs.ky.gov/agencies/dcbs/dafm/Documents/DPP-157%2010-2024.pdf",
+      "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-5-2.aspx",
+      "https://www.chfs.ky.gov/agencies/dcbs/dcc/Pages/nationalbackgroundcheck.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Louisiana",
+    "findings_file": "findings/louisiana.json",
+    "urls": [
+      "https://dcfscans.dcfs.la.gov/",
+      "https://dcfscans.dcfs.la.gov/Downloads/CPS-CANS-Form-A.pdf",
+      "https://dcfscans.dcfs.la.gov/Downloads/Form-A-instructions.pdf",
+      "https://dcfscans.dcfs.la.gov/Downloads/UploadedDocumentRequirements.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Maine",
+    "findings_file": "findings/maine.json",
+    "urls": [
+      "https://www.maine.gov/dhhs/ocfs/provider-resources/ocfs-background-check-unit",
+      "https://apps1.web.maine.gov/cgi-bin/online/carbc/user/start",
+      "https://apps1.web.maine.gov/online/carbc/documents/AuthForm.docx",
+      "https://apps1.web.maine.gov/online/carbc/faqs.html",
+      "https://apps1.web.maine.gov/online/carbc/documents/agency_instructions.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Maryland",
+    "findings_file": "findings/maryland.json",
+    "urls": [
+      "https://dhs.maryland.gov/child-protective-services/cps-background-clearance-request/",
+      "https://dhs.maryland.gov/documents/Child%20Protective%20Services/Maryland%20CPS%20Background%20Clearance%20packet%202026%20(2).pdf",
+      "https://dhs.maryland.gov/child-protective-services/cps-background-clearance-request/maryland-department-human-services-frequently-asked-question-faq-cps-background-clearances/",
+      "https://dhs.maryland.gov/documents/Child%20Protective%20Services/Instructions-for-creating-a-New-Provider-myDHR-Portal-Account.pdf",
+      "https://dhs.maryland.gov/documents/Child%20Protective%20Services/1279A%20Background%20Clearance%20Form.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Massachusetts",
+    "findings_file": "findings/massachusetts.json",
+    "urls": [
+      "https://www.mass.gov/info-details/dcf-central-registry-background-check-adam-walsh",
+      "https://www.mass.gov/doc/adam-walsh-dcf-central-registry-record-request/download",
+      "https://www.mass.gov/department-of-children-families-record-requests"
+    ]
+  },
+  {
+    "jurisdiction": "Michigan",
+    "findings_file": "findings/michigan.json",
+    "urls": [
+      "https://www.michigan.gov/mdhhs/adult-child-serv/abuse-neglect/accordion/forms/central-registry-clearance-requests",
+      "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Adult-and-Childrens-Services/Abuse-and-Neglect/Central-Registry/DHS-1929.pdf?rev=66d9b6e1337f404ca0adb49146a356b4&hash=09EED9A78B8566B00FC274165F04C90B"
+    ]
+  },
+  {
+    "jurisdiction": "Minnesota",
+    "findings_file": "findings/minnesota.json",
+    "urls": [
+      "https://mn.gov/dhs/background-studies/for-entities/adoption-process/process-adoption.jsp",
+      "https://mnmaltx.dhs.state.mn.us/Applicant",
+      "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-7125-ENG",
+      "https://mn.gov/dhs/background-studies/for-entities/",
+      "https://mn.gov/dhs/background-studies/faqs/child-care-provider-faq/",
+      "https://dss.sd.gov/docs/childcare/background_screening/Minnesota_Central_Registry_Check_form.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Mississippi",
+    "findings_file": "findings/mississippi.json",
+    "urls": [
+      "https://www.mdcps.ms.gov/connect-us/records-request",
+      "https://na2.docusign.net/member/PowerFormSigning.aspx?PowerFormId=648d8b01-c287-45f5-9d43-31f10f7a915f",
+      "https://www.chfs.ky.gov/agencies/dcbs/AWStateReqs/Mississippi.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Missouri",
+    "findings_file": "findings/missouri.json",
+    "urls": [
+      "https://health.mo.gov/providers/family-care-safety-registry",
+      "https://health.mo.gov/providers/family-care-safety-registry/citizens",
+      "https://health.mo.gov/sites/health/files/media/pdf/2026/10/worker-registration-form.pdf",
+      "https://dss.mo.gov/sites/mydss/files/media/pdf/2025/10/inquiry.pdf",
+      "https://healthapps.dhss.mo.gov/BSEES/Main.aspx",
+      "https://health.mo.gov/providers/family-care-safety-registry/how-register-family-care-safety-registry",
+      "https://dssmanuals.mo.gov/wp-content/uploads/2022/11/adam-walsh.pdf",
+      "https://dssmanuals.mo.gov/child-welfare-manual/section-5-chapter-3-record-access-subsection-1-ca-n-investigations-and-family-assessments/"
+    ]
+  },
+  {
+    "jurisdiction": "Montana",
+    "findings_file": "findings/montana.json",
+    "urls": [
+      "https://dphhs.mt.gov/cfsd/BackgroundChecks",
+      "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/cfs-lic-018releaseofinformation.pdf",
+      "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/CFS-400.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nebraska",
+    "findings_file": "findings/nebraska.json",
+    "urls": [
+      "https://ecmp.nebraska.gov/DHHS-CR/",
+      "https://dhhs.ne.gov/Pages/Central-Registry-FAQs.aspx",
+      "https://dhhs.ne.gov/Pages/Central-Registry-Business.aspx",
+      "https://public-dhhs.ne.gov/Forms/DisplayPDF.aspx?item=2975",
+      "https://public-dhhs.ne.gov/Forms/DisplayPDF.aspx?item=3717",
+      "https://dhhs.ne.gov/Child%20Care%20Documents/Central%20Registry%20-%20Fee%20Increase.pdf",
+      "https://dhhs.ne.gov/Documents/Completing%20a%20Check-Portal%20Guide.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Nevada",
+    "findings_file": "findings/nevada.json",
+    "urls": [
+      "https://www.dcfs.nv.gov/Programs/CWS/Nevada_Central_Registry/",
+      "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1600/1607/CANS_Request_Form_07.2026.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Hampshire",
+    "findings_file": "findings/new-hampshire.json",
+    "urls": [
+      "https://www.dhhs.nh.gov/programs-services/child-protection-juvenile-justice/central-registry",
+      "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/dcyf-form-2501.pdf",
+      "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/dcyf-form-2500.pdf",
+      "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/cclu-camp-central-registry-search-release.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New Jersey",
+    "findings_file": "findings/new-jersey.json",
+    "urls": [
+      "https://www.njportal.com/DCF/CARI/Application/Facility",
+      "https://www.njportal.com/DCF/CARI/",
+      "https://www.njportal.com/DCF/CARI/Support/Faq"
+    ]
+  },
+  {
+    "jurisdiction": "New Mexico",
+    "findings_file": "findings/new-mexico.json",
+    "urls": [
+      "https://www.cyfd.nm.gov/program-support/forms-and-documents/",
+      "https://www.cyfd.nm.gov/wp-content/uploads/2024/01/NM_Abuse_and_Neglect_Check_Form.pdf",
+      "https://cyfd.nm.gov/wp-content/uploads/2025/02/NM-Abuse-and-Neglect-Check-Form-Spanish.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "New York",
+    "findings_file": "findings/new-york.json",
+    "urls": [
+      "https://ocfs.ny.gov/main/Forms/cps/OCFS-7067.dot",
+      "https://ocfs.ny.gov/programs/cps/manual/2023/2023-CPS-Manual-Ch04-2023Oct.pdf",
+      "https://ocfs.ny.gov/forms/index.php?offset=100&page=92"
+    ]
+  },
+  {
+    "jurisdiction": "North Carolina",
+    "findings_file": "findings/north-carolina.json",
+    "urls": [
+      "https://www.ncdhhs.gov/divisions/social-services/child-welfare-services/requests-information",
+      "https://policies.ncdhhs.gov/wp-content/uploads/DSS-5268.pdf",
+      "https://www.ncdhhs.gov/cws022025/open"
+    ]
+  },
+  {
+    "jurisdiction": "North Dakota",
+    "findings_file": "findings/north-dakota.json",
+    "urls": [
+      "https://www.nd.gov/eforms/Doc/sfn00433.pdf",
+      "https://www.hhs.nd.gov/providers/criminal-background-checks/out-state-registry-checks"
+    ]
+  },
+  {
+    "jurisdiction": "Ohio",
+    "findings_file": "findings/ohio.json",
+    "urls": [
+      "https://ap.jfs.ohio.gov/Login.aspx",
+      "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/OSAPS-UserGuide-OutofState.pdf",
+      "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/OSAPS-SACWIS-AllegedPerpetratorSearchFAQ.pdf",
+      "https://codes.ohio.gov/ohio-revised-code/section-5180.406"
+    ]
+  },
+  {
+    "jurisdiction": "Oklahoma",
+    "findings_file": "findings/oklahoma.json",
+    "urls": [
+      "https://oklahoma.gov/okdhs/services/cps/outofstaterequestsforoklahomacpshistory.html",
+      "https://oklahoma.gov/okdhs/services/obi/background_oklahoma.html"
+    ]
+  },
+  {
+    "jurisdiction": "Oregon",
+    "findings_file": "findings/oregon.json",
+    "urls": [
+      "https://sharedsystems.dhsoha.state.or.us/DHSForms/Served/me2702.pdf",
+      "https://www.oregon.gov/odhs/background-checks/pages/child-protective-services-checks.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Pennsylvania",
+    "findings_file": "findings/pennsylvania.json",
+    "urls": [
+      "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/out-of-state-clearances",
+      "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/pa-child-abuse-history-clearance",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/early-learning/certification/child-care-forms/cy113-form-english-accessible.pdf",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/for-providers/documents/child-care-forms/cy999-consent-release-of-information-authorization-form.pdf",
+      "https://www.compass.dhs.pa.gov/cwis/#/public/faq",
+      "https://www.compass.dhs.pa.gov/cwis"
+    ]
+  },
+  {
+    "jurisdiction": "Puerto Rico",
+    "findings_file": "findings/puerto-rico.json",
+    "urls": [
+      "https://childcare.familia.pr.gov/proveedores/background-check.html",
+      "https://childcare.familia.pr.gov/documents/1.BGC-Procedimiento-para-la-Verificacion-de-Antecedentes.pdf",
+      "https://www.tn.gov/content/dam/tn/human-services/documents/Puerto%20Rico.pdf",
+      "https://childcareta.acf.hhs.gov/interstate-child-care-background-check-contact-list",
+      "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/keepkidssafe/clearances/documents/out-of-state-clearances-table.pdf",
+      "https://adfan.pr.gov/Pages/default.aspx"
+    ]
+  },
+  {
+    "jurisdiction": "Rhode Island",
+    "findings_file": "findings/rhode-island.json",
+    "urls": [
+      "https://dcyf.ri.gov/records-requests/confidential-recordsclearances",
+      "https://www.ri.gov/DCYF/clearancerequest/",
+      "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/documents/records/dcyf-clearance-request-form.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "South Carolina",
+    "findings_file": "findings/south-carolina.json",
+    "urls": [
+      "https://dss.sc.gov/about/child-abuseneglect-registry-checks/",
+      "https://providerportal.dss.sc.gov/#/login",
+      "https://dss.sc.gov/media/wpvl5f1f/dss-resource-2978-central-registry-provider-portal-account-guide-72226.pdf",
+      "https://dss.sc.gov/media/sqihw0ys/dss-resource-2979-central-registry-one-time-request-72226.pdf",
+      "https://dss.sc.gov/media/ffyjcrxj/dss-form-3072-91925.pdf",
+      "https://dss.sc.gov/media/fz1blqji/central-registry-sfy2024-2025.pdf",
+      "https://dss.sc.gov/child-well-being/out-of-state-records-request/"
+    ]
+  },
+  {
+    "jurisdiction": "South Dakota",
+    "findings_file": "findings/south-dakota.json",
+    "urls": [
+      "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-502_Agency_Request_for_Screening.pdf",
+      "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-593_PermissionScreenReportsAbuseNeglect.pdf",
+      "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-501_Individual_Request_for_Screening.pdf",
+      "https://sdlegislature.gov/Statutes/26-8A-12.4",
+      "https://dss.sd.gov/docs/childprotection/Central_Registry.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Tennessee",
+    "findings_file": "findings/tennessee.json",
+    "urls": [
+      "https://www.tn.gov/dcs/public-records-requests/child-protective-services-history-check.html",
+      "https://www.tn.gov/content/dam/tn/dcs/documents/quality_improvement/cps/0741.docx"
+    ]
+  },
+  {
+    "jurisdiction": "Texas",
+    "findings_file": "findings/texas.json",
+    "urls": [
+      "https://www.dfps.texas.gov/Background_Checks/Central_Registry_Checks.asp",
+      "https://www.dfps.texas.gov/Background_Checks/FAQ/faq_abuse_registry.asp",
+      "https://www.dfps.texas.gov/handbooks/Background_Checks/Files/BC_pg_6000.asp",
+      "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?NAME=F-500-2970.pdf",
+      "https://www.dfps.texas.gov/Background_Checks/documents/Central_Registry_Portal_external_training.pdf",
+      "https://dfpsportal.dfps.texas.gov/"
+    ]
+  },
+  {
+    "jurisdiction": "Utah",
+    "findings_file": "findings/utah.json",
+    "urls": [
+      "https://dcfs.utah.gov/wp-content/uploads/CHILD-ABUSE-CHECK-CONSENT-FORM-November-2025.pdf",
+      "https://dcfs.utah.gov/resources/records-request/",
+      "https://dcfs.utah.gov/wp-content/uploads/CHILD-ABUSE-CHECK-CONSENT-FORM-July-2022.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "Vermont",
+    "findings_file": "findings/vermont.json",
+    "urls": [
+      "https://dcf.vermont.gov/registry/child-protection/checks/out-of-state",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Registries/CPR-Selfcheck.pdf",
+      "https://dcf.vermont.gov/registry/child-protection/checks",
+      "https://dcf.vermont.gov/registry/child-protection/checks/vt-employers",
+      "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Registries/CPR-Protocol.pdf",
+      "https://dcf.vermont.gov/contacts/public-records"
+    ]
+  },
+  {
+    "jurisdiction": "Virginia",
+    "findings_file": "findings/virginia.json",
+    "urls": [
+      "https://www.dss.virginia.gov/media/vdss/business-operations/documents/Central_Registry_Form_01.01.2026.pdf",
+      "https://www.dss.virginia.gov/office-of-background-investigations/",
+      "https://www.dss.virginia.gov/office-of-background-investigations/employers-and-individuals/",
+      "https://www.dss.virginia.gov/office-of-background-investigations/resources/obi-provider-portal/create-a-central-registry-request-crs-user-guide/",
+      "https://www.dss.virginia.gov/office-of-background-investigations/resources/obi-provider-portal/",
+      "https://centralregistry.dss.virginia.gov/crs/s/?language=en_US"
+    ]
+  },
+  {
+    "jurisdiction": "Washington",
+    "findings_file": "findings/washington.json",
+    "urls": [
+      "https://www.dcyf.wa.gov/safety/can-founded-findings/history-checks",
+      "https://www.dcyf.wa.gov/sites/default/files/pdf/BCPortal-SubmitNonCPSrequest.pdf",
+      "https://www.dcyf.wa.gov/sites/default/files/pdf/BCPortal-Account.pdf",
+      "https://dcyf.wa.gov/sites/default/files/forms/09-031.pdf",
+      "https://apps.dcyf.wa.gov/BackgroundCheckPortal/Welcome",
+      "https://www.dcyf.wa.gov/sites/default/files/forms/23-041.pdf"
+    ]
+  },
+  {
+    "jurisdiction": "West Virginia",
+    "findings_file": "findings/west-virginia.json",
+    "urls": [
+      "https://bss.wv.gov/bss-background-checks",
+      "https://bss.wv.gov/media/21077/download?inline",
+      "https://bss.wv.gov/media/21012/download?inline",
+      "https://bss.wv.gov/media/21079/download?inline",
+      "https://bss.wv.gov/media/21080/download?inline",
+      "https://agency.wvvericheck.wv.gov/",
+      "https://forms.wvvericheck.wv.gov/agency",
+      "https://forms.wvvericheck.wv.gov/applicant"
+    ]
+  },
+  {
+    "jurisdiction": "Wisconsin",
+    "findings_file": "findings/wisconsin.json",
+    "urls": [
+      "https://dcf.wisconsin.gov/cps/background-check-request",
+      "https://dcf.wisconsin.gov/mcps/records",
+      "https://dcf.wisconsin.gov/forms"
+    ]
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "findings_file": "findings/wyoming.json",
+    "urls": [
+      "https://dfs.wyo.gov/about/central-registry/",
+      "https://dfsgovcloud.my.site.com/wydfs/s/dfsapplicantinfo?applicantType=Child%20Protection%20Agency%20Outside%20of%20Wyoming",
+      "https://dfsgovcloud.my.site.com/wydfs/s/",
+      "https://drive.google.com/file/d/1munQ-O81EWDSTJUBIvXcZ-yYA6AQi-nT/view?usp=drive_link",
+      "https://drive.google.com/file/d/1FhR3d2FHg5c-DaXmtfyfZqU5-UnoUv2Y/view?usp=drive_link"
+    ]
+  }
+]

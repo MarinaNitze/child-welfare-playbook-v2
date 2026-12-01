@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Guam",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://col.guamcourts.gov/sites/default/files/19gc013.pdf",
+      "what": "Guam Code Annotated, Title 19 Ch. 13 (Child Protective Act), § 13208: Child Protective Services keeps a 'central register of child abuse or neglect'; release only to positively identified persons with a legitimate need",
+      "form_number_and_revision_date": "Compiler of Laws copy dated 2025-12-23"
+    },
+    {
+      "url": "https://dphss.guam.gov/useful-dphss-info/contacts-directory",
+      "what": "DPHSS contacts directory: Bureau of Social Services Administration (BOSSA) address, phones and bossa@dphss.guam.gov",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://dphss.guam.gov/bureau-social-services-administration-bossa",
+      "what": "BOSSA page (mission only; no registry-check instructions or forms)",
+      "form_number_and_revision_date": "n/a"
+    },
+    {
+      "url": "https://dphss.guam.gov/forms",
+      "what": "DPHSS forms page: no child abuse registry request form listed (only an executive order under Division of Children's Wellness)",
+      "form_number_and_revision_date": "n/a"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "unknown",
+    "portal_requires_account_registration": "unknown",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "unknown",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "unknown",
+    "notes": "No official Guam page, form or portal describing how out-of-state agencies request a registry check was found. DPHSS site search for registry / clearance / Adam Walsh / foster / background check returned nothing relevant. Non-official copies held by other states (not evidence) suggest requesters send their own letter or an older Guam form to BOSSA by email or mail."
+  },
+  "where_requests_go": {
+    "destination": "Not officially published. The child welfare bureau's listed contact is: Bureau of Social Services Administration (BOSSA), 194 Hernan Cortez Avenue Suite 309, Hagatna; (671) 475-2653 / 475-2672; bossa@dphss.guam.gov",
+    "kind": "unknown",
+    "notes": "The bossa@ mailbox is a general bureau address from the DPHSS contacts directory; nothing official says registry requests go there. Older third-party lists name an individual staff inbox, which could not be confirmed."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "",
+    "evidence_quote": ""
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "unknown",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "No information shall be released from the central register unless Child Protective Services has positively identified the person requesting the information and Child Protective Services has inquired into and is satisfied that such person has a legitimate need within the scope of § 13210 to obtain information from the central register."
+  },
+  "other_requirements": "unknown",
+  "stated_response_time": "unknown",
+  "confidence": "low",
+  "open_questions": "Everything about the actual request process (form, channel, fee, consent, notary) is unconfirmed: Guam publishes nothing online. Needs a phone call or email to BOSSA (671-475-2653, bossa@dphss.guam.gov). Statute confirms a central register exists and that CPS must positively identify the requester."
+}

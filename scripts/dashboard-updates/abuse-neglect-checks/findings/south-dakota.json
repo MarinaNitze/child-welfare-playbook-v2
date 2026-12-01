@@ -1,0 +1,71 @@
+{
+  "jurisdiction": "South Dakota",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-502_Agency_Request_for_Screening.pdf",
+      "what": "'Agency: Request for Screening' - Request for Screening for Substantiated Reports of Child Abuse or Neglect, results released to the requesting agency, reason line '(Foster or adoption)'; listed on dss.sd.gov/formsandpubs under Abuse and Neglect",
+      "form_number_and_revision_date": "CPS-502, 10/2024"
+    },
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-593_PermissionScreenReportsAbuseNeglect.pdf",
+      "what": "Starting-address form 'Permission to Screen for Central Registry' - this is South Dakota's own in-state licensing/employment screening form (results released to SD DSS and the SD licensed agency), not the out-of-state agency request form",
+      "form_number_and_revision_date": "CPS-593, 03-2021"
+    },
+    {
+      "url": "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-501_Individual_Request_for_Screening.pdf",
+      "what": "'Individual: Request for Screening' self-screening form (results only to the individual), read for comparison",
+      "form_number_and_revision_date": "CPS-501, 10/2024"
+    },
+    {
+      "url": "https://sdlegislature.gov/Statutes/26-8A-12.4",
+      "what": "SDCL 26-8A-12.4 - central registry check of prospective foster or adoptive parents at request of another state's governmental social service agency",
+      "form_number_and_revision_date": "SL 2007, ch 162, § 2"
+    },
+    {
+      "url": "https://dss.sd.gov/docs/childprotection/Central_Registry.pdf",
+      "what": "DSS Central Registry brochure (describes the registry; no request procedure for other states)",
+      "form_number_and_revision_date": "CPS 11"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "yes",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "To the requesting agency: by email if an 'Agency return email address (if requesting results via email)' is given on the form, otherwise to the agency return (mailing) address on the form.",
+    "notes": "The notarized form CPS-502 may be mailed or emailed (scan). No portal. Fax is not mentioned on the form."
+  },
+  "where_requests_go": {
+    "destination": "Email: DSSCRS@state.sd.us. Mail: DSS-Office of Licensure & Accreditation, Attn: Kyli Hill, 700 Governors Dr, Pierre, SD 57501-2291",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Email goes to a unit mailbox (DSSCRS). The mailing address is the office address with an 'Attn:' line naming a staff member."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none stated",
+    "who_is_exempt": "n/a - no fee is mentioned on form CPS-502, the DSS forms page, the brochure or the statute",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "yes",
+    "witness_signature_required": "no",
+    "alternatives": "None offered; the individual's signature must be sworn before a notary public (notary signature, commission expiry, seal).",
+    "evidence_quote": "YOUR SCREENING WILL ONLY OCCUR IF THIS FORM IS PROPERLY NOTARIZED."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "I authorize the Department of Social Services/Child Protection Services to screen my name against South Dakota’s Central Registry of Child Abuse/Neglect, and to search any information systems for substantiated abuse or neglect reports and release the findings only to the requesting agency."
+  },
+  "other_requirements": "Form asks for full name, maiden/former names and aliases, date of birth, Social Security number, and the full birth name and birth date of ALL the person's biological children including adult children; agency name and return address. By statute the request must be a written request from a governmental social service agency with child protection responsibilities for another state, with a consent signed by the applicant.",
+  "stated_response_time": "Not stated",
+  "confidence": "medium",
+  "open_questions": "No DSS web page explains the out-of-state procedure; CPS-502 is identified as the right form from its title ('Agency: Request for Screening'), its '(Foster or adoption)' reason line and its release 'only to the requesting agency', not from an explicit statement that it is the Adam Walsh form. Fee recorded as 'no' only because no fee or payment instruction appears anywhere (the form can be emailed); not affirmatively stated. Whether fax is accepted and how long processing takes are not stated. The statute speaks of a 'governmental' agency; whether licensed private agencies may request directly is not addressed. The starting-address form CPS-593 is a different (in-state) form but also lists DSSCRS@state.sd.us."
+}

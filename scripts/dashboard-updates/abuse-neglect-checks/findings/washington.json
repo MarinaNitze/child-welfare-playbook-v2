@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Washington",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://www.dcyf.wa.gov/safety/can-founded-findings/history-checks",
+      "what": "DCYF 'Child Abuse and Neglect (CAN) History Checks' page: describes the three application types incl. 'Non-CPS Investigation - Out-of-State' (foster home licensing, relative placement, adoption for persons who formerly resided in WA), fee, portal link",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/BCPortal-SubmitNonCPSrequest.pdf",
+      "what": "Portal training guide 'Submitting a Non-CPS Request'",
+      "form_number_and_revision_date": "Revision Date: September 10, 2024"
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/pdf/BCPortal-Account.pdf",
+      "what": "Portal training guide 'Creating a Background Check Portal Account' (SecureAccess Washington account + MFA)",
+      "form_number_and_revision_date": "Revision Date: September 9, 2024"
+    },
+    {
+      "url": "https://dcyf.wa.gov/sites/default/files/forms/09-031.pdf",
+      "what": "Signature form 'Authorization By Subject of Records Requested' that must be signed by the subject and uploaded in the portal",
+      "form_number_and_revision_date": "DCYF 09-031 (4/2021)"
+    },
+    {
+      "url": "https://apps.dcyf.wa.gov/BackgroundCheckPortal/Welcome",
+      "what": "Background Check Portal (CAN History Check Portal) welcome / sign-in page",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.dcyf.wa.gov/sites/default/files/forms/23-041.pdf",
+      "what": "Older paper form 'Washington State Child Abuse and Neglect Founded Findings Request from Another State' - still listed in the DCYF forms library; source of fee exemption wording and Fiscal mailing address",
+      "form_number_and_revision_date": "DCYF 23-041 (11/2020) INT"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "yes",
+    "email": "no",
+    "fax": "no",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Email to the requester's primary and secondary email addresses; also viewable by logging in to the portal",
+    "notes": "Out-of-state agencies use the 'Non-CPS Investigation - Out-of-State' application in the Background Check Portal. Account = SecureAccess Washington (SAW) login with multi-factor authentication, then a one-time portal registration. The request is submitted online, but payment cannot be made online: after submitting, the requester must mail a check/money order and a copy of the confirmation email, and the request is not processed until payment is received. The subject's signature form must be hand-signed ('electronic signatures are not accepted') but is uploaded as a scan, so no original goes to DCYF. The older paper form 23-041 (mail with check to DCYF Fiscal) is still posted in the forms library, but the history-checks page now only describes the portal, so whether paper/mail requests are still accepted is unconfirmed."
+  },
+  "where_requests_go": {
+    "destination": "Portal: https://apps.dcyf.wa.gov/BackgroundCheckPortal/Welcome . Payment by mail to the address given in the portal confirmation email (form 23-041 lists: Department of Children, Youth, and Families, ATTN: Fiscal, PO Box 40970, Olympia WA 98504-0970). Questions: CANhistorychecks@dcyf.wa.gov, 1-800-998-3898 option 1",
+    "kind": "general_mailbox_or_portal",
+    "notes": "CAN Unit / Background Check Unit; unit mailbox for questions only."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "yes",
+    "amount": "$20 per request (per individual)",
+    "who_is_exempt": "No exemption for government or private agencies is stated on the current page. The older form 23-041 exempts only ICPC requests for a Washington dependent child (WA DCYF case number required).",
+    "evidence_quote": "Each CAN request costs $20. When submitting multiple requests, one check/money order may be made out to DCYF for the total cost. Online payment options are not available at this time."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "",
+    "evidence_quote": "This request requires the subject’s signature. The signature form must be completed and uploaded on Step 3 of the application process."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "no",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "Click on the Signature Form link to access the signature form. Have the subject sign (electronic signatures are not accepted) and date the form and upload it to your computer."
+  },
+  "other_requirements": "One application per individual. Portal asks for requester info (individual email as primary, shared group email as secondary), subject's full name, DOB, SSN (enter 'none' if not provided), former names, and last Washington address (N/A + city, zip 99999 if unknown). Check/money order payable to DCYF must be mailed with a copy of the confirmation email; requests are withdrawn if payment is not received. Chrome browser recommended. A different portal application ('CPS Investigation - Out-of-State') exists for open CPS investigations and should not be used for licensing.",
+  "stated_response_time": "unknown (no turnaround stated; processing starts only after mailed payment is received)",
+  "confidence": "high",
+  "open_questions": "No published processing time. Whether the legacy paper form 23-041 by mail is still accepted alongside the portal is not stated. The current page does not repeat the ICPC fee exemption found on the 2020 form. The fee mailing address is taken from the old form; the portal's confirmation email (not viewable without submitting) gives the authoritative address."
+}

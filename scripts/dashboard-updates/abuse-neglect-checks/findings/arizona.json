@@ -1,0 +1,66 @@
+{
+  "jurisdiction": "Arizona",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2018/DCS%2018-02%20Central%20Registry%20and%20FP%20Clearance%20Card%20Checks.pdf",
+      "what": "DCS Administrative Policy DCS 18-02 (official; read in full). Section VI.C names the form and destination for Adam Walsh checks.",
+      "form_number_and_revision_date": "DCS 18-02, effective 02/19/20, revision 1; footer dated 10.13.26"
+    },
+    {
+      "url": "https://dcs.az.gov/sites/default/files/DCS-Forms/CSO-1058A.pdf",
+      "what": "Current request form, Prospective Caregiver Central Registry Check. COULD NOT BE READ: dcs.az.gov returns HTTP 403 (Cloudflare bot check) to both curl and Playwright.",
+      "form_number_and_revision_date": "CSO-1058A; current revision reported by search results as 05/24 (not verified)"
+    },
+    {
+      "url": "https://dcs.az.gov/resources/request-dcs-information",
+      "what": "DCS \"Request DCS Information\" page that describes Central Registry requests. COULD NOT BE READ (same 403). The starting URL https://dcs.az.gov/resource/forms?combine=1058a is blocked the same way.",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.chfs.ky.gov/agencies/dcbs/AWStateReqs/Arizona.pdf",
+      "what": "NOT an official Arizona host: an old copy of the Arizona form kept by Kentucky. Used only as a lead for what the form looked like in 2017.",
+      "form_number_and_revision_date": "CSO-1058A (8-17), then titled \"Adoptive Families Central Registry Records Clearance\" - superseded"
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "no",
+    "portal_requires_account_registration": "n/a",
+    "email": "yes",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "unknown from sources I could read. (Search-result summaries of the blocked DCS page say results are returned to the requesting agency listed on the form; the 2017 form had a mandatory \"name and address of agency to receive information\" block and a requestor email field.)",
+    "notes": "Policy DCS 18-02 directs that the CSO-1058A be submitted to the Central Registry email box. The Arizona Centralized Background Checks portal (des.az.gov/cbc) is for employment/volunteer checks only, not foster/adoptive. Search-result summaries of the blocked DCS page (unverified) add: email is preferred, the form must be a single PDF attachment containing both pages, an email address and current mailing address are required, and unsigned or incomplete requests are returned."
+  },
+  "where_requests_go": {
+    "destination": "DCSCentralRegistry@azdcs.gov",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox, confirmed in official policy. Postal address on the superseded 2017 form: Child Safety Central Registry, P.O. Box 6030, Site Code C010-19, Phoenix, AZ 85005-6030 (other states' lists show Site Code C010-20); not verified as current."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": "No fee is mentioned in policy DCS 18-02 or on the superseded 2017 form; the current form could not be read."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "Likely no notary: policy DCS 18-02 demands a notary only for the individual self-check form (CSO-2040) and says nothing of one for the CSO-1058A, and the superseded 2017 CSO-1058A had no notary block or witness line. Not confirmed on the current (05/24) form.",
+    "evidence_quote": "Individuals who seek only a DCS Central Registry background check may submit an Individual Central Registry Request (CSO-2040) form signed before a notary to DCSCentralRegistry@azdcs.gov."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "unknown",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "For prospective foster, kinship and adoption caregivers who require an Adam Walsh check, a Prospective Caregiver Central Registry Check (CSO-1058A) form must be submitted to DCSCentralRegistry@azdcs.gov."
+  },
+  "other_requirements": "From the superseded 2017 form only (unverified for the current one): one form covers the whole household (both applicants, other adult household members with SSN and DOB, and all children's names and DOBs); each adult signs a certification that the information is true; the requesting agency representative also signs; the block naming the agency to receive the results must be completed.",
+  "stated_response_time": "unknown",
+  "confidence": "low",
+  "open_questions": "The current CSO-1058A (reported revision 05/24) and the DCS request-information page could not be opened because dcs.az.gov blocks automated access (HTTP 403 / Cloudflare challenge), so fee, notary, signature, ID and response-time answers are not confirmed. Someone needs to open https://dcs.az.gov/sites/default/files/DCS-Forms/CSO-1058A.pdf in an ordinary browser and read the form. Search results also surfaced a separate form, CSO-1131A \"Interstate Central Registry Release of Information\", on dcs.az.gov; I could not open it to see whether out-of-state agencies are meant to use it instead of or alongside the CSO-1058A."
+}

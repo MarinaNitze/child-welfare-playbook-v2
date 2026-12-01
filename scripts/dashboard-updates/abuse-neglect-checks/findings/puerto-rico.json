@@ -1,0 +1,76 @@
+{
+  "jurisdiction": "Puerto Rico",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://childcare.familia.pr.gov/proveedores/background-check.html",
+      "what": "OFFICIAL (Departamento de la Familia / ACUDEN Child Care): background check page confirming a central abuse/neglect registry at ADFAN ('registro central de ADFAN') and the form name 'Solicitud de Búsqueda de Antecedentes de Maltrato'. In-island child care process only; says nothing about out-of-state requests.",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://childcare.familia.pr.gov/documents/1.BGC-Procedimiento-para-la-Verificacion-de-Antecedentes.pdf",
+      "what": "OFFICIAL: ACUDEN 'Procedimiento para la Verificación de Antecedentes (Revisado 2023)'; ADFAN results take about one to three weeks (in-island child care context)",
+      "form_number_and_revision_date": "Revisado 2023"
+    },
+    {
+      "url": "https://www.tn.gov/content/dam/tn/human-services/documents/Puerto%20Rico.pdf",
+      "what": "NOT A PUERTO RICO SITE: English translation of ADFAN form 'Application to Search for Histories of Abuse, Institutional Abuse, Negligence, and Institutional Negligence' (State Child Protection Center, Central Protection Cases Register), pre-filled and hosted by Tennessee DHS. Same form hosted by Michigan MiLEAP. Used only to read the form's blocks.",
+      "form_number_and_revision_date": "no form number; footer 'LA/CMC/ldj 11/2010'"
+    },
+    {
+      "url": "https://childcareta.acf.hhs.gov/interstate-child-care-background-check-contact-list",
+      "what": "FEDERAL (ACF), not Puerto Rico: interstate contact list entry for Puerto Rico's child abuse and neglect registry (child care context)",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/keepkidssafe/clearances/documents/out-of-state-clearances-table.pdf",
+      "what": "PENNSYLVANIA DHS, not Puerto Rico: out-of-state clearances table (updated 06.01.2026) row for Puerto Rico; lead only",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://adfan.pr.gov/Pages/default.aspx",
+      "what": "ADFAN's own website: returned '502 Bad Gateway' on every attempt on 2026-12-01, so it could not be read",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "unknown",
+    "portal_requires_account_registration": "unknown",
+    "email": "unknown",
+    "fax": "unknown",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "unknown",
+    "original_or_wet_ink_document_required": "unknown",
+    "how_results_are_returned": "unknown (the form has a line authorizing the result to be notified to the applicant agency at the address written on the form)",
+    "notes": "No official Puerto Rico page describing how an out-of-state agency submits a request was found; ADFAN's website was down. Unofficial leads only: the federal ACF contact list gives 'Directora Centro Estatal, P.O. Box 11398, San Juan, PR 00910, 787-625-4900 ext. 1720, dmedina@familia.pr.gov'; Pennsylvania's June 2026 table gives 'Department of Family, Central Registry, PO Box 15091, San Juan, PR 00902', 787-294-4900, and emails registrocentral@familia.pr.gov and interstatebackgroundcheck@familia.pr.gov. These conflict with each other and are not confirmed by Puerto Rico."
+  },
+  "where_requests_go": {
+    "destination": "unknown (not confirmed by an official Puerto Rico source). Unverified leads: registrocentral@familia.pr.gov; interstatebackgroundcheck@familia.pr.gov; dmedina@familia.pr.gov (Directora Centro Estatal); Departamento de la Familia postal address P.O. Box 11398, San Juan, PR 00910 (this postal address is confirmed on www.familia.pr.gov as the Department's general address)",
+    "kind": "unknown",
+    "notes": "Older lists from other states name individual staff inboxes; a newer one names role mailboxes. Unresolved."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "unknown",
+    "amount": "",
+    "who_is_exempt": "",
+    "evidence_quote": ""
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "unknown",
+    "witness_signature_required": "unknown",
+    "alternatives": "On the translated copy of the form there is no notary block. There is a 'Name of Signature's Witness / Signature' line, but a footnote limits it to subjects who cannot read or write, are blind or deaf, or otherwise need help. Recorded as unknown because the form was read only as a translation hosted by another state.",
+    "evidence_quote": "A witness to the signature or mark will be used when it refers to a person who cannot read or write, is blind, deaf, or for any other [reason] requiring help to complete the application."
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "yes",
+    "subject_signs_electronically_via_link": "unknown",
+    "requester_may_attest_to_consent_instead": "unknown",
+    "photo_id_or_other_identity_documents_required": "unknown",
+    "evidence_quote": "I certify that the information on this form is correct and I authorize the State Center, Central Register for Child Protection Cases, to carry out the corresponding procedures based on my personal information, to certify the results of the search"
+  },
+  "other_requirements": "Per the translated form copy (11/2010): Part I requester agency name, postal address, phone, fax, email and reason (Adoption, Private Adoption, Foster Care, Licensing, Employer, Interagency Services, Community, Other). Part II subject's name, date of birth, age, last four of SSN, marital status, addresses for the last five years with dates, occupation and current/previous workplaces, whether they worked in child-serving institutions, and names/dates of birth of current and previous family members (spouses, children, stepchildren, foster children). Subject signs the certification and a second authorization to notify the result to the requesting agency. The official form is in Spanish ('Solicitud de Búsqueda de Antecedentes de Maltrato, Maltrato Institucional, Negligencia y Negligencia Institucional').",
+  "stated_response_time": "unknown for out-of-state requests. (ACUDEN's in-island child care procedure says ADFAN results take about one to three weeks: 'estos tardan alrededor de una a tres semanas'.)",
+  "confidence": "low",
+  "open_questions": "Almost everything about the out-of-state route is unconfirmed: submission channel, destination, fee, whether the 2010 form is still current, whether photo ID is required, and how results come back. adfan.pr.gov returned 502 Bad Gateway throughout the session and www.familia.pr.gov has no page on registry searches. The form was read only as an English translation hosted by Tennessee and Michigan agencies. Needs a retry of adfan.pr.gov or direct contact with the Departamento de la Familia (787-294-4900)."
+}

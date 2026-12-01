@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Wisconsin",
+  "checked_on": "2026-12-01",
+  "maintains_registry": "yes",
+  "sources": [
+    {
+      "url": "https://dcf.wisconsin.gov/cps/background-check-request",
+      "what": "Online web form 'Request for Child Protective Services Background Check for Certain Purposes' (the form itself; listed on https://dcf.wisconsin.gov/forms as a WEB form)",
+      "form_number_and_revision_date": "DCF-F-5065-W (R. 11/2025)"
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/mcps/records",
+      "what": "DCF 'Open Records Requests' page, section 'Requests for Child Protective Services (CPS) Background Checks': centralized process covers Adam Walsh foster/adoptive licensing requests; names email and fax for the completed form",
+      "form_number_and_revision_date": ""
+    },
+    {
+      "url": "https://dcf.wisconsin.gov/forms",
+      "what": "DCF forms library listing DCF-F-5065-W (English, Hmong, Spanish web versions)",
+      "form_number_and_revision_date": ""
+    }
+  ],
+  "submission_methods": {
+    "online_portal_or_web_form": "yes",
+    "portal_requires_account_registration": "no",
+    "email": "yes",
+    "fax": "yes",
+    "postal_mail": "unknown",
+    "postal_mail_is_the_only_way": "no",
+    "original_or_wet_ink_document_required": "no",
+    "how_results_are_returned": "Web form: 'a response from our staff' to the agency contact (the form collects the contact person's email and phone; method not stated explicitly). Email/fax submissions: returned to the same email address or fax number the request came from.",
+    "notes": "Wisconsin has no named 'registry'; DCF runs a centralized CPS background check against the statewide (county-administered) CPS data system and treats it as the Adam Walsh response. The current form 5065 is a public web form with no login: the requester selects 'Out of State', a purpose (e.g. 'Foster Home License...' / 'Adoptive Home License / Approval...' / child welfare governmental entity or its contracted private agency), enters the subject's details and agency contact, draws a signature on screen, ticks a certification and submits. The Open Records page still says to 'email the completed and signed form' to CWBckgrdRequests@wisconsin.gov or fax it to (608) 226-5521; that wording appears to date from when 5065 was a downloadable document, so email/fax are recorded as 'yes' on the strength of that page, but the web form is the current version of the form. One form per individual."
+  },
+  "where_requests_go": {
+    "destination": "Web form: https://dcf.wisconsin.gov/cps/background-check-request . Email: CWBckgrdRequests@wisconsin.gov . Fax: (608) 226-5521",
+    "kind": "general_mailbox_or_portal",
+    "notes": "Unit mailbox; the form says to use the mailbox for status inquiries only after 10 working days."
+  },
+  "fee": {
+    "charged_to_out_of_state_child_welfare_agencies": "no",
+    "amount": "none stated",
+    "who_is_exempt": "No fee is mentioned on the web form or the Open Records page, and the web form has no payment step.",
+    "evidence_quote": "You should receive a response from our staff within 10 working days of the date the request was received by our agency. Please do not send a duplicate request."
+  },
+  "notary_or_witness": {
+    "notarized_signature_required": "no",
+    "witness_signature_required": "no",
+    "alternatives": "Only the requesting agency's representative signs (on-screen signature).",
+    "evidence_quote": "Signature - Representative from entity or agency requesting information"
+  },
+  "consent": {
+    "subjects_signature_or_signed_release_must_be_submitted": "no",
+    "subject_signs_electronically_via_link": "no",
+    "requester_may_attest_to_consent_instead": "yes",
+    "photo_id_or_other_identity_documents_required": "no",
+    "evidence_quote": "As the representative of the above referenced requesting agency, I verify that permission was received from the subject of the CPS Background Check for the Wisconsin Department of Children and Families to share CPS report information with our agency for the purposes of adoption or foster home licensing; employment; or volunteer work."
+  },
+  "other_requirements": "A separate form for each individual. Subject fields: name (last, first, middle), SSN (voluntary; omitting may delay processing), birthdate, other legal and non-legal names used. Requester must be an entity entitled under Wis. Stat. 48.981(7): a public, tribal or private licensed child placing agency (foster/adoptive licensing), or a child welfare governmental entity / licensed private agency under contract with an out-of-state child welfare governmental entity. The certification is made 'under criminal penalties per Statute Section 48.981(7)f'. No upload field for attachments exists on the web form. Do not send duplicate requests.",
+  "stated_response_time": "Within 10 working days of the date the request was received",
+  "confidence": "high",
+  "open_questions": "Whether emailing/faxing a completed form is still accepted now that 5065 is a web form (the Open Records page text may be stale). How results from a web-form submission are delivered is not stated (presumably email to the agency contact). No explicit 'no fee' statement; inferred from the absence of any fee language or payment step. I viewed the form's fields but did not submit it, so any post-submission steps are unknown."
+}
