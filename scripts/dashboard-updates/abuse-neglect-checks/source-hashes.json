@@ -1,0 +1,1066 @@
+{
+ "http://dhss.as/index.html": {
+  "hash": "f9853e5d3494983ed86cc7057d19828ff82147f028841134135b47ba5c661a7e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://adfan.pr.gov/Pages/default.aspx": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://adminrules.idaho.gov/rules/current/16/160506.pdf": {
+  "hash": "3bee127d5401eaba1e9dd4a5b963fbde9d9b8cdcf8d52b7f12f28f1cdc454472",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://agency.wvvericheck.wv.gov/": {
+  "hash": "bec26bd307592097d59c7c4abeb29be35af16bcbe6ce212c878cb16c4152e0d0",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://ap.jfs.ohio.gov/Login.aspx": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://apps.dcyf.wa.gov/BackgroundCheckPortal/Welcome": {
+  "hash": "39afd929a84abc1dcbaa08859a6c00ac2404a8f9cdddabadfa646179378eb1f6",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://apps1.web.maine.gov/cgi-bin/online/carbc/user/start": {
+  "hash": "dcf62611e08b04685245aaef6c83f9d3a95ac1289aac8db3988ff44029bd98ec",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://apps1.web.maine.gov/online/carbc/documents/AuthForm.docx": {
+  "hash": "7696fda2d2d88bfbdfd8d48f451093f786fa90a910e3b79e25d96088e0695421",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://apps1.web.maine.gov/online/carbc/documents/agency_instructions.pdf": {
+  "hash": "4f935e78a44bc274875453795814854d907abc3ac8f186e218f6076db2c90918",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://apps1.web.maine.gov/online/carbc/faqs.html": {
+  "hash": "07b19cef374e03b6d3b8343f0a6b94e3c8f09633194e60f19c608170d2c1216d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://ardhs.formstack.com/forms/dcfs_central_registry_request_v2": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://bss.wv.gov/bss-background-checks": {
+  "hash": "d1da30be94ef43312b44e9e0ef8440f790f4360d818e8d53db8ffef502cd067c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://bss.wv.gov/media/21012/download?inline": {
+  "hash": "86392c4d055c38e7d82d529732913f4438fc331e254bf3c117325e11c6519c99",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://bss.wv.gov/media/21077/download?inline": {
+  "hash": "cca77642d3bdca022c108d734d434d82dfc5397dbb051ad6236fffe144af827f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://bss.wv.gov/media/21079/download?inline": {
+  "hash": "862cc34c90d881a074c9ae97f3ff77ade0109f30595d73623e18e49bbda4f17f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://bss.wv.gov/media/21080/download?inline": {
+  "hash": "1b7b089753fc3991316d50de97310357402770e078eeedfbbff20d2104a6c46d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://cdec.colorado.gov/background-checks": {
+  "hash": "2818f384c7763f306c783502217be59dd348551be982e009603d11033e8c606d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://centralregistry.dss.virginia.gov/crs/s/?language=en_US": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://cfsa.dc.gov/service/child-protection-register-cpr": {
+  "hash": "deeaecf8345cdb8281aa0797dea1c1a3daeaab02cb77861c76dcdf1316dc603b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR-Application-Tutorial-Oct-2024.pdf": {
+  "hash": "0aab66e289b4f1f718a402fe95b8da04721c1acff7114923373b1984c6f0e0e0",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR-Tipsheet-Photo-IDs-2022.pdf": {
+  "hash": "844c79a162f56191a9d889396c873356c4d563677182f887b2a5cf185f0ab37c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://cfsa.dc.gov/sites/default/files/dc/sites/cfsa/publication/attachments/CPR_Check_Application_FINAL_030818_English_fillable.pdf": {
+  "hash": "7db1deb79dc930da8d02395f22c65db7042d9e7b6a9f9e9130800da829b26e74",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://childcare.familia.pr.gov/documents/1.BGC-Procedimiento-para-la-Verificacion-de-Antecedentes.pdf": {
+  "hash": "cf92de3d75c05f7bfd49824918049e99e75bdf95a6ab8352df729a154124d80d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://childcare.familia.pr.gov/proveedores/background-check.html": {
+  "hash": "0d5e4da8c211c641d0dcdbdccbf4d3ec7c1c6f12d01fa7496b518289a4e25d18",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://childcareta.acf.hhs.gov/interstate-child-care-background-check-contact-list": {
+  "hash": "186fac9a6387b94dd5f4e8727ecbad65f9cd4f92f51154dea8739a646fc3916f",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://childprotectionregistry.delaware.gov/resource/1760163556000/AgencyProcedures": {
+  "hash": "4a13ead52b5bbf8c4ad115ca102446c8608f7d35f27d8d459561a1fd2565aad7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://childprotectionregistry.delaware.gov/resource/1760163632000/IndividualProcedures": {
+  "hash": "554585ef8dbb8bea9994aad740affa9cde90bdfaf90d04cacf3c0e112c772920",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://childprotectionregistry.delaware.gov/s/login/": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=9&chapterID=241&subChapterID=298&partID=1119&subPartID=9039&sectionID=60285": {
+  "hash": "1222a0cedd2d06fb15e647b5a2776685eeb668ebe6f564be85fbaed4a6327e70",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://codes.ohio.gov/ohio-revised-code/section-5180.406": {
+  "hash": "42d7bf202d3758f46ddc980510e6d27f6cb8829679f986591256cc006b40ec26",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://col.guamcourts.gov/sites/default/files/19gc013.pdf": {
+  "hash": "bf5285c727c9c8419cfbcc2a2758074c962c4073ca2d8ac56794a2f958a5f713",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://cyfd.nm.gov/wp-content/uploads/2025/02/NM-Abuse-and-Neglect-Check-Form-Spanish.pdf": {
+  "hash": "e5ae1c8a5d3d9283362d7cff58f0a909158c06064f73b5a8e2da234e7dafe38a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/OSAPS-SACWIS-AllegedPerpetratorSearchFAQ.pdf": {
+  "hash": "07f6b22bc4e6d933acfa4bce1d79b1679c0b06683eadef18d4f077074acec2f0",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ocf/OSAPS-UserGuide-OutofState.pdf": {
+  "hash": "e024f0a2a1a4c9d511cc60941ec638030143c24c83ea42bbe1ebdbeaa185aca2",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.vermont.gov/contacts/public-records": {
+  "hash": "fa96b1e339edeb8f9ef934fb5ff591b43f1c918fbdfcf14c0351df66e9143125",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.vermont.gov/registry/child-protection/checks": {
+  "hash": "5f0d8b1b5a964820e761e8d9f2a9f716fd2bf69c3b5b186a93ac43bdf8323da8",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.vermont.gov/registry/child-protection/checks/out-of-state": {
+  "hash": "b3da2b5a6e82746e0c60cc5f32fb3ca1cdb688d5053ad4c61f0ca35f6eba75bb",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.vermont.gov/registry/child-protection/checks/vt-employers": {
+  "hash": "0e290d4ee37f11f277998c82f9f5f97728740cf4ae67c186134e0814873fb6d0",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.wisconsin.gov/cps/background-check-request": {
+  "hash": "70087a92666a46c86fa8be9e3bbba557009fe1ba1066971c375ff01bc6fb8b74",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.wisconsin.gov/forms": {
+  "hash": "68858ae2459906bdd8f06220c51e24184460750716375daeee812b0b05771bbb",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.wisconsin.gov/mcps/records": {
+  "hash": "348c3677236c06fe77479ecc9dba989caca4ddf1cff0f58dcb4804dac99f8838",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/cfs-600/cfs-689-authorization-for-background-check-for-programs-not-licensed-by-dcfs-fillable.pdf": {
+  "hash": "3ab30d53f226c23de4a7b82d125c5366fa40768c431f8dd9bf141c487be3b302",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.illinois.gov/for-providers/background-checks.html": {
+  "hash": "2466c4f6b621b92e04ff694092a52bf52c2bff181f0f0f16ff57e67bd69bfc58",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.illinois.gov/for-providers/background-checks/background-checks-for-staff-and-contractors-not-licensed-by-dcfs.html": {
+  "hash": "cb0ce2103a3afe3a13c8068b7965a0421dd413580f460ae0ac08378ad7b31ed2",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.utah.gov/resources/records-request/": {
+  "hash": "1f33b307eae6f08f211db34b7a37688c08918f8651fd23662a4f5b20cabd242d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.utah.gov/wp-content/uploads/CHILD-ABUSE-CHECK-CONSENT-FORM-July-2022.pdf": {
+  "hash": "3767e820ffde56f0f81564479d7c8fca6957a68d8efe0f748a259df3801baea4",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.utah.gov/wp-content/uploads/CHILD-ABUSE-CHECK-CONSENT-FORM-November-2025.pdf": {
+  "hash": "ca9784bf213bef037e0ff860cbf6da1b2fae79b39e75724f98190e1dc70afcd6",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcfscans.dcfs.la.gov/": {
+  "hash": "121c5a5f3ee9035401b368ea79a05241bbd09583aa16238e8273ccdf5b02331a",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dcfscans.dcfs.la.gov/Downloads/CPS-CANS-Form-A.pdf": {
+  "hash": "b993aa9ce0483ab09d06d2d787d66bd3bea3b01aa8c6e294506bad5906114a4f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcfscans.dcfs.la.gov/Downloads/Form-A-instructions.pdf": {
+  "hash": "0b0e57a7cc41ee51f292a28c520025b0a5f3fa17fa2b6149ceeb55d4243839ff",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcfscans.dcfs.la.gov/Downloads/UploadedDocumentRequirements.pdf": {
+  "hash": "6de8b4f904a65b50c37dceb9b94c7face9f4026a208812238aa5401bf707f2f1",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcs.az.gov/resources/request-dcs-information": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://dcs.az.gov/sites/default/files/DCS-Forms/CSO-1058A.pdf": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://dcyf.ri.gov/records-requests/confidential-recordsclearances": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://dcyf.ri.gov/sites/g/files/xkgbur416/files/documents/records/dcyf-clearance-request-form.pdf": {
+  "hash": "1514edfcf24446bc38f9956af488060487a63f6483ca1cfc30e31b073b0a2948",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcyf.wa.gov/sites/default/files/forms/09-031.pdf": {
+  "hash": "067531ee78e3802f4376e3a71d3450b7ae4471513a1441116c641bfcf95d9f93",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://decl.my.site.com/providerhub/s/dynamic-form-public?fid=BIU_Public": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://decl.my.site.com/providerhub/s/licensing-pre-biu": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://dfcs.alaska.gov/media/l4ad0pvd/06-9437-adam-walsh-request.pdf": {
+  "hash": "89f781bff25884b7045cc39897cdbafe6116d5d055bb7d9c3b49868657a7111c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dfcs.alaska.gov/office-of-childrens-services/adam-walsh/": {
+  "hash": "2431909262900593bac7b718e20e3bf7081c7a7d475989e890e7f03c18fe43a2",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dfcs.georgia.gov/document/document/cps-history-request-form-and-instructionspdf/download": {
+  "hash": "c80d8b427e083e9d6936099498aece3390d673deaf1f93ac4e20294c9c26fc96",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dfcs.georgia.gov/services/child-abuse-neglect/georgia-adam-walsh": {
+  "hash": "b3fa002f4f35fbb0dceeaa72ca6ebba0ff6f074d86d6f3fd02da5fcc61c0236a",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dfpsportal.dfps.texas.gov/": {
+  "hash": "39aee575260b0b52b393e224f50a46e21fbffa3cb2074437912e39f07fc77a1f",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dfs.wyo.gov/about/central-registry/": {
+  "hash": "cb06c54b2c4fe830ad4a29f428d6d505e8aaeb96215bbf180cf7412088176f33",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dfsgovcloud.my.site.com/wydfs/s/": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://dfsgovcloud.my.site.com/wydfs/s/dfsapplicantinfo?applicantType=Child%20Protection%20Agency%20Outside%20of%20Wyoming": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://dhhs.ne.gov/Child%20Care%20Documents/Central%20Registry%20-%20Fee%20Increase.pdf": {
+  "hash": "f38147548b96af7726d829b0eb19402a58496a44ddc7fea11c04e15a317b0dd4",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhhs.ne.gov/Documents/Completing%20a%20Check-Portal%20Guide.pdf": {
+  "hash": "18c08d7b793d97588bce94a008a94f58144d323a10b23a6003b4a0a7dc69ccec",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhhs.ne.gov/Pages/Central-Registry-Business.aspx": {
+  "hash": "937541ce46e1827bd37c740f0451cbf9696bf35337d3cfda2748c746f8f51c9b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dhhs.ne.gov/Pages/Central-Registry-FAQs.aspx": {
+  "hash": "042c5544d76eed025bbbb17b738a04299504b895a7f6e58be79db1b3e569f1b0",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dhr.alabama.gov/child-protective-services/central-registry-clearance/": {
+  "hash": "2ce990f07ef01439cb9b491f72bbfae82119361127dd123dc2df933ee05e334a",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dhr.alabama.gov/wp-content/uploads/2019/07/form1598.pdf": {
+  "hash": "c7baf39c558a68bb49e38071449b372282a64de68433a86009edc1bf1acc1eab",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhr.alabama.gov/wp-content/uploads/2026/10/Form-1598-B-Instructions.pdf": {
+  "hash": "fb61869090fac1dbb6b8cc85546021a4e7f1c05354db0af5f1262629873a2ecc",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhr.alabama.gov/wp-content/uploads/2026/10/Form-1598-Instructions-for-Central-Registry-Form.pdf": {
+  "hash": "7374064ccc16711cddba6343ae4e4724f1fb25b6bb84929ed8261b12f10f4ef8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhs.maryland.gov/child-protective-services/cps-background-clearance-request/": {
+  "hash": "a63d4ac31f76d408d6cceb3ac3a6cba34270121934d70b66f7403b529ba10805",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dhs.maryland.gov/child-protective-services/cps-background-clearance-request/maryland-department-human-services-frequently-asked-question-faq-cps-background-clearances/": {
+  "hash": "22473cfb8e070dc40bcdd30c23012d44731c832935f798f0009d7d0e984522d4",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dhs.maryland.gov/documents/Child%20Protective%20Services/1279A%20Background%20Clearance%20Form.pdf": {
+  "lastProblem": "HTTP 404",
+  "lastTried": "2026-12-01"
+ },
+ "https://dhs.maryland.gov/documents/Child%20Protective%20Services/Instructions-for-creating-a-New-Provider-myDHR-Portal-Account.pdf": {
+  "hash": "d28af08f514ba7bc2ee446f4358dd9beeef247ec76e8c2ea34055b7beb97d6be",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhs.maryland.gov/documents/Child%20Protective%20Services/Maryland%20CPS%20Background%20Clearance%20packet%202026%20(2).pdf": {
+  "hash": "7dbf4399c89435502416c1242cf7b8affd2b5b8cb76c42b764e74e8a106c80c2",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/CFS-400.pdf": {
+  "hash": "5d90c6ec9520708c0b3e705e28374c21f14a0d0cbd6fd3e6ef80b42a94e190ab",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dphhs.mt.gov/assets/cfsd/BackgroundChecks/cfs-lic-018releaseofinformation.pdf": {
+  "hash": "2ecfb239d4accf1d329903543a472e0566b5ee1345c4ed1971c4ac79d81a1547",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dphhs.mt.gov/cfsd/BackgroundChecks": {
+  "hash": "853ef2657ebc52bdce97ccf1b7908403aabeaa378dd78c2c61da59727718ba35",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dphss.guam.gov/bureau-social-services-administration-bossa": {
+  "hash": "5b1580aad634654543ee40fbae07504304cd16c04e03445ec47d77c128b6a6e7",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dphss.guam.gov/forms": {
+  "hash": "7a50afdfb28d83928d7b0a93c85b4257ff1fc85a323b4557fa07c2d99334560f",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dphss.guam.gov/useful-dphss-info/contacts-directory": {
+  "hash": "824bef2083264ec693b00d2d8a0b0f0e6d0ae81dc9fd1effc8125e0bab2cb810",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://drive.google.com/file/d/1FhR3d2FHg5c-DaXmtfyfZqU5-UnoUv2Y/view?usp=drive_link": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://drive.google.com/file/d/1gUE8Ahr18Lp4tHZoVyPiNxXGWGmxFtjP/view?usp=sharing": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://drive.google.com/file/d/1munQ-O81EWDSTJUBIvXcZ-yYA6AQi-nT/view?usp=drive_link": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://dss.mo.gov/sites/mydss/files/media/pdf/2025/10/inquiry.pdf": {
+  "hash": "67e45f7dd8e9508e131bb7e9c97a9916a922f9d26ff99f3d689840eb043d6f61",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sc.gov/about/child-abuseneglect-registry-checks/": {
+  "hash": "fa16382494abf976c28ebb25a62581b942660b55750a13ccadd39e73d56ff423",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sc.gov/child-well-being/out-of-state-records-request/": {
+  "hash": "e323c7c59421cbbcf270a03f271f23d5290a4d1ec140060ae864536346245f74",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sc.gov/media/ffyjcrxj/dss-form-3072-91925.pdf": {
+  "hash": "36f5551db4c645372d16caf264c41fa275a5e6a6a87d519f320c62a485d49b6b",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sc.gov/media/fz1blqji/central-registry-sfy2024-2025.pdf": {
+  "hash": "3a0b83a8f90ca4079d114e9bb015348771f92fdeeae249085f511320fa9415f2",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sc.gov/media/sqihw0ys/dss-resource-2979-central-registry-one-time-request-72226.pdf": {
+  "hash": "5e19c977caa12ecc605c4e25f1876b750e98a7c2496c25f86309bb602fd57f76",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sc.gov/media/wpvl5f1f/dss-resource-2978-central-registry-provider-portal-account-guide-72226.pdf": {
+  "hash": "76ddff75060fc17221b670d8ae1d7a80d0e30cbc8ad421b86a4a05728de5140a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sd.gov/docs/childcare/background_screening/Minnesota_Central_Registry_Check_form.pdf": {
+  "hash": "8b5c11e393bf369caabcf797ad768e0a379ed9a35a4d84d747cb3cdf8e8e855a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sd.gov/docs/childprotection/Central_Registry.pdf": {
+  "hash": "28e4cb584c3579718c9ed3529326df7d66ec5dd0b1932e25972bbcb1e6d9139f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-501_Individual_Request_for_Screening.pdf": {
+  "hash": "37d30712e11e2637864120c593d9d05b83aadbd08ff91c48d4629fb2c84288ac",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-502_Agency_Request_for_Screening.pdf": {
+  "hash": "b7a4434f8e727d98cac6d77e7a50c44922eca07f63dca4ac7cff421ecee2cfc3",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dss.sd.gov/formsandpubs/docs/ABUSE/CPS-593_PermissionScreenReportsAbuseNeglect.pdf": {
+  "hash": "9a8c81e2598a2dd097735c746c8fea4bd0aaf20d898e8cc7893fdf6a91204021",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dssmanuals.mo.gov/child-welfare-manual/section-5-chapter-3-record-access-subsection-1-ca-n-investigations-and-family-assessments/": {
+  "hash": "e91d3e729bbc1ef719117935321cd351b31f522d04d72a8ce5511d102adbcb32",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dssmanuals.mo.gov/wp-content/uploads/2022/11/adam-walsh.pdf": {
+  "hash": "59f1bf777ed39b80dddda7b99014868eb4a6cea3eb36ed3b0a44253541379b55",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://ecmp.nebraska.gov/DHHS-CR/": {
+  "hash": "0e6cce3ffbbedba32ce76aeb001dcf37ade75b2fe145722dd37bc89703bb944e",
+  "kind": "page",
+  "checked": "2026-12-01",
+  "volatile": true
+ },
+ "https://edocs.dhs.state.mn.us/lfserver/Public/DHS-7125-ENG": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://extranet.azdcs.gov/DCSPolicy/Content/Adminstrative%20Policy/DCS%2018/DCS%2018-02%20Central%20Registry%20and%20FP%20Clearance%20Card%20Checks.pdf": {
+  "hash": "d19f6b6aaa8f94bc2ec86df46b30b98e9b3e5a4ca668850c19bf7210c3b94d0f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://forms.wvvericheck.wv.gov/agency": {
+  "hash": "ae2aca9eaaf0cf7245bf8f149e06a470546f22acf59e9074f9e98a856566c9ef",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://forms.wvvericheck.wv.gov/applicant": {
+  "hash": "1a67b0832305a50659275ac4dbea9fd4a041a550c6ce0a3e039b5076c5860613",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://health.mo.gov/providers/family-care-safety-registry": {
+  "hash": "9d3aeabcdaf3a68c745d1c79dbe585469665752346fc6b86720469f6958c062c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://health.mo.gov/providers/family-care-safety-registry/citizens": {
+  "hash": "1e9f67d1ec92fb95f99f32baa7c2584b6cf3ce01aed6877ac23b48f4c1b0ea1e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://health.mo.gov/providers/family-care-safety-registry/how-register-family-care-safety-registry": {
+  "hash": "f97ee898d3c6f5eb6fad7f9844aff28ffc0aa34d0d1047490f8339d4a40e06a7",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://health.mo.gov/sites/health/files/media/pdf/2026/10/worker-registration-form.pdf": {
+  "hash": "5965e78b5df95f7ec24ed675ac46266b6c498ea4d29625352e08023e93a8d3ff",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://healthandwelfare.idaho.gov/bcu": {
+  "hash": "067ceb67fd542ce2d8510450218b4de7904ff741bf7243711419bf76d2626bbf",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://healthandwelfare.idaho.gov/services-programs/children-families/child-protection-and-foster-care/about-idaho-child-protection": {
+  "hash": "916b5d2b9da797fb55102ed17ec241bc36c54541245be414c186c4f8daf8da83",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://healthapps.dhss.mo.gov/BSEES/Main.aspx": {
+  "hash": "d9fd998e84b5ebe23da3ef4a25afe13278d238e8a93577c2cce47548da7e386d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://hhs.iowa.gov/family-community/abuse-registry": {
+  "hash": "5fad4dc964686b661071114f92eaeb17fea48fa15cb87525b95bb6c024574e08",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://hhs.iowa.gov/media/4596/download": {
+  "hash": "ec69b52a9cd19855f277dc237f6d93fdbf3b7d2c7de2437db303a7dd02074137",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://hhs.iowa.gov/media/5037/download": {
+  "hash": "7522da17a937abdbeaff3b2337335eda967a99dbde1d8d69329d49f0a07aac98",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://humanservices.arkansas.gov/divisions-shared-services/children-family-services/request-a-child-maltreatment-check/": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://humanservices.hawaii.gov/ssd/backgroundcheck/": {
+  "hash": "3dfec07c90b1f26f2c99162ab0b6eb27f848051e9c2e46cdffc0467cb46ff385",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://humanservices.hawaii.gov/ssd/files/2014/04/Instructions-for-Protective-Services-Central-Registry-Consent-form-4.14.pdf": {
+  "hash": "7bd11d86cb1781aecfc0fab5cc2ff7d8129b2088a2a17ded6b77ba466e5dcb11",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://humanservices.hawaii.gov/ssd/files/2014/04/Protective-Service-Central-Registry-Consent-4-14.pdf": {
+  "hash": "1bdc3626810042483fb21ffc7cb9c7db5960197b4fc4e250f63885fa382bc40e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://kids.delaware.gov/management-support-services/criminal-history-unit/": {
+  "hash": "b6d50087a730a2aa53af1809770d73a243d4fc063fe23917d9ef861a31b1704b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://kidsfiles.delaware.gov/docs/cpr-consent-form-web-portal.docx": {
+  "hash": "91de1bd1f9cdfb356581b272bc85926596cd5d73ee23fc847aae355d7a6f83cf",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://kog.chfs.ky.gov/home/": {
+  "hash": "9bcb7251215b07e4045fba2069e7248c6932f9757adc831584d570146518c914",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://magik.dcs.in.gov/BackgroundCheck/External/Forms/VendorRegistration": {
+  "hash": "6ef5c69253c77541d64b60b6c49aadc6702851da0f5b2b666813fc8078136b5a",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-5-2.aspx": {
+  "hash": "1d11479e0dffc5fb4988af13ab43365649321ce57088aaa9ab506aa3434c39af",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://mn.gov/dhs/background-studies/faqs/child-care-provider-faq/": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://mn.gov/dhs/background-studies/for-entities/": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://mn.gov/dhs/background-studies/for-entities/adoption-process/process-adoption.jsp": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://mnmaltx.dhs.state.mn.us/Applicant": {
+  "hash": "e388e6899de568e644520f83e99fc6e7f67aac0d2ce84302f0b633a789fbc610",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://na2.docusign.net/member/PowerFormSigning.aspx?PowerFormId=648d8b01-c287-45f5-9d43-31f10f7a915f": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://oag.ca.gov/childabuse/forms": {
+  "hash": "4c1f813d9b5c4c0cf829c06856fbd6f17a8085d4899486910030f1cf92a0fdfb",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://oag.ca.gov/childabuse/outofstatefosteradoption": {
+  "hash": "dce099cc28f53099ea530311da55a4cb30ea76c09f0134e6b0caae962da89655",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/bcia4057.pdf": {
+  "hash": "13f0ae9672905daae47cbbfcc6dc5564617ddc58f7e1a8ae2ae19fcc835657eb",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://oag.ca.gov/system/files/media/bcia-4057.pdf": {
+  "hash": "9e5e6542596bc81c52fb1449109ee25a33b9571da82d53ab90182a3b5fc9622d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://ocfs.ny.gov/forms/index.php?offset=100&page=92": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://ocfs.ny.gov/main/Forms/cps/OCFS-7067.dot": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://ocfs.ny.gov/programs/cps/manual/2023/2023-CPS-Manual-Ch04-2023Oct.pdf": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://octo.quickbase.com/nav/app/btuystm5d/action/appoverview": {
+  "hash": "d9593a9f83540941e32d293f9f3ab3a84b7c10a2d280ae665c3cb153466b883c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://oklahoma.gov/okdhs/services/cps/outofstaterequestsforoklahomacpshistory.html": {
+  "hash": "0ad2497e561261eff2311e3c94c22bccafd8d16eef1e4fd191ffeee9b75d660b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://oklahoma.gov/okdhs/services/obi/background_oklahoma.html": {
+  "hash": "92e77222db20a1aecfebd94881e1134b7c9bde5f6a7976a5e32cdf96798ee106",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Registries/CPR-Protocol.pdf": {
+  "hash": "2d094f38ea78698e45a88ef07dfca4f982ac58ae07caf8f2390e20a16ac621e5",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://outside.vermont.gov/dept/DCF/Shared%20Documents/Registries/CPR-Selfcheck.pdf": {
+  "hash": "f7a46424545fe21f341e72fd6ad63797481326ff975eef60d780d5c400beda93",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://policies.ncdhhs.gov/wp-content/uploads/DSS-5268.pdf": {
+  "hash": "58570c40604eee284d423a734deb5e2430a8a55e00a549f988a09e45c5b8e3f2",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://portal.ct.gov/dcf/-/media/dcf/policy/new-fillin-forms/dcf-3033-authorization-for-fc-or-adoption-dcf-cps-bgc-rev-7-2022.pdf?rev=288eaa5b3d9a4903937b495be9634bd9&hash=3C73CC653D4C44C6E85325B0AD54382E": {
+  "hash": "041fdc139ca47ae75ad83e668047dded20a1f60347a934f15cc0c79512d95b32",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://portal.ct.gov/dcf/background-checks/home": {
+  "hash": "cca39da86576d7e41af01fd5cf8188ede036352ed9bc4b2087caf3e2c28f88e1",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://portal.dcf.ct.gov/Apps/ExtjsApp/idme/documents/Background%20Check%20Portal%20User%20Guide%20for%20Providers-June,%202021%20Final.docx": {
+  "hash": "811e5b0224e7e0385c134799da60e2d3f874f8a941a2305f21d812519a768c00",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://portal.dcf.ct.gov/Portal/Main/#AboutBGC": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://portal.dcf.ct.gov/Portal/Main/#ProviderToken": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://providerportal.dss.sc.gov/#/login": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://public-dhhs.ne.gov/Forms/DisplayPDF.aspx?item=2975": {
+  "hash": "bd0fcb49b9d333e29321bd71ba0d4c6a63bd98cf62eb02030789a067cd8992ff",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://public-dhhs.ne.gov/Forms/DisplayPDF.aspx?item=3717": {
+  "hash": "4d46235fdb0b018d83e66b349545e3117bccdaaa27ad1c5c3d85d444c80dba2e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=11696&dbid=0&repo=PUBLIC-DOCUMENTS": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18184&dbid=0&repo=PUBLIC-DOCUMENTS": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://publicdocuments.dhw.idaho.gov/WebLink/DocView.aspx?id=18617&dbid=0&repo=PUBLIC-DOCUMENTS": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://sdlegislature.gov/Statutes/26-8A-12.4": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://sharedsystems.dhsoha.state.or.us/DHSForms/Served/me2702.pdf": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://wkrp.dcf.ks.gov/WKRP_Public_Portal/": {
+  "hash": "5680c2c2b2067ba6c3652606513a254ce6e513f28a38703d92bb7e349dd4cd0f",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.chfs.ky.gov/agencies/dcbs/AWStateReqs/Arizona.pdf": {
+  "hash": "c5b5b1b7aa89aa53831dc7504d563fb5d7cc25f05c079d4cdf46805f05f514a9",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.chfs.ky.gov/agencies/dcbs/AWStateReqs/Mississippi.pdf": {
+  "hash": "54348e77c8932e300d27a6de8a1c272010164d4bab3c1f747eedfb72268c0e35",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.chfs.ky.gov/agencies/dcbs/Pages/walsh.aspx": {
+  "hash": "6480b9578eeba99fb9d2ddb5439b65ae470f3cd4c79287b5d5f40c62a7e4c276",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.chfs.ky.gov/agencies/dcbs/dafm/Documents/DPP-157%2010-2024.pdf": {
+  "hash": "8403c096b941f66a6541d6279326f50af71cc797483cf11297e7c63b32c93283",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.chfs.ky.gov/agencies/dcbs/dcc/Pages/nationalbackgroundcheck.aspx": {
+  "hash": "915ffa49551e937395f048b93dc7aeab4ee91f471a6ff7c713bfd67007286e81",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.childwelfare.gov/resources/establishment-and-maintenance-central-registries-child-abuse-or-neglect-reports-american/": {
+  "hash": "3113e122fc62816b53a7b2312a73fd9298881378d3ebfc4a5afe2e60543f72a2",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.compass.dhs.pa.gov/cwis": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.compass.dhs.pa.gov/cwis/#/public/faq": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.cyfd.nm.gov/program-support/forms-and-documents/": {
+  "hash": "8cf51723abd95fd1710bf5a0871fac1fa84cebab46a8f95678f222d081c58430",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.cyfd.nm.gov/wp-content/uploads/2024/01/NM_Abuse_and_Neglect_Check_Form.pdf": {
+  "hash": "eb2d23552653ddf2c5717122fbacaf725661c16385b5e239c57c7ee4282741d5",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcf.ks.gov/services/PPS/Documents/OBI_1011_CAN_ROI.pdf": {
+  "hash": "8f0edcb1af358234b0a4dbdba268683cca85db40a90e4124bbc454fe366bb9a4",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcf.ks.gov/services/PPS/Pages/Adam-Walsh-Legislation.aspx": {
+  "hash": "9005f90b0c3f1d5b5893830c72669fdcc92287fafe60b59cef3db87cbf6e34c6",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcfs.nv.gov/Programs/CWS/Nevada_Central_Registry/": {
+  "hash": "4b566e805a1136f2c8afb7081db8aedb2120c229ad7ad0b0481808b6d717012d",
+  "kind": "page",
+  "checked": "2026-12-01",
+  "volatile": true
+ },
+ "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1600/1607/CANS_Request_Form_07.2026.pdf": {
+  "hash": "5f6add6f989b80e50526ddfe5750e132bbd113bc1c0f3e9b455bfe058f29dd0c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcyf.wa.gov/safety/can-founded-findings/history-checks": {
+  "hash": "281b6a0fd05ae9b51c6f1aa7c79dec58476aa2c5eaee6b7f1bb9ff5902200c30",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcyf.wa.gov/sites/default/files/forms/23-041.pdf": {
+  "hash": "33d8ccee8a70f5fff92f5f35f4d75e5f524f0da12d30b08963b874b4d2fd06d8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcyf.wa.gov/sites/default/files/pdf/BCPortal-Account.pdf": {
+  "hash": "206c54ef782d3e9b127303cc82d35be40922505f365d959ae1fe0f87c3703879",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcyf.wa.gov/sites/default/files/pdf/BCPortal-SubmitNonCPSrequest.pdf": {
+  "hash": "bc156f8aba60e1ed408eaaeb1c96b5fef373c83fbfd778fabf2734808c20ba4d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dfps.texas.gov/Application/Forms/showFile.aspx?NAME=F-500-2970.pdf": {
+  "hash": "0a3479d885d071cb4cd0c151b45b5770b696e7e060587ace70acacdd2a73ce00",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dfps.texas.gov/Background_Checks/Central_Registry_Checks.asp": {
+  "hash": "7a258868bd06e590b2c12d4c5c3cea805112002a94eb3f765bed758273f947ab",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dfps.texas.gov/Background_Checks/FAQ/faq_abuse_registry.asp": {
+  "hash": "c63a44f112b3452fd6af27655c54b9ea3b90803c549f84c842fc2e1724e06ace",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dfps.texas.gov/Background_Checks/documents/Central_Registry_Portal_external_training.pdf": {
+  "hash": "ed20cca9dc729387aad35e41a19215d13031d42c24217810da279f304013bdf8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dfps.texas.gov/handbooks/Background_Checks/Files/BC_pg_6000.asp": {
+  "hash": "14e4583d84e0215743d24dab850cd046fc63c7499070a5d54b15f4a3325fe08e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dhhs.nh.gov/programs-services/child-protection-juvenile-justice/central-registry": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/cclu-camp-central-registry-search-release.pdf": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/dcyf-form-2500.pdf": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.dhhs.nh.gov/sites/g/files/ehbemt476/files/documents2/dcyf-form-2501.pdf": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.dss.virginia.gov/media/vdss/business-operations/documents/Central_Registry_Form_01.01.2026.pdf": {
+  "hash": "b9564c4fccb23ae9e072f5ed6bf98c56b4d3b14b474f9a31a0f74a6b05921c8d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dss.virginia.gov/office-of-background-investigations/": {
+  "hash": "e0bf9c32bf77c3e9a80cf2086ff74e081f852c6249267e47bc5397066401bda0",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dss.virginia.gov/office-of-background-investigations/employers-and-individuals/": {
+  "hash": "6798125983cbdebc4880d0d487eec6b1721a3b3be49a21bcdf9b232f4ce5f4c3",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dss.virginia.gov/office-of-background-investigations/resources/obi-provider-portal/": {
+  "hash": "cfe62ad466e78e9f8939b5f302817b541e88f08148dadd7b6f9d1c46bc1a8936",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.dss.virginia.gov/office-of-background-investigations/resources/obi-provider-portal/create-a-central-registry-request-crs-user-guide/": {
+  "hash": "338805b9f58d49febee69818c8836da517e4da4b9dafae4f90850d4296d319dd",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.hhs.nd.gov/providers/criminal-background-checks/out-state-registry-checks": {
+  "hash": "9ed89588eff697e722c58c96149b46745ff3bf3cef58348bc749e0250205dff0",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.in.gov/dA/37642539bb/CPI_CPS_Portal_FAQs.pdf?language_id=1": {
+  "hash": "11a539253c43bc25c3266fe08b97c8a689f47c585e127c24de67423ff096010a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.in.gov/dcs/providers-and-partners/background-checks/additional-information-for-out-of-state-child-welfare-agencies-requesting-information-related-to-ongoing-investigationsassessments-in-their-state/": {
+  "hash": "5da815e9e679406a6a1d7b60b402502a874940fb233f0d9046bdb6dd82765327",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.in.gov/dcs/providers-and-partners/background-checks/child-protective-index-checkschild-protection-service-history-checkscansadam-walsh-checksout-of-state-child-welfare-agency": {
+  "hash": "bd90ad302c8a3b17edaa128941817d87239236f6c9bc300b7a5c9f114658d2bf",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.legis.iowa.gov/docs/code/235A.15.pdf": {
+  "hash": "6ac525f26e22a8ac2e92bb5b55436e1eaebf3f96c1483706c1e5db594f26abab",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.maine.gov/dhhs/ocfs/provider-resources/ocfs-background-check-unit": {
+  "hash": "e2181e0fcb5a6073b0aee5f64333c2eb496a83c2c4600d637782a54a7ba3e027",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.mass.gov/department-of-children-families-record-requests": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.mass.gov/doc/adam-walsh-dcf-central-registry-record-request/download": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.mass.gov/info-details/dcf-central-registry-background-check-adam-walsh": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.mdcps.ms.gov/connect-us/records-request": {
+  "lastProblem": "HTTP 403",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Adult-and-Childrens-Services/Abuse-and-Neglect/Central-Registry/DHS-1929.pdf?rev=66d9b6e1337f404ca0adb49146a356b4&hash=09EED9A78B8566B00FC274165F04C90B": {
+  "hash": "ff61d775ca49ca266bc26df64b1ccebed2b6eb23efce283010bf040c7a04f0bf",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.michigan.gov/mdhhs/adult-child-serv/abuse-neglect/accordion/forms/central-registry-clearance-requests": {
+  "hash": "177da5a6ee0dca786812bfb27630365bd48851184bce5015c42230cfd0fa2c90",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.myflfamilies.com/documents/26356.pdf": {
+  "hash": "c24dd88f1aa4b16726934e5a741ca9aae2ae9fb9be9f1f7afc740e85774e425c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.myflfamilies.com/public-records/": {
+  "hash": "90083aaeeef2d62f08099d0aeb551e7b333c881b8cb4d06f11177338d3ea07b9",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.ncdhhs.gov/cws022025/open": {
+  "hash": "0d7ddf9125e1174c7492c3ea2d9452b1204fda7bd0bf0f291dc37021edc33563",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.ncdhhs.gov/divisions/social-services/child-welfare-services/requests-information": {
+  "hash": "0ac34cd51d2cfacc6dc1ab71cdf18e41c395d17784f97a8519dbafc478d2f42b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.nd.gov/eforms/Doc/sfn00433.pdf": {
+  "hash": "59c85650b2c6de0a2d9976201c4754b6c1a77be42e9afd681ebf215cfb3dd6e7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.njportal.com/DCF/CARI/": {
+  "hash": "0d81f2e084ef17a3e21684cf9bde99b9790dbe40e4ce8c45d0672fa53559598b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.njportal.com/DCF/CARI/Application/Facility": {
+  "hash": "957c5efc156a457e2688c5b43ee9951015eb2d57f35ee3e4e40a5f57b035dcc3",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.njportal.com/DCF/CARI/Support/Faq": {
+  "hash": "738b593ff914d51ac51d3052539e7e16f80a72eeafde6c84eea7110e559839e5",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.oag.ca.gov/sites/all/files/agweb/pdfs/childabuse/bcia4057_instructions.pdf": {
+  "hash": "514aa13ef7f27369fb1cec739484a26d616c8d766837c68cb4ca03647fdb2517",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.oregon.gov/odhs/background-checks/pages/child-protective-services-checks.aspx": {
+  "hash": "7d0d08386ad524422c79cf96c6141caf40fad0cce0fe6964bbf5c4cbcda56288",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/out-of-state-clearances": {
+  "hash": "19cc3b54eca539e6f54078dc587f380282985460d702cbb20390c3ed180f77ab",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/pa-child-abuse-history-clearance": {
+  "hash": "c09cfaba5c2f9813be18cd09d3a740e8db511b22eaaf2e00ac5b794b7a4ad72e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/for-providers/documents/child-care-forms/cy999-consent-release-of-information-authorization-form.pdf": {
+  "hash": "4cbf08c01e9c53e9c7cb4788a618effcfe5cda518f978cba32facbc1deaa7942",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/keepkidssafe/clearances/documents/out-of-state-clearances-table.pdf": {
+  "hash": "add11767eac4205c8fe08c755848839163308859ab5507e31f19c52561b68672",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/early-learning/certification/child-care-forms/cy113-form-english-accessible.pdf": {
+  "hash": "5ff08a467f54e057dfab6bcf8cde4a11e2b819e1476f65503828297da2539cb3",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.ri.gov/DCYF/clearancerequest/": {
+  "hash": "6cdd9826b3fec7f534b13b14057ad9d63e3a28310544ef0234f7ffbcffc009d4",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.tn.gov/content/dam/tn/dcs/documents/quality_improvement/cps/0741.docx": {
+  "hash": "5f06785054631c7a726c17ea2c22e3e4b9a1317ea3e316a8d37343e46dafbe1c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.tn.gov/content/dam/tn/human-services/documents/Puerto%20Rico.pdf": {
+  "hash": "4c855dffb043d6c7a6348439723b35d9cb5904c27a6a59ce6937ec4206fdcf5f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.tn.gov/dcs/public-records-requests/child-protective-services-history-check.html": {
+  "hash": "84ccceb71d72b234fe80c6f6389468fadc5b9371adb3066e9da85bc2ed738a20",
+  "kind": "page",
+  "checked": "2026-12-01"
+ }
+}

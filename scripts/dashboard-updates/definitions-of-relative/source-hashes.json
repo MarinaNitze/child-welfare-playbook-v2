@@ -1,0 +1,523 @@
+{
+ "https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.010": {
+  "hash": "68515c8372aa48b6fea9187f6554703d8ca8d1faed04878b13b77b91ca5c4aa4",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://app.leg.wa.gov/RCW/default.aspx?cite=13.36.020": {
+  "hash": "ea686d84fc35e3588c944953c74530f7d77e35f93d8b0f714733f24fd9503f26",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.020": {
+  "hash": "fb2ff7ecf44a104a68089ac0163dc9d46c65254c113d6c9041263f07d05a4cfc",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://app.leg.wa.gov/RCW/default.aspx?cite=74.15.125": {
+  "hash": "2e5751fcb15877c13f0947cd8bacbd3d14a14d652dedecd6d05b24d6a85c8b8c",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://app.leg.wa.gov/WAC/default.aspx?cite=110-149-0020": {
+  "hash": "9ee8d1ced771ab07bd00090baa938d00fced6e01b27ecb0b5c46c69ac910a7ea",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://apps.legislature.ky.gov/law/kar/titles/922/001/350/": {
+  "hash": "7db4f97c4c04e2ed5abc9150e5414a49359ea320876c56fedc0fba23757b329a",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56122": {
+  "hash": "fb1e94e52c15fb237e185430f3b939ebb3d8b10a58ff93af65b69c628060cca1",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57485": {
+  "hash": "1d152b3b8e4c01b912c6c4a3e44b447d76b8b9652e4cd199451886ff68cea688",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcf.wisconsin.gov/files/cwportal/policy/pdf/memos/2024-19i.pdf": {
+  "hash": "c5e085e44d84da2c7658a5cacb39f43a3dc4ee0738f7166baf476bd05c885fb7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dcfs.illinois.gov/content/dam/soi/en/web/dcfs/documents/about-us/policy-rules-and-forms/documents/rules/rules-415.pdf": {
+  "hash": "fe47103f0626777e1a50b88ee89b60f22507f55ee7d8df8758c6088917fa7556",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://delcode.delaware.gov/title13/c023/sc01/index.html": {
+  "hash": "333808858cf6cfdeedd1c907a63bd2e62bbfb469568762daf7312a8aadb9df57",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://dhhs.michigan.gov/OLMWEB/EX/FO/Public/FOM/722-03B.pdf": {
+  "hash": "c6054659dfefb1255f4d737e622d1fd7953b64f73945447b6f1cd5286e53f8e6",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://dhs.maryland.gov/documents/SSA%20Policy%20Directives/Child%20Welfare/SSA%2024-06%20-%20Kinship%20Care%20Licensing%20Standards%20Policy.pdf": {
+  "hash": "d47ce68a0a4fd84391c1723aa13431efc421bb4ac35306493c5d381d5db33953",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://docs.legis.wisconsin.gov/statutes/statutes/48/i/02/15": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://hhs.iowa.gov/media/19283/download": {
+  "hash": "84becd668c077876908b125b9b82bead20699559114915d70dee430b5345cdc6",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://ilga.gov/agencies/JCAR/EntirePart?titlepart=08900415": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://kids.delaware.gov/policies/dfs-policies/": {
+  "hash": "aaabcdc4b2415149dd140e46c5f6797e0d09e3acb52e70cdf0368736e6177cc9",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://kidsfiles.delaware.gov/policies/dfs/policy-0308-relative-non-relative-home-assessment-02262026.pdf": {
+  "lastProblem": "HTTP 000",
+  "lastTried": "2026-12-01"
+ },
+ "https://manuals-sp-chfs.ky.gov/C9/Pages/C9-9.aspx": {
+  "hash": "8f2500aa67106800da6ce75bbd7af83f0150d237139c64b0984f601eed80020d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gfl&section=5-534&enactments=false": {
+  "hash": "e13f7ba5fdd753e5e2779d6d55ce4031459fd218a30d984a032e79f2110c476e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gcj&section=3-801&enactments=false": {
+  "hash": "db39a81678395621b03b8392174008def61f6766aa94267af4b180866d2011db",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://ndlegis.gov/cencode/t50c11.pdf": {
+  "hash": "5fde9a499c3a14909532333dae2e9adc22b460dcc45cb586216b143a2186db9a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://ndlegis.gov/information/acdata/pdf/75-03-14.pdf": {
+  "hash": "69a81db25bf67428b7ead783d8328de11538a18a389a218b24701b0b7b39befb",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1311.02": {
+  "hash": "feb600da45a8fdd6be5ede4de0b135fc54c8306c5df9d6c99d43d280f7210eac",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://nebraskalegislature.gov/laws/statutes.php?statute=43-1503": {
+  "hash": "96e48bf13bfbe5bed7878e78651240ea7a7a7e9e2be536b4b6d72aa430a5f715",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://nebraskalegislature.gov/laws/statutes.php?statute=71-1901": {
+  "hash": "a008241837be2a909c0dd2adec4550bc0a3043c82c8d7cb3c8c9c82748b3299d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://olls.info/crs/crs2026-title-19.pdf": {
+  "hash": "b492b63fe37305aea80fb18b42288048d396a0459c980973f2494be4c0746e75",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://olls.info/crs/crs2026-title-26.pdf": {
+  "hash": "0c62aa7d5de5340b13a81863e39e44f40716c0960d96ff7913ccdc5fe2058f7d",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://public.powerdms.com/TNDCS/documents/2099489": {
+  "hash": "5e1ad1340ca71d48e7defbb31da2c77e2964463b71ad81c8a9ed3daf583fa742",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://regs.maryland.gov/us/md/exec/comar/07.02.09.02": {
+  "hash": "6f3c28408b336f141df44f409aa28f010af782ed991a683f1647b80945a075d1",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://sdlegislature.gov/Rules/Administrative/67:42:18": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://sdlegislature.gov/Rules/Administrative/67:42:18:01": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://sdlegislature.gov/Statutes/26-7A-19": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=8907": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.573.htm": {
+  "hash": "59867e146152e4ac50e15b8fb33317807bc141e73864ffa41adcd638318eaf02",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226468&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226469&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://texas-sos.appianportalsgov.com/rules-and-meetings?recordId=226470&queryAsDate=11%2F30%2F2026&interface=VIEW_TAC_SUMMARY&$locale=en_US": {
+  "lastProblem": "page had no readable text",
+  "lastTried": "2026-12-01"
+ },
+ "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Abridged%20Relative%20and%20Non-related%20Kinship%20Licensing%20Laws%20and%20Regulations%20June%202024-A.pdf": {
+  "hash": "4166d54d30987c589186dd4555d44ca4d1eb35d7de87d54c187289f120290809",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Child%20Placing%20Agency%20Laws%20and%20Regulations%20June%202024-A.pdf": {
+  "hash": "6cc8d7785499c9103644e0487fa35e0af497c3878ada1ae6e23c452ddb532ab5",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcf.ks.gov/services/PPS/FCL/Documents/FCL%20660%20Relative%20and%20Non-Related%20Kinship%20Waiver.pdf": {
+  "hash": "a5fdb557d1b87b594968f6f22768b75fec3decea8928b35710c388abb1f5c809",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcf.ks.gov/services/PPS/FCL/Documents/Family%20Foster%20Home%20Laws%20and%20Regulations%20June%202024-A.pdf": {
+  "hash": "070807e1bdfd8706d9f31e820a1a6d89479dbb9712ffe40fea121dbd3ca28dcb",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.dcfs.nv.gov/siteassets/policies/cw/chapter-1300/1306-kinship-licensing-standards/1306_kinship_licensing_standards_2024_with-mtl_05.22.24.pdf": {
+  "hash": "01b88032add978a6d99d83fb9c5a54f3430e7f6228238aa5925fb3cd9aeaa161",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.doa.la.gov/media/oq1j3hys/67.docx": {
+  "hash": "6742e2c98547b5be92c9d8b9acbcd3258eeeec2884e88117801bb8c5319d0718",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/16_4.pdf": {
+  "hash": "78bb79768e7fee67b5c866b952638fe93bda1cb8a84379b14fdd6d7980c6dada",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/9-210-Parent-Qualifications.doc": {
+  "hash": "b0454570d773ceb13d8828dbee8f1ab258301a1a4d5ac89bc77cbf7acb7646f7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/9-551-Kin-Certification.docx": {
+  "hash": "08814795fb3cda844956cbfff4b8b40c01580cfb5ccde24f7363990a167f2af3",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/CO-SB-24-008.pdf": {
+  "hash": "5acc89d3851641bab096074142f30c01b414abbedd423bad5d9828fa429f7ff7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/DE-1309-Kin-Approval.pdf": {
+  "hash": "eeb110bc401ae36663ee38fda1c866d6dcdabd8cca8a674df3e70da7bbaaa1aa",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/Iowa%2018%20C%284%29%20Employee%20Policy%20Manual.pdf": {
+  "hash": "66b654fdabfa52130f2792e55a8b2766b0cc74a6b376a9746d17059b6696fb9e",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/KIND-Act-Text.pdf": {
+  "hash": "8f42ace0114cb0fcdf66d085ee55969f24be7551413a9c4fe2944d5d6254f032",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/LA-Statute-46-286_1.pdf": {
+  "hash": "11c89d5993c94b501253f053f2cc22c289e909b98bc01b9779a87fdd389c2985",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/MDHHS%205770_1.pdf": {
+  "hash": "079129e36e6e4853c19faf74a3c57e35387269462d9d66d2aeb4ee98ce371185",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/ND%20Foster%20Care%20Licensing%20Standards%20622-05.pdf": {
+  "hash": "d8880e98b4bc714f56e052dc1aad99a1df359d01d93b0b5217f9faea4f6cc48b",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/Nebraska%20kin%20standards.pdf": {
+  "hash": "80f2fdda1af4801bc3f23d708c3130bef99df4a8a9926bde1339acd87b02c69a",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/SC%20Kinship%20Foster%20Family%20Home%20Standards%20Policy.pdf": {
+  "hash": "e4d2ee291b9745e8f8a0137091b8973ac9a1cd53a28f29feb5cc300905f88782",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/SC-SB-415.pdf": {
+  "hash": "3ac83549fb873d6eb2e599bf4345e79b163612da7d37d8e44acff6f39d4c5f52",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/TN%20kin-specific%20licensing%20doc.pdf": {
+  "hash": "c58650061a5b82f9d8a5040388730e7bc91f30b82b598265008f6c01f032796f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/TN-DCS-Protocol-for-Kin-Placement.pdf": {
+  "hash": "39d83575ed8bb00f3eaf6c5577e0cc24e56d3e095807ff3081ddfaa5a61a6ab9",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/TN-Statute-37-2-414.pdf": {
+  "hash": "e0d4ef5d20639eaa1864c614a0c5471a4acc9982ce548a66652f1509c50dab32",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/WI%202025-23.pdf": {
+  "hash": "774703bff7b8b229dee19fe6699b92006ecc315a70464fe71489f437d100dd08",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/WI%20DCF%2056_25%20-%20Excerpted%20Relative%20and%20Like-Kin%20Provisions_1.pdf": {
+  "hash": "fe99fc4c586760ce41fa05f9abbead36bee348e0c35ff37b22c7118226265790",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/WI%20chap%20DCF056.pdf": {
+  "hash": "6f9c0d23fe98103176239fa7a1fe222acf3634639e0499ee49f02193d504e1b8",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Portals/0/iowa%20470-0179%20KFC%20Approval%20Application.pdf": {
+  "hash": "3d6c1056a92101b9fb82129870a6164b0b0a97fb73c94be81330436a5dc42c58",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Colorado-Kin-Specific-Licensing-Documents": {
+  "hash": "aa5492b86a61abca1f3719e66777709afea5ce75ae1e9ceb7bf0ebfe46691972",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Delaware-Kin-Specific-Licensing-Documents": {
+  "hash": "8e3ad08bde28afe61b97edf1b213c9af821a430825f7d3f4e1d64a9c4e6d2e57",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Illinois-Kin-Specific-Licensing-Documents": {
+  "hash": "778f6ac077bbf43522ef70217c1cc1eea9c6d10c54940b6af5780018a496cb77",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Iowa-Kin-Specific-Licensing-Documents": {
+  "hash": "11bac4fb5576289edc1308ba30db94d96a6f269816c48a443d9653589db9a2e4",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Kansas-Kin-Specific-Licensing-Documents": {
+  "hash": "1ebbf5308b442989992df20f2f5a3f4afe24d6cbc7fdbf94ac3042ca1cd4ca04",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Kentucky-Kin-Specific-Licensing-Standards": {
+  "hash": "b83fe78d26813475248621268f29285848267d9e77619330f199e7a607233665",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Louisiana-Kin-Specific-Licensing-Standards": {
+  "hash": "13b489c6d2008cdd25e6c4fb108e8b263651772de5e58608548bceaaa6e06261",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Maryland-Kin-Specific-Licensing-Documents": {
+  "hash": "6babcd07c960aea697a06ddbb46caf2bca1022b3d89a0aa09a1a62a9ef087552",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Michigan-Kin-Specific-Licensing-Standards": {
+  "hash": "ec64a2184a1d0bc15090ad7a1d292f79a44a4af74a6a839050350e9cc0b96375",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Nebraska-Kin-Specific-Licensing-Links": {
+  "hash": "00bbc079974653cff147feff3ae58932fd6da985cfcf09f6c3e560a963e48658",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Nevada-Kin-Specific-Licensing-Standards": {
+  "hash": "b56e7de8ab95318e32522b4d11e63bc7fb5b46174e3e6b9ab9e004bd56772cdd",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/North-Dakota-Kin-Specific-Licensing-Documents": {
+  "hash": "f87c78f697c1e3679c831b8e46dddb7c646b6e96b5e09d72561247635e946fdb",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Oklahoma-Kin-Specific-Licensing-Documents": {
+  "hash": "75c0e0bc0e6d5079e95201f05ebbb4059bfa2d48a43faeb46e134065e11574c5",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Oregon-Kin-Specific-Licensing-Standards": {
+  "hash": "d0fd8b007748ba7a9e52cae64d4582ac51df22e78f17ee767692a18f221bd506",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/South-Carolina-Kin-Specific-Licensing-Documents": {
+  "hash": "10c71893fb8bde0324cf4e18b54f35fb98678cec5fab41c77e707352bf2d9a41",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/South-Dakota-Kin-Specific-Licensing-Documents": {
+  "hash": "8a9a25af0b033c05ab172de269cea7aad273913bc19ddd9f2ad24fc5d8db2c7f",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Tennessee-Kin-Specific-Licensing-Standards": {
+  "hash": "2233ad7d8b40f5cf7daf477e5ab82a2b07af28d3693449695f4dce53000a6049",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Texas-Kin-Specific-Licensing-Documents": {
+  "hash": "d9e932461d83e8ab4e2c8df5b686298efb4526c885cc6fc43b3e32b55670b387",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/Wisconsin-Kin-Specific-Licensing-Documents": {
+  "hash": "b0da6af169ddd20e18836ee739f24a6e65587147ec1b35d37e3b0b63533f930e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.grandfamilies.org/Resources/washington-Kin-Specific-Licensing-Documents": {
+  "hash": "10ad518518b203c7e9a2a469a8a759a242917e5fa178d33037dca12ba90fb841",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.ksrevisor.gov/statutes/chapters/ch38/038_022_0002.html": {
+  "hash": "7d9480926a30ecb471ee776cab96b36ad199648ba65d5e6dc6d8f7452964d13b",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.law.cornell.edu/regulations/maryland/COMAR-07-02-09-03": {
+  "hash": "be5d68ece407f26b6a9754dab2cc6097e80b28891db2c1cee6c47753cde53649",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-2": {
+  "hash": "f42836b875fbe3b4d6c3728c3b7676d81b585562162ead3a2a55378dcc5198ba",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.law.cornell.edu/regulations/oklahoma/Okla-Admin-Code-SS-340-75-7-24": {
+  "hash": "144c06d568270faad144038ee9e41af5b4b12e5281e704cc100d36319196045d",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.leg.state.nv.us/NRS/NRS-424.html": {
+  "hash": "f22a2267846e81efa00c66623f12e61cc7873e7e4dd8f27ee8e07426f6ebdfdd",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.leg.state.nv.us/NRS/NRS-432B.html": {
+  "hash": "81f3cf88e6776fb093bde494fabdccbd3d0f31a3465713c76f4dc241990b47c4",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.legis.iowa.gov/docs/code/232.2.pdf": {
+  "hash": "052420c9a1945ca0c5553d4ea74c85d392207c9d9774ba6920b5448eeef9a7be",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.legis.iowa.gov/docs/iac/chapter/441.113.pdf": {
+  "hash": "58ec873c627b4d66378ce20a5df630b4d23a5b1634c39fe37e2e7daa51e4d31c",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.legis.iowa.gov/docs/iac/chapter/441.125.pdf": {
+  "hash": "7939b22969d20cfccb8d8ced057d17245a42b1eab7a0d435bd17f7c821239a09",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.legis.iowa.gov/docs/ico/chapter/237.pdf": {
+  "hash": "c8a250bc54f7377c133a9b70a9cb17d616a2d46331d77de4e4d11fa53489269b",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-712A-13a": {
+  "hash": "1c50de3428ea48ec4a69495541f5e9ad67452313aef9fae947a35a2a0a956dd0",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-722-111": {
+  "hash": "583c5f3ba480fb7a20445e587e5138fdfcfec8475788f5609ed62da971399a1e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_05.htm": {
+  "hash": "b9e2765de1a8c8fcaf211cbc9302df0a6eda874c585072398c80c33f583b5811",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.nd.gov/dhs/policymanuals/62205/Content/622_05_15_17.htm": {
+  "hash": "2aa694e79aa485c48f852811140b986fd30e7458061da724448afd651ec50a18",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.nd.gov/eforms/Doc/sfn00844.pdf": {
+  "hash": "22bf941ba800a472aac1807f2948ae9b9c8349cf6d579449abd4c0569c414ce7",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.oregon.gov/odhs/rules-policy/cwrules/413-203-en.pdf": {
+  "hash": "749031ff7e1abf78f0391729242ff895e4b3f8e450c7a338b6fa71d99f383af1",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455456": {
+  "hash": "768f611367d4498eabf0ef4b4aa2bf950945527b3b1935e339cc4d3b3868d510",
+  "kind": "page",
+  "checked": "2026-12-01",
+  "volatile": true
+ },
+ "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=455510": {
+  "hash": "a7ea1b95e970bde7fb1f5eff6694ea46bb0a888108f33101e3a5b773e0988e49",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.scstatehouse.gov/code/t63c007.php": {
+  "hash": "dcb3741c36cbfc296da95ae5342aed6bfbddc963d3d0a5fb4d53ae24919e7b5e",
+  "kind": "page",
+  "checked": "2026-12-01"
+ },
+ "https://www.scstatehouse.gov/coderegs/Chapter%20114.pdf": {
+  "hash": "6edbe62d0812ee67b9a1e1a362333d76c142e46a3128cbd21acef9987825a2c0",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12253&fileName=12%20CCR%202509-1": {
+  "hash": "886046f0987d997db281e20124a5872521d2c9a550fc485d24de4c52bcb92c67",
+  "kind": "file",
+  "checked": "2026-12-01"
+ },
+ "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12732&fileName=12%20CCR%202509-8": {
+  "hash": "18f479336b1e14882fd705463dd90f2dbd38ce02eaf5ca9f4584d9f85f17ba3f",
+  "kind": "file",
+  "checked": "2026-12-01"
+ }
+}
