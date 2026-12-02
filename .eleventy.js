@@ -47,6 +47,7 @@ export default async function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./favicon-512.png");
   eleventyConfig.addPassthroughCopy("./open-graph.jpg");
   eleventyConfig.addPassthroughCopy("./site.webmanifest");
+  eleventyConfig.addPassthroughCopy("./robots.txt");
 
   eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
     // output image formats
