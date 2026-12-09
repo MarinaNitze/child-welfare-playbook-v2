@@ -228,8 +228,10 @@ Otherwise keep the CSV value. In particular:
   "No fee" to "Fully implemented". Grade Maine on its Adam Walsh email route
   (ADAMWALSH.DHHS@maine.gov), which asks for no signed release and no fee.
   The $15 general portal and its signed authorization form do not count
-  against Maine. Change these two cells only if the Adam Walsh route itself
-  adds a fee or a signed release.
+  against Maine. The consent cell also rests on an email from Maine to the
+  owner confirming its process needs no signed authorization. Change these
+  two cells only if the Adam Walsh route itself adds a fee or a signed
+  release.
 
 Never add or remove jurisdictions or columns, and never edit the
 "Intro description" row.
