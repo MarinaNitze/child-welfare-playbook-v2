@@ -91,4 +91,13 @@ banner:
       </div>
     </div>
   {%- endif -%}
+
+  {%- if funderCredit -%}
+    <div class="l-section topic-funder-credit">
+      {%- if funderLogo -%}
+        <img src="{{ funderLogo }}" alt="{{ funderLogoAlt }}" eleventy:ignore />
+      {%- endif -%}
+      <p>{{ funderCredit }}</p>
+    </div>
+  {%- endif -%}
 </div>

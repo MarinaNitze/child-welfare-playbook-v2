@@ -1,0 +1,18 @@
+/* Funder logo and credit line at the bottom of a topic page */
+
+.topic-funder-credit {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.topic-funder-credit img {
+    inline-size: 10rem;
+    flex: none;
+    margin: 0;
+}
+
+.topic-funder-credit p {
+    margin: 0;
+}
