@@ -8,11 +8,15 @@ eleventyExcludeFromCollections: true
     xmlns:xhtml="http://www.w3.org/1999/xhtml"
     xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
     xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    {#- List real pages only. This skips the 404 page, the stylesheet and the CMS settings file. -#}
     {%- for page in collections.all %}
+    {%- set isPage = page.url and page.url.slice(-1) == "/" and page.url.indexOf("/admin/") != 0 %}
+    {%- if isPage %}
     <url>
-        <loc>https://www.childwelfareplaybook.com{{ page.url }}</loc>
+        <loc>https://childwelfareplaybook.com{{ page.url }}</loc>
         <lastmod>{{ page.date.toISOString() }}</lastmod>
         <changefreq>{{ page.data.changefreq | default("monthly") }}</changefreq>
     </url>
+    {%- endif %}
     {%- endfor %}
 </urlset>
