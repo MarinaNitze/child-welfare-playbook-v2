@@ -76,6 +76,8 @@ collections:
       - { label: "Introduction", name: "body", widget: "markdown" }
       - { label: "Summary", name: "summary", widget: "string", hint: "For search engines and the topic card on the homepage."}
       - { label: "Funder credit", name: "funderCredit", widget: "string", required: false, hint: "Optional line at the bottom of the topic page." }
+      - { label: "Funder logo", name: "funderLogo", widget: "image", required: false, hint: "Optional logo shown next to the funder credit." }
+      - { label: "Funder logo description", name: "funderLogoAlt", widget: "string", required: false, hint: "Describes the logo for people using screen readers." }
       - { label: "Related topics", required: false, name: "related", widget: "relation", collection: "topics", value_field: "id", search_fields: ["title", "id"], multiple: true}
       - { label: "URL redirect(s)", minimize_collapsed: true, name: "redirectFrom", widget: "list", label_singular: "redirect", allow_add: true, field: {label: "URL", name: "url", widget: "string"}, required: false }
   - name: "strategies"
