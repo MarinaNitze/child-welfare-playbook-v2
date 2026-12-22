@@ -2,7 +2,7 @@
 layout: layouts/meeting.njk
 templateEngineOverride: md,njk
 meetingType: Working group meeting
-title: December 17, 2027
+title: December 17, 2026
 date: 2026-12-17
 permalink: ''
 youtubeId: yy4mfUz48yE
